@@ -1,1 +1,9 @@
 mapscripts LegendCaveOutside_MapScripts {}
+
+script LegendCaveOutside_EventScript_KimonoGirl {
+    lock
+    faceplayer
+    msgbox(format("Greetings, young Trainer.\pThis mysterious cave is known as Legend Cave, for it seems to entice various Legendary Pokémon to visit.\pI cannot allow you to pass until you have completed the trial of the Kimono Girls."))
+    release
+    end
+}
