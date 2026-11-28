@@ -4788,7 +4788,7 @@ u16 GetNumTrainersRemaining(void)
         count += !FlagGet(FLAG_BEAT_BOSS_28);
         break;
     case 29:
-        count += 8 * !FlagGet(FLAG_BEAT_BOSS_29);
+        count += (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL ? 8 : 7) * !FlagGet(FLAG_BEAT_BOSS_29);
         break;
     case 30:
         for (trainer = TRAINER_PBL_AQUA_GRUNT_30_1; trainer <= TRAINER_PBL_ARIANA_BOSS_30; trainer++) {

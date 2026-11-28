@@ -113,12 +113,22 @@ script Zone29A_Trigger_PreBattleCutscene {
 }
 
 script Zone29A_EventScript_ZukiBattle {
-    msgbox(format("I will test you to see if you are a good Trainer.\p Are you ready, {PLAYER}?"), MSGBOX_YESNO)
-    if (var(VAR_RESULT) == NO) {
-        msgbox(format("That is fine…\nI will wait for you to get ready."))
-        release
-        end
-    }
+	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+		msgbox(format("My sisters and I will test you to see if you are a good Trainer.\pAre you ready, {PLAYER}?"), MSGBOX_YESNO)
+		if (var(VAR_RESULT) == NO) {
+			msgbox(format("That is fine…\nWe will wait for you to get ready."))
+			release
+			end
+		}
+
+	} else {
+		msgbox(format("My sisters will test you to see if you are a good Trainer.\pAre you ready, {PLAYER}?"), MSGBOX_YESNO)
+		if (var(VAR_RESULT) == NO) {
+			msgbox(format("That is fine…\nWe will wait for you to get ready."))
+			release
+			end
+		}
+	}
     getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
     if (var(VAR_TEMP_1) == 2) {
         applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkRight)
@@ -147,7 +157,9 @@ script Zone29A_EventScript_ZukiBattle {
         turnobject(LOCALID_ZUKI, DIR_SOUTH)
     }
 
-	trainerbattle_no_intro(TRAINER_PBL_ZUKI_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
+	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+		trainerbattle_no_intro(TRAINER_PBL_ZUKI_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
+	}
 	applymovement(LOCALID_ZUKI, Zone29A_Movement_ZukiWalkUp)
 	waitmovement(0)
 	playse(SE_M_PETAL_DANCE)

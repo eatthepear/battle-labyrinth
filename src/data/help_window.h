@@ -749,10 +749,10 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 29 Gauntlet"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Kimono Girl Gauntlet{COLOR DARK_GRAY}\n\n"
-                                "Kimono Girls {COLOR BLUE}Zuki{COLOR DARK_GRAY}, {COLOR BLUE}Arito{COLOR DARK_GRAY}, {COLOR BLUE}Saito{COLOR DARK_GRAY}, {COLOR BLUE}Emiko{COLOR DARK_GRAY}\n"
+                                "Kimono Girls {COLOR BLUE}Arito{COLOR DARK_GRAY}, {COLOR BLUE}Saito{COLOR DARK_GRAY}, {COLOR BLUE}Emiko{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Naoko{COLOR DARK_GRAY}, {COLOR BLUE}Miki{COLOR DARK_GRAY}, {COLOR BLUE}Sayo{COLOR DARK_GRAY}, {COLOR BLUE}Kuni{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Sylveon{COLOR DARK_GRAY}, {COLOR GREEN}Glaceon{COLOR DARK_GRAY}, {COLOR GREEN}Leafeon{COLOR DARK_GRAY}, {COLOR GREEN}Umbreon{COLOR DARK_GRAY}, {COLOR GREEN}Espeon{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Flareon{COLOR DARK_GRAY}, {COLOR GREEN}Jolteon{COLOR DARK_GRAY}, {COLOR GREEN}Vaporeon{COLOR DARK_GRAY} respectively\n"
+                                "{COLOR GREEN}Glaceon{COLOR DARK_GRAY}, {COLOR GREEN}Leafeon{COLOR DARK_GRAY}, {COLOR GREEN}Umbreon{COLOR DARK_GRAY}, {COLOR GREEN}Espeon{COLOR DARK_GRAY}, {COLOR GREEN}Flareon{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Jolteon{COLOR DARK_GRAY}, {COLOR GREEN}Vaporeon{COLOR DARK_GRAY} respectively\n"
                                 "Theme: Kimono Girl"),
     },
 
