@@ -19,8 +19,9 @@ script Zone26B_EventScript_InteractComputerLeft {
         releaseall
         end
     }
-    msgbox(format("{PLAYER} turned on the computer.\pThe screen's flickering intensified!"), MSGBOX_AUTOCLOSE)
-    fadeoutbgm(1)
+	hidefollower
+    msgbox(format("{PLAYER} turned on the computer.\pThe screen's flickering intensified!"))
+	closemessage
 	setflag(FLAG_SYS_NO_RUNNING)
 	setflag(FLAG_SYS_NO_CATCHING)
 	setflag(FLAG_SYS_SMART_WILD_AI_ON)
@@ -35,13 +36,22 @@ script Zone26B_EventScript_InteractComputerLeft {
     }
 	special(BattleSetup_StartLegendaryBattle)
 
-    msgbox(format("Rotom flew out of the computer and into the boxes!"), MSGBOX_AUTOCLOSE)
+    msgbox(format("Rotom flew out of the computer and into the boxes!"))
+	closemessage
+	applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkDown)
+	waitmovement(0)
+	turnobject(OBJ_EVENT_ID_PLAYER, DIR_WEST)
     fadescreenswapbuffers(FADE_TO_BLACK)
     playse(SE_TRUCK_STOP)
     waitse
-    fadescreenswapbuffers(FADE_FROM_BLACK)
 
-    msgbox(Zone26B_Text_RotomAngrier, MSGBOX_AUTOCLOSE)
+	setvar(VAR_OBJ_GFX_ID_0, SPECIES_ROTOM_MOW)
+	addvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_MON)
+	setobjectmovementtype(LOCALID_ROTOM, MOVEMENT_TYPE_WALK_IN_PLACE_RIGHT)
+	addobject(LOCALID_ROTOM)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomAngrier)
+	closemessage
     playmoncry(SPECIES_ROTOM, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
@@ -51,7 +61,24 @@ script Zone26B_EventScript_InteractComputerLeft {
     }
 	special(BattleSetup_StartLegendaryBattle)
 
-    msgbox(Zone26B_Text_RotomAngrier, MSGBOX_AUTOCLOSE)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(LOCALID_ROTOM)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomFlew)
+	closemessage
+	turnobject(OBJ_EVENT_ID_PLAYER, DIR_EAST)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+    playse(SE_TRUCK_STOP)
+    waitse
+
+	setvar(VAR_OBJ_GFX_ID_0, SPECIES_ROTOM_FAN)
+	addvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_MON)
+	setobjectmovementtype(LOCALID_ROTOM, MOVEMENT_TYPE_WALK_IN_PLACE_LEFT)
+	addobject(LOCALID_ROTOM)
+	setobjectxy(LOCALID_ROTOM, 6, 3)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomAngrier)
+	closemessage
     playmoncry(SPECIES_ROTOM, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
@@ -61,7 +88,24 @@ script Zone26B_EventScript_InteractComputerLeft {
     }
 	special(BattleSetup_StartLegendaryBattle)
 
-    msgbox(Zone26B_Text_RotomAngrier, MSGBOX_AUTOCLOSE)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(LOCALID_ROTOM)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomFlew)
+	closemessage
+	turnobject(OBJ_EVENT_ID_PLAYER, DIR_SOUTH)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+    playse(SE_TRUCK_STOP)
+    waitse
+
+	setvar(VAR_OBJ_GFX_ID_0, SPECIES_ROTOM_FROST)
+	addvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_MON)
+	setobjectmovementtype(LOCALID_ROTOM, MOVEMENT_TYPE_WALK_IN_PLACE_UP)
+	addobject(LOCALID_ROTOM)
+	setobjectxy(LOCALID_ROTOM, 5, 4)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomAngrier)
+	closemessage
     playmoncry(SPECIES_ROTOM, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
@@ -71,7 +115,24 @@ script Zone26B_EventScript_InteractComputerLeft {
     }
 	special(BattleSetup_StartLegendaryBattle)
 
-    msgbox(Zone26B_Text_RotomAngrier, MSGBOX_AUTOCLOSE)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(LOCALID_ROTOM)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomFlew)
+	closemessage
+	turnobject(OBJ_EVENT_ID_PLAYER, DIR_EAST)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+    playse(SE_TRUCK_STOP)
+    waitse
+
+	setvar(VAR_OBJ_GFX_ID_0, SPECIES_ROTOM_WASH)
+	addvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_MON)
+	setobjectmovementtype(LOCALID_ROTOM, MOVEMENT_TYPE_WALK_IN_PLACE_LEFT)
+	addobject(LOCALID_ROTOM)
+	setobjectxy(LOCALID_ROTOM, 6, 3)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomAngrier)
+	closemessage
     playmoncry(SPECIES_ROTOM, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
@@ -81,7 +142,24 @@ script Zone26B_EventScript_InteractComputerLeft {
     }
 	special(BattleSetup_StartLegendaryBattle)
 
-    msgbox(Zone26B_Text_RotomAngrier, MSGBOX_AUTOCLOSE)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(LOCALID_ROTOM)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomFlew)
+	closemessage
+	turnobject(OBJ_EVENT_ID_PLAYER, DIR_NORTH)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+    playse(SE_TRUCK_STOP)
+    waitse
+
+	setvar(VAR_OBJ_GFX_ID_0, SPECIES_ROTOM_HEAT)
+	addvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_MON)
+	setobjectmovementtype(LOCALID_ROTOM, MOVEMENT_TYPE_WALK_IN_PLACE_DOWN)
+	addobject(LOCALID_ROTOM)
+	setobjectxy(LOCALID_ROTOM, 5, 2)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(Zone26B_Text_RotomAngrier)
+	closemessage
     playmoncry(SPECIES_ROTOM, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
@@ -91,13 +169,18 @@ script Zone26B_EventScript_InteractComputerLeft {
     }
 	special(BattleSetup_StartLegendaryBattle)
 
-    msgbox(format("Rotom calmed down."), MSGBOX_AUTOCLOSE)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	clearflag(FLAG_SYS_NO_CATCHING)
 	clearflag(FLAG_SYS_SMART_WILD_AI_ON)
 	clearflag(FLAG_SYS_NO_RUNNING)
 
-	msgbox(format("There was an item on the ground!"))
+    playmoncry(SPECIES_ROTOM, CRY_MODE_NORMAL)
+	delay(40)
+	waitmoncry
+    fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(LOCALID_ROTOM)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox(format("Rotom calmed down, and flew away…\pThere is an item on the ground!"))
 	giveitem(ITEM_ROTOM_CATALOG)
     setflag(FLAG_BEAT_BOSS_26)
 	clearflag(FLAG_HIDE_ZONE26A_PORYGON)
@@ -106,5 +189,9 @@ script Zone26B_EventScript_InteractComputerLeft {
 }
 
 text Zone26B_Text_RotomAngrier {
-    format("Rotom somehow seems angrier!")
+    format("Rotom somehow seems angrier! It's inhabiting some sort of device!")
+}
+
+text Zone26B_Text_RotomFlew {
+    format("Rotom flew out of the device, back into the boxes!")
 }
