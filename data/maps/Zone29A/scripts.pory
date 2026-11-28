@@ -4,19 +4,23 @@ script Zone29A_EventScript_KimonoGirl {
 	lock
 	faceplayer
     if (flag(FLAG_BEAT_BOSS_29)) {
-	    msgbox(format("For KIMONO GIRLS like me, dancing is everything.\pI have never gone a day without a dance practice.\pPOKéMON are the same.\nThey grow with you little by little each day."), MSGBOX_AUTOCLOSE)
+	    msgbox(Zone29A_Text_KimonoGirl_Generic, MSGBOX_AUTOCLOSE)
     } else {
-	    msgbox(format("Talk to Zuki in the middle when you are ready."), MSGBOX_AUTOCLOSE)
+	    msgbox(format("Hello, {PLAYER}.\pWe wish to test you, to see if you are truly meant for greatness.\pTalk to {COLOR BLUE}Zuki{COLOR DARK_GRAY} in the middle when you are ready."), MSGBOX_AUTOCLOSE)
     }
 	release
 	end
+}
+
+text Zone29A_Text_KimonoGirl_Generic {
+	format("For Kimono Girls like me, dancing is everything.\pI have never gone a day without a dance practice.\pPokémon are the same.\nThey grow with you little by little each day.")
 }
 
 script Zone29A_EventScript_Zuki {
 	lock
 	faceplayer
     if (flag(FLAG_BEAT_BOSS_29)) {
-	    msgbox(format("For KIMONO GIRLS like me, dancing is everything.\pI have never gone a day without a dance practice.\pPOKéMON are the same.\nThey grow with you little by little each day."), MSGBOX_AUTOCLOSE)
+	    msgbox(Zone29A_Text_KimonoGirl_Generic, MSGBOX_AUTOCLOSE)
     } else {
 	    goto(Zone29A_EventScript_ZukiBattle)
     }
@@ -103,7 +107,9 @@ script Zone29A_Trigger_PreBattleCutscene {
             waitmovement(0)
     }
 	delay(10)
-	msgbox(format("Welcome. My name is ZUKI.\nI met you previously in VIOLET CITY.\pTo bring back {STR_VAR_1}, we\nneeded someone with the right bond\lwith POKéMON.\pWe asked MR. POKéMON to give this\nMYSTERY EGG to\lwhoever showed potential.\pThe EGG went from MR. POKéMON\nto PROF.ELM, then to you.\pBut being pure alone is not enough\nto face the power of this POKéMON."), MSGBOX_AUTOCLOSE)
+	setspeaker("Zuki")
+	msgbox(format("Welcome. My name is {COLOR BLUE}Zuki{COLOR DARK_GRAY}.\nI met you previously in {COLOR GREEN}Flora Bay{COLOR DARK_GRAY}.\pHave you been raising your {COLOR GREEN}Eevee{COLOR DARK_GRAY} well?\pWe have seen your potential as a Trainer, and wish to test you to see how much of that is real."))
+	closemessage
 	delay(20)
 	playse(SE_M_PETAL_DANCE)
 	applymovement(LOCALID_ZUKI, Zone29A_Movement_KimonoSpin)
@@ -120,7 +126,6 @@ script Zone29A_EventScript_ZukiBattle {
 			release
 			end
 		}
-
 	} else {
 		msgbox(format("My sisters will test you to see if you are a good Trainer.\pAre you ready, {PLAYER}?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == NO) {
@@ -167,7 +172,8 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_ARITA, Zone29A_Movement_AritaWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("You are quite strong. You helped me in the ILEX FOREST.\pI'm Arita--not so good with directions.\pI saw you defeat Team Rocket when KURT was in trouble at the SLOWPOKE WELL.\pLet me challenge you and your POKéMON!"))
+	setspeaker("Arita")
+	msgbox(format("You are quite strong. You helped me in the {COLOR GREEN}Mystic Glade{COLOR DARK_GRAY}.\pI'm {COLOR BLUE}Arita{COLOR DARK_GRAY}--not so good with directions.\pI saw you defeat {COLOR GREEN}Team Magma{COLOR DARK_GRAY} deep in the {COLOR GREEN}Iron Mine{COLOR DARK_GRAY}.\pLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_ARITA_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_ARITA, Zone29A_Movement_AritaWalkBack)
 	waitmovement(0)
@@ -176,7 +182,8 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_SAITO, Zone29A_Movement_SaitoWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("You are quite strong. You helped me in the ILEX FOREST.\pI'm Saito--not so good with directions.\pI saw you defeat Team Rocket when KURT was in trouble at the SLOWPOKE WELL.\pLet me challenge you and your POKéMON!"))
+	setspeaker("Saito")
+	msgbox(format("You are kind, and help others when possible.\pYou helped me overcome my fear of falling in the {COLOR GREEN}Brushland{COLOR DARK_GRAY}, despite my embarrasment.\pSaito is my name, and I am a Kimono Girl.\pYou defeated {COLOR GREEN}Team Aqua{COLOR DARK_GRAY} in order to return that poor child's lost toy.\pLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_SAITO_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_SAITO, Zone29A_Movement_SaitoWalkBack)
 	waitmovement(0)
@@ -185,7 +192,8 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_EMIKO, Zone29A_Movement_EmikoWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("You are quite strong. You helped me in the ILEX FOREST.\pI'm Emiko--not so good with directions.\pI saw you defeat Team Rocket when KURT was in trouble at the SLOWPOKE WELL.\pLet me challenge you and your POKéMON!"))
+	setspeaker("Emiko")
+	msgbox(format("You are keen to keep the world beautiful and gentle for all.\pI am Emiko, the Kimono Girl.\pYou impressed me when you defeated {COLOR GREEN}Team Galactic{COLOR DARK_GRAY} not once, but twice, in both {COLOR GREEN}Virtus Cave{COLOR DARK_GRAY} and {COLOR GREEN}Archipelago Bluff{COLOR DARK_GRAY}\pLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_EMIKO_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_EMIKO, Zone29A_Movement_EmikoWalkBack)
 	waitmovement(0)
@@ -194,7 +202,8 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_NAOKO, Zone29A_Movement_NaokoWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("You are quite strong. You helped me in the ILEX FOREST.\pI'm NAOKO--not so good with directions.\pI saw you defeat Team Rocket when KURT was in trouble at the SLOWPOKE WELL.\pLet me challenge you and your POKéMON!"))
+	setspeaker("Naoko")
+	msgbox(format("You are resilient, and ever enduring.\pI'm Naoko--focused and ever watchful.\pI witnessed you as you arrived at the top of {COLOR GREEN}Mt. Cinder{COLOR DARK_GRAY} and earned your final Gym Badge.\pLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_NAOKO_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_NAOKO, Zone29A_Movement_NaokoWalkBack)
 	waitmovement(0)
@@ -203,7 +212,8 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_MIKI, Zone29A_Movement_MikiWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("You're quite the Trainer. I\nremember you chased off that\lRocket Grunt from right here.\pThank you for that.\pThough, I'm a Trainer too.\nShe who knows the most speaks\lthe least!\pI am MIKI--the KIMONO GIRL!\pLet me challenge you and your\nPOKéMON!"))
+	setspeaker("Miki")
+	msgbox(format("You're quite the Trainer. I remember you overcame the {COLOR GREEN}Searing Desert{COLOR DARK_GRAY} and led me to safety.\pThank you for that.\pThough, I'm a Trainer too.\nShe who knows the most speaks the least!\pI am Miki--the Kimono Girl!\pLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_MIKI_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_MIKI, Zone29A_Movement_MikiWalkBack)
 	waitmovement(0)
@@ -212,7 +222,8 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_SAYO, Zone29A_Movement_SayoWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("Excellent spirit! You got me off the ice by pushing me.\pI skate in sandals.\nI am SAYO--the KIMONO GIRL!\pI listened in the DRAGON'S DEN when you passed the Elder's test.\pLet me challenge you and your POKéMON!"))
+	setspeaker("Sayo")
+	msgbox(format("Excellent spirit! You got me off the ice in {COLOR GREEN}Winterway{COLOR DARK_GRAY} by pushing me.\pI skate in sandals.\nI am Sayo--the Kimono Girl!\pI watched as you defeated {COLOR GREEN}Rainbow Rocket{COLOR DARK_GRAY} in the {COLOR GREEN}Foggy Forest{COLOR DARK_GRAY}.\pLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_SAYO_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_SAYO, Zone29A_Movement_SayoWalkBack)
 	waitmovement(0)
@@ -221,37 +232,32 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	applymovement(LOCALID_KUNI, Zone29A_Movement_KuniWalkToPlayer)
 	waitmovement(0)
-	msgbox(format("I'm the last one.\pYou were dependable at the GOLDENROD TUNNEL.\pI'm the one who twirls even underground--KUNI!\pI saw you thwart Rocket's plan to take the Radio Tower.\pNow show me your strength!\nLet me challenge you and your POKéMON!"))
+	setspeaker("Kuni")
+	msgbox(format("I'm the last one.\pYou climbed the heights of the {COLOR GREEN}Ancient Tower{COLOR DARK_GRAY}.\pI'm the one who twirls even underground--Kuni!\pI saw you battle {COLOR GREEN}Rainbow Rocket{COLOR DARK_GRAY}'s at the bottom of {COLOR GREEN}Ancient Tower{COLOR DARK_GRAY}.\pNow show me your strength!\nLet me challenge you and your Pokémon!"))
 	trainerbattle_no_intro(TRAINER_PBL_KUNI_BOSS_29, Zone29A_Text_KimonoGirlBeaten)
 	applymovement(LOCALID_KUNI, Zone29A_Movement_KuniWalkBack)
 	waitmovement(0)
 	applymovement(LOCALID_ZUKI, Zone29A_Movement_ZukiWalkToPlayer)
 	applymovement(LOCALID_ARITA, Zone29A_Movement_AritaWalkBackInPlace)
 	waitmovement(0)
-	msgbox(format("We were not wrong about you.\nYou are indeed worthy of this...\pPlease take it."))
-	// giveitem ITEM_TIDAL_BELL
-	// closemessage
-	playse(SE_M_RAZOR_WIND)
-	setvar(VAR_0x8004, 1)  // vertical pan
-	setvar(VAR_0x8005, 1)  // horizontal pan
-	setvar(VAR_0x8006, 20)  // num shakes
-	setvar(VAR_0x8007, 6)  // shake delay
-	special(ShakeCamera)
-	waitstate
+	setspeaker("Zuki")
+	msgbox(format("We were not wrong about you.\nYou are indeed worthy…\pSister {COLOR BLUE}Sakura{COLOR DARK_GRAY}!"))
 	applymovement(LOCALID_SISTER, Zone29A_Movement_SisterRunUp)
 	waitmovement(0)
 	turnobject(LOCALID_ZUKI, DIR_WEST)
-	msgbox(format("LITTLE SISTER SAY THERES LEGENDARIES!"), MSGBOX_DEFAULT)
-	closemessage
-	playse(SE_PIN)
-	applymovement(LOCALID_ZUKI, Common_Movement_ExclamationMark)
-	delay(55)
-	waitmovement(LOCALID_ZUKI)
-	turnobject(LOCALID_ZUKI, DIR_SOUTH)
-	msgbox(format("THE LEGENDARY POKEMON RETURNS!"))
+	setspeaker("Sakura")
+	msgbox(format("Yes, big sister?"))
+	setspeaker("Zuki")
+	msgbox(format("Let our sister outside {COLOR GREEN}Legend Cave{COLOR DARK_GRAY} know this trainer has passed our test, and is eligible to enter."))
+	setspeaker("Sakura")
+	msgbox(format("Yes, big sister!"))
 	closemessage
 	applymovement(LOCALID_SISTER, Zone29A_Movement_SisterRunDown)
 	waitmovement(0)
+	turnobject(LOCALID_ZUKI, DIR_SOUTH)
+	setspeaker("Zuki")
+	msgbox(format("Where twin waterfalls flow from…\p{COLOR GREEN}Legend Cave{COLOR DARK_GRAY} is known for being a favoured spot for {COLOR GREEN}Legendary Pokémon{COLOR DARK_GRAY}.\pIn completing our test, we mark you as eligible to enter the cave, and encounter any {COLOR GREEN}Legendary Pokémon{COLOR DARK_GRAY} found there.\pShould you battle one, be prepared to be tested like no other."))
+	closemessage
     setflag(FLAG_BEAT_BOSS_29)
     clearflag(FLAG_HIDE_ZONE29A_PORYGON)
 	release
@@ -378,7 +384,7 @@ text Zone29A_Text_KimonoGirlBeaten {
 script Zone29A_EventScript_Boy {
 	lock
 	faceplayer
-	msgbox(format("I was supposed to be the hero...!\nSo much for getting close to a KIMONO GIRL!"))
+	msgbox(format("Hey, is there any way to become a Kimono Girl? I think I'm almost old enough, right?"))
 	release
 	end
 }
@@ -386,7 +392,7 @@ script Zone29A_EventScript_Boy {
 script Zone29A_EventScript_Gentleman {
 	lock
 	faceplayer
-	msgbox(format("That man's always with his PSYDUCK.\pSays he wants a POKéMON that can SURF and dance.\pIs he trying to make a POKéMON that stars in synchronized swimming?"))
+	msgbox(format("To witness a Kimono Girl performance is sincerely one of the most beautiful sights in life.\pThey battle incredibly well too."))
 	release
 	end
 }
@@ -394,7 +400,7 @@ script Zone29A_EventScript_Gentleman {
 script Zone29A_EventScript_Granny {
 	lock
 	faceplayer
-	msgbox(format("That man's always with his PSYDUCK.\pSays he wants a POKéMON that can SURF and dance.\pIs he trying to make a POKéMON that stars in synchronized swimming?"))
+	msgbox(format("The Kimono Girls once tested strong trainers to see if they were worthy of something.\pI have not heard of it since I was a little girl.\pBut you… perhaps…"))
 	release
 	end
 }
@@ -402,7 +408,7 @@ script Zone29A_EventScript_Granny {
 script Zone29A_EventScript_Gramps {
 	lock
 	faceplayer
-	msgbox(format("The KIMONO GIRLS are so beautiful...\pBut they have to go through rigorous training.\pAnd they have to learn to follow customs before appearing in public.\pBut if you love something, anything is possible."))
+	msgbox(format("The Kimono Girls are so beautiful…\pBut they have to go through rigorous training.\pAnd they have to learn to follow customs before appearing in public.\pBut if you love something, anything is possible."))
 	release
 	end
 }
@@ -410,14 +416,15 @@ script Zone29A_EventScript_Gramps {
 script Zone29A_EventScript_Girl {
 	lock
 	faceplayer
-	msgbox(format("The KIMONO GIRLS are my bigsisters! I'll be like them one day!"))
+	setspeaker("Sakura")
+	msgbox(format("The Kimono Girl are my big sisters! I'll be like them one day!"))
 	release
 	end
 }
 
 script Zone29A_EventScript_FancyPanel {
 	lock
-	msgbox(format("It's a fancy panel that's\ndecorated with flowers."))
+	msgbox(format("It's a fancy panel that's decorated with flowers."))
 	release
 	end
 }
