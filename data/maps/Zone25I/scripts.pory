@@ -58,7 +58,7 @@ script Zone25I_EventScript_Random2 {
 }
 
 script Zone25I_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25I_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25I_1, format("Our Executive has harnessed the power of {COLOR GREEN}Mega Evolution{COLOR DARK_GRAY}!\pYou won't stand a chance!"), format("I didn't stand a chance either…"))
+	msgbox(format("You'll be crushed by the huge amount of power that our Executive has!"), MSGBOX_AUTOCLOSE)
 	end
 }

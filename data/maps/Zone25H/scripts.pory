@@ -35,13 +35,13 @@ script Zone25H_EventScript_Random1 {
 }
 
 script Zone25H_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25H_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25H_1, format("{COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} has three Executives!\pWe grunts are tasked with guarding the most cunning of the Executives!\pYou won't get past me!"), format("No! I'm sorry, Executive Ariana!"))
+	msgbox(format("I'm so getting a pay cut…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone25H_EventScript_RocketGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25H_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25H_2, format("In the whole of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, the ranking goes our boss and his advisors, followed by our Executives, and then the other admins!"), format("Oh, I guess that leaves us Grunts at the bottom…"))
+	msgbox(format("Even if I stay at the bottom forever, I will always support {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}!"), MSGBOX_AUTOCLOSE)
 	end
 }

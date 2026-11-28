@@ -35,7 +35,7 @@ script Zone25G_EventScript_Random1 {
 }
 
 script Zone25G_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25G_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25G_1, format("Our Executive is busy at the bottom of the tower.\pI'll slow you down!"), format("You barely broke a sweat!"))
+	msgbox(format("I'm just a grunt, I don't know anything!"), MSGBOX_AUTOCLOSE)
 	end
 }

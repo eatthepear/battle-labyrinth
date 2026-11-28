@@ -49,13 +49,13 @@ script Zone25K_EventScript_TMAuraSphere {
 }
 
 script Zone25K_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25K_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25K_1, format("{COLOR BLUE}Executive Ariana{COLOR DARK_GRAY} cannot be disturbed!\pOur work is almost complete!\pTake this, intruder!"), format("Disaster!"))
+	msgbox(format("If only I had the strength of our Executive, I could have stopped you!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone25K_EventScript_RocketGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25K_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25K_2, format("You made it all the way to the bottom of this tower?\pYou beat all the other Grunts?\pSigh, that means I have no chance… Let's get this over with…"), format("I knew it…"))
+	msgbox(format("Our Executive will avenge us Grunts!"), MSGBOX_AUTOCLOSE)
 	end
 }

@@ -12,13 +12,13 @@ mapscripts Zone25J_MapScripts {
 }
 
 script Zone25J_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25J_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25J_1, format("Take this! Rainbow attack!"), format("Rainbow retreat!"))
+	msgbox(format("Rainbow surrender!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone25J_EventScript_RocketGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25J_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25J_2, format("I heard that the Executives actually have their own rankings internally!\pRumor is, {COLOR BLUE}Executive Proton{COLOR DARK_GRAY} is at the bottom, while the other two duke it out for the top spot!"), format("It's entertaining to gossip about these things!"))
+	msgbox(format("{COLOR BLUE}Executive Proton{COLOR DARK_GRAY} will always be respected by us Grunts, but he also is no match for the other two Executives: {COLOR BLUE}Executive Archer{COLOR DARK_GRAY} and {COLOR BLUE}Executive Ariana{COLOR DARK_GRAY}!"), MSGBOX_AUTOCLOSE)
 	end
 }
