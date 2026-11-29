@@ -23,7 +23,7 @@ mapscripts Zone24A_MapScripts {
 		} else {
 			setvar(VAR_OBJ_GFX_ID_3, OBJ_EVENT_GFX_ITEM_CHEST)
 		}
-		if (flag(FLAG_ITEM_ZONE24A_RANDOM_5)) {
+		if (flag(FLAG_ITEM_ZONE24A_SMOOTH_ROCK)) {
 			setvar(VAR_OBJ_GFX_ID_4, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
 		} else {
 			setvar(VAR_OBJ_GFX_ID_4, OBJ_EVENT_GFX_ITEM_CHEST)
@@ -228,9 +228,9 @@ script Zone24A_EventScript_Random4 {
 	end
 }
 
-script Zone24A_EventScript_Random5 {
+script Zone24A_EventScript_SmoothRock {
 	lock
-	if (flag(FLAG_ITEM_ZONE24A_RANDOM_5)) {
+	if (flag(FLAG_ITEM_ZONE24A_SMOOTH_ROCK)) {
 		msgbox(gText_ItemChestIsEmpty)
 		release
 		end
@@ -238,10 +238,9 @@ script Zone24A_EventScript_Random5 {
 	waitse
 	removeobject(VAR_LAST_TALKED)
 	setvar(VAR_OBJ_GFX_ID_4, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
-	setflag(FLAG_ITEM_ZONE24A_RANDOM_5)
+	setflag(FLAG_ITEM_ZONE24A_SMOOTH_ROCK)
 	addobject(VAR_LAST_TALKED)
-	specialvar(VAR_TEMP_1, RandomItemChest)
-	finditem(VAR_TEMP_1, VAR_TEMP_0)
+	finditem(ITEM_SMOOTH_ROCK)
 	release
 	end
 }

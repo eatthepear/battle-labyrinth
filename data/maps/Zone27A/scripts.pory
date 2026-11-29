@@ -1,6 +1,11 @@
 mapscripts Zone27A_MapScripts {
     MAP_SCRIPT_ON_RESUME {
         setstepcallback(STEP_CB_ASH)
+		if (flag(FLAG_ITEM_ZONE27A_HEAT_ROCK)) {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+		} else {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
+		}
     }
 }
 
@@ -261,5 +266,22 @@ script Zone27A_EventScript_Shawn {
 script Zone27A_EventScript_Sydney {
 	trainerbattle_single(TRAINER_PBL_SYDNEY, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
 	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone27A_EventScript_HeatRock {
+	lock
+	if (flag(FLAG_ITEM_ZONE27A_HEAT_ROCK)) {
+		msgbox(gText_ItemChestIsEmpty)
+		release
+		end
+	}
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+	setflag(FLAG_ITEM_ZONE27A_HEAT_ROCK)
+	addobject(VAR_LAST_TALKED)
+	finditem(ITEM_HEAT_ROCK)
+	release
 	end
 }
