@@ -1634,6 +1634,27 @@ script Debug_CheatStart_PBL_SelectZone {
 		case MULTI_B_PRESSED:
 			releaseall
 			end
+		case 8:
+			setvar(VAR_ZONE, 7)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
+		case 14:
+			setvar(VAR_ZONE, 13)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
+		case 19:
+			setvar(VAR_ZONE, 18)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
+		case 25:
+			setvar(VAR_ZONE, 24)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
+		case 28:
+			setvar(VAR_ZONE, 27)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
+		case 32:
+			setvar(VAR_ZONE, 31)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
+		case 34:
+			setvar(VAR_ZONE, 33)
+			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
 		default:
 			copyvar(VAR_ZONE, VAR_RESULT)
 			copyvar(VAR_LEVEL_CAP, VAR_ZONE)
