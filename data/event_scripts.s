@@ -1976,13 +1976,13 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/Zone28B/scripts.inc"
 
-	.include "data/maps/Zone27B/scripts.inc"
-
 	.include "data/maps/Zone28C/scripts.inc"
 
 	.include "data/maps/Zone28D/scripts.inc"
 
 	.include "data/maps/Zone28E/scripts.inc"
+
+	.include "data/maps/Zone28F/scripts.inc"
 
 	.include "data/maps/Zone31B/scripts.inc"
 

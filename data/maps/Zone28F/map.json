@@ -1,9 +1,9 @@
 {
-  "id": "MAP_ZONE27B",
-  "name": "Zone27B",
-  "layout": "LAYOUT_ZONE27B",
+  "id": "MAP_ZONE28F",
+  "name": "Zone28F",
+  "layout": "LAYOUT_ZONE28F",
   "music": "MUS_DP_STARK_MOUNTAIN",
-  "region_map_section": "MAPSEC_ZONE_27",
+  "region_map_section": "MAPSEC_ZONE_28",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_ROUTE",
@@ -25,7 +25,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone27B_EventScript_Raihan",
+      "script": "Zone28F_EventScript_Raihan",
       "flag": "0"
     },
     {

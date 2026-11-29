@@ -1,6 +1,6 @@
-mapscripts Zone27B_MapScripts {}
+mapscripts Zone28F_MapScripts {}
 
-script Zone27B_EventScript_Raihan {
+script Zone28F_EventScript_Raihan {
 	lock
 	faceplayer
 	if (flag(FLAG_BEAT_BOSS_28)) {
