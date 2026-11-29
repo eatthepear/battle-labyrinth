@@ -813,7 +813,8 @@ script EventScript_Notebook_ZoneInfo {
 		case 33:
 		case 34:
 		case 35:
-			msgbox(format("ZONE DESCRIPTION FILLER"))
+			msgbox(format("This text hasn't been finished yet!"))
+			return
 	}
 	msgbox(format("The next page shows the level cap in {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}.\lRead on?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
