@@ -97,6 +97,15 @@ script EventScript_NextZone {
 			if (var(VAR_RESULT) == NO) {
 				return
 			}
+		// remove when not in release mode
+		case 26:
+			msgbox(format("This is the end of the Open Beta v0.1 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pOpen Beta versions are released weekly until the full release of the game in early 2027.\pPlease save your game so that you can transfer your save to the next Open Beta version."))
+			closemessage
+			msgbox(format("Save your game?"), MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				forcesave
+			}
+			return
 		case 27:
 			setspeaker(SP_NAME_COLRESS)
 			msgbox(format("Are you prepared? You will be entering {COLOR GREEN}Zone 27 - Cinder Hike{COLOR DARK_GRAY} and {COLOR GREEN}Zone 28 - Mt. Cinder{COLOR DARK_GRAY}."), MSGBOX_YESNO)
@@ -219,10 +228,6 @@ movement Sanctuary_Movement_Colress_MoveOutOfWay {
 
 movement Sanctuary_Movement_Player_EnterZone {
 	player_run_up * 5
-}
-
-text Sanctuary_Text_Colress_EndofDemo {
-	format("This is the end of the demo. Our engineers are still working on the remainder of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}. Please save your game using the in game save so you might be able to transfer your save file to the next version when it comes out.")
 }
 
 text Sanctuary_Text_Colress_Upgraded {
