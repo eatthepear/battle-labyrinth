@@ -4,36 +4,38 @@ script Zone28F_EventScript_Raihan {
 	lock
 	faceplayer
 	if (flag(FLAG_BEAT_BOSS_28)) {
-		setspeaker("Grant")
-		msgbox(format("I see your potential. You can do anything you set your heart to!\pThere are other Gym Leaders, stronger than I am. Perhaps defeating them will prove a worthy challenge!"))
+		setspeaker("Raihan")
+		msgbox(format("I'm still pretty young myself, but it just goes to show that there's always someone younger coming up, reaching further than you ever dreamed… And you've got your whole future ahead of you!"))
 		release
 		end
 	}
-	setspeaker("Grant")
-	msgbox(format("I've been waiting in eager anticipation!\pWhat have I been waiting for?\pFor a worthy challenger to appear!\pAre you that worthy challenger?"), MSGBOX_YESNO)
+	setspeaker("Raihan")
+	msgbox(format("Finally, a challenger made it! I've been waiting for someone to battle…\pI am {COLOR BLUE}Raihan{COLOR DARK_GRAY}, the holder of the eighth and final Gym Badge.\pTo win that Gym Badge, you'll have to face me in a Double Battle.\pAre you ready to show me you can weather the storm?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("Don't keep me waiting any longer than needed!\pTake a deep breath, and prepare yourself for the climb!"), MSGBOX_AUTOCLOSE)
+		msgbox(format("Fair enough. But you're not the type to simply give up, right?\pI'll be waiting for you to come back soon."), MSGBOX_AUTOCLOSE)
 		releaseall
 		end
 	}
-	msgbox(format("I have a feeling that our battle will turn out to be worth the wait!\pI hope you'll show me that your skill as a Trainer surpasses even mine."))
+	msgbox(format("I like your spirit, kid!\pWe'll do battle here, near this caldera.\pThat's right, after the volcanic chamber below collapsed from a recent eruption, this caldera was formed.\pAnd then the rain came and filled up the cavity…\pThe power of weather is incredible, isn't it?\pEnough talking. I'll show you in battle!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_RAIHAN_BOSS_28, format("You have proven to be a wall that I am unable to surmount!"))
+	trainerbattle_no_intro(TRAINER_PBL_RAIHAN_BOSS_28, format("In the aftermath of the furious battle…\pI feel as pure and refreshed as when the sky clears after a storm."))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	setspeaker("Grant")
-	msgbox(format("There are some things that seem out of reach no matter how hard you try.\pHowever, it's important that you never give up - no matter the opponent or the odds.\pI could tell from our battle that you and your Pokémon understand that.\pTo commemorate such an impressive show of teamwork, please accept the Cliff Badge!"))
+	setspeaker("Raihan")
+	msgbox(format("I'll give you what you want, then. The proof of your victory - the Dragon Badge!"))
 	setspeaker(SP_NAME_NONE)
 	playfanfare(MUS_OBTAIN_BADGE)
-	msgbox(format("{PLAYER} received the Cliff Badge from {COLOR BLUE}Grant{COLOR DARK_GRAY}!"))
+	msgbox(format("{PLAYER} received the Dragon Badge from {COLOR BLUE}Raihan{COLOR DARK_GRAY}!"))
 	waitfanfare
-	setspeaker("Grant")
-	msgbox(format("With the Cliff Badge in your grasp, you should have no issues using the HM {COLOR GREEN}Rock Smash{COLOR DARK_GRAY} outside battle!\pYour Pokémon don't need to know the move to use it, just having the HM and the requisite Gym Badge is enough!\pAh, finally, I'd like you to take these as well."))
+	setspeaker("Raihan")
+	msgbox(format("The Dragon Badge is strong. It allows you to use the HM {COLOR GREEN}Waterfall{COLOR DARK_GRAY} outside battle!\pAnd with it, you've collected all of the Gym Badges.\pAh! There is something I forgot.\pFirst off, as a sign of my respect… Here."))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_DRAGON_PULSE, 1)
+	setspeaker("Raihan")
+	msgbox(format("{COLOR GREEN}Dragon Pulse{COLOR DARK_GRAY} is straightforward and powerful, just like Dragons!\pAnd secondly…"))
 	giveitem(ITEM_TM_WEATHER_BALL, 1)
-	setspeaker("Grant")
-	msgbox(format("With {COLOR GREEN}Rock Tomb{COLOR DARK_GRAY}, a Pokémon can hurl rocks at its target, not only inflicting damage but also lowering the target's Speed.\pAnd the {COLOR GREEN}Hard Stone{COLOR DARK_GRAY} increases the damage of your Pokémon's Rock-type moves by 20%. Forms a nifty combo, huh?\pYou're just starting on your journey, so enjoy the ride and feel the breeze in your face!"))
+	setspeaker("Raihan")
+	msgbox(format("In inclement weather, {COLOR GREEN}Weather Ball{COLOR DARK_GRAY} can be used to great effect!\pLook, now that you've got all the badges, you should be proud of yourself. But also remember there are more challenges ahead.\pThe Pokémon League, for example. Now, they're tough! But you can beat them if you believe in yourself and your Pokémon, I'm sure!"))
 	setflag(FLAG_BEAT_BOSS_28)
 	setflag(FLAG_BADGE08_GET)
 	release
