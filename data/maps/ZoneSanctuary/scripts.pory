@@ -38,7 +38,7 @@ script EventScript_Colress_Menu {
 }
 
 script EventScript_Version {
-	msgbox(format("This is the demo version of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}, released on 12/31/25 and playable up to Zone 10.\pMake sure you're playing the most up to date version!"))
+	msgbox(format("This is Open Beta v0.2 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pPlease save your game so that you can transfer your save to the next Open Beta version.\pIf you're playing this version in 2027 or later, please find the full release on HackDex!"))
 	return
 }
 
@@ -99,7 +99,7 @@ script EventScript_NextZone {
 			}
 		// remove when not in release mode
 		case 26:
-			msgbox(format("This is the end of the Open Beta v0.1 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pOpen Beta versions are released weekly until the full release of the game in early 2027.\pPlease save your game so that you can transfer your save to the next Open Beta version."))
+			msgbox(format("This is the end of the Open Beta v0.2 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pOpen Beta versions are released weekly until the full release of the game in early 2027.\pPlease save your game so that you can transfer your save to the next Open Beta version."))
 			closemessage
 			msgbox(format("Save your game?"), MSGBOX_YESNO)
 			if (var(VAR_RESULT) == YES) {
