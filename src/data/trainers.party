@@ -574,7 +574,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tail Whip
 - Scary Face
 
-Tirtouga @ Muscle Band
+Tirtouga @ Eviolite
 Careful Nature
 Ability: Solid Rock
 Level: 10
@@ -4413,8 +4413,8 @@ AI: AI_FLAG_BOSS
 Double Battle: No
 Mugshot: Pink
 
-Pidgeot @ Covert Cloak
-Ability: Tangled Feet
+Pidgeot @ Sharp Beak
+Ability: Big Pecks
 Level: 46
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -4453,15 +4453,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Poison Jab
 - Dual Chop
 
-Blastoise @ Mystic Water
+Blastoise @ Power Herb
 Ability: Torrent
 Level: 48
-Timid Nature
+Serious Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Blizzard
 - Flash Cannon
-- Iron Defense
+- Skull Bash
 
 === TRAINER_PBL_BLUE_BOSS_24 ===
 Name: Blue
@@ -4473,8 +4473,8 @@ Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
 
-Pidgeot @ Covert Cloak
-Ability: Tangled Feet
+Pidgeot @ Sharp Beak
+Ability: Big Pecks
 Level: 46
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -4523,15 +4523,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Energy Ball
 - Dazzling Gleam
 
-Blastoise @ Mystic Water
+Blastoise @ Power Herb
 Ability: Torrent
 Level: 48
-Timid Nature
+Serious Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Blizzard
 - Flash Cannon
-- Iron Defense
+- Skull Bash
 
 === TRAINER_PBL_ROCKET_GRUNT_25D_1 ===
 Name: Grunt

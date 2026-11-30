@@ -88,7 +88,7 @@ script Zone24A_EventScript_Blue {
 	setspeaker("Blue")
 	msgbox(format("That loosened me up. I'm ready to tackle this tower!\p{PLAYER}, you need more practice! But hey, you know that!\pHere, this will help you out!"))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_COVERT_CLOAK)
+	giveitem(ITEM_POWER_HERB)
 	setspeaker("Blue")
 	msgbox(format("Well, {PLAYER}! I'm moving on up and ahead!\pBy checking my Pokédex, I'm starting to see what's strong and how they evolve! Am I a genius or what?\pAnyways, I'm out of here. Smell ya!"))
 	closemessage
