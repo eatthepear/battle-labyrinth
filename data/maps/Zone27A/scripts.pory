@@ -32,33 +32,56 @@ script Zone27A_EventScript_TriggerTagBattle {
 	playse(SE_PIN)
 	waitmovement(0)
 	waitse
-    msgbox(format("Hey player!"))
+    setspeaker("Blue")
+    msgbox(format("Hey {PLAYER}! You're still struggling along back here?"))
+    turnobject(LOCALID_SERENA_27A, DIR_WEST)
+    setspeaker("Serena")
+    msgbox(format("{COLOR BLUE}Blue{COLOR DARK_GRAY}!\pBe nice!"))
+    setspeaker("Blue")
+    msgbox(format("Yeah yeah, good to see ya!"))
+    setspeaker("Wally")
+    msgbox(format("Um… Hi, {PLAYER}."))
     closemessage
     applymovement(LOCALID_BLUE_27A, Zone27A_Movement_Blue_WalkDown)
     applymovement(LOCALID_WALLY_27A, Zone27A_Movement_Wally_WalkDown)
     applymovement(LOCALID_SERENA_27A, Zone27A_Movement_Serena_WalkDown)
     waitmovement(0)
-    msgbox(format("Let's do a tag battle with the four of us!"), MSGBOX_YESNO)
+    setspeaker("Serena")
+    msgbox(format("So, we were just talking, and we were thinking it might be interesting to do a Tag Battle between the four of us, 2 on 2!\pSo we waited here for you, {PLAYER}.\pDo you want to Tag Battle with us?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         goto(Zone27A_EventScript_DenyTagBattle)
     }
+    setspeaker("Wally")
+    msgbox(format("Um… Who do you want to be your partner, {PLAYER}? I can help you out…"))
+    setspeaker("Blue")
+    msgbox(format("{PLAYER}! We'll wipe the floor with them if we team up!\pPick me!"))
+    setspeaker("Serena")
+    msgbox(format("Don't worry about them.\pJust think about who would be the best partner for you right now.\pThat said, I do think I would be the best partner, so…"))
+    setspeaker(SP_NAME_NONE)
     message(format("Choose your partner."))
     waitmessage
     dynmultipush("Blue", 1)
     dynmultipush("Wally", 2)
     dynmultipush("Serena", 3)
-    dynmultistack(0, 0, FALSE, 3, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    dynmultipush("Not ready", 4)
+    dynmultistack(0, 0, FALSE, 4, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
     switch (var(VAR_RESULT)) {
         case 1:
+            setspeaker("Blue")
+            msgbox(format("Yeah, they don't stand a chance with us working together!"))
             setvar(VAR_ZONE_27_STATE, 1)
         case 2:
+            setspeaker("Wally")
+            msgbox(format("Oh… really? You'd pick me? I'm honored, {PLAYER}… I won't let you down!"))
             setvar(VAR_ZONE_27_STATE, 2)
         case 3:
+            setspeaker("Serena")
+            msgbox(format("Great! Let's team up, {PLAYER}! If we work together, I'm sure we'll win."))
             setvar(VAR_ZONE_27_STATE, 3)
+        case 4:
         case MULTI_B_PRESSED:
             goto(Zone27A_EventScript_DenyTagBattle)
     }
-    msgbox(format("GREAT! LET'S GO BATTLE!"), MSGBOX_AUTOCLOSE)
     fadescreenswapbuffers(FADE_TO_BLACK)
     special(SpawnCameraObject)
     applymovement(LOCALID_CAMERA, Common_Movement_WalkLeft2)
@@ -96,7 +119,12 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
     }
 	fadescreenswapbuffers(FADE_FROM_BLACK)
-    msgbox(format("OK! YOU'VE DECIDED! BATTLE TIME!"))
+    setspeaker("Serena")
+    msgbox(format("With my partner at my side, we can't lose!"))
+    setspeaker("Blue")
+    msgbox(format("Heh! This will be easy! Let's see your Pokémon!"))
+    setspeaker("Wally")
+    msgbox(format("Let's battle!"))
     closemessage
     call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
@@ -110,6 +138,8 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
             special(RemoveCameraObject)
 	        multi_2_vs_2(TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_BLUE_27)
+            setspeaker("Blue")
+            msgbox(format("There was never a doubt!"))
         case 2:
             applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
             applymovement(LOCALID_WALLY_27A, Common_Movement_WalkRight)
@@ -118,6 +148,8 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
             special(RemoveCameraObject)
 	        multi_2_vs_2(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_WALLY_27)
+            setspeaker("Wally")
+            msgbox(format("We… we won!"))
         case 3:
             applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
             applymovement(LOCALID_SERENA_27A, Common_Movement_WalkRight)
@@ -126,10 +158,11 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
             special(RemoveCameraObject)
 	        multi_2_vs_2(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, PARTNER_PBL_SERENA_27)
+            setspeaker("Serena")
+            msgbox(format("Yes! We did it!"))
     }
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    setspeaker("Cori")
-    msgbox(format("OMG! SUCH GOOD BATTLE! LET'S GET CLEANED UP..."), MSGBOX_AUTOCLOSE)
+    closemessage
     fadescreenswapbuffers(FADE_TO_BLACK)
     special(SpawnCameraObject)
     applymovement(LOCALID_CAMERA, Common_Movement_WalkRight)
@@ -148,17 +181,45 @@ script Zone27A_EventScript_TriggerTagBattle {
     waitmovement(0)
 	fadescreenswapbuffers(FADE_FROM_BLACK)
 
-    msgbox(format("Here's the LOOT!"))
-    giveitem(ITEM_WHITE_HERB, 1)
-    msgbox(format("GOODBYE!"))
+    switch (var(VAR_ZONE_27_STATE)) {
+        case 1:
+            setspeaker("Serena")
+            msgbox(format("I can't believe I lost again…"))
+            setspeaker("Blue")
+            msgbox(format("Hey, {PLAYER}! Take this, as thanks for helping me defeat these two!"))
+        case 2:
+            setspeaker("Serena")
+            msgbox(format("I can't believe I lost again…"))
+            setspeaker("Blue")
+            msgbox(format("That one, I won't count in my books! My partner dragged me down!"))
+            setspeaker("Wally")
+            msgbox(format("{PLAYER}, thank you for helping me! I want you to have this."))
+        case 3:
+            setspeaker("Blue")
+            msgbox(format("That one, I won't count in my books! My partner dragged me down!"))
+            setspeaker("Wally")
+            msgbox(format("I'm still proud of how I performed…"))
+            setspeaker("Serena")
+            msgbox(format("Thank you for your help, {PLAYER}! Here, take this!"))
+    }
+    setspeaker(SP_NAME_NONE)
+    giveitem(ITEM_CLEAR_AMULET, 1)
+    setspeaker("Serena")
+    msgbox(format("So… I heard that there's a Gym Leader at the top of this mountain, with the last Gym Badge!"))
+    setspeaker("Wally")
+    msgbox(format("Oh, so we're almost there!"))
+    setspeaker("Blue")
+    msgbox(format("Yeah, yeah, I'll beat you all there! Smell ya later!"))
     closemessage
     applymovement(LOCALID_BLUE_27A, Zone27A_Movement_Blue_Leave)
     waitmovement(0)
-    msgbox(format("GOODBYE!"))
+    setspeaker("Serena")
+    msgbox(format("I suppose I'd better get going as well then.\pBest of luck on the climb, and see you at the top!"))
     closemessage
     applymovement(LOCALID_SERENA_27A, Zone27A_Movement_Serena_Leave)
     waitmovement(0)
-    msgbox(format("GOODBYE!"))
+    setspeaker("Wally")
+    msgbox(format("I'll do my best not to fall behind…"))
     closemessage
     applymovement(LOCALID_WALLY_27A, Zone27A_Movement_Wally_Leave)
     waitmovement(0)
@@ -174,7 +235,13 @@ script Zone27A_EventScript_TriggerTagBattle {
 }
 
 script Zone27A_EventScript_DenyTagBattle {
-    msgbox(format("Take your time!"), MSGBOX_AUTOCLOSE)
+    setspeaker("Serena")
+    msgbox(format("Oh, {PLAYER}, if you're not ready, that's ok, if a bit disappointing…"))
+    setspeaker("Wally")
+    msgbox(format("Take your time, {PLAYER}…"))
+    setspeaker("Blue")
+    msgbox(format("Aww, {PLAYER} needs more time to prepare! We'll be here, waiting!"))
+    closemessage
     applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
     waitmovement(0)
     applymovement(LOCALID_WALLY_27A, Zone27A_Movement_Wally_WalkUp)
@@ -216,15 +283,15 @@ movement Zone27A_Movement_Serena_WalkUp {
 }
 
 text Zone27A_Text_Blue_Defeated {
-    format("Blue DEFEATED!")
+    format("No way! You're too good!")
 }
 
 text Zone27A_Text_Wally_Defeated {
-    format("Wally DEFEATED!")
+    format("I tried my best…")
 }
 
 text Zone27A_Text_Serena_Defeated {
-    format("Serena DEFEATED!")
+    format("I lost… That's so disappointing…")
 }
 
 movement Zone27A_Movement_Blue_Leave {
