@@ -55,10 +55,10 @@ AI_MULTI_BATTLE_TEST("AI target coordination: accuracy follows the deciding ally
     u32 aiFlags;
     bool32 coordinate;
 
-    PARAMETRIZE { move = MOVE_AIR_SLASH; aiFlags = 0; coordinate = TRUE; }
+    PARAMETRIZE { move = MOVE_JUMP_KICK; aiFlags = 0; coordinate = TRUE; }
     PARAMETRIZE { move = MOVE_MEGA_KICK; aiFlags = 0; coordinate = TRUE; }
     PARAMETRIZE { move = MOVE_ZAP_CANNON; aiFlags = 0; coordinate = FALSE; }
-    PARAMETRIZE { move = MOVE_AIR_SLASH; aiFlags = AI_FLAG_CONSERVATIVE; coordinate = FALSE; }
+    PARAMETRIZE { move = MOVE_JUMP_KICK; aiFlags = AI_FLAG_CONSERVATIVE; coordinate = FALSE; }
     PARAMETRIZE { move = MOVE_SEISMIC_TOSS; aiFlags = AI_FLAG_CONSERVATIVE; coordinate = TRUE; }
     PARAMETRIZE { move = MOVE_ZAP_CANNON; aiFlags = AI_FLAG_RISKY; coordinate = TRUE; }
 
