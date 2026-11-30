@@ -185,7 +185,7 @@ script Zone12A_EventScript_Charles {
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_ACROBATICS, 1)
 	setspeaker("Charles")
-	msgbox(format("{COLOR GREEN}Acrobatics{COLOR DARK_GRAY} deals double damage if your Pokémon isn't holding an item.\pUsually, an item is worth it, but if your Pokémon holds an item like a Flying Gem or another consumable item, you can unlock the power of {COLOR GREEN}Acrobatics{COLOR DARK_GRAY}!"))
+	msgbox(format("{COLOR GREEN}Acrobatics{COLOR DARK_GRAY} deals double damage if your Pokémon isn't holding an item.\pUsually, an item is worth it, but if your Pokémon holds a berry or another consumable item, you can unlock the power of {COLOR GREEN}Acrobatics{COLOR DARK_GRAY}!"))
 	release
 	end
 }

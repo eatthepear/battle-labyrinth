@@ -2697,7 +2697,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 - Rain Dance
 
-Hawlucha @ Flying Gem
+Hawlucha @ Sitrus Berry
 Adamant Nature
 Ability: Unburden
 Level: 0
@@ -3609,7 +3609,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Megahorn
 
-Quaquaval @ Flying Gem
+Quaquaval @ Rindo Berry
 Ability: Moxie
 Level: 39
 Jolly Nature
@@ -3659,7 +3659,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Megahorn
 
-Quaquaval @ Flying Gem
+Quaquaval @ Rindo Berry
 Ability: Moxie
 Level: 39
 Jolly Nature
@@ -3776,13 +3776,13 @@ AI: AI_FLAG_BOSS
 Double Battle: Yes
 Mugshot: Pink
 
-Talonflame @ Flying Gem
+Talonflame @ Muscle Band
 Ability: Flame Body
 Level: 40
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
-- Acrobatics
+- Dual Wingbeat
 - Will-O-Wisp
 - Tailwind
 
@@ -3826,13 +3826,13 @@ Double Battle: Yes
 Mugshot: Pink
 Difficulty: Brutal
 
-Talonflame @ Flying Gem
+Talonflame @ Muscle Band
 Ability: Flame Body
 Level: 40
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
-- Acrobatics
+- Dual Wingbeat
 - Will-O-Wisp
 - Tailwind
 
@@ -5130,13 +5130,13 @@ Music: Male
 AI: AI_FLAG_BOSS
 Mugshot: Pink
 
-Talonflame @ Flying Gem
+Talonflame @ Muscle Band
 Ability: Flame Body
 Level: 50
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
-- Acrobatics
+- Dual Wingbeat
 - Will-O-Wisp
 - Tailwind
 
@@ -5189,13 +5189,13 @@ AI: AI_FLAG_BOSS
 Mugshot: Pink
 Difficulty: Brutal
 
-Talonflame @ Flying Gem
+Talonflame @ Muscle Band
 Ability: Flame Body
 Level: 50
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
-- Acrobatics
+- Dual Wingbeat
 - Will-O-Wisp
 - Tailwind
 
