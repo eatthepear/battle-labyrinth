@@ -59,7 +59,7 @@ script Zone5A_EventScript_Serena {
 		call(Zone5A_EventScript_Serena_End)
 	}
 	setspeaker("Serena")
-	msgbox(format("Hey! Did you want to try out a Double Battle? I'm a pretty good trainer, if I do say so myself!\p"), MSGBOX_YESNO)
+	msgbox(format("Hey! Did you want to try out a Double Battle? I'm a pretty good trainer, if I do say so myself!"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		msgbox(format("Aww. It looks like my preparation will go to waste! No pressure though."))
 		release
