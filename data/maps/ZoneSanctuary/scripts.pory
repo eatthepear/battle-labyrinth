@@ -2924,7 +2924,7 @@ script EventScript_Shop_Lelouch_IVTraining {
 	setspeaker("Lelouch")
 	msgbox(format("First, choose a Pokémon for IV Training."))
 	special(ChoosePartyMon)
-	if (var(VAR_0x8004) == PARTY_NOTHING_CHOSEN) {
+	if (var(VAR_0x8004) == PARTY_SLOT_CANCEL) {
 		return
 	}
 	specialvar(VAR_RESULT, ScriptGetPartyMonSpecies)
@@ -3025,7 +3025,7 @@ script EventScript_Shop_Lelouch_MoveReminder {
 		msgbox("Which Pokémon should\nrelearn a move?", MSGBOX_DEFAULT)
 		chooseboxmon(SELECT_PC_MON_MOVE_RELEARNER)
 		waitstate
-		if (var(VAR_0x8004) == PARTY_NOTHING_CHOSEN) {
+		if (var(VAR_0x8004) == PARTY_SLOT_CANCEL) {
 			return
 		}
 		special(IsSelectedMonEgg)
@@ -3079,7 +3079,7 @@ script EventScript_Shop_Lelouch_EggMoveTutor {
 		msgbox("Which Pokémon should\nlearn an Egg Move?", MSGBOX_DEFAULT)
 		chooseboxmon(SELECT_PC_MON_MOVE_RELEARNER)
 		waitstate
-		if (var(VAR_0x8004) == PARTY_NOTHING_CHOSEN) {
+		if (var(VAR_0x8004) == PARTY_SLOT_CANCEL) {
 			return
 		}
 		special(IsSelectedMonEgg)

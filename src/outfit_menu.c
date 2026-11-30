@@ -351,6 +351,8 @@ static void CB2_SetupOutfitMenu(void)
         CpuFill16(0, (void *) VRAM, VRAM_SIZE);
         SetVBlankHBlankCallbacksToNull();
         ClearScheduledBgCopiesToVram();
+        gMain.state++;
+        break;
     case STATE_RESET:
         ScanlineEffect_Stop();
         FreeAllSpritePalettes();

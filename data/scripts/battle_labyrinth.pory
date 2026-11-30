@@ -572,7 +572,7 @@ script EventScript_ChoosePartyMonToSend {
 		msgbox(format("Choose a party Pokémon to send to the PC."))
 		special(ChoosePartyMon)
 		faceplayer
-		if (var(VAR_0x8004) != PARTY_NOTHING_CHOSEN) {
+		if (var(VAR_0x8004) != PARTY_SLOT_CANCEL) {
 			specialvar(VAR_TEMP_3, ScriptGetPartyMonSpecies)
 			bufferspeciesname(2, VAR_TEMP_3)
 			copyvar(VAR_TEMP_3, VAR_0x8004) // used in SendChosenMonToPC

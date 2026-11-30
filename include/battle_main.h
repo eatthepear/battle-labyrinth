@@ -114,9 +114,11 @@ void CustomTrainerPartyAssignMoves(struct Pokemon *mon, const struct TrainerMon 
 bool32 CanPlayerForfeitNormalTrainerBattle(void);
 bool32 DidPlayerForfeitNormalTrainerBattle(void);
 void BattleDebug_WonBattle(void);
+void BattleDebug_LostBattle(void);
 s32 Factorial(s32 n);
 bool32 InBattleChoosingMoves(void);
 bool32 InBattleRunningActions(void);
+void InitializeStartingStatus(void);
 
 extern struct MultiPartnerMenuPokemon *gMultiPartnerParty;
 

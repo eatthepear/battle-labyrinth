@@ -1,6 +1,4 @@
-mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {
-    
-}
+mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {}
 
 script ZoneSanctuary_PokemonCenter_2F_EventScript_NameRater {
 	lock
@@ -9,7 +7,7 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_NameRater {
     if (var(VAR_RESULT) == YES) {
         msgbox(ZoneSanctuary_PokemonCenter_2F_Text_CritiqueWhichMonNickname)
         special(ChoosePartyMon)
-        if (var(VAR_0x8004) != PARTY_NOTHING_CHOSEN) {
+        if (var(VAR_0x8004) != PARTY_SLOT_CANCEL) {
             specialvar(VAR_RESULT, ScriptGetPartyMonSpecies)
             if (var(VAR_RESULT) == SPECIES_EGG) {
                 msgbox(ZoneSanctuary_PokemonCenter_2F_Text_ThatIsMerelyAnEgg)
