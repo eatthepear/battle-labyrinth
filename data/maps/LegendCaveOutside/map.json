@@ -2,7 +2,7 @@
   "id": "MAP_LEGEND_CAVE_OUTSIDE",
   "name": "LegendCaveOutside",
   "layout": "LAYOUT_LEGEND_CAVE_OUTSIDE",
-  "music": "MUS_DUMMY",
+  "music": "MUS_DP_LAKE",
   "region_map_section": "MAPSEC_SANCTUARY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

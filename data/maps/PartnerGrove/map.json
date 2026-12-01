@@ -2,7 +2,7 @@
   "id": "MAP_PARTNER_GROVE",
   "name": "PartnerGrove",
   "layout": "LAYOUT_PARTNER_GROVE",
-  "music": "MUS_DUMMY",
+  "music": "MUS_HG_ROUTE29",
   "region_map_section": "MAPSEC_PARTNER_GROVE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

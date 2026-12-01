@@ -2,7 +2,7 @@
   "id": "MAP_PARTNER_CANYON",
   "name": "PartnerCanyon",
   "layout": "LAYOUT_PARTNER_CANYON",
-  "music": "MUS_DUMMY",
+  "music": "MUS_HG_ROUTE42",
   "region_map_section": "MAPSEC_PARTNER_CANYON",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
