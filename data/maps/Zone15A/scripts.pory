@@ -294,6 +294,7 @@ script Zone15A_EventScript_Sophocles_TriggerBoss {
 	removeobject(LOCALID_MINUN_2)
 	removeobject(LOCALID_AMPHAROS)
 	fadescreenswapbuffers(FADE_FROM_BLACK)
+	turnobject(LOCALID_PLAYER, DIR_SOUTH)
 	setspeaker("Sophocles")
 	msgbox(format("Look, this sort of thing deserves a badge of some sort. Here, take this!"))
 	setspeaker(SP_NAME_NONE)
