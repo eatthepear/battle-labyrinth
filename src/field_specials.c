@@ -5003,7 +5003,7 @@ u16 CheckWhichPuzzle(void)
         return PBL_PUZZLE_ZONE_4;
     }
     if (gMapHeader.regionMapSectionId == MAPSEC_ZONE_5) {
-        if (HasTrainerBeenFought(TRAINER_PBL_REBECCA) && HasTrainerBeenFought(TRAINER_PBL_CAITLYN))
+        if (VarGet(VAR_ZONE_5_STATE) != 0)
             return PBL_PUZZLE_ZONE_5_GYM;
     }
     if (gMapHeader.regionMapSectionId == MAPSEC_ZONE_10) {
