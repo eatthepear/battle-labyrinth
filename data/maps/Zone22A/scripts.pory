@@ -117,6 +117,7 @@ script Zone22A_EventScript_Maylene {
 	msgbox(format("That TM60 contains the move Drain Punch.\pUm… That move inflicts damage, and it robs the target's HP.\pFinally, I want you to also have this."))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_FOCUS_SASH, 1)
+	setspeaker("Maylene")
 	msgbox(format("The {COLOR GREEN}Focus Sash{COLOR DARK_GRAY} lets your Pokémon endure an attack on 1 HP, as long as they are at full health.\pNow, only one Gym Badge remains to be earned on your journey.\pYou're almost there!"))
 	setflag(FLAG_BEAT_BOSS_22)
 	setflag(FLAG_BADGE07_GET)
