@@ -2,6 +2,7 @@ mapscripts Zone8D_MapScripts {}
 
 script Zone8D_EventScript_BossBattle {
 	lockall
+	playbgm(MUS_DP_ENCOUNTER_GALACTIC, TRUE)
 	applymovement(LOCALID_MARS, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
 	waitmovement(0)
@@ -59,7 +60,6 @@ script Zone8D_EventScript_BossBattle {
 		end
 	}
 	closemessage
-	fadeoutbgm(1)
 	setspeaker("Mars")
 	msgbox(format("Prepare to be crushed by the might of {COLOR GREEN}Team Galactic{COLOR DARK_GRAY}!"))
 	call(EventScript_HealPreBoss)
@@ -86,6 +86,8 @@ script Zone8D_EventScript_BossBattle {
 	setvar(VAR_ZONE_8_STATE, 2)
 	setflag(FLAG_BEAT_BOSS_8)
 	fadescreenswapbuffers(FADE_FROM_BLACK)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
 	release
 	end
 }

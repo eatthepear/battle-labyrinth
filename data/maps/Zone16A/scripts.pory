@@ -25,7 +25,7 @@ mapscripts Zone16A_MapScripts {
 
 script Zone16A_EventScript_TriggerJupiter {
 	lockall
-	fadeoutbgm(1)
+	playbgm(MUS_DP_ENCOUNTER_GALACTIC, TRUE)
 	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 	if (var(VAR_TEMP_0) == 67) {
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
@@ -81,6 +81,7 @@ script Zone16A_EventScript_TriggerJupiter {
 	removeobject(LOCALID_KIMONO_GIRL_16A)
 	setflag(FLAG_HIDE_ZONE16A_KIMONO_GIRL)
 	setvar(VAR_ZONE_16_STATE, 1)
+	savebgm(MUS_DUMMY)
 	fadedefaultbgm
 	release
 	end
