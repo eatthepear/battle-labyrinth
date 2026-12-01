@@ -311,7 +311,7 @@ script Zone17A_EventScript_Sign1 {
 
 script Zone17A_EventScript_Sign2 {
 	lock
-	msgbox(format("November 9, '03 - May 24, '95\nThe name has been eroded off…"), MSGBOX_SIGN)
+	msgbox(format("November 9, '-- - May 24, '--\nThe name and the years have been eroded off…"), MSGBOX_SIGN)
 	if (var(VAR_ZONE_17_STATE) == 7) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
@@ -377,7 +377,7 @@ script Zone17A_EventScript_Sign4 {
 
 script Zone17A_EventScript_Sign5 {
 	lock
-	msgbox(format("April 28, '50 - October 1, '03\nThe name has been eroded off…"), MSGBOX_SIGN)
+	msgbox(format("April 28, '-- - October 1, '--\nThe name and the years have been eroded off…"), MSGBOX_SIGN)
 	if (var(VAR_ZONE_17_STATE) == 6) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
@@ -487,7 +487,7 @@ script Zone17A_EventScript_Sign9 {
 
 script Zone17A_EventScript_Sign10 {
 	lock
-	msgbox(format("June 7, '48 - June 23, '15\nThe name has been eroded off…"), MSGBOX_SIGN)
+	msgbox(format("June 7, '-- - June 23, '--\nThe name and the years have been eroded off…"), MSGBOX_SIGN)
 	if (var(VAR_ZONE_17_STATE) == 8) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
