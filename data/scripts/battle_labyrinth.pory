@@ -3441,6 +3441,15 @@ script EventScript_Simipour {
 	release
 }
 
+script EventScript_Staraptor {
+	lock
+	faceplayer
+	playmoncry(SPECIES_STARAPTOR, CRY_MODE_NORMAL)
+	msgbox(format("Star!"))
+	waitmoncry
+	release
+}
+
 script EventScript_ResetEliteFour_PBL {
 	clearflag(FLAG_BEAT_BOSS_35_LACEY)
 	clearflag(FLAG_BEAT_BOSS_35_GLACIA)
