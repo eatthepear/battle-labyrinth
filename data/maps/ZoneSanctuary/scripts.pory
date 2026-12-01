@@ -130,7 +130,7 @@ script EventScript_NextZone {
 	copyvar(VAR_LEVEL_CAP, VAR_ZONE)
 	special(BufferCurrentLevelCap)
 	setspeaker(SP_NAME_NONE)
-	msgbox(format("Level Cap increased to {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}."))
+	msgbox(format("Level Cap set to {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}."))
 	setflag(FLAG_IN_NEW_ZONE)
 	callnative(ResetBattledFlags)
 	setspeaker(SP_NAME_COLRESS)
