@@ -5017,7 +5017,7 @@ u16 CheckWhichPuzzle(void)
             return PBL_PUZZLE_ZONE_15_EXIT;
     }
     if (gMapHeader.regionMapSectionId == MAPSEC_ZONE_17) {
-        if (VarGet(VAR_ZONE_17_STATE) <= 20)
+        if (VarGet(VAR_ZONE_17_STATE) <= 20 && VarGet(VAR_ZONE_17_STATE) != 0)
             return PBL_PUZZLE_ZONE_17;
     }
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ZONE21A) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ZONE21A)) {
