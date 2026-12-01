@@ -92,7 +92,7 @@ script Zone16A_EventScript_SandPile {
 	random(2)
 	if (var(VAR_RESULT) == 0) {
 		applymovement(LOCALID_PLAYER, Common_Movement_ExclamationMark)
-		msgbox(format("There was a Pokémon in the sand pile!"), MSGBOX_DEFAULT)
+		msgbox(format("There was a Pokémon in the sand pile!"))
 		waitmovement(0)
 		closemessage
 		random(5)
@@ -125,7 +125,7 @@ script Zone16A_EventScript_SandPile {
 		}
 		dowildbattle
 	} else {
-		msgbox("It's a pile of sand.")
+		msgbox(format("It's a pile of sand. It might be the habitat of some Pokémon. Perhaps if you give it a moment, and look again."))
 	}
 	releaseall
 	end
