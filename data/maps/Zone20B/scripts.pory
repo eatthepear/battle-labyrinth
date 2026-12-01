@@ -15,7 +15,7 @@ script Zone20B_EventScript_TriggerCoriExplanation {
 	applymovement(LOCALID_CORI_20B, Common_Movement_WalkDown2)
 	waitmovement(0)
     setspeaker("Cori")
-    msgbox(format("Hello, {PLAYER}! It's nice to see you again!\pYou don't remember me?{PAUSE_UNTIL_PRESS} I'm {COLOR BLUE}Cori{COLOR DARK_GRAY}!{PAUSE_UNTIL_PRESS} We battled a long time ago, when you were still at the beginning of your journey.\pNow look at you! You've really come a long way! You've made it all the way to my brothers' restaurant!\pThat's right, I have three older brothers: {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, and {COLOR BLUE}Chili{COLOR DARK_GRAY}!"))
+    msgbox(format("Hello, {PLAYER}! It's nice to see you again!\pYou don't remember me? I'm {COLOR BLUE}Cori{COLOR DARK_GRAY}!\pWe battled a long time ago, when you were still at the beginning of your journey.\pNow look at you! You've really come a long way! You've made it all the way to my brothers' restaurant!\pThat's right, I have three older brothers: {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, and {COLOR BLUE}Chili{COLOR DARK_GRAY}!"))
     closemessage
     delay(40)
     setspeaker("Cori")
