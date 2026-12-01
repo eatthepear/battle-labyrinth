@@ -553,8 +553,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Torterra{COLOR DARK_GRAY}, {COLOR GREEN}Chesnaught{COLOR DARK_GRAY}\n"
                                 "Gym Leader {COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Skeledirge{COLOR DARK_GRAY}, {COLOR GREEN}Emboar{COLOR DARK_GRAY}\n"
-                                "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Swampert{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Samurott{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}\n"
+                                "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Samurott{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Swampert{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
                                 "Theme: {COLOR GREEN}Grass{COLOR DARK_GRAY}/{COLOR GREEN}Fire{COLOR DARK_GRAY}/{COLOR GREEN}Water{COLOR DARK_GRAY}-type specialists"),
     },
@@ -566,8 +566,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Torterra{COLOR DARK_GRAY}, {COLOR GREEN}Chesnaught{COLOR DARK_GRAY}, {COLOR GREEN}Sceptile-Mega{COLOR DARK_GRAY}\n"
                                 "Gym Leader {COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Skeledirge{COLOR DARK_GRAY}, {COLOR GREEN}Emboar{COLOR DARK_GRAY}, {COLOR GREEN}Charizard-Mega X{COLOR DARK_GRAY}\n"
-                                "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Swampert{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Samurott{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Feraligatr-Mega{COLOR DARK_GRAY}\n"
+                                "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Samurott{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Swampert{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Feraligatr-Mega{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
                                 "Theme: {COLOR GREEN}Grass{COLOR DARK_GRAY}/{COLOR GREEN}Fire{COLOR DARK_GRAY}/{COLOR GREEN}Water{COLOR DARK_GRAY}-type specialists"),
     },

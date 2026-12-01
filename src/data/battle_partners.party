@@ -70,7 +70,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Light Screen
 - Reflect
 
-Torterra @ Miracle Seed
+Torterra @ Occa Berry
 Ability: Overgrow
 Level: 39
 Naive Nature
@@ -80,7 +80,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - High Horsepower
 - Rock Slide
 
-Chesnaught @ Coba Berry
+Chesnaught @ Occa Berry
 Ability: Bulletproof
 Level: 39
 Sassy Nature
@@ -118,7 +118,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Light Screen
 - Reflect
 
-Torterra @ Miracle Seed
+Torterra @ Occa Berry
 Ability: Overgrow
 Level: 39
 Naive Nature
@@ -128,7 +128,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - High Horsepower
 - Rock Slide
 
-Chesnaught @ Coba Berry
+Chesnaught @ Occa Berry
 Ability: Bulletproof
 Level: 39
 Sassy Nature
@@ -165,7 +165,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 - Grass Knot
 
-Typhlosion @ Expert Belt
+Typhlosion @ Wise Glasses
 Ability: Blaze
 Level: 39
 Timid Nature
@@ -175,7 +175,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scorching Sands
 - Extrasensory
 
-Skeledirge @ Sitrus Berry
+Skeledirge @ Passho Berry
 Ability: Unaware
 Level: 39
 Quiet Nature
@@ -185,7 +185,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar @ Charcoal
+Emboar @ Passho Berry
 Ability: Reckless
 Level: 39
 Brave Nature
@@ -213,7 +213,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 - Grass Knot
 
-Typhlosion @ Expert Belt
+Typhlosion @ Wise Glasses
 Ability: Blaze
 Level: 39
 Timid Nature
@@ -223,7 +223,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scorching Sands
 - Extrasensory
 
-Skeledirge @ Sitrus Berry
+Skeledirge @ Passho Berry
 Ability: Unaware
 Level: 39
 Quiet Nature
@@ -233,7 +233,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar @ Charcoal
+Emboar @ Passho Berry
 Ability: Reckless
 Level: 39
 Brave Nature
@@ -270,7 +270,17 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Icy Wind
 
-Swampert @ Mystic Water
+Samurott @ Wise Glasses
+Ability: Torrent
+Level: 39
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pledge
+- Scald
+- Ice Beam
+- Grass Knot
+
+Swampert @ Rindo Berry
 Ability: Torrent
 Level: 39
 Brave Nature
@@ -279,16 +289,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - High Horsepower
 - Ice Punch
-
-Samurott @ Sitrus Berry
-Ability: Torrent
-Level: 39
-Naive Nature
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pledge
-- Scald
-- Ice Beam
-- Megahorn
 
 Quaquaval @ Rindo Berry
 Ability: Moxie
@@ -318,7 +318,17 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Icy Wind
 
-Swampert @ Mystic Water
+Samurott @ Wise Glasses
+Ability: Torrent
+Level: 39
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pledge
+- Scald
+- Ice Beam
+- Grass Knot
+
+Swampert @ Rindo Berry
 Ability: Torrent
 Level: 39
 Brave Nature
@@ -327,16 +337,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - High Horsepower
 - Ice Punch
-
-Samurott @ Sitrus Berry
-Ability: Torrent
-Level: 39
-Naive Nature
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pledge
-- Scald
-- Ice Beam
-- Megahorn
 
 Quaquaval @ Rindo Berry
 Ability: Moxie
