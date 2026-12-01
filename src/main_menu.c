@@ -482,17 +482,18 @@ static const struct MenuAction sMenuActions_Gender[] = {
     {COMPOUND_STRING("Kris"), {NULL}}
 };
 
-static const u8 *const sMalePresetNames[] = {
-    COMPOUND_STRING("Testing")
+static const u8 *const sPresetNames[] = {
+    COMPOUND_STRING("Brendan"),
+    COMPOUND_STRING("May"),
+    COMPOUND_STRING("Ethan"),
+    COMPOUND_STRING("Kris"),
+    COMPOUND_STRING("Brendan"),
+    COMPOUND_STRING("Brendan"),
+    COMPOUND_STRING("Brendan"),
+    COMPOUND_STRING("Brendan"),
 };
 
-static const u8 *const sFemalePresetNames[] = {
-    COMPOUND_STRING("Testing")
-};
-
-// The number of male vs. female names is assumed to be the same.
-// If they aren't, the smaller of the two sizes will be used and any extra names will be ignored.
-#define NUM_PRESET_NAMES min(ARRAY_COUNT(sMalePresetNames), ARRAY_COUNT(sFemalePresetNames))
+#define NUM_PRESET_NAMES ARRAY_COUNT(sPresetNames)
 
 enum
 {
@@ -1688,7 +1689,7 @@ static void Task_NewGameBirchSpeech_StartNamingScreen(u8 taskId)
     {
         FreeAllWindowBuffers();
         FreeAndDestroyMonPicSprite(gTasks[taskId].tLotadSpriteId);
-        NewGameBirchSpeech_SetDefaultPlayerName(Random() % NUM_PRESET_NAMES);
+        NewGameBirchSpeech_SetDefaultPlayerName(0);
         DestroyTask(taskId);
         //! @note:
         //! If you'd like to know how to show a specific outfit for the player instead,
@@ -2232,10 +2233,7 @@ void NewGameBirchSpeech_SetDefaultPlayerName(u8 nameId)
     const u8 *name;
     u8 i;
 
-    if (gSaveBlock2Ptr->playerGender == MALE)
-        name = sMalePresetNames[nameId];
-    else
-        name = sFemalePresetNames[nameId];
+    name = sPresetNames[gSaveBlock2Ptr->currOutfitId];
     for (i = 0; i < PLAYER_NAME_LENGTH; i++)
         gSaveBlock2Ptr->playerName[i] = name[i];
     gSaveBlock2Ptr->playerName[PLAYER_NAME_LENGTH] = EOS;
