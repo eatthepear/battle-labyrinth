@@ -15,9 +15,9 @@ mapscripts LegendCave_MapScripts {
         copyvar(VAR_OBJ_GFX_ID_0, VAR_LEGEND_CAVE_SPECIES)
         addvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_MON)
 		if (flag(FLAG_ITEM_LEGEND_CAVE_TM_ICE_BEAM)) {
-			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_TM_CHEST_OPEN)
+			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_TM_CHEST_OPEN)
 		} else {
-			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_TM_CHEST)
+			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_TM_CHEST)
 		}
 	}
 }
@@ -47,7 +47,7 @@ script LegendCave_EventScript_TMIceBeam {
 	}
 	waitse
 	removeobject(VAR_LAST_TALKED)
-	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_TM_CHEST_OPEN)
+	setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_TM_CHEST_OPEN)
 	setflag(FLAG_ITEM_LEGEND_CAVE_TM_ICE_BEAM)
 	addobject(VAR_LAST_TALKED)
 	finditem(ITEM_TM_ICE_BEAM, 1)
