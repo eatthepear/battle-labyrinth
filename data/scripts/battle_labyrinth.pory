@@ -99,7 +99,7 @@ script EventScript_PuzzleHint {
 		case PBL_PUZZLE_ZONE_17:
 			msgbox(format("Get a hint for Zone 17?"), MSGBOX_YESNO)
 			if (var(VAR_RESULT) == YES) {
-				msgbox(format("The hint is: the stone at the top of the mountain suggests celebrating days of births and deaths.\pSo for the current year, there's a particular order of these dates."))
+				msgbox(format("The hint is: the stone at the top of the mountain suggests celebrating days of births and death in a particular order.\pHowever, it's impossible to tell exactly which year the dates are from, as they only have the last two digits of the year.\pPerhaps it would be better to focus on the days themselves, and ignore the year…"))
 			} else {
 				closemessage
 				return
