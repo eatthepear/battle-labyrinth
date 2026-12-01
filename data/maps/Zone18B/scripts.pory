@@ -22,10 +22,19 @@ mapscripts Zone18B_MapScripts {
 script Zone18B_EventScript_Larry {
     lock
 	if (flag(FLAG_BEAT_BOSS_18)) {
+		faceplayer
 		setspeaker("Larry")
 		msgbox(format("Now, I'd better get back to work. If you'll excuse me.\pThere are other challengers that might come through, and I get overtime pay for this.\pI hope you can still enjoy the island. I certainly would if I could."))
 		release
 		end
+	}
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 3) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
+		waitmovement
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		waitmovement
+		turnobject(LOCALID_PLAYER, DIR_NORTH)
 	}
 	setspeaker("Larry")
 	msgbox(format("Hello.\pI'm Larry. I'm supposed to be on vacation here, but the normal Gym Leader is away, so they cancelled my time off.\pGood job on making your way through the Gym.\pAnyway, my boss will dock my pay if I spend too much time chitchatting.\pLet's get this battle over with."))
