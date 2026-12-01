@@ -169,7 +169,8 @@ script Zone10A_EventScript_Jasmine {
 			setvar(VAR_ZONE_10_STATE, 3)
 		}
 		setspeaker("Jasmine")
-		msgbox(format("In the desert, there are 5 hidden Blue Shards.\pFind them, and… return them to me."), MSGBOX_AUTOCLOSE)
+		msgbox(format("In the desert, there are 5 hidden Blue Shards.\pFind them, and… return them to me."))
+		closemessage
 		if ((flag(FLAG_HIDDEN_ITEM_ZONE10A_BLUE_SHARD_1) == false) ||
 		(flag(FLAG_HIDDEN_ITEM_ZONE10A_BLUE_SHARD_2) == false) ||
 		(flag(FLAG_HIDDEN_ITEM_ZONE10A_BLUE_SHARD_3) == false) ||
@@ -179,7 +180,8 @@ script Zone10A_EventScript_Jasmine {
 			end
 		}
 		setspeaker("Jasmine")
-		msgbox(format("Oh, great! You found all 5 Blue Shards. Then a final test remains: a battle.\p…\pPlease give me a moment to prepare myself."), MSGBOX_AUTOCLOSE)
+		msgbox(format("Oh, great! You found all 5 Blue Shards. Then a final test remains: a battle.\p…\pPlease give me a moment to prepare myself."))
+		closemessage
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkDown2)
 		waitmovement(0)
 		setvar(VAR_ZONE_10_STATE, 4)
@@ -194,16 +196,20 @@ script Zone10A_EventScript_Jasmine {
 	trainerbattle_no_intro(TRAINER_PBL_JASMINE_BOSS_10, format("Well done…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Jasmine")
-	msgbox(format("You are a better Trainer than me, in both skill and kindness.\pI'd like you to have this."), MSGBOX_AUTOCLOSE)
+	msgbox(format("You are a better Trainer than me, in both skill and kindness.\pI'd like you to have this."))
+	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_IRON_TAIL)
 	setspeaker("Jasmine")
-	msgbox(format("Iron Tail is a strong, powerful Steel-type move.\pThough it is relatively inaccurate, so be mindful of the risk.\pI'd also like you to have this."), MSGBOX_AUTOCLOSE)
+	msgbox(format("Iron Tail is a strong, powerful Steel-type move.\pThough it is relatively inaccurate, so be mindful of the risk.\pI'd also like you to have this."),)
+	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_EVIOLITE)
 	setspeaker("Jasmine")
-	msgbox(format("The Eviolite can help keep your weaker, unevolved Pokémon safe."), MSGBOX_AUTOCLOSE)
+	msgbox(format("The Eviolite can help keep your weaker, unevolved Pokémon safe."))
+	closemessage
 	delay(32)
 	setspeaker("Jasmine")
-	msgbox(format("Um… I'll move out of your way.\pGood luck on the rest of your journey, and keep training to become stronger."), MSGBOX_AUTOCLOSE)
+	msgbox(format("Um… I'll move out of your way.\pGood luck on the rest of your journey, and keep training to become stronger."))
+	closemessage
 	applymovement(LOCALID_STEELIX, Common_Movement_WalkRight)
 	waitmovement(0)
 	applymovement(LOCALID_STEELIX, Common_Movement_FaceDown)

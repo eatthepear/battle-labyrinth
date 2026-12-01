@@ -61,7 +61,8 @@ script Zone11A_EventScript_Archer {
 	trainerbattle_no_intro(TRAINER_PBL_ARCHER_BOSS_11, format("A curious matter indeed…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Archer")
-	msgbox(format("You may have beaten us back now, but {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} always rises from the ashes.\pNever let your guard down, lest you be crushed."), MSGBOX_AUTOCLOSE)
+	msgbox(format("You may have beaten us back now, but {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} always rises from the ashes.\pNever let your guard down, lest you be crushed."))
+	closemessage
 	fadescreenswapbuffers(FADE_TO_BLACK)
 	removeobject(LOCALID_ARCHER_11A)
 	removeobject(LOCALID_GRUNT_1_11A)

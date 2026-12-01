@@ -2,7 +2,8 @@ mapscripts Zone15B_MapScripts {}
 
 script Zone15B_EventScript_HelpSophocles {
 	lockall
-	msgbox(format("You still need to help {COLOR BLUE}Sophocles{COLOR DARK_GRAY}!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("You still need to help {COLOR BLUE}Sophocles{COLOR DARK_GRAY}!"))
+	closemessage
 	applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
 	waitmovement(0)
 	releaseall

@@ -29,7 +29,8 @@ script Zone4E_EventScript_KimonoGirl_Exit {
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_HM_CUT)
 	setspeaker("Kimono Girl")
-	msgbox(format("Be cautious of the path you walk, young trainer."), MSGBOX_AUTOCLOSE)
+	msgbox(format("Be cautious of the path you walk, young trainer."))
+	closemessage
 	applymovement(LOCALID_PLAYER, Zone4E_Movement_Player_UnblockKimonoGirl)
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone4E_Movement_KimonoGirl_Exit)
 	waitmovement(0)
@@ -83,7 +84,8 @@ script Zone4E_EventScript_BossBattle {
 	trainerbattle_no_intro(TRAINER_PBL_PROTON_BOSS_4, format("Defeated by a child!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Proton")
-	msgbox(format("Argh… A shameful defeat, but it won't hold me back.\pYou're going to regret standing in the way of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, mark my words.\pOur organization has grown over the years, {COLOR GREEN}absorbing other organizations into it{COLOR DARK_GRAY} as well.\pTake heart in knowing your victory will be short lived."), MSGBOX_AUTOCLOSE)
+	msgbox(format("Argh… A shameful defeat, but it won't hold me back.\pYou're going to regret standing in the way of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, mark my words.\pOur organization has grown over the years, {COLOR GREEN}absorbing other organizations into it{COLOR DARK_GRAY} as well.\pTake heart in knowing your victory will be short lived."))
+	closemessage
 	fadescreenswapbuffers(FADE_TO_BLACK)
 	removeobject(LOCALID_PROTON_4E)
 	removeobject(LOCALID_GRUNT_1_4E)

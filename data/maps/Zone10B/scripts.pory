@@ -50,7 +50,8 @@ script Zone10B_EventScript_RuinManiac {
 			giveitem(VAR_RESULT)
 		}
 	}
-	msgbox(format("Hope you enjoy your Fossil!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Hope you enjoy your Fossil!"))
+	closemessage
 	applymovement(LOCALID_RUIN_MANIAC_10B, Common_Movement_FaceLeft)
 	waitmovement(0)
 	release

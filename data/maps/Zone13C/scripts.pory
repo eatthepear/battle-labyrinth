@@ -203,7 +203,8 @@ Zone13C_Text_Scientist1:
 Zone13C_EventScript_Scientist2::
 	lock
 	faceplayer
-	msgbox Zone13C_Text_Scientist2_WhyMale, MSGBOX_AUTOCLOSE
+	msgbox Zone13C_Text_Scientist2_WhyMale, MSGBOX_DEFAULT
+	closemessage
 	delay 48
 	msgbox Zone13C_Text_Scientist2_GenderRoles, MSGBOX_AUTOCLOSE
 	release

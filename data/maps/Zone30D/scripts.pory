@@ -104,13 +104,15 @@ script Zone30D_EventScript_Blue_Intro {
 	waitmovement(0)
 	waitse
 	setspeaker("Blue")
-	msgbox(format("Oh, poor Blue, all alone in these woods.\pWon't you help show me the way out?"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Oh, poor Blue, all alone in these woods.\pWon't you help show me the way out?"))
+	closemessage
 	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_WalkRight3)
 	waitmovement(0)
 	setspeaker(SP_NAME_NONE)
 	msgbox(format("{PLAYER} agreed to help {COLOR BLUE}Blue{COLOR DARK_GRAY}!"))
 	setspeaker("Blue")
-	msgbox(format("LETS GO!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("LETS GO!"))
+	closemessage
 	setfollowernpc(LOCALID_BLUE_ZONE30D, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_BLUE_30)
 	facefollowernpc
 	setvar(VAR_ZONE_30_STATE, 4)

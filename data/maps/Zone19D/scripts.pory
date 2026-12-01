@@ -47,13 +47,15 @@ script Zone19D_EventScript_InitiateAquaGauntlet {
 	delay(40)
 	applymovement(LOCALID_GRUNT_1_19D, Common_Movement_WalkInPlaceFasterRight)
 	setspeaker("Grunt")
-	msgbox(format("Shiver me timbers!\nAhoy, maties! This here trainer found us!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Shiver me timbers!\nAhoy, maties! This here trainer found us!"))
+	closemessage
 	waitmovement(0)
 	applymovement(LOCALID_PLAYER, Common_Movement_FaceRight)
 	waitmovement(0)
 	applymovement(LOCALID_GRUNT_2_19D, Common_Movement_WalkInPlaceFasterLeft)
 	setspeaker("Grunt")
-	msgbox(format("Well, dead men tell no tales.\pRight, Admin Matt?"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Well, dead men tell no tales.\pRight, Admin Matt?"))
+	closemessage
 	waitmovement(0)
 	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
 	waitmovement(0)
@@ -65,7 +67,8 @@ script Zone19D_EventScript_InitiateAquaGauntlet {
 	waitmovement(0)
 	applymovement(LOCALID_GRUNT_1_19D, Common_Movement_WalkInPlaceFasterRight)
 	setspeaker("Grunt")
-	msgbox(format("Right on! You won't get out without beating me, savvy?"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Right on! You won't get out without beating me, savvy?"))
+	closemessage
 	waitmovement(0)
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
@@ -89,12 +92,14 @@ script Zone19D_EventScript_InitiateAquaGauntlet {
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_FLIP_TURN)
 	setspeaker("Matt")
-	msgbox("Me hearties, run!", MSGBOX_AUTOCLOSE)
+	msgbox("Me hearties, run!")
+	closemessage
 	applymovement(LOCALID_GRUNT_1_19D, Zone19D_Movement_Aqua1Run)
 	applymovement(LOCALID_GRUNT_2_19D, Zone19D_Movement_Aqua2Run)
 	applymovement(LOCALID_MATT_19D, Zone19D_Movement_MattRun)
 	setspeaker("Grunts")
-	msgbox("Arrr!", MSGBOX_AUTOCLOSE)
+	msgbox("Arrr!")
+	closemessage
 	waitmovement(0)
 	removeobject(LOCALID_GRUNT_1_19D)
 	removeobject(LOCALID_GRUNT_2_19D)
@@ -106,7 +111,8 @@ script Zone19D_EventScript_InitiateAquaGauntlet {
 	setvar(VAR_ZONE_18_STATE, 3)
 	setvar(VAR_ZONE_19_STATE, 1)
 	delay(100)
-	msgbox(format("It's time to go return the Azurill Doll."), MSGBOX_AUTOCLOSE)
+	msgbox(format("It's time to go return the Azurill Doll."))
+	closemessage
 	delay(40)
 	warp(MAP_ZONE18A, 255, 28, 16)
 	waitstate

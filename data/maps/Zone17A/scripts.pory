@@ -216,7 +216,8 @@ movement Zone17A_Movement_Lacey_WalkAway {
 
 script Zone17A_StartSpiritombBattle {
 	removeitem(ITEM_ODD_KEYSTONE)
-	msgbox("{PLAYER} placed the Odd Keystone.", MSGBOX_AUTOCLOSE)
+	msgbox("{PLAYER} placed the Odd Keystone.")
+	closemessage
 	delay(48)
 	setwildbattle(SPECIES_SPIRITOMB, 45, ITEM_NONE)
 	playmoncry(SPECIES_SPIRITOMB, 2)
@@ -291,13 +292,15 @@ script Zone17A_EventScript_Sign1 {
 	if (var(VAR_ZONE_17_STATE) == 12) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 13)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 15) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 16)
 		}
 	}
@@ -311,13 +314,15 @@ script Zone17A_EventScript_Sign2 {
 	if (var(VAR_ZONE_17_STATE) == 7) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 8)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 18) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 19)
 		}
 	}
@@ -331,7 +336,8 @@ script Zone17A_EventScript_Sign3 {
 	if (var(VAR_ZONE_17_STATE) == 11) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 12)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 20) {
@@ -352,13 +358,15 @@ script Zone17A_EventScript_Sign4 {
 	if (var(VAR_ZONE_17_STATE) == 4) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 5)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 9) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 10)
 		}
 	}
@@ -372,13 +380,15 @@ script Zone17A_EventScript_Sign5 {
 	if (var(VAR_ZONE_17_STATE) == 6) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 7)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 16) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 17)
 		}
 	}
@@ -392,13 +402,15 @@ script Zone17A_EventScript_Sign6 {
 	if (var(VAR_ZONE_17_STATE) == 1) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 2)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 13) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 14)
 		}
 	}
@@ -412,13 +424,15 @@ script Zone17A_EventScript_Sign7 {
 	if (var(VAR_ZONE_17_STATE) == 3) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 4)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 17) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 18)
 		}
 	}
@@ -432,13 +446,15 @@ script Zone17A_EventScript_Sign8 {
 	if (var(VAR_ZONE_17_STATE) == 5) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 6)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 19) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 20)
 		}
 	}
@@ -452,13 +468,15 @@ script Zone17A_EventScript_Sign9 {
 	if (var(VAR_ZONE_17_STATE) == 2) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 3)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 14) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 15)
 		}
 	}
@@ -472,13 +490,15 @@ script Zone17A_EventScript_Sign10 {
 	if (var(VAR_ZONE_17_STATE) == 8) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 9)
 		}
 	} elif (var(VAR_ZONE_17_STATE) == 10) {
 		msgbox(Zone17A_Text_PayRespects, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(Zone17A_Text_PaidRespects, MSGBOX_AUTOCLOSE)
+			msgbox(Zone17A_Text_PaidRespects)
+			closemessage
 			setvar(VAR_ZONE_17_STATE, 11)
 		}
 	}

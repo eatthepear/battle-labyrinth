@@ -16,7 +16,8 @@ script Zone18A_EventScript_ReturnAzurill {
 	applymovement(LOCALID_PLAYER, Common_Movement_FaceLeft)
 	waitmovement(0)
 	setspeaker("Tuber")
-	msgbox(format("Oh! You came back! Do you have my Azurill doll?"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Oh! You came back! Do you have my Azurill doll?"))
+	closemessage
 	applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
 	waitmovement(0)
 	applymovement(LOCALID_PLAYER, Common_Movement_FaceLeft)
@@ -40,7 +41,8 @@ script Zone18A_EventScript_TriggerGrunts {
 	applymovement(LOCALID_CAMERA, Common_Movement_WalkDown3)
 	waitmovement(0)
 	setspeaker("Tuber")
-	msgbox(format("My Azurill doll! You're my favorite!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("My Azurill doll! You're my favorite!"))
+	closemessage
 	playbgm(MUS_ENCOUNTER_AQUA, 0)
 	addobject(LOCALID_GRUNT_1_18A)
 	addobject(LOCALID_GRUNT_1_18B)
@@ -55,10 +57,12 @@ script Zone18A_EventScript_TriggerGrunts {
 	applymovement(LOCALID_GRUNT_1_18A, Common_Movement_FaceDown)
 	waitmovement(0)
 	setspeaker("Tuber")
-	msgbox(format("What's going on?"), MSGBOX_AUTOCLOSE)
+	msgbox(format("What's going on?"))
+	closemessage
 	delay(16)
 	setspeaker("Team Aqua Grunt")
-	msgbox(format("It be ours now, laddy!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("It be ours now, laddy!"))
+	closemessage
 	applymovement(LOCALID_GRUNT_1_18A, Common_Movement_FaceDown)
 	waitmovement(0)
 	removeobject(LOCALID_AZURILL_DOLL)
@@ -71,16 +75,19 @@ script Zone18A_EventScript_TriggerGrunts {
 	removeobject(LOCALID_GRUNT_1_18B)
 	setflag(FLAG_HIDE_ZONE18A_GRUNTS)
 	setspeaker("Tuber")
-	msgbox(format("My Azurill doll!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("My Azurill doll!"))
+	closemessage
 	applymovement(LOCALID_BOAT_18A, Common_Movement_WalkRight2)
 	waitmovement(0)
 	removeobject(LOCALID_BOAT_18A)
 	setflag(FLAG_HIDE_ZONE18A_BOAT)
 	setspeaker("Tuber")
-	msgbox(format("Wah!!!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Wah!!!"))
+	closemessage
 	applymovement(LOCALID_TUBER_18A, Common_Movement_FaceUp)
 	waitmovement(0)
-	msgbox(Zone18A_Text_Tuber_Help, MSGBOX_AUTOCLOSE)
+	msgbox(Zone18A_Text_Tuber_Help)
+	closemessage
 	applymovement(LOCALID_CAMERA, Common_Movement_WalkUp3)
 	waitmovement(0)
 	special(RemoveCameraObject)

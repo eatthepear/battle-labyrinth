@@ -42,13 +42,15 @@ script Zone30B_EventScript_Wally_Intro {
 	waitmovement(0)
 	waitse
 	setspeaker("Wally")
-	msgbox(format("Oh, poor Wally, all alone in these woods.\pWon't you help show me the way out?"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Oh, poor Wally, all alone in these woods.\pWon't you help show me the way out?"))
+	closemessage
 	applymovement(LOCALID_WALLY_ZONE30B, Common_Movement_WalkRight3)
 	waitmovement(0)
 	setspeaker(SP_NAME_NONE)
 	msgbox(format("{PLAYER} agreed to help {COLOR BLUE}Wally{COLOR DARK_GRAY}!"))
 	setspeaker("Wally")
-	msgbox(format("LETS GO!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("LETS GO!"))
+	closemessage
 	setfollowernpc(LOCALID_WALLY_ZONE30B, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_WALLY_30)
 	facefollowernpc
 	setvar(VAR_ZONE_30_STATE, 2)

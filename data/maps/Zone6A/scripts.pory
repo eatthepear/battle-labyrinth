@@ -63,7 +63,8 @@ script Zone6A_EventScript_BossBattle {
 	msgbox(format("Woah!\pYou're trying to sneak past me to get to my family's treasures?\pNo can do!\pYou really want to be taught a lesson?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		setspeaker("Mina")
-		msgbox(format("That's what I thought!"), MSGBOX_AUTOCLOSE)
+		msgbox(format("That's what I thought!"))
+		closemessage
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
 		applymovement(LOCALID_MINA, Common_Movement_FaceLeft)
 		waitmovement(0)
@@ -84,7 +85,8 @@ script Zone6A_EventScript_BossBattle {
 	closemessage
 	trainerbattle_no_intro(TRAINER_PBL_MINA_BOSS_6, "Rain, rain, go away…")
 	setspeaker("Mina")
-	msgbox(format("Uh, sorry I was so angry at you.\pI didn't mean to… You're just passing by. Sorry!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Uh, sorry I was so angry at you.\pI didn't mean to… You're just passing by. Sorry!"))
+	closemessage
 	applymovement(LOCALID_COBY, Common_Movement_ExclamationMark)
 	applymovement(LOCALID_ZACK, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
@@ -154,7 +156,8 @@ script Zone6A_EventScript_BossBattle {
 	setspeaker("Mina")
 	msgbox(format("We're really sorry, again. We didn't mean to be so mean."))
 	setspeaker("Coby")
-	msgbox(format("Well, you live and you learn."), MSGBOX_AUTOCLOSE)
+	msgbox(format("Well, you live and you learn."))
+	closemessage
 	setflag(FLAG_BEAT_BOSS_6)
 	setvar(VAR_ZONE_6_STATE, 1)
 	applymovement(LOCALID_COBY, Zone6A_Movement_Coby_WalkDown)

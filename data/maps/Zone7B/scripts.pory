@@ -26,7 +26,8 @@ script Zone7B_EventScript_BossBattle {
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	faceplayer
 	setspeaker("Melinda")
-	msgbox(format("Your battling skills are certainly up to par. Excellent form.\pI'd like to give you this TM.\pVery, very expensive, or so my butler tells me."), MSGBOX_AUTOCLOSE)
+	msgbox(format("Your battling skills are certainly up to par. Excellent form.\pI'd like to give you this TM.\pVery, very expensive, or so my butler tells me."))
+	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_NATURAL_GIFT)
 	setspeaker("Melinda")
 	msgbox(Zone7B_Text_MelindaPost)
