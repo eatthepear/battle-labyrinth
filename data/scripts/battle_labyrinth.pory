@@ -705,6 +705,16 @@ script EventScript_Notebook {
 		message("Notes open. Current Level Cap: {STR_VAR_1}\nWhat would you like to read?")
 		waitmessage
 		dynmultipush("Zone Info", 0)
+		specialvar(VAR_TEMP_1, CheckWhichPuzzle)
+		if (var(VAR_TEMP_1) != PBL_PUZZLE_COUNT) {
+			if (var(VAR_PUZZLE_DIFFICULTY) != 0) {
+				dynmultipush("Puzzle Hint", 5)
+			}
+			if (var(VAR_PUZZLE_DIFFICULTY) == 2) {
+				dynmultipush("Skip Puzzle", 6)
+			}
+		}
+		setvar(VAR_TEMP_1, 0)
 		dynmultipush("Changes from Vanilla", 1)
 		dynmultipush("Difficulty Info", 2)
 		dynmultipush("Tips", 3)
@@ -726,6 +736,10 @@ script EventScript_Notebook {
 				fadedefaultbgm
 				releaseall
 				end
+			case 5:
+				call(EventScript_PuzzleHint)
+			case 6:
+				call(EventScript_PuzzleSkip)
 		}
 	}
 }

@@ -488,8 +488,8 @@ static const u8 sText_Desc_DifficultyBrutal[]   = _("Suited for hardcore players
 static const u8 sText_Desc_NuzlockeOn[]     = _("Nuzlocke mode.\nConsult the Notes for more info.");
 static const u8 sText_Desc_NuzlockeOff[]     = _("Nuzlocke mode. Can only be enabled\nat the start of the game.");
 static const u8 sText_Desc_PuzzlesEnabled[]     = _("Puzzles enabled.\nNo hints!");
-static const u8 sText_Desc_PuzzlesHint[]     = _("Puzzles enabled.\nTalk to your follower for a hint!");
-static const u8 sText_Desc_PuzzlesDisabled[]     = _("Puzzles skippable.\nTalk to your follower to skip them!");
+static const u8 sText_Desc_PuzzlesHint[]     = _("Puzzles enabled. Ask your follower\nor check the Notes for a hint!");
+static const u8 sText_Desc_PuzzlesDisabled[]     = _("Puzzles skippable. Ask your follower\nor check the Notes to skip them!");
 static const u8 *const sOptionMenuItemDescriptionsDifficulty[MENUITEM_DIFFICULTY_COUNT][4] =
 {
     [MENUITEM_DIFFICULTY_DIFFICULTY]  = {sText_Desc_DifficultyEasy,       sText_Desc_DifficultyNormal,  sText_Desc_DifficultyHard, sText_Desc_DifficultyBrutal},
