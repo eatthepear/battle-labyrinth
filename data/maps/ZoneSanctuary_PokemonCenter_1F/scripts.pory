@@ -96,6 +96,9 @@ script EventScript_PokedexQuestScientist {
 script EventScript_PriorZone {
 	lock
 	faceplayer
+	if (var(VAR_ZONE) > 10) { // TODO with full release
+		additem(ITEM_ESCAPE_ROPE)
+	}
 	if (checkitem(ITEM_ESCAPE_ROPE) == FALSE) {
 		msgbox(format("Looking to access a prior Zone? If you have an {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}, I'll let you through.\pHmm, it seems you don't have an {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}, so it's safest not to let you pass. Come back when you have one!"))
 		release
