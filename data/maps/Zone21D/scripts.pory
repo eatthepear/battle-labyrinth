@@ -3,6 +3,7 @@ mapscripts Zone21D_MapScripts {
         setflashlevel(1)
     }
 	MAP_SCRIPT_ON_RESUME {
+		setescapewarp(MAP_ZONE21A, 39, 54)
 		if (flag(FLAG_ITEM_ZONE21D_RANDOM_1)) {
 			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
 		} else {

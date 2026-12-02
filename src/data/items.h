@@ -2307,7 +2307,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Use to escape\n"
             "instantly from a\n"
-            "cave or a dungeon."),
+            "cave."),
     #if I_KEY_ESCAPE_ROPE >= GEN_8
         .price = 0,
         .importance = 1,
