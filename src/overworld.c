@@ -804,6 +804,10 @@ void SetEscapeWarp(s8 mapGroup, s8 mapNum, s8 warpId, s8 x, s8 y)
 
 void SetWarpDestinationToEscapeWarp(void)
 {
+    if (FlagGet(FLAG_IS_REVISITING_ZONE)) {
+        FlagClear(FLAG_IS_REVISITING_ZONE);
+        SetEscapeWarp(MAP_GROUP(MAP_ZONE_SANCTUARY), MAP_NUM(MAP_ZONE_SANCTUARY), 255, 48, 12);
+    }
     sWarpDestination = gSaveBlock1Ptr->escapeWarp;
 }
 

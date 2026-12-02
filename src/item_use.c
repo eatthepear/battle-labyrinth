@@ -1127,6 +1127,9 @@ bool8 CanUseDigOrEscapeRopeOnCurMap(void)
         return FALSE;
     }
 
+    if (FlagGet(FLAG_IS_REVISITING_ZONE))
+        return TRUE;
+
     if (gMapHeader.allowEscaping)
         return TRUE;
     else

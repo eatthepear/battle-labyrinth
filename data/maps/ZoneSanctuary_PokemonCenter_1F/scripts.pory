@@ -154,7 +154,7 @@ script EventScript_OldMan_PriorZone {
 	}
 	removemoney(1000)
 	updatemoneybox
-	msgbox(format("Thank you very much…"), MSGBOX_DEFAULT)
+	msgbox(format("Thank you very much…\pYou can return to the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} by finding {COLOR GREEN}Porygon{COLOR DARK_GRAY} or by using the {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}."), MSGBOX_DEFAULT)
 	closemessage
 	getplayerxy(VAR_TEMP_2, VAR_TEMP_1)
 	if (var(VAR_TEMP_2) == 15) {
