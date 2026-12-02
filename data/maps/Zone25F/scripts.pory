@@ -41,7 +41,7 @@ script Zone25F_EventScript_RocketGrunt_1 {
 }
 
 script Zone25F_EventScript_RocketGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25F_2, format("With the aid of other villainous organizations, {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} has grown its power in rapid succession!"), format("Your power is nothing compared to {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}!"))
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25F_2, format("With the aid of other villainous organizations, {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} has grown its power in rapid succession!"), format("Your power is nothing compared to Team Rainbow Rocket!"))
 	msgbox(format("{COLOR GREEN}Team Magma{COLOR DARK_GRAY}, {COLOR GREEN}Team Aqua{COLOR DARK_GRAY}, {COLOR GREEN}Team Galactic{COLOR DARK_GRAY}, they all work for us now!"), MSGBOX_AUTOCLOSE)
 	end
 }
