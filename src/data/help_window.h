@@ -919,14 +919,6 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("The {COLOR GREEN}Notes{COLOR DARK_GRAY} contains the current level cap."),
     },
 
-    [HELP_SIGN_RUNNING_SHOES] =
-    {
-        .header = COMPOUND_STRING("Running Shoes"),
-        .desc = COMPOUND_STRING("Press the {L_BUTTON} to toggle the Running Shoes.\n\n"
-                                "While the Running Shoes are toggled on by\n"
-                                "default, you can hold {B_BUTTON} to walk."),
-    },
-
     [HELP_SIGN_ZONE_INFO] =
     {
         .header = COMPOUND_STRING("Zone Info"),

@@ -310,14 +310,6 @@
       "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_RunningShoes"
-    },
-    {
-      "type": "sign",
-      "x": 10,
-      "y": 24,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EventScript_Sign_ZoneInfo"
     },
     {

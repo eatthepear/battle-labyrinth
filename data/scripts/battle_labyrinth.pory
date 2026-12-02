@@ -1426,8 +1426,6 @@ script EventScript_Notebook_Tips {
 				call(EventScript_Sign_Notes)
 			case HELP_SIGN_COMPLETING_A_ZONE:
 				call(EventScript_Sign_CompletingAZone)
-			case HELP_SIGN_RUNNING_SHOES:
-				call(EventScript_Sign_RunningShoes)
 			case HELP_SIGN_ZONE_INFO:
 				call(EventScript_Sign_ZoneInfo)
 			case HELP_CHANGES_SURVEIL:
@@ -1480,10 +1478,6 @@ script EventScript_Sign_CompletingAZone {
 	} else {
 		helpwindow(HELP_SIGN_COMPLETING_A_ZONE)
 	}
-}
-
-script EventScript_Sign_RunningShoes {
-	helpwindow(HELP_SIGN_RUNNING_SHOES)
 }
 
 script EventScript_Sign_ZoneInfo {
