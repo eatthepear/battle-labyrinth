@@ -16,6 +16,7 @@ script Zone25C_EventScript_KimonoGirl {
 	faceplayer
 	setspeaker("Kimono Girl")
 	msgbox(format("And to meet a trainer who is as strong as you, who has made it this far!\pIt makes a Kimono Girl like me feel very fortunate as well.\pI wish to share this charm with you."))
+	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_SHINY_CHARM)
 	setspeaker("Kimono Girl")
 	msgbox(Zone25C_Text_KimonoGirl_ShinyCharm)
