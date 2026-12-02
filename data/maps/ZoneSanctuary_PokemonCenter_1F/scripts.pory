@@ -93,11 +93,11 @@ script EventScript_PokedexQuestScientist {
 	end
 }
 
-script EventScript_OldMan_PriorZone {
+script EventScript_PriorZone {
 	lock
 	faceplayer
-	if (var(VAR_ZONE) == 1) {
-		msgbox(format("Looking to access a prior Zone?\pHm, it seems you have not completed any Zones yet. Come back when you have."))
+	if (checkitem(ITEM_ESCAPE_ROPE) == FALSE) {
+		msgbox(format("Looking to access a prior Zone? If you have an {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}, I'll let you through.\pHmm, it seems you don't have an {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}, so it's safest not to let you pass. Come back when you have one!"))
 		release
 		end
 	}
@@ -139,22 +139,22 @@ script EventScript_OldMan_PriorZone {
 	closemessage
 	getplayerxy(VAR_TEMP_2, VAR_TEMP_1)
 	if (var(VAR_TEMP_2) == 15) {
-		applymovement(LOCALID_OLD_MAN, Common_Movement_WalkDown)
+		applymovement(LOCALID_PAST_ZONE_GUY, Common_Movement_WalkDown)
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
 		waitmovement(0)
-		applymovement(LOCALID_OLD_MAN, Common_Movement_FaceUp)
+		applymovement(LOCALID_PAST_ZONE_GUY, Common_Movement_FaceUp)
 		waitmovement(0)
 	} elif (var(VAR_TEMP_2) == 16) {
-		applymovement(LOCALID_OLD_MAN, Common_Movement_WalkLeft)
+		applymovement(LOCALID_PAST_ZONE_GUY, Common_Movement_WalkLeft)
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
 		waitmovement(0)
-		applymovement(LOCALID_OLD_MAN, Common_Movement_FaceRight)
+		applymovement(LOCALID_PAST_ZONE_GUY, Common_Movement_FaceRight)
 		waitmovement(0)
 	} else {
-		applymovement(LOCALID_OLD_MAN, Common_Movement_WalkDown)
+		applymovement(LOCALID_PAST_ZONE_GUY, Common_Movement_WalkDown)
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
 		waitmovement(0)
-		applymovement(LOCALID_OLD_MAN, Common_Movement_FaceUp)
+		applymovement(LOCALID_PAST_ZONE_GUY, Common_Movement_FaceUp)
 		waitmovement(0)
 	}
 	special(HealPlayerParty)
