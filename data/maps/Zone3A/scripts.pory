@@ -80,7 +80,8 @@ script Zone3A_EventScript_GymGuide {
 
 script Zone3A_EventScript_Fern {
 	lock
-	faceplayer
+	applymovement(LOCALID_FERN, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (defeated(TRAINER_PBL_FERN_OPTIONAL_3)) {
 		call(Zone3A_EventScript_Fern_End)
 	}

@@ -54,7 +54,8 @@ script Zone5A_EventScript_TriggerSerena {
 
 script Zone5A_EventScript_Serena {
 	lock
-	faceplayer
+	applymovement(LOCALID_SERENA_5A, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (defeated(TRAINER_PBL_SERENA_OPTIONAL_5)) {
 		call(Zone5A_EventScript_Serena_End)
 	}

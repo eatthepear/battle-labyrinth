@@ -54,6 +54,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_BILL",
       "graphics_id": "OBJ_EVENT_GFX_RICH_BOY",
       "x": 12,
       "y": 15,

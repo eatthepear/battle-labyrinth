@@ -45,7 +45,8 @@ mapscripts Zone11A_MapScripts {
 
 script Zone11A_EventScript_Archer {
 	lock
-	faceplayer
+	applymovement(LOCALID_ARCHER_11A, Common_Movement_FacePlayer)
+	waitmovement(0)
 	playbgm(MUS_HG_ENCOUNTER_ROCKET, TRUE)
 	applymovement(LOCALID_ARCHER_11A, Common_Movement_ExclamationMark)
 	playse(SE_PIN)

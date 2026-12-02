@@ -92,7 +92,8 @@ script Zone12A_EventScript_TriggerKimonoGirl {
 
 script Zone12A_EventScript_Inver {
 	lock
-	faceplayer
+	applymovement(LOCALID_INVER_12A, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (flag(FLAG_BEAT_BOSS_12) == TRUE) {
 		setspeaker("Inver")
 		msgbox(Zone12A_Text_Inver_Post)
@@ -196,7 +197,8 @@ script Zone12A_EventScript_Charles {
 
 script Zone12A_EventScript_Genie {
 	lock
-	faceplayer
+	applymovement(LOCALID_GENIE, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (defeated(TRAINER_PBL_GENIE)) {
 		msgbox(Zone12A_Text_Genie_Post)
 		release
@@ -223,7 +225,8 @@ text Zone12A_Text_Genie_Post {
 
 script Zone12A_EventScript_Abigail {
 	lock
-	faceplayer
+	applymovement(LOCALID_ABIGAIL, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (defeated(TRAINER_PBL_ABIGAIL)) {
 		msgbox(Zone12A_Text_Abigail_Post)
 		release

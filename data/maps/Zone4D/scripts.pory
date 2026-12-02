@@ -10,7 +10,8 @@ mapscripts Zone4D_MapScripts {
 
 script Zone4D_EventScript_Bill {
 	lock
-	faceplayer
+	applymovement(LOCALID_BILL, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (defeated(TRAINER_PBL_BILL_OPTIONAL_4)) {
 		call(Zone4D_EventScript_Bill_End)
 	}
