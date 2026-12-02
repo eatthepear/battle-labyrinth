@@ -86,9 +86,9 @@ script Zone24A_EventScript_Blue {
 	trainerbattle_no_intro(TRAINER_PBL_BLUE_BOSS_24, format("What!? I was just careless!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Blue")
-	msgbox(format("That loosened me up. I'm ready to tackle this tower!\p{PLAYER}, you need more practice! But hey, you know that!\pHere, this will help you out!"))
+	msgbox(format("That loosened me up. I'm ready to tackle this tower!\p{PLAYER}, you need more practice! But hey, you know that!\pHere, this will help your Pokémon escape in case it encounters a foe too strong! Hahaha!"))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_POWER_HERB)
+	giveitem(ITEM_SHED_SHELL)
 	setspeaker("Blue")
 	msgbox(format("Well, {PLAYER}! I'm moving on up and ahead!\pBy checking my Pokédex, I'm starting to see what's strong and how they evolve! Am I a genius or what?\pAnyways, I'm out of here. Smell ya!"))
 	closemessage
