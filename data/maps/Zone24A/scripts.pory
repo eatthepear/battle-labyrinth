@@ -90,7 +90,7 @@ script Zone24A_EventScript_Blue {
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_SHED_SHELL)
 	setspeaker("Blue")
-	msgbox(format("Well, {PLAYER}! I'm moving on up and ahead!\pBy checking my Pokédex, I'm starting to see what's strong and how they evolve! Am I a genius or what?\pAnyways, I'm out of here. Smell ya!"))
+	msgbox(format("Well, {PLAYER}! I'm moving on up and ahead!\pBy checking my Pokédex, I'm starting to see what's strong and how they evolve! Am I a genius or what?\pAnyways, the tower awaits! I have this trusty {COLOR GREEN}Bike{COLOR DARK_GRAY} to avoid the holes. Bet you'll fall a lot! Smell ya!"))
 	closemessage
 	applymovement(LOCALID_BLUE_24A, Zone24A_Movement_BlueWalkUp)
 	waitmovement(0)
