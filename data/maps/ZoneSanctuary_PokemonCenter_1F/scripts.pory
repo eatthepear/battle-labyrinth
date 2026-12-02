@@ -176,6 +176,7 @@ script EventScript_OldMan_PriorZone {
 		applymovement(LOCALID_OLD_MAN, Common_Movement_FaceUp)
 		waitmovement(0)
 	}
+	special(HealPlayerParty)
 	setflag(FLAG_IS_REVISITING_ZONE)
 	switch (var(VAR_TEMP_0)) {
 		case 1:
