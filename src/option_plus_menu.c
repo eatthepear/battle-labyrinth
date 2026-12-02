@@ -57,6 +57,7 @@ enum
 // QOL
 enum
 {
+    MENUITEM_QOL_AUTORUN,
     MENUITEM_QOL_SAVEPROMPTS,
     MENUITEM_QOL_BOSSHEALPROMPTS,
     MENUITEM_QOL_OVERWORLDSPEEDUP,
@@ -219,6 +220,7 @@ static void DrawBgWindowFrames(void);
 static void DrawChoices_Difficulty(int selection, int y);
 static void DrawChoices_Nuzlocke(int selection, int y);
 static void DrawChoices_Puzzles(int selection, int y);
+static void DrawChoices_Autorun(int selection, int y);
 static void DrawChoices_SavePrompts(int selection, int y);
 static void DrawChoices_BossHealPrompts(int selection, int y);
 static void DrawChoices_OverworldSpeedup(int selection, int y);
@@ -297,6 +299,7 @@ struct // MENU_QOL
     int (*processInput)(int selection);
 } static const sItemFunctionsQOL[MENUITEM_QOL_COUNT] =
 {
+    [MENUITEM_QOL_AUTORUN]  = {DrawChoices_Autorun, ProcessInput_Options_Two},
     [MENUITEM_QOL_SAVEPROMPTS]  = {DrawChoices_SavePrompts, ProcessInput_Options_Two},
     [MENUITEM_QOL_BOSSHEALPROMPTS]  = {DrawChoices_BossHealPrompts, ProcessInput_Options_Two},
     [MENUITEM_QOL_OVERWORLDSPEEDUP]  = {DrawChoices_OverworldSpeedup, ProcessInput_Options_Three},
@@ -346,6 +349,7 @@ static const u8 *const sOptionMenuItemsNamesDifficulty[MENUITEM_DIFFICULTY_COUNT
 
 static const u8 *const sOptionMenuItemsNamesQOL[MENUITEM_QOL_COUNT] =
 {
+    [MENUITEM_QOL_AUTORUN] = COMPOUND_STRING("Auto Run"),
     [MENUITEM_QOL_SAVEPROMPTS] = COMPOUND_STRING("Save Prompts"),
     [MENUITEM_QOL_BOSSHEALPROMPTS] = COMPOUND_STRING("Boss Heal Prompts"),
     [MENUITEM_QOL_OVERWORLDSPEEDUP] = COMPOUND_STRING("Overworld Speedup"),
@@ -423,6 +427,7 @@ static bool8 CheckConditions(int selection)
         switch(selection)
         {
         default:                            return FALSE;
+        case MENUITEM_QOL_AUTORUN:     return TRUE;
         case MENUITEM_QOL_SAVEPROMPTS:     return TRUE;
         case MENUITEM_QOL_BOSSHEALPROMPTS:
             if (sOptions->sel_difficulty[MENUITEM_DIFFICULTY_DIFFICULTY] == DIFFICULTY_BRUTAL)
@@ -508,6 +513,8 @@ static const u8 sText_Desc_BikeOn[]             = _("Enables the BIKE theme when
 static const u8 sText_Desc_FontType[]           = _("Choose the font design.");
 static const u8 sText_Desc_OverworldCallsOn[]   = _("TRAINERs will be able to call you,\noffering rematches and info.");
 static const u8 sText_Desc_OverworldCallsOff[]  = _("You will not receive calls.\nSpecial events will still occur.");
+static const u8 sText_Desc_AutorunOn[]      = _("Automatically run without\nneeding to hold {B_BUTTON}.");
+static const u8 sText_Desc_AutorunOff[]     = _("Run by holding {B_BUTTON}.");
 static const u8 sText_Desc_SavePromptsOn[]      = _("You will be prompted to save\nyour game.");
 static const u8 sText_Desc_SavePromptsOff[]     = _("You will not be prompted to save\nyour game.");
 static const u8 sText_Desc_BossHealPromptsOn[]      = _("You will be prompted if you want to\nfully heal before fighting bosses.");
@@ -516,6 +523,7 @@ static const u8 sText_Desc_OverworldSpeedup[]     = _("This speeds up the overwo
 static const u8 sText_Desc_BattleSpeedup[]     = _("This speeds up battles.\nUse with caution, not fully tested.");
 static const u8 *const sOptionMenuItemDescriptionsQOL[MENUITEM_QOL_COUNT][2] =
 {
+    [MENUITEM_QOL_AUTORUN] = {sText_Desc_AutorunOn,        sText_Desc_AutorunOff},
     [MENUITEM_QOL_SAVEPROMPTS] = {sText_Desc_SavePromptsOn,        sText_Desc_SavePromptsOff},
     [MENUITEM_QOL_BOSSHEALPROMPTS] = {sText_Desc_BossHealPromptsOff,        sText_Desc_BossHealPromptsOn},
     [MENUITEM_QOL_OVERWORLDSPEEDUP] = {sText_Desc_OverworldSpeedup,        sText_Empty},
@@ -570,6 +578,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledDifficulty[MENUITEM_DI
 static const u8 sText_Desc_Disabled_BattleHPBar[]   = _("Only active if xyz.");
 static const u8 *const sOptionMenuItemDescriptionsDisabledQOL[MENUITEM_QOL_COUNT] =
 {
+    [MENUITEM_QOL_AUTORUN] = sText_Empty,
     [MENUITEM_QOL_SAVEPROMPTS] = sText_Empty,
     [MENUITEM_QOL_BOSSHEALPROMPTS] = COMPOUND_STRING("This option is ignored because the\ndifficulty is set to Brutal."),
     [MENUITEM_QOL_OVERWORLDSPEEDUP] = sText_Empty,
@@ -942,6 +951,7 @@ void CB2_InitOptionPlusMenu(void)
         sOptions->sel_difficulty[MENUITEM_DIFFICULTY_NUZLOCKE]  = FlagGet(FLAG_SETTINGS_NUZLOCKE);
         sOptions->sel_difficulty[MENUITEM_DIFFICULTY_PUZZLES]  = VarGet(VAR_PUZZLE_DIFFICULTY);
 
+        sOptions->sel_qol[MENUITEM_QOL_AUTORUN] = FlagGet(FLAG_AUTORUN_OFF);
         sOptions->sel_qol[MENUITEM_QOL_SAVEPROMPTS] = FlagGet(FLAG_SAVE_PROMPT_OFF);
         sOptions->sel_qol[MENUITEM_QOL_BOSSHEALPROMPTS] = FlagGet(FLAG_BOSS_PROMPT_HEAL);
         sOptions->sel_qol[MENUITEM_QOL_OVERWORLDSPEEDUP] = VarGet(VAR_OVERWORLD_SPEEDUP);
@@ -1355,6 +1365,10 @@ static void Task_OptionMenuSave(u8 taskId)
         FlagClear(FLAG_SETTINGS_NUZLOCKE);
     VarSet(VAR_PUZZLE_DIFFICULTY, sOptions->sel_difficulty[MENUITEM_DIFFICULTY_PUZZLES]);
 
+    if (sOptions->sel_qol[MENUITEM_QOL_AUTORUN])
+        FlagSet(FLAG_AUTORUN_OFF);
+    else
+        FlagClear(FLAG_AUTORUN_OFF);
     if (sOptions->sel_qol[MENUITEM_QOL_SAVEPROMPTS])
         FlagSet(FLAG_SAVE_PROMPT_OFF);
     else
@@ -1696,6 +1710,16 @@ static void DrawChoices_Puzzles(int selection, int y)
     DrawOptionMenuChoice(COMPOUND_STRING("On"), 104, y, styles[0], active);
     DrawOptionMenuChoice(COMPOUND_STRING("Hint"), xMid, y, styles[1], active);
     DrawOptionMenuChoice(COMPOUND_STRING("Skip"), GetStringRightAlignXOffset(1, COMPOUND_STRING("Skip"), 198), y, styles[2], active);
+}
+
+static void DrawChoices_Autorun(int selection, int y)
+{
+    bool8 active = CheckConditions(MENUITEM_QOL_AUTORUN);
+    u8 styles[2] = {0};
+    styles[selection] = 1;
+
+    DrawOptionMenuChoice(COMPOUND_STRING("On"), 104, y, styles[0], active);
+    DrawOptionMenuChoice(COMPOUND_STRING("Off"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Off"), 198), y, styles[1], active);
 }
 
 static void DrawChoices_SavePrompts(int selection, int y)

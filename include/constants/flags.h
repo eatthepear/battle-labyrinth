@@ -132,7 +132,7 @@ enum BeatBossFlags {
 #define FLAG_ZONE_PC_USED                           0xE5
 #define FLAG_USED_TERA                              0xE6
 #define FLAG_SYS_SKY_BATTLE                         0xE7
-#define FLAG_AUTORUN_TOGGLE                         0xE8
+#define FLAG_AUTORUN_OFF                         0xE8
 #define FLAG_NEVER_SET                              0xE9
 #define FLAG_ALWAYS_SET                             0xEA
 #define FLAG_BOSS_PROMPT_HEAL                       0xEB // If on, player is asked if they want to be healed before boss fights. off by default, settable by options.

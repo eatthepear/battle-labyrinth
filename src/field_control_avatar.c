@@ -86,7 +86,6 @@ static void SetMsgSignPostAndVarFacing(enum Direction playerDirection);
 static void SetUpWalkIntoSignScript(const u8 *script, enum Direction playerDirection);
 static u32 GetFacingSignpostType(u16 metatileBehvaior, enum Direction direction);
 static const u8 *GetSignpostScriptAtMapPosition(struct MapPosition *position);
-static bool8 EnableAutoRun(void);
 
 void FieldClearPlayerInput(struct FieldInput *input)
 {
@@ -99,7 +98,7 @@ void FieldClearPlayerInput(struct FieldInput *input)
     input->tookStep = FALSE;
     input->pressedBButton = FALSE;
     input->pressedRButton = FALSE;
-    input->pressedLButton = FALSE;
+    input->input_field_1_1 = FALSE;
     input->input_field_1_2 = FALSE;
     input->input_field_1_3 = FALSE;
     input->dpadDirection = 0;
@@ -125,8 +124,6 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
                 input->pressedBButton = TRUE;
             if (newKeys & R_BUTTON)
                 input->pressedRButton = TRUE;
-            if (newKeys & L_BUTTON)
-                input->pressedLButton = TRUE;
         }
 
         if (heldKeys & (DPAD_UP | DPAD_DOWN | DPAD_LEFT | DPAD_RIGHT))
@@ -252,9 +249,6 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
             return TRUE;
         }
     }
-
-    if (input->pressedLButton)
-        EnableAutoRun();
 
     if (input->pressedRButton && TryStartDexNavSearch())
         return TRUE;
@@ -1370,23 +1364,6 @@ void CancelSignPostMessageBox(struct FieldInput *input)
         return;
 
     CreateTask(Task_OpenStartMenu, 8);
-}
-
-static bool8 EnableAutoRun(void)
-{
-    if (!FlagGet(FLAG_SYS_B_DASH))
-        return FALSE;   //auto run unusable until you get running shoes
-
-    if (FlagGet(FLAG_AUTORUN_TOGGLE))
-    {
-        FlagClear(FLAG_AUTORUN_TOGGLE);
-    }
-    else
-    {
-        FlagSet(FLAG_AUTORUN_TOGGLE);
-    }
-
-    return TRUE;
 }
 
 u16 GetBoulderRevealFlagByLocalIdAndMap(u8 localId, u8 mapNum, u8 mapGroup)
