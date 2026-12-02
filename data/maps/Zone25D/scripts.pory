@@ -12,7 +12,7 @@ mapscripts Zone25D_MapScripts {
 }
 
 script Zone25D_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25D_1, format("Hello! This area is off limits, by order of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}!\pPlease leave or you will be forcibly ejected!"), format("{COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} will always prevail!"))
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_25D_1, format("Hello! This area is off limits, by order of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}!\pPlease leave or you will be forcibly ejected!"), format("Team Rainbow Rocket will always prevail!"))
 	msgbox(format("I am but the first of my fellow grunts!\pYou'll never make it to the bottom!"), MSGBOX_AUTOCLOSE)
 	end
 }
