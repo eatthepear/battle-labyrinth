@@ -1347,7 +1347,6 @@ script EventScript_Notebook_Items {
 		dynmultipush("Honey", ITEM_HONEY)
 		dynmultipush("Ability Snack", ITEM_ABILITY_SNACK)
 		dynmultipush("Mints", ITEM_SERIOUS_MINT)
-		dynmultipush("Bike", ITEM_BICYCLE)
 		dynmultipush("Item Prices", ITEM_AMULET_COIN)
 		if (flag(FLAG_UNLIMITED_BOX_LINK) == FALSE) {
 			dynmultipush("{PKMN} Box Link", ITEM_POKEMON_BOX_LINK)
@@ -1373,8 +1372,6 @@ script EventScript_Notebook_Items {
 				helpwindow(HELP_CHANGES_ITEM_PRICE)
 			case ITEM_HEXORB:
 				msgbox(format("The {COLOR GREEN}Hexorb{COLOR DARK_GRAY} Key Item lets you pre-status Pokémon."))
-			case ITEM_BICYCLE:
-				helpwindow(HELP_BICYCLE)
 			case ITEM_POKEMON_BOX_LINK:
 				helpwindow(HELP_CHANGES_BOX_LINK)
 			case 1:

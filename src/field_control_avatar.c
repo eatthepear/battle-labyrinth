@@ -254,25 +254,7 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     }
 
     if (input->pressedLButton)
-    {
-        if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_BIKE)) {
-            ObjectEventClearHeldMovementIfActive(&gObjectEvents[gPlayerAvatar.objectEventId]);
-            if (gSaveBlock2Ptr->playerBike == MACH_BIKE)
-            {
-                gSaveBlock2Ptr->playerBike = ACRO_BIKE;
-                PlaySE(SE_BIKE_HOP);
-            }
-            else
-            {
-                gSaveBlock2Ptr->playerBike = MACH_BIKE;
-                PlaySE(SE_BIKE_BELL);
-            }
-        }
-        else
-        {
-            EnableAutoRun();
-        }
-    }
+        EnableAutoRun();
 
     if (input->pressedRButton && TryStartDexNavSearch())
         return TRUE;

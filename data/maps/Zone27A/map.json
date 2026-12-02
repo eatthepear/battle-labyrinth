@@ -200,8 +200,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 28,
-      "y": 35,
+      "x": 30,
+      "y": 36,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
       "flag": "FLAG_HIDDEN_SHARD_ZONE27_2"
