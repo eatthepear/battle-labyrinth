@@ -39,7 +39,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone31C_EventScript_Serena",
-      "flag": "FLAG_HIDE_ZONE31C_SERENA"
+      "flag": "FLAG_BEAT_BOSS_31_SERENA"
     }
   ],
   "warp_events": [

@@ -42,6 +42,7 @@ script Zone34E_EventScript_MaxieBattle {
     applymovement(LOCALID_CAMERA, Zone34E_Camera_MoveLeftDown)
     waitmovement(0)
     special(RemoveCameraObject)
+    setflag(FLAG_BEAT_BOSS_34_MAXIE)
     setvar(VAR_ZONE_34_STATE_MAXIE, 2)
     releaseall
 }

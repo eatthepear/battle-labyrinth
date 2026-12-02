@@ -26,7 +26,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone32F_EventScript_Wally",
-      "flag": "FLAG_BEAT_BOSS_32"
+      "flag": "FLAG_BEAT_BOSS_32_WALLY"
     }
   ],
   "warp_events": [

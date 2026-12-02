@@ -51,7 +51,7 @@ script Zone31B_EventScript_Blue {
 	closemessage
 	fadescreenswapbuffers(FADE_TO_BLACK)
 	removeobject(LOCALID_BLUE_31B)
-	setflag(FLAG_BEAT_BOSS_31)
+	setflag(FLAG_BEAT_BOSS_31_BLUE)
 	fadescreenswapbuffers(FADE_FROM_BLACK)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm

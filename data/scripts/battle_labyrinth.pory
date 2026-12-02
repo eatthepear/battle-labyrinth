@@ -1727,6 +1727,7 @@ script Debug_CheatStart_PBL_SetFlags {
 		return
 	}
 	setflag(FLAG_BEAT_BOSS_13)
+	setflag(FLAG_BEAT_BOSS_14)
 
 	if (var(VAR_ZONE) == 15) {
 		return
@@ -1737,68 +1738,93 @@ script Debug_CheatStart_PBL_SetFlags {
 	if (var(VAR_ZONE) == 16) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_16)
 
 	if (var(VAR_ZONE) == 17) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_17)
 
 	if (var(VAR_ZONE) == 18) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_18)
+	setflag(FLAG_BEAT_BOSS_19)
 	setflag(FLAG_BADGE05_GET)
 
 	if (var(VAR_ZONE) == 20) {
 		return
 	}
 	setflag(FLAG_BADGE06_GET)
+	setflag(FLAG_BEAT_BOSS_20)
 
 	if (var(VAR_ZONE) == 21) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_21)
 
 	if (var(VAR_ZONE) == 22) {
 		return
 	}
 	setflag(FLAG_BADGE07_GET)
+	setflag(FLAG_BEAT_BOSS_22)
 
 	if (var(VAR_ZONE) == 23) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_23)
 
 	if (var(VAR_ZONE) == 24) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_24)
+	setflag(FLAG_BEAT_BOSS_25)
 
 	if (var(VAR_ZONE) == 26) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_26)
 
 	if (var(VAR_ZONE) == 27) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_27)
+	setflag(FLAG_BEAT_BOSS_28)
 	setflag(FLAG_BADGE08_GET)
 
 	if (var(VAR_ZONE) == 29) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_29)
 
 	if (var(VAR_ZONE) == 30) {
 		return
 	}
+	setflag(FLAG_BEAT_BOSS_30_PROTON)
+    setflag(FLAG_BEAT_BOSS_30_MAGMA)
+    setflag(FLAG_BEAT_BOSS_30_AQUA)
+    setflag(FLAG_BEAT_BOSS_30_GALACTIC)
+    setflag(FLAG_BEAT_BOSS_30_ROCKET)
 
 	if (var(VAR_ZONE) == 31) {
 		return
 	}
 	setflag(FLAG_UNLIMITED_BOX_LINK)
+	setflag(FLAG_BEAT_BOSS_31_BLUE)
+	setflag(FLAG_BEAT_BOSS_32_WALLY)
+	setflag(FLAG_BEAT_BOSS_31_SERENA)
 
 	if (var(VAR_ZONE) == 33) {
 		return
 	}
-	setflag(FLAG_BEAT_BOSS_34)
 	pokevialincreasesize
 	pokevialincreasesize
 	pokevialincreasesize
 	pokevialincreasesize
+    setflag(FLAG_BEAT_BOSS_34_MAXIE)
+    setflag(FLAG_BEAT_BOSS_34_ARCHIE)
+    setflag(FLAG_BEAT_BOSS_34_CYRUS)
+    setflag(FLAG_BEAT_BOSS_34_GIOVANNI)
 
 	if (var(VAR_ZONE) == 35) {
 		return

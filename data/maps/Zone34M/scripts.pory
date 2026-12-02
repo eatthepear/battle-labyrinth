@@ -47,6 +47,7 @@ script Zone34M_EventScript_CyrusBattle {
     waitmovement(0)
     special(RemoveCameraObject)
     giveitem(ITEM_SECRET_KEY)
+    setflag(FLAG_BEAT_BOSS_34_CYRUS)
     setvar(VAR_ZONE_34_STATE_CYRUS, 2)
     releaseall
 }

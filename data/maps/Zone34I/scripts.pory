@@ -42,6 +42,7 @@ script Zone34I_EventScript_ArchieBattle {
     applymovement(LOCALID_CAMERA, Zone34I_Camera_MoveRightDown)
     waitmovement(0)
     special(RemoveCameraObject)
+    setflag(FLAG_BEAT_BOSS_34_ARCHIE)
     setvar(VAR_ZONE_34_STATE_ARCHIE, 2)
     releaseall
 }

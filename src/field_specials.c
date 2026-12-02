@@ -4789,27 +4789,36 @@ u16 GetNumTrainersRemaining(void)
         count += (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL ? 8 : 7) * !FlagGet(FLAG_BEAT_BOSS_29);
         break;
     case 30:
-        for (trainer = TRAINER_PBL_AQUA_GRUNT_30_1; trainer <= TRAINER_PBL_ARIANA_BOSS_30; trainer++) {
+        for (trainer = TRAINER_PBL_AQUA_GRUNT_30_1; trainer <= TRAINER_PBL_ROCKET_GRUNT_30_8; trainer++) {
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !FlagGet(FLAG_BEAT_BOSS_30_PROTON);
+        count += 2 * !FlagGet(FLAG_BEAT_BOSS_30_MAGMA);
+        count += 2 * !FlagGet(FLAG_BEAT_BOSS_30_AQUA);
+        count += 2 * !FlagGet(FLAG_BEAT_BOSS_30_GALACTIC);
+        count += 2 * !FlagGet(FLAG_BEAT_BOSS_30_ROCKET);
         break;
     case 31:
     case 32:
-        for (trainer = TRAINER_PBL_GABRIEL; trainer <= TRAINER_PBL_SERENA_BOSS_31; trainer++) {
+        for (trainer = TRAINER_PBL_GABRIEL; trainer <= TRAINER_PBL_ANDROMEDA; trainer++) {
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !FlagGet(FLAG_BEAT_BOSS_31_BLUE);
+        count += !FlagGet(FLAG_BEAT_BOSS_32_WALLY);
+        count += !FlagGet(FLAG_BEAT_BOSS_31_SERENA);
         break;
     case 33:
     case 34:
-        for (trainer = TRAINER_PBL_ROCKET_GRUNT_34_1; trainer <= TRAINER_PBL_GIOVANNI_BOSS_34_MEWTWO_Y; trainer++) {
+        for (trainer = TRAINER_PBL_ROCKET_GRUNT_34_1; trainer <= TRAINER_PBL_ROCKET_GRUNT_34_30; trainer++) {
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
-        if (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL) {
-            count += !HasTrainerBeenFought(TRAINER_PBL_GIOVANNI_BOSS_34_MEWTWO_X);
-        }
+        count += !FlagGet(FLAG_BEAT_BOSS_34_MAXIE);
+        count += !FlagGet(FLAG_BEAT_BOSS_34_ARCHIE);
+        count += !FlagGet(FLAG_BEAT_BOSS_34_CYRUS);
+        count += !FlagGet(FLAG_BEAT_BOSS_34_GIOVANNI);
         break;
     case 35:
         for (trainer = TRAINER_PBL_LACEY_BOSS_35; trainer <= TRAINER_PBL_CYNTHIA_BOSS_35; trainer++) {

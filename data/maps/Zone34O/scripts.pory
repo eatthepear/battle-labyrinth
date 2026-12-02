@@ -63,7 +63,7 @@ script Zone34O_EventScript_GiovanniBattle {
     msgbox(format("…I see you have truly brought out the strength of your Pokémon.\pEven defeating Mewtwo…\pIt would be foolish to stand in your way.\pI shall step aside this time! I hope we meet again…"))
     setvar(VAR_ZONE_34_STATE, 8)
     fadescreenswapbuffers(FADE_TO_BLACK)
-    setflag(FLAG_BEAT_BOSS_34)
+    setflag(FLAG_BEAT_BOSS_34_GIOVANNI)
     removeobject(LOCALID_GIOVANNI)
     delay(10)
     fadescreenswapbuffers(FADE_FROM_BLACK)
