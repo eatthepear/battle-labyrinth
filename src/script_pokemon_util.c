@@ -49,7 +49,8 @@ void HealPlayerParty(void)
     if (!IsTeraOrbCharged() && HasPlayerUnlockedGimmick(GIMMICK_TERA))
         FlagSet(B_FLAG_TERA_ORB_CHARGED);
 
-    PokevialRefill(); //Pokevial Branch
+    if (GetCurrentDifficultyLevel() != DIFFICULTY_BRUTAL)
+        PokevialRefill(); //Pokevial Branch
 }
 
 static void HealPlayerBoxes(void)

@@ -78,8 +78,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Difficulty: Brutal"),
         .desc = COMPOUND_STRING("Suited for hardcore players.\n\n"
                                 "All changes from {COLOR GREEN}Hard{COLOR DARK_GRAY} are carried over.\n"
-                                "All bosses are harder and never heal you.\n"
-                                "The amount of money from trainers is halved.\n"
+                                "All bosses are harder.\n"
+                                "Reward money is halved.\n"
+                                "The Pokévial never refills.\n"
                                 "Some Pokémon, moves, abilities, NPCs, and\n"
                                 "services are more limited."),
     },
