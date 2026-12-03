@@ -1,4 +1,12 @@
-mapscripts Zone28B_MapScripts {}
+mapscripts Zone28B_MapScripts {
+    MAP_SCRIPT_ON_RESUME {
+		if (flag(FLAG_ITEM_ZONE28B_HEAVY_DUTY_BOOTS)) {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+		} else {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
+		}
+    }
+}
 
 script Zone28B_EventScript_Fernando {
 	trainerbattle_single(TRAINER_PBL_FERNANDO, format("You may think doing a cookout inside a volcano is overkill.\pYou would be wrong! Everyone needs to eat!"), format("Haumph!"))
@@ -39,5 +47,22 @@ script Zone28B_EventScript_Wilbur {
 script Zone28B_EventScript_Opal {
 	trainerbattle_single(TRAINER_PBL_OPAL, format("It pains me to see so many human-made vehicles just lying around and disrupting the natural habitat of Pokémon!"), format("It also pains me even more to lose!"))
 	msgbox(format("I've filed complaint after complaint, but Silph Co. refuses to clean up their mess!\pIt almost makes you think that the company is corrupt or something."), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone28B_EventScript_HeavyDutyBoots {
+	lock
+	if (flag(FLAG_ITEM_ZONE28B_HEAVY_DUTY_BOOTS)) {
+		msgbox(gText_ItemChestIsEmpty)
+		release
+		end
+	}
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+	setflag(FLAG_ITEM_ZONE28B_HEAVY_DUTY_BOOTS)
+	addobject(VAR_LAST_TALKED)
+	finditem(ITEM_HEAVY_DUTY_BOOTS)
+	release
 	end
 }
