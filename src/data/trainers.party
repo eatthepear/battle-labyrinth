@@ -4719,8 +4719,8 @@ Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 - Iron Head
-- Ice Punch
-- Taunt
+- Fire Punch
+- Sucker Punch
 
 === TRAINER_PBL_ARIANA_BOSS_25 ===
 Name: Ariana
@@ -4780,7 +4780,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Shadow Ball
 - Thunderbolt
-- Grass Knot
+- Taunt
 
 Mawile @ Mawilite
 Ability: Intimidate
@@ -4789,8 +4789,8 @@ Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 - Iron Head
-- Ice Punch
-- Taunt
+- Fire Punch
+- Sucker Punch
 
 === TRAINER_PBL_HENRY_OPTIONAL_10 ===
 Name: Henry
