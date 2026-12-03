@@ -153,6 +153,10 @@ script EventScript_NextZone {
 		case 3:
 			warp(MAP_ZONE3A, WARP_ZONE_3)
 		case 4:
+			if (checkitem(ITEM_HM_CUT) == FALSE) { // if you wiped in the Zone before finishing Kimono Girl, re-creates the Kimono Girl so you aren't stuck without Cut
+				setvar(VAR_ZONE_4_STATE, 0)
+				clearflag(FLAG_HIDE_ZONE4A_KIMONO_GIRL)
+			}
 			warp(MAP_ZONE4A, WARP_ZONE_4)
 		case 5:
 			warp(MAP_ZONE5A, WARP_ZONE_5)
@@ -189,6 +193,9 @@ script EventScript_NextZone {
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				setflag(FLAG_HIDE_ZONE18A_MAX)
 			}
+			if (flag(FLAG_BEAT_BOSS_19) == FALSE) { // if you wiped to the Aqua gauntlet, rehides them so they don't appear showing when you retrigger the script
+				setflag(FLAG_HIDE_ZONE19D_AQUA)
+			}
 			warp(MAP_ZONE18A, WARP_ZONE_18)
 		case 20:
 			warp(MAP_ZONE20A, WARP_ZONE_20)
@@ -210,6 +217,9 @@ script EventScript_NextZone {
 		case 29:
 			warp(MAP_ZONE29A, WARP_ZONE_29)
 		case 30:
+			if (flag(FLAG_BEAT_BOSS_30_PROTON) == FALSE) { // if you wiped to Proton, rehides him so he doesn't appear showing when you retrigger the script
+				setflag(FLAG_HIDE_ZONE30A_PROTON)
+			}
 			warp(MAP_ZONE30A, WARP_ZONE_30)
 		case 31:
 			warp(MAP_ZONE31A, WARP_ZONE_31)
