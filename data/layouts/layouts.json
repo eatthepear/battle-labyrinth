@@ -10595,7 +10595,7 @@
     {
       "id": "LAYOUT_ZONE27A",
       "name": "Zone27A_Layout",
-      "width": 50,
+      "width": 53,
       "height": 67,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
