@@ -3491,6 +3491,15 @@ script EventScript_Staraptor {
 	release
 }
 
+script EventScript_Torkoal {
+	lock
+	faceplayer
+	playmoncry(SPECIES_TORKOAL, CRY_MODE_NORMAL)
+	msgbox(format("Tor!"))
+	waitmoncry
+	release
+}
+
 script EventScript_ResetEliteFour_PBL {
 	clearflag(FLAG_BEAT_BOSS_35_LACEY)
 	clearflag(FLAG_BEAT_BOSS_35_GLACIA)

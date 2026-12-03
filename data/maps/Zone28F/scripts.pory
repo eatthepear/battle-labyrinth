@@ -37,6 +37,8 @@ script Zone28F_EventScript_Raihan {
 	setspeaker("Raihan")
 	msgbox(format("In inclement weather, {COLOR GREEN}Weather Ball{COLOR DARK_GRAY} can be used to great effect!\pLook, now that you've got all the badges, you should be proud of yourself. But also remember there are more challenges ahead.\pThe Pokémon League, for example. Now, they're tough! But you can beat them if you believe in yourself and your Pokémon, I'm sure!"))
 	setflag(FLAG_BEAT_BOSS_28)
+	removeobject(LOCALID_TORKOAL_1)
+	removeobject(LOCALID_TORKOAL_2)
 	setflag(FLAG_BADGE08_GET)
 	release
 	end
