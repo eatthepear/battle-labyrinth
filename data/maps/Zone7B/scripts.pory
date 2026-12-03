@@ -43,9 +43,10 @@ script Zone7B_EventScript_Lady {
 	lock
 	faceplayer
 	if ((flag(FLAG_ZONE7B_HEAL_USED) == FALSE) && (var(VAR_DIFFICULTY) < DIFFICULTY_BRUTAL)) {
-		msgbox(format("Greetings, child.\nTo ease your journey, you may rest at my humble home.\pHowever, I only have enough medicine to heal your Pokémon once.\pWould you like to rest, child?"), MSGBOX_YESNO)
+		msgbox(format("Greetings, child.\nTo ease your journey, I can heal your Pokémon and refill your Pokévial, but I only have enough medicine to do so once.\pIs now a good time to rest?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			msgbox(format("Rest well, child."), MSGBOX_AUTOCLOSE)
+			msgbox(format("Rest well, child."))
+			closemessage
 			fadescreen(FADE_TO_BLACK)
 			playfanfare(MUS_HEAL)
 			waitfanfare
