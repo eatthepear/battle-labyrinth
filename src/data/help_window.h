@@ -637,7 +637,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 23 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Delphox{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Sliggoo-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Delphox{COLOR DARK_GRAY}\n\n"
                                 "Conditions: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Grassy Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
