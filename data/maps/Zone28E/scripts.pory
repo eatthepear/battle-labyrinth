@@ -24,11 +24,11 @@ script Zone28E_EventScript_KimonoGirl {
 	waitmovement(LOCALID_KIMONO_GIRL_28E)
 	waitmovement(LOCALID_PLAYER)
 	setspeaker("Kimono Girl")
-	msgbox(format("HELLO! I SAW UR BATTLE, U BATTLE GOOD. TAKE THIS ITEM!"))
+	msgbox(format("A Kimono Girl like me has happened upon a trainer like you.\pWhat are the odds? Perhaps it is fate at hand!\pWell then, trainer, onwards you should climb, toward the peak. There awaits the final Gym Leader.\pBefore you go, take this."))
     setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_CATCHING_CHARM)
 	setspeaker("Kimono Girl")
-	msgbox(format("SEE YA!"))
+	msgbox(format("Fate is watching! Destiny awaits!"))
     closemessage
 	applymovement(LOCALID_KIMONO_GIRL_28E, Common_Movement_WalkRight)
 	waitmovement(0)
