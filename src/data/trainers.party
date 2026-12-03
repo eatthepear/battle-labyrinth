@@ -4944,7 +4944,7 @@ Name: Wilbur
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -4955,7 +4955,7 @@ Name: Opal
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -4988,7 +4988,7 @@ Name: Luca
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -4999,7 +4999,7 @@ Name: Izzy
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6141,7 +6141,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6152,7 +6152,7 @@ Name: Olivia
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6163,7 +6163,7 @@ Name: Jacob
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6174,7 +6174,7 @@ Name: Rosanne
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6185,7 +6185,7 @@ Name: Reed
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6196,7 +6196,7 @@ Name: Margo
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6207,7 +6207,7 @@ Name: Isaiah
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6218,7 +6218,7 @@ Name: Haley
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6229,7 +6229,7 @@ Name: Trent
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6240,7 +6240,7 @@ Name: Fabiola
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6251,7 +6251,7 @@ Name: Hideo
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6262,7 +6262,7 @@ Name: Madeline
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6273,7 +6273,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6284,7 +6284,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6295,7 +6295,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6306,7 +6306,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_BASIC_TRAINER
+AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
