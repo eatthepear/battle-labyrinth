@@ -885,7 +885,7 @@ script Zone18B_EventScript_Rex {
 
 script Zone18B_EventScript_Louis {
 	trainerbattle_single(TRAINER_PBL_LOUIS, format("I'm a researcher studying rare metal artifacts. Do you have any?"), format("Perhaps I should study Pokémon\nbattling as well."), Zone18B_EventScript_SlideOpenSteelRoomDoors)
-	msgbox(format("I've heard there is a great ruin in a dense jungle somewhere, and deep within lies a powerful item."), MSGBOX_AUTOCLOSE)
+	msgbox(format("I've heard there is a great ruin in a canyon with sheer cliffs somewhere, and within, there are ancient artifacts and Pokémon!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
