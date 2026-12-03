@@ -10658,6 +10658,8 @@ Druddigon
 
 Lycanroc
 
+Lycanroc Midnight
+
 Comfey
 
 Turtonator
@@ -10819,8 +10821,6 @@ Gogoat
 Golisopod
 
 Lapras
-
-Type: Null
 
 Dustox
 
@@ -11056,6 +11056,8 @@ Druddigon
 
 Lycanroc
 
+Lycanroc Midnight
+
 Comfey
 
 Turtonator
@@ -11218,8 +11220,6 @@ Golisopod
 
 Lapras
 
-Type: Null
-
 Dustox
 
 Butterfree
@@ -11265,6 +11265,8 @@ Beheeyem
 Druddigon
 
 Lycanroc
+
+Lycanroc Midnight
 
 Comfey
 
@@ -11581,8 +11583,6 @@ Tangrowth
 Noivern
 
 Duraludon
-
-Type: Null
 
 Gyarados
 
@@ -11640,6 +11640,8 @@ Druddigon
 
 Lycanroc
 
+Lycanroc Midnight
+
 Comfey
 
 Turtonator
@@ -11956,33 +11958,19 @@ Noivern
 
 Duraludon
 
-Type: Null
-
 Gyarados
 
 Snorlax
 
 Milotic
 
-Dustox
-
 Arcanine
 
 Arcanine Hisui
 
-Butterfree
-
-Beedrill
-
-Beautifly
-
-Vivillon
-
 Azumarill
 
 Wishiwashi
-
-Wigglytuff
 
 === TRAINER_POOL_ZONE_25_GRUNTS ===
 Name: Trainer Pool
@@ -11997,6 +11985,8 @@ Rhydon
 Druddigon
 
 Lycanroc
+
+Lycanroc Midnight
 
 Grafaiai
 
@@ -12085,8 +12075,6 @@ Exeggutor Alola
 Tangrowth
 
 Noivern
-
-Type: Null
 
 Gyarados
 
@@ -12134,6 +12122,8 @@ Druddigon
 
 Lycanroc
 
+Lycanroc Midnight
+
 Comfey
 
 Turtonator
@@ -12155,8 +12145,6 @@ Dipplin
 Scrafty
 
 Ferrothorn
-
-Oinkologne
 
 Houndstone
 
@@ -12450,8 +12438,6 @@ Noivern
 
 Duraludon
 
-Type: Null
-
 Gyarados
 
 Snorlax
@@ -12460,23 +12446,11 @@ Milotic
 
 Dustox
 
-Arcanine
-
 Arcanine Hisui
-
-Butterfree
-
-Beedrill
-
-Beautifly
-
-Vivillon
 
 Azumarill
 
 Wishiwashi
-
-Wigglytuff
 
 === TRAINER_POOL_ZONE_30_AQUA_GRUNTS ===
 Name: Trainer Pool
@@ -12790,6 +12764,8 @@ Druddigon
 
 Lycanroc
 
+Lycanroc Midnight
+
 Grafaiai
 
 Scrafty
@@ -12874,17 +12850,9 @@ Gyarados
 
 Snorlax
 
-Dustox
-
 Arcanine
 
 Arcanine Hisui
-
-Butterfree
-
-Beedrill
-
-Beautifly
 
 === TRAINER_POOL_ZONE_31_AND_32 ===
 Name: Trainer Pool
@@ -13165,6 +13133,8 @@ Rhydon
 Druddigon
 
 Lycanroc
+
+Lycanroc Midnight
 
 Grafaiai
 
