@@ -1,43 +1,43 @@
 mapscripts Zone28B_MapScripts {}
 
 script Zone28B_EventScript_Fernando {
-	trainerbattle_single(TRAINER_PBL_FERNANDO, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_FERNANDO, format("You may think doing a cookout inside a volcano is overkill.\pYou would be wrong! Everyone needs to eat!"), format("Haumph!"))
+	msgbox(format("You want a slice of barbecue? I'll save you a plate!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28B_EventScript_Eunice {
-	trainerbattle_single(TRAINER_PBL_EUNICE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_EUNICE, format("TAKE THIS! HI, JUMP KICK!"), format("I MEANT, HIGH JUMP KICK!"))
+	msgbox(format("I KEPT GOING AND CRASHED! I'M CRASHING OUT!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28B_EventScript_Nicole {
-	trainerbattle_single(TRAINER_PBL_NICOLE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_NICOLE, format("Oh… what am I to do… a volcano like this has too many Fire-types for my Pokémon…"), format("I got scorched!"))
+	msgbox(format("At least it smells kind of interesting in here…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28B_EventScript_Lee {
-	trainerbattle_single(TRAINER_PBL_LEE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_LEE, format("Do you think these drills are relics from a civilization long past?"), format("Hahaha! I was quizzing you!"))
+	msgbox(format("Hahaha, no, these drills are not relics from the past.\pLong ago, Silph Co. mined here in Mt. Cinder for resources, but eventually abandoned the project when the volcano erupted."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28B_EventScript_Riley {
-	trainerbattle_single(TRAINER_PBL_RILEY, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_RILEY, format("Did you know? Dragons are good at expelling heat!"), format("Too hot! Too hot! My cape is on fire!"))
+	msgbox(format("My outfit… It's all charred and crispy…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28B_EventScript_Wilbur {
-	trainerbattle_single(TRAINER_PBL_WILBUR, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_WILBUR, format("Attention trainer! This volcanic area is unsafe to proceed unless your Pokémon are up to snuff!\pLet me test them!"), format("Yep, they're up to snuff all right!"))
+	msgbox(format("Just as you look out for your Pokémon, your Pokémon will protect you wherever you go!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28B_EventScript_Opal {
-	trainerbattle_single(TRAINER_PBL_OPAL, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_OPAL, format("It pains me to see so many human-made vehicles just lying around and disrupting the natural habitat of Pokémon!"), format("It also pains me even more to lose!"))
+	msgbox(format("I've filed complaint after complaint, but Silph Co. refuses to clean up their mess!\pIt almost makes you think that the company is corrupt or something."), MSGBOX_AUTOCLOSE)
 	end
 }

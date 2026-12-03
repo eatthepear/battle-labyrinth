@@ -42,13 +42,13 @@ script Zone28E_EventScript_KimonoGirl {
 }
 
 script Zone28E_EventScript_Luca {
-	trainerbattle_single(TRAINER_PBL_LUCA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_LUCA, format("You're almost at the peak of Mt. Cinder! Don't give up!"), format("I give up! I am defeated!"))
+	msgbox(format("A good trainer recognizes when they're defeated, right?\pAn even better trainer, like yourself, learns from their losses!\pI still need to work on that part…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28E_EventScript_Izzy {
-	trainerbattle_single(TRAINER_PBL_IZZY, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_IZZY, format("I've been studying Pokémon since I was a small child!\pMy strategies will incite fear in you!"), format("My strategies incited defeat for me this time…"))
+	msgbox(format("Us Ace Trainers know much better how to use Pokémon effectively in battle, much better than most other trainers!"), MSGBOX_AUTOCLOSE)
 	end
 }

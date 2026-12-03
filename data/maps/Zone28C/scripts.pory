@@ -1,13 +1,13 @@
 mapscripts Zone28C_MapScripts {}
 
 script Zone28C_EventScript_Michael {
-	trainerbattle_single(TRAINER_PBL_MICHAEL, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MICHAEL, format("You've made it this far, but as an Ace Trainer, I will stop your journey, right here and now!"), format("Your skills are impeccable!"))
+	msgbox(format("Ace Trainers such as myself carry a diverse team of Pokémon, and we use them well!\pBe prepared for an onslaught!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone28C_EventScript_Greta {
-	trainerbattle_single(TRAINER_PBL_GRETA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GRETA, format("It takes one to know one! I can tell you're a great trainer by the way you carry yourself!"), format("You're an even greater trainer than I am!"))
+	msgbox(format("I'll have to train my Pokémon even more!"), MSGBOX_AUTOCLOSE)
 	end
 }
