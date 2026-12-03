@@ -843,6 +843,18 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Heart Scales{COLOR DARK_GRAY} cost ¥2400."),
     },
 
+    [HELP_POKEVIAL] =
+    {
+        .header = COMPOUND_STRING("Pokévial"),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Pokévial{COLOR DARK_GRAY} is a Key Item used to\n"
+                                "fully heal your party Pokémon.\n"
+                                "It has limited doses before it needs to be\n"
+                                "refilled at a Pokémon Center.\n"
+                                "You get prompted to use it before bosses by\n"
+                                "default, though you can skip using it\n"
+                                "automatically through the Options menu."),
+    },
+
     [HELP_FARMERS_STAND] =
     {
         .header = COMPOUND_STRING("Farmer's Stand"),
@@ -908,9 +920,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Completing a Zone"),
         .desc = COMPOUND_STRING("Defeat the {COLOR GREEN}Zone{COLOR DARK_GRAY}'s challenge (usually a boss)\n"
-                                "and find {COLOR GREEN}Porygon{COLOR DARK_GRAY} to complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}.\n\n"
-                                "Your Pokémon are automatically healed before\n"
-                                "fighting mandatory bosses."),
+                                "and find {COLOR GREEN}Porygon{COLOR DARK_GRAY} to complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}."),
     },
 
     [HELP_SIGN_LEVEL_CAP] =
@@ -1056,13 +1066,6 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
 
     // end regular signs here
-
-    [HELP_SIGN_COMPLETING_A_ZONE_BRUTAL] =
-    {
-        .header = COMPOUND_STRING("Completing a Zone"),
-        .desc = COMPOUND_STRING("Defeat the {COLOR GREEN}Zone{COLOR DARK_GRAY}'s challenge (usually a boss)\n"
-                                "and find {COLOR GREEN}Porygon{COLOR DARK_GRAY} to complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}."),
-    },
 
     [HELP_PSYCHIC_TERRAIN] =
     {

@@ -34,18 +34,26 @@ text gText_YouDontHaveEnoughMoney {
 }
 
 script EventScript_HealPreBoss {
-	if (var(VAR_DIFFICULTY) != DIFFICULTY_BRUTAL) {
-		if (flag(FLAG_BOSS_PROMPT_HEAL)) {
-			setspeaker(SP_NAME_NONE)
-			msgbox(format("Heal your party to full?"), MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				closemessage
-				return
-			}
-			msgbox(format("Your party has been healed!"))
+	if (flag(FLAG_SKIP_POKEVIAL_PROMPT) == FALSE) {
+		setspeaker(SP_NAME_NONE)
+		pokevialgetdose
+		if (var(VAR_0x8006) == 0) {
+			msgbox(format("The Pokévial is empty!"))
 			closemessage
+			return
 		}
-		special(HealPlayerParty)
+		buffernumberstring(0, VAR_0x8006)
+		msgbox("The Pokévial has {STR_VAR_1} dose(s) remaining.\nUse the Pokévial?", MSGBOX_YESNO)
+		if (var(VAR_RESULT) == NO) {
+			closemessage
+			return
+		}
+		playse(SE_USE_ITEM)
+		msgbox(format("Your Pokémon were restored to full health."))
+		waitse
+		closemessage
+		pokevialremovedose
+		callnative(Pokevial_HealPlayerParty)
 	}
 }
 
@@ -1338,6 +1346,7 @@ script EventScript_Notebook_Items {
 	while {
 		message(format("Item Changes open.\nAnything not listed is vanilla."))
 		waitmessage
+		dynmultipush("Pokévial", ITEM_POKEVIAL)
 		dynmultipush("Endless Rare Candy", ITEM_ENDLESS_CANDY)
 		dynmultipush("Infinite Repel", ITEM_INFINITE_REPEL)
 		dynmultipush("Hex Orb", ITEM_HEXORB)
@@ -1353,6 +1362,8 @@ script EventScript_Notebook_Items {
 		dynmultipush("Back", 1)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SHOW_ITEM)
 		switch (var(VAR_RESULT)) {
+			case ITEM_POKEVIAL:
+				helpwindow(HELP_POKEVIAL)
 			case ITEM_RARE_CANDY:
 				helpwindow(HELP_ENDLESS_CANDY)
 			case ITEM_INFINITE_REPEL:
@@ -1473,11 +1484,7 @@ script EventScript_Sign_Notes {
 }
 
 script EventScript_Sign_CompletingAZone {
-	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-		helpwindow(HELP_SIGN_COMPLETING_A_ZONE_BRUTAL)
-	} else {
-		helpwindow(HELP_SIGN_COMPLETING_A_ZONE)
-	}
+	helpwindow(HELP_SIGN_COMPLETING_A_ZONE)
 }
 
 script EventScript_Sign_ZoneInfo {

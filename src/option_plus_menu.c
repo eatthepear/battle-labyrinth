@@ -59,7 +59,7 @@ enum
 {
     MENUITEM_QOL_AUTORUN,
     MENUITEM_QOL_SAVEPROMPTS,
-    MENUITEM_QOL_BOSSHEALPROMPTS,
+    MENUITEM_QOL_SKIPPOKEVIALPROMPT,
     MENUITEM_QOL_OVERWORLDSPEEDUP,
     MENUITEM_QOL_BATTLESPEEDUP,
     MENUITEM_QOL_CANCEL,
@@ -222,7 +222,7 @@ static void DrawChoices_Nuzlocke(int selection, int y);
 static void DrawChoices_Puzzles(int selection, int y);
 static void DrawChoices_Autorun(int selection, int y);
 static void DrawChoices_SavePrompts(int selection, int y);
-static void DrawChoices_BossHealPrompts(int selection, int y);
+static void DrawChoices_PokevialPrompts(int selection, int y);
 static void DrawChoices_OverworldSpeedup(int selection, int y);
 static void DrawChoices_BattleSpeedup(int selection, int y);
 static void DrawChoices_Surf(int selection, int y);
@@ -301,7 +301,7 @@ struct // MENU_QOL
 {
     [MENUITEM_QOL_AUTORUN]  = {DrawChoices_Autorun, ProcessInput_Options_Two},
     [MENUITEM_QOL_SAVEPROMPTS]  = {DrawChoices_SavePrompts, ProcessInput_Options_Two},
-    [MENUITEM_QOL_BOSSHEALPROMPTS]  = {DrawChoices_BossHealPrompts, ProcessInput_Options_Two},
+    [MENUITEM_QOL_SKIPPOKEVIALPROMPT]  = {DrawChoices_PokevialPrompts, ProcessInput_Options_Two},
     [MENUITEM_QOL_OVERWORLDSPEEDUP]  = {DrawChoices_OverworldSpeedup, ProcessInput_Options_Three},
     [MENUITEM_QOL_BATTLESPEEDUP]  = {DrawChoices_BattleSpeedup, ProcessInput_Options_Three},
     // [MENUITEM_QOL_HP_BAR]       = {DrawChoices_BarSpeed,    ProcessInput_Options_Eleven},
@@ -351,7 +351,7 @@ static const u8 *const sOptionMenuItemsNamesQOL[MENUITEM_QOL_COUNT] =
 {
     [MENUITEM_QOL_AUTORUN] = COMPOUND_STRING("Auto Run"),
     [MENUITEM_QOL_SAVEPROMPTS] = COMPOUND_STRING("Save Prompts"),
-    [MENUITEM_QOL_BOSSHEALPROMPTS] = COMPOUND_STRING("Boss Heal Prompts"),
+    [MENUITEM_QOL_SKIPPOKEVIALPROMPT] = COMPOUND_STRING("Pokévial Prompts"),
     [MENUITEM_QOL_OVERWORLDSPEEDUP] = COMPOUND_STRING("Overworld Speedup"),
     [MENUITEM_QOL_BATTLESPEEDUP] = COMPOUND_STRING("Battle Speedup"),
     // [MENUITEM_QOL_EXP_BAR]     = sText_ExpBar,
@@ -429,10 +429,7 @@ static bool8 CheckConditions(int selection)
         default:                            return FALSE;
         case MENUITEM_QOL_AUTORUN:     return TRUE;
         case MENUITEM_QOL_SAVEPROMPTS:     return TRUE;
-        case MENUITEM_QOL_BOSSHEALPROMPTS:
-            if (sOptions->sel_difficulty[MENUITEM_DIFFICULTY_DIFFICULTY] == DIFFICULTY_BRUTAL)
-                return FALSE;
-            return TRUE;
+        case MENUITEM_QOL_SKIPPOKEVIALPROMPT: return TRUE;
         case MENUITEM_QOL_OVERWORLDSPEEDUP:     return TRUE;
         case MENUITEM_QOL_BATTLESPEEDUP:     return TRUE;
         // case MENUITEM_QOL_HP_BAR:          return TRUE;
@@ -517,15 +514,15 @@ static const u8 sText_Desc_AutorunOn[]      = _("Automatically run without\nneed
 static const u8 sText_Desc_AutorunOff[]     = _("Run by holding {B_BUTTON}.");
 static const u8 sText_Desc_SavePromptsOn[]      = _("You will be prompted to save\nyour game.");
 static const u8 sText_Desc_SavePromptsOff[]     = _("You will not be prompted to save\nyour game.");
-static const u8 sText_Desc_BossHealPromptsOn[]      = _("You will be prompted if you want to\nfully heal before fighting bosses.");
-static const u8 sText_Desc_BossHealPromptsOff[]     = _("You will be automatically fully healed\nbefore fighting bosses.");
+static const u8 sText_Desc_PokevialPromptsOn[]      = _("You will be prompted to use your\nPokévial before fighting bosses.");
+static const u8 sText_Desc_PokevialPromptsOff[]     = _("You will always skip using your\nPokévial before fighting bosses.");
 static const u8 sText_Desc_OverworldSpeedup[]     = _("This speeds up the overworld.\nUse with caution, not fully tested.");
 static const u8 sText_Desc_BattleSpeedup[]     = _("This speeds up battles.\nUse with caution, not fully tested.");
 static const u8 *const sOptionMenuItemDescriptionsQOL[MENUITEM_QOL_COUNT][2] =
 {
     [MENUITEM_QOL_AUTORUN] = {sText_Desc_AutorunOn,        sText_Desc_AutorunOff},
     [MENUITEM_QOL_SAVEPROMPTS] = {sText_Desc_SavePromptsOn,        sText_Desc_SavePromptsOff},
-    [MENUITEM_QOL_BOSSHEALPROMPTS] = {sText_Desc_BossHealPromptsOff,        sText_Desc_BossHealPromptsOn},
+    [MENUITEM_QOL_SKIPPOKEVIALPROMPT] = {sText_Desc_PokevialPromptsOn,        sText_Desc_PokevialPromptsOff},
     [MENUITEM_QOL_OVERWORLDSPEEDUP] = {sText_Desc_OverworldSpeedup,        sText_Empty},
     [MENUITEM_QOL_BATTLESPEEDUP] = {sText_Desc_BattleSpeedup,        sText_Empty},
     // [MENUITEM_QOL_HP_BAR]      = {sText_Desc_BattleHPBar,        sText_Empty},
@@ -580,7 +577,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledQOL[MENUITEM_QOL_COUNT
 {
     [MENUITEM_QOL_AUTORUN] = sText_Empty,
     [MENUITEM_QOL_SAVEPROMPTS] = sText_Empty,
-    [MENUITEM_QOL_BOSSHEALPROMPTS] = COMPOUND_STRING("This option is ignored because the\ndifficulty is set to Brutal."),
+    [MENUITEM_QOL_SKIPPOKEVIALPROMPT] = sText_Empty,
     [MENUITEM_QOL_OVERWORLDSPEEDUP] = sText_Empty,
     [MENUITEM_QOL_BATTLESPEEDUP] = sText_Empty,
     // [MENUITEM_QOL_HP_BAR]      = sText_Desc_Disabled_BattleHPBar,
@@ -953,7 +950,7 @@ void CB2_InitOptionPlusMenu(void)
 
         sOptions->sel_qol[MENUITEM_QOL_AUTORUN] = FlagGet(FLAG_AUTORUN_OFF);
         sOptions->sel_qol[MENUITEM_QOL_SAVEPROMPTS] = FlagGet(FLAG_SAVE_PROMPT_OFF);
-        sOptions->sel_qol[MENUITEM_QOL_BOSSHEALPROMPTS] = FlagGet(FLAG_BOSS_PROMPT_HEAL);
+        sOptions->sel_qol[MENUITEM_QOL_SKIPPOKEVIALPROMPT] = FlagGet(FLAG_SKIP_POKEVIAL_PROMPT);
         sOptions->sel_qol[MENUITEM_QOL_OVERWORLDSPEEDUP] = VarGet(VAR_OVERWORLD_SPEEDUP);
         sOptions->sel_qol[MENUITEM_QOL_BATTLESPEEDUP] = VarGet(VAR_BATTLE_SPEEDUP);
         // sOptions->sel_qol[MENUITEM_QOL_HP_BAR]      = gSaveBlock2Ptr->optionsHpBarSpeed;
@@ -1373,10 +1370,10 @@ static void Task_OptionMenuSave(u8 taskId)
         FlagSet(FLAG_SAVE_PROMPT_OFF);
     else
         FlagClear(FLAG_SAVE_PROMPT_OFF);
-    if (sOptions->sel_qol[MENUITEM_QOL_BOSSHEALPROMPTS])
-        FlagSet(FLAG_BOSS_PROMPT_HEAL);
+    if (sOptions->sel_qol[MENUITEM_QOL_SKIPPOKEVIALPROMPT])
+        FlagSet(FLAG_SKIP_POKEVIAL_PROMPT);
     else
-        FlagClear(FLAG_BOSS_PROMPT_HEAL);
+        FlagClear(FLAG_SKIP_POKEVIAL_PROMPT);
     VarSet(VAR_OVERWORLD_SPEEDUP, sOptions->sel_qol[MENUITEM_QOL_OVERWORLDSPEEDUP]);
     VarSet(VAR_BATTLE_SPEEDUP, sOptions->sel_qol[MENUITEM_QOL_BATTLESPEEDUP]);
     // gSaveBlock2Ptr->optionsHpBarSpeed       = sOptions->sel_qol[MENUITEM_QOL_HP_BAR];
@@ -1732,14 +1729,14 @@ static void DrawChoices_SavePrompts(int selection, int y)
     DrawOptionMenuChoice(COMPOUND_STRING("Off"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Off"), 198), y, styles[1], active);
 }
 
-static void DrawChoices_BossHealPrompts(int selection, int y)
+static void DrawChoices_PokevialPrompts(int selection, int y)
 {
-    bool8 active = CheckConditions(MENUITEM_QOL_BOSSHEALPROMPTS);
+    bool8 active = CheckConditions(MENUITEM_QOL_SKIPPOKEVIALPROMPT);
     u8 styles[2] = {0};
     styles[selection] = 1;
 
-    DrawOptionMenuChoice(COMPOUND_STRING("Off"), 104, y, styles[0], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("On"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("On"), 198), y, styles[1], active);
+    DrawOptionMenuChoice(COMPOUND_STRING("Prompt"), 104, y, styles[0], active);
+    DrawOptionMenuChoice(COMPOUND_STRING("Skip"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Skip"), 198), y, styles[1], active);
 }
 
 static void DrawChoices_OverworldSpeedup(int selection, int y)

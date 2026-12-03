@@ -135,7 +135,7 @@ enum BeatBossFlags {
 #define FLAG_AUTORUN_OFF                         0xE8
 #define FLAG_NEVER_SET                              0xE9
 #define FLAG_ALWAYS_SET                             0xEA
-#define FLAG_BOSS_PROMPT_HEAL                       0xEB // If on, player is asked if they want to be healed before boss fights. off by default, settable by options.
+#define FLAG_SKIP_POKEVIAL_PROMPT                       0xEB // If on, player is asked if they want to be healed before boss fights. off by default, settable by options.
 #define FLAG_SAVE_PROMPT_OFF                        0xEC // By default, player is asked if they want to save their game reguarly. If flag is flipped on, this turns that off.
 
 enum CustomScriptsFlags {
