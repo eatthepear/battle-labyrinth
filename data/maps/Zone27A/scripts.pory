@@ -313,26 +313,26 @@ movement Zone27A_Movement_Serena_Leave {
 }
 
 script Zone27A_EventScript_Leonidas {
-	trainerbattle_single(TRAINER_PBL_LEONIDAS, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_LEONIDAS, format("Even with all this falling soot, my Pokémon can still fly!"), format("Ash and soot! Ash and soot everywhere!"))
+	msgbox(format("Mt. Cinder really isn't the most conducive environment for Pokémon, but that just makes it an excellent place to train!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone27A_EventScript_Gustavo {
-	trainerbattle_single(TRAINER_PBL_GUSTAVO, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GUSTAVO, format("A volcanic hike? With a caldera at the top? Sign me up!"), format("Yeah, yeah, you got me."))
+	msgbox(format("A caldera is a large cauldron-like hollow that forms shortly after the emptying of a magma chamber in a volcanic eruption.\pAt least, that's what this wiki says!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone27A_EventScript_Shawn {
-	trainerbattle_single(TRAINER_PBL_SHAWN, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_SHAWN, format("I just lost against some kids… Surely my luck won't be as bad a fourth time, right?"), format("I was defeated again! Bad luck!"))
+	msgbox(format("I blame luck on these losses.\pDefinitely not a skill issue on my part. Definitely."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone27A_EventScript_Sydney {
-	trainerbattle_single(TRAINER_PBL_SYDNEY, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_SYDNEY, format("All sorts of resilient Pokémon can be seen on the Cinder Hike!"), format("You're just as resilient as the Pokémon!"))
+	msgbox(format("I bet there are all sorts of resilient Pokémon inside Mt. Cinder as well!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
