@@ -32,21 +32,21 @@
   "warp_events": [
     {
       "x": 4,
-      "y": 11,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_ZONE34L",
       "dest_warp_id": "1"
     },
     {
       "x": 5,
-      "y": 11,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_ZONE34L",
       "dest_warp_id": "1"
     },
     {
       "x": 6,
-      "y": 11,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_ZONE34L",
       "dest_warp_id": "1"
@@ -55,8 +55,8 @@
       "x": 9,
       "y": 3,
       "elevation": 0,
-      "dest_map": "MAP_ZONE34M",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_ZONE34A",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [],

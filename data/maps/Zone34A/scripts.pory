@@ -106,7 +106,7 @@ script Zone34A_EventScript_Door {
         end
     }
     closemessage
-    warp(MAP_ZONE34N, 1)
+    warp(MAP_ZONE34N, 0)
     waitstate
     releaseall
     end
