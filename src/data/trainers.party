@@ -6799,15 +6799,15 @@ Jolly Nature
 - Earthquake
 - U-Turn
 
-Ninetales-Alola @ Light Clay
-Ability: Snow Warning
+Baxcalibur @ Assault Vest
+Ability: Ice Body
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Timid Nature
-- Aurora Veil
-- Blizzard
-- Moonblast
-- Psyshock
+Adamant Nature
+- Glaive Rush
+- Icicle Crash
+- Earthquake
+- Ice Shard
 
 Slowking-Galar @ Leftovers
 Ability: Regenerator
@@ -7026,7 +7026,7 @@ Timid Nature
 - Aura Sphere
 - Thunder Wave
 
-Lucario @ Focus Sash
+Lucario @ Life Orb
 Ability: Inner Focus
 Level: 75
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -7036,9 +7036,19 @@ Jolly Nature
 - Extreme Speed
 - Swords Dance
 
+Volcarona @ Leftovers
+Ability: Flame Body
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+- Quiver Dance
+
 Garchomp @ Garchompite
 Ability: Rough Skin
-Level: 75
+Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Hasty Nature
 - Dragon Claw
@@ -7046,15 +7056,75 @@ Hasty Nature
 - Poison Jab
 - Flamethrower
 
-Arceus @ Silk Scarf
-Ability: Multitype
+=== TRAINER_PBL_CYNTHIA_BOSS_35 ===
+Name: Cynthia
+Class: Champion
+Pic: Cynthia
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Garchomp @ Focus Sash
+Ability: Rough Skin
 Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Adamant Nature
-- Extreme Speed
-- Shadow Claw
+Hasty Nature
+- Dragon Claw
 - Earthquake
+- Flamethrower
+- Stealth Rock
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Scald
+- Ice Beam
+- Recover
+- Toxic
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Air Slash
+- Dazzling Gleam
+- Aura Sphere
+- Thunder Wave
+
+Volcarona @ Leftovers
+Ability: Flame Body
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+- Quiver Dance
+
+Lucario @ Lucarionite
+Ability: Inner Focus
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- Meteor Mash
+- Extreme Speed
 - Swords Dance
+
+Giratina-Origin @ Griseous Orb
+Ability: Levitate
+Level: 80
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Brave Nature
+- Draco Meteor
+- Poltergeist
+- Will-O-Wisp
+- Shadow Sneak
 
 === TRAINER_PBL_COLRESS_BOSS_35 ===
 Name: Colress
@@ -7064,9 +7134,67 @@ Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER
 Double Battle: No
 Mugshot: Blue
+Starting Status: Electric Terrain
 
-Metagross
-Level: 80
+Klinklang @ Shuca Berry
+Ability: Clear Body
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Shift Gear
+- Gear Grind
+- Wild Charge
+- Facade
+
+Porygon-Z @ Normalium-Z
+Ability: Adaptability
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Thunderbolt
+- Ice Beam
+- Recover
+- Conversion
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Hydro Pump
+- Volt Switch
+- Rising Voltage
+- Will-O-Wisp
+
+Iron Treads @ Assault Vest
+Ability: Quark Drive
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Earthquake
+- Iron Head
+- Knock Off
+- Volt Switch
+
+Iron Valiant @ Life Orb
+Ability: Quark Drive
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Moonblast
+- Close Combat
+- Knock Off
+- Thunderbolt
+
+Metagross @ Metagrossite
+Ability: Clear Body
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Psychic Fangs
+- Bullet Punch
+- Earthquake
+- Thunder Punch
 
 === TRAINER_POOL_ZONE_1 ===
 Name: Trainer Pool
