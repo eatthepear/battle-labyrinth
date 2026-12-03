@@ -48,7 +48,7 @@ Name: Cilan
 Class: Leader
 Pic: Cilan
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Simisage @ Occa Berry
 Ability: Overgrow
@@ -95,7 +95,7 @@ Name: Cilan
 Class: Leader
 Pic: Cilan
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 Difficulty: Brutal
 
 Simisage @ Occa Berry
@@ -153,7 +153,7 @@ Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Simisear @ Passho Berry
 Ability: Blaze
@@ -200,7 +200,7 @@ Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 Difficulty: Brutal
 
 Simisear @ Passho Berry
@@ -258,7 +258,7 @@ Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Simipour @ Rindo Berry
 Ability: Torrent
@@ -305,7 +305,7 @@ Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 Difficulty: Brutal
 
 Simipour @ Rindo Berry
@@ -363,7 +363,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Pidgeot @ Clear Amulet
 Ability: Tangled Feet
@@ -420,7 +420,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 Difficulty: Brutal
 
 Pidgeot @ Clear Amulet
@@ -488,7 +488,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Talonflame @ Muscle Band
 Ability: Flame Body
@@ -545,7 +545,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 Difficulty: Brutal
 
 Talonflame @ Muscle Band
@@ -613,7 +613,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Vivillon @ Charti Berry
 Ability: Compound Eyes
@@ -670,7 +670,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 Difficulty: Brutal
 
 Vivillon @ Charti Berry
@@ -738,7 +738,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Raichu-Alola @ Wise Glasses
 Timid Nature
@@ -755,7 +755,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Female
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Talonflame @ Muscle Band
 Ability: Flame Body
@@ -772,7 +772,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_BOSS
+AI: AI_FLAG_SMART_TRAINER
 
 Vivillon @ Silver Powder
 Timid Nature
