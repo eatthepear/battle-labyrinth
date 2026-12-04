@@ -276,5 +276,6 @@
       "script": "Zone30G_EventScript_TagBattle"
     }
   ],
-  "bg_events": []
+  "bg_events": [],
+  "floor_number": 7
 }

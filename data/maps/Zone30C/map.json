@@ -228,5 +228,6 @@
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Zone30C_EventScript_Door2"
     }
-  ]
+  ],
+  "floor_number": 3
 }
