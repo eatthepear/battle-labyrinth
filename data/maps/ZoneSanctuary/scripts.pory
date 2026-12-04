@@ -220,6 +220,18 @@ script EventScript_NextZone {
 			if (flag(FLAG_BEAT_BOSS_30_PROTON) == FALSE) { // if you wiped to Proton, rehides him so he doesn't appear showing when you retrigger the script
 				setflag(FLAG_HIDE_ZONE30A_PROTON)
 			}
+			if (flag(FLAG_BEAT_BOSS_30_MAGMA) == FALSE) { // if you wiped in the Zone before finishing Wally, re-creates Wally so you aren't soft-locked
+				setvar(VAR_ZONE_30_STATE, 1)
+				clearflag(FLAG_HIDE_ZONE30B_WALLY)
+			}
+			if (flag(FLAG_BEAT_BOSS_30_AQUA) == FALSE) { // if you wiped in the Zone before finishing Blue, re-creates Blue so you aren't soft-locked
+				setvar(VAR_ZONE_30_STATE, 3)
+				clearflag(FLAG_HIDE_ZONE30D_BLUE)
+			}
+			if (flag(FLAG_BEAT_BOSS_30_GALACTIC) == FALSE) { // if you wiped in the Zone before finishing Serena, re-creates Serena so you aren't soft-locked
+				setvar(VAR_ZONE_30_STATE, 5)
+				clearflag(FLAG_HIDE_ZONE30G_SERENA)
+			}
 			warp(MAP_ZONE30A, WARP_ZONE_30)
 		case 31:
 			warp(MAP_ZONE31A, WARP_ZONE_31)
