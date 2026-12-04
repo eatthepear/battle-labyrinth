@@ -4447,6 +4447,17 @@ Party Size: 4
 Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_24_AND_25
 
+=== TRAINER_PBL_JONAS_DOCTOR_24A ===
+Name: Jonas
+Class: Doctor
+Pic: Doctor
+Music: Male
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+
+Chansey
+Level: 47
+
 === TRAINER_PBL_BLUE_BOSS_24 ===
 Name: Blue
 Class: Rival

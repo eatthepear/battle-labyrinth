@@ -339,6 +339,7 @@ enum {
     TRAINER_PBL_EDWARD_DOCTOR_7A, // move on full release
     TRAINER_PBL_JOSEPH_DOCTOR_13B, // move on full release
     TRAINER_PBL_ALEXANDER_DOCTOR_18A, // move on full release
+    TRAINER_PBL_JONAS_DOCTOR_24A, // move on full release
     TRAINER_POOL_ZONE_1,
     TRAINER_POOL_ZONE_2,
     TRAINER_POOL_ZONE_3,

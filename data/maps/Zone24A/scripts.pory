@@ -106,6 +106,34 @@ movement Zone24A_Movement_BlueWalkUp {
 	set_invisible
 }
 
+script Zone24A_EventScript_Doctor {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE24A_DOCTOR_USED)) {
+		setspeaker("Jonas")
+		msgbox(format("Doctors such as myself often carry medicine just in case."))
+		release
+		end
+	}
+	if (!defeated(TRAINER_PBL_JONAS_DOCTOR_24A)) {
+		setspeaker("Jonas")
+		msgbox(format("Hello, trainer. Do your Pokémon need medical care?"))
+		trainerbattle_no_intro(TRAINER_PBL_JONAS_DOCTOR_24A, format("Your Pokémon are healthy!"))
+	}
+	setspeaker("Jonas")
+	msgbox(format("Do your Pokémon need medical care? I can refill your Pokévial with medicine."), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		release
+		end
+	}
+	setspeaker(SP_NAME_NONE)
+	pokevialrefill
+	msgbox(format("Your Pokévial has been refilled."))
+	setflag(FLAG_ZONE24A_DOCTOR_USED)
+	release
+	end
+}
+
 script Zone24A_EventScript_Douglas {
 	trainerbattle_single(TRAINER_PBL_DOUGLAS, format("You can hear my music echo throughout this canyon!\pEcho! Echo! Echo!"), format("You can hear this sad song of defeat echo!"))
 	msgbox(format("This song of mine, reverberating for all to hear… What a tragic story!"), MSGBOX_AUTOCLOSE)
