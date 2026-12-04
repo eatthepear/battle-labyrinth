@@ -262,6 +262,11 @@ script Zone7A_EventScript_Doctor {
 		release
 		end
 	}
+	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+		msgbox(format("You can't refill your Pokévial on Brutal difficulty."))
+		release
+		end
+	}
 	setspeaker(SP_NAME_NONE)
 	pokevialrefill
 	msgbox(format("Your Pokévial has been refilled."))
