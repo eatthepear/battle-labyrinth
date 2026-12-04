@@ -35,8 +35,7 @@ script Zone30B_EventScript_Door1 {
 script Zone30B_EventScript_Wally_Intro {
 	lockall
 	playbgm(MUS_BW_FRIEND, 0)
-	applymovement(LOCALID_WALLY_ZONE30B, Common_Movement_FaceLeft)
-	waitmovement(0)
+	turnobject(LOCALID_WALLY_ZONE30B, DIR_SOUTH)
 	applymovement(LOCALID_WALLY_ZONE30B, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
 	waitmovement(0)
