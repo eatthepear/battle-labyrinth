@@ -3491,7 +3491,7 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, enum Item item, enum PartySlot 
                             itemEffectParam++;
                             break;
                         }
-                        if (FlagGet(FLAG_SETTINGS_NUZLOCKE) && (ENABLED_ON_RELEASE))
+                        if (FlagGet(FLAG_SETTINGS_NUZLOCKE))
                         {
                             itemEffectParam++;
                             break;

@@ -8896,34 +8896,6 @@ static bool8 IsMonNotFullyHealed(void)
     return FALSE;
 }
 
-void HealMonFromSlotId(void)
-{
-    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gPartyMenu.slotId];
-    u32 i = 0, ppBonuses = 0;
-    u8 arg[4] = {0,0,0,0};
-
-    // restore HP.
-    u16 maxHP = GetMonData(mon, MON_DATA_MAX_HP);
-    arg[0] = maxHP;
-    arg[1] = maxHP >> 8;
-    SetMonData(mon, MON_DATA_HP, arg);
-
-    // restore PP.
-    ppBonuses = GetMonData(mon, MON_DATA_PP_BONUSES);
-    for(i = 0; i < MAX_MON_MOVES; i++)
-    {
-        arg[0] = CalculatePPWithBonus(GetMonData(mon, MON_DATA_MOVE1 + i), ppBonuses, i);
-        SetMonData(mon, MON_DATA_PP1 + i, arg);
-    }
-
-    // since status is u32, the four 0 assignments here are probably for safety to prevent undefined data from reaching SetMonData.
-    arg[0] = 0;
-    arg[1] = 0;
-    arg[2] = 0;
-    arg[3] = 0;
-    SetMonData(mon, MON_DATA_STATUS, arg);
-}
-
 #define tUsedOnSlot   data[0]
 #define tHadEffect    data[1]
 #define tLastSlotUsed data[2]
@@ -8972,11 +8944,17 @@ void UsePokevial(u8 taskId)
         return;
     }
 
+    if (FlagGet(FLAG_SETTINGS_NUZLOCKE) && GetMonData(mon, MON_DATA_HP) == 0)
+    {
+        gTasks[taskId].func = Task_PokevialLoop;
+        return;
+    }
+
     hp = GetMonData(mon, MON_DATA_HP);
     maxHP = GetMonData(mon, MON_DATA_MAX_HP);
 
     PlaySE(SE_USE_ITEM);
-    HealMonFromSlotId();
+    HealPokemon(&gParties[B_TRAINER_PLAYER][gPartyMenu.slotId]);
     SetPartyMonAilmentGfx(mon, &sPartyMenuBoxes[gPartyMenu.slotId]);
     if (gSprites[sPartyMenuBoxes[gPartyMenu.slotId].statusSpriteId].invisible)
         DisplayPartyPokemonLevelCheck(mon, &sPartyMenuBoxes[gPartyMenu.slotId], 1);

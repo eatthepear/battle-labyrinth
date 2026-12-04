@@ -4,6 +4,7 @@
 #include "graphics.h"
 #include "math_util.h"
 #include "random.h"
+#include "event_data.h"
 
 static void PokevialFixDoseOverflow(void);
 
@@ -100,31 +101,8 @@ const void *PokevialGetDoseIcon(void)
 
 void Pokevial_HealPlayerParty(void)
 {
-    u8 i, j;
-    u8 ppBonuses;
-    u8 arg[4];
-
-                      // restore HP.
-    for(i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
+    for (u8 i = 0; i < gPartiesCount[B_TRAINER_PLAYER]; i++)
     {
-        u16 maxHP = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MAX_HP);
-        arg[0] = maxHP;
-        arg[1] = maxHP >> 8;
-        SetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HP, arg);
-        ppBonuses = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_PP_BONUSES);
-
-        // restore PP.
-        for(j = 0; j < MAX_MON_MOVES; j++)
-        {
-            arg[0] = CalculatePPWithBonus(GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_MOVE1 + j), ppBonuses, j);
-            SetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_PP1 + j, arg);
-        }
-
-        // since status is u32, the four 0 assignments here are probably for safety to prevent undefined data from reaching SetMonData.
-        arg[0] = 0;
-        arg[1] = 0;
-        arg[2] = 0;
-        arg[3] = 0;
-        SetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_STATUS, arg);
+        HealPokemon(&gParties[B_TRAINER_PLAYER][i]);
     }
 }
