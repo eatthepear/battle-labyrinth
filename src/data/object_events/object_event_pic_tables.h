@@ -1746,6 +1746,10 @@ const struct SpriteFrameImage sPicTable_MegaStone[] = {
     overworld_frame(gObjectEventPic_MegaStone, 2, 2, 0),
 };
 
+static const struct SpriteFrameImage sPicTable_Doctor[] = {
+    overworld_ascending_frames(gObjectEventPic_Doctor, 2, 4),
+};
+
 #if IS_FRLG
 
 static const struct SpriteFrameImage sPicTable_RedNormal[] = {

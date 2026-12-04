@@ -621,6 +621,8 @@ const u32 gObjectEventPic_Chili[] = INCGFX_U32("graphics/object_events/pics/peop
 const u16 gObjectEventPal_Chili[] = INCGFX_U16("graphics/object_events/pics/people/chili.png", ".gbapal");
 const u32 gObjectEventPic_MegaStone[] = INCGFX_U32("graphics/object_events/pics/misc/mega_stone.png", ".4bpp");
 const u16 gObjectEventPal_MegaStone[] = INCGFX_U16("graphics/object_events/pics/misc/mega_stone.png", ".gbapal");
+const u32 gObjectEventPic_Doctor[] = INCGFX_U32("graphics/object_events/pics/people/doctor.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_Doctor[] = INCGFX_U16("graphics/object_events/pics/people/doctor.png", ".gbapal");
 
 const u32 gFieldEffectObjectPic_SnowFootprints[] = INCGFX_U32("graphics/field_effects/pics/snow_footprints.png", ".4bpp");
 #if IS_FRLG

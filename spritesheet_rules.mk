@@ -684,6 +684,9 @@ $(OBJEVENTGFXDIR)/people/ethan/fishing.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/ethan/underwater.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/doctor.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/agatha.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

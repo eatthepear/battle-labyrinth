@@ -631,6 +631,9 @@ const u16 gTrainerBackPicPalette_Blue[] = INCGFX_U16("graphics/trainers/back_pic
 const u32 gTrainerFrontPic_Colress[] = INCGFX_U32("graphics/birch_speech/birch.png", ".4bpp.smol");
 const u16 gTrainerPalette_Colress[] = INCGFX_U16("graphics/birch_speech/birch.png", ".gbapal");
 
+const u32 gTrainerFrontPic_Doctor[] = INCGFX_U32("graphics/trainers/front_pics/doctor.png", ".4bpp.smol");
+const u16 gTrainerPalette_Doctor[] = INCGFX_U16("graphics/trainers/front_pics/doctor.png", ".gbapal");
+
 static const union AnimCmd sAnimCmd_Hoenn[] =
 {
     ANIMCMD_FRAME(0, 24),
@@ -1548,5 +1551,9 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_COLRESS] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Colress, gTrainerPalette_Colress),
+    },
+    [TRAINER_PIC_DOCTOR] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Doctor, gTrainerPalette_Doctor),
     },
 };
