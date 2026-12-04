@@ -2,8 +2,22 @@ mapscripts Zone30G_MapScripts {}
 
 script Zone30G_EventScript_Serena_Intro {
 	lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_1) == 11) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_WEST)
+	} elif (var(VAR_TEMP_1) == 9) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_WEST)
+	} elif (var(VAR_TEMP_1) == 8) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkDown2)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_WEST)
+	}
 	playbgm(MUS_BW_FRIEND, 0)
-	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_FaceLeft)
+	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_FaceRight)
 	waitmovement(0)
 	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
@@ -12,7 +26,7 @@ script Zone30G_EventScript_Serena_Intro {
 	setspeaker("Serena")
 	msgbox(format("Oh, poor Serena, all alone in these woods.\pWon't you help show me the way out?"))
 	closemessage
-	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_WalkRight3)
+	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_WalkRight4)
 	waitmovement(0)
 	setspeaker(SP_NAME_NONE)
 	msgbox(format("{PLAYER} agreed to help {COLOR BLUE}Serena{COLOR DARK_GRAY}!"))
@@ -55,19 +69,118 @@ script Zone30G_EventScript_Mars {
 
 script Zone30G_EventScript_TagBattle {
     lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 18) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30G_TagBattle_SerenaLeftmost)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 19) {
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30G_TagBattle_SerenaLeft)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 20) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30G_TagBattle_SerenaMiddle)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 21) {
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30G_TagBattle_SerenaRight)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 22) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30G_TagBattle_SerenaRightmost)
+		waitmovement(0)
+	}
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
+	turnobject(OBJ_EVENT_ID_NPC_FOLLOWER, DIR_NORTH)
+	delay(8)
+	playbgm(MUS_DP_ENCOUNTER_GALACTIC, TRUE)
+	turnobject(LOCALID_JUPITER_30G, DIR_SOUTH)
+	turnobject(LOCALID_MARS_30G, DIR_SOUTH)
+	applymovement(LOCALID_JUPITER_30G, Common_Movement_ExclamationMark)
+	applymovement(LOCALID_MARS_30G, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
     setspeaker("Jupiter")
-    msgbox(format("DIALOGUE!"))
-    setspeaker("Serena")
     msgbox(format("DIALOGUE!"))
     setspeaker("Mars")
     msgbox(format("DIALOGUE!"))
+    setspeaker("Serena")
+    msgbox(format("DIALOGUE!"))
     call(EventScript_HealPreBoss)
+	applymovement(LOCALID_JUPITER_30G, Common_Movement_WalkDown)
+	applymovement(LOCALID_MARS_30G, Common_Movement_WalkDown)
+	applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    multi_2_vs_2_pbl(TRAINER_PBL_JUPITER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_MARS_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_SERENA_30)
+    multi_2_vs_2(TRAINER_PBL_JUPITER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_MARS_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_SERENA_30)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    setspeaker("Jupiter")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Mars")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Serena")
+    msgbox(format("DIALOGUE!"))
+	closemessage
+	applymovement(LOCALID_JUPITER_30G, Common_Movement_WalkLeft)
+	applymovement(LOCALID_MARS_30G, Common_Movement_WalkRight)
+	waitmovement(0)
+	turnobject(LOCALID_JUPITER_30G, DIR_SOUTH)
+	turnobject(LOCALID_MARS_30G, DIR_SOUTH)
+	facefollowernpc
+	if (var(VAR_TEMP_0) == 18) {
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkLeft)
+		waitmovement(0)
+	} else {
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkRight)
+		waitmovement(0)
+	}
+    setspeaker("Serena")
+    msgbox(format("DIALOGUE!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_TM_TRIPLE_AXEL)
+    setspeaker("Serena")
+    msgbox(format("DIALOGUE!"))
+	closemessage
+	applymovement(LOCALID_PLAYER, Common_Movement_FaceUp)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30G_TagBattle_SerenaLeave)
+	waitmovement(0)
     destroyfollowernpc
 	setflag(FLAG_BEAT_BOSS_30_GALACTIC)
     setvar(VAR_ZONE_30_STATE, 7)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
     releaseall
     end
+}
+
+movement Zone30G_TagBattle_SerenaLeftmost {
+	walk_right * 3
+	walk_up
+}
+
+movement Zone30G_TagBattle_SerenaLeft {
+	walk_right * 2
+	walk_up
+}
+
+movement Zone30G_TagBattle_SerenaMiddle {
+	walk_up
+	walk_right
+}
+
+movement Zone30G_TagBattle_SerenaRight {
+	walk_left * 2
+	walk_up
+}
+
+movement Zone30G_TagBattle_SerenaRightmost {
+	walk_left * 3
+	walk_up
+}
+
+movement Zone30G_TagBattle_SerenaLeave {
+	walk_up * 4
+	walk_left * 2
+	walk_up * 2
 }
