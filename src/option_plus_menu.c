@@ -555,7 +555,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledGeneral[MENUITEM_GENER
 {
     [MENUITEM_GENERAL_TEXTSPEED]   = sText_Desc_Disabled_Textspeed,
     [MENUITEM_GENERAL_BATTLESCENE] = sText_Empty,
-    [MENUITEM_GENERAL_BATTLESTYLE] = COMPOUND_STRING("This option is ignored because the\ndifficulty is set to Hard or Brutal."),
+    [MENUITEM_GENERAL_BATTLESTYLE] = COMPOUND_STRING("You must play on Set because the\ndifficulty is set to Hard or Brutal."),
     [MENUITEM_GENERAL_BUTTONMODE]  = sText_Empty,
     // [MENUITEM_GENERAL_UNIT_SYSTEM] = sText_Empty,
     [MENUITEM_GENERAL_FRAMETYPE]   = sText_Empty,
@@ -1767,10 +1767,19 @@ static void DrawChoices_BattleStyle(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_GENERAL_BATTLESTYLE);
     u8 styles[2] = {0};
-    styles[selection] = 1;
 
-    DrawOptionMenuChoice(COMPOUND_STRING("Shift"), 104, y, styles[0], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("Set"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Set"), 198), y, styles[1], active);
+    if (active)
+    {
+        styles[selection] = 1;
+        DrawOptionMenuChoice(COMPOUND_STRING("Shift"), 104, y, styles[0], active);
+        DrawOptionMenuChoice(COMPOUND_STRING("Set"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Set"), 198), y, styles[1], active);
+    }
+    else
+    {
+        styles[1] = 1;
+        DrawOptionMenuChoice(COMPOUND_STRING("Shift"), 104, y, styles[0], FALSE);
+        DrawOptionMenuChoice(COMPOUND_STRING("Set"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Set"), 198), y, styles[1], TRUE);
+    }
 }
 
 static void DrawChoices_Sound(int selection, int y)
