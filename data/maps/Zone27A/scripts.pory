@@ -152,7 +152,7 @@ script Zone27A_EventScript_TriggerTagBattle {
             applymovement(LOCALID_SERENA_27A, Common_Movement_WalkLeft)
             waitmovement(0)
             special(RemoveCameraObject)
-	        multi_2_vs_2(TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_BLUE_27)
+	        multi_2_vs_2_pbl(TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_BLUE_27)
             setspeaker("Blue")
             msgbox(format("There was never a doubt!"))
         case 2:
@@ -162,7 +162,7 @@ script Zone27A_EventScript_TriggerTagBattle {
             applymovement(LOCALID_SERENA_27A, Common_Movement_WalkLeft)
             waitmovement(0)
             special(RemoveCameraObject)
-	        multi_2_vs_2(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_WALLY_27)
+	        multi_2_vs_2_pbl(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_WALLY_27)
             setspeaker("Wally")
             msgbox(format("We… we won!"))
         case 3:
@@ -172,7 +172,7 @@ script Zone27A_EventScript_TriggerTagBattle {
             applymovement(LOCALID_WALLY_27A, Common_Movement_WalkLeft)
             waitmovement(0)
             special(RemoveCameraObject)
-	        multi_2_vs_2(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, PARTNER_PBL_SERENA_27)
+	        multi_2_vs_2_pbl(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, PARTNER_PBL_SERENA_27)
             setspeaker("Serena")
             msgbox(format("Yes! We did it!"))
     }

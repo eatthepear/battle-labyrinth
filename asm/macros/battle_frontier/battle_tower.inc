@@ -164,3 +164,19 @@
 	setmultitrainerbattle TRAINER_NONE, NULL, TRAINER_NONE, NULL, \partnerId
 	multi_do_fixed MULTI_BATTLE_2_VS_WILD
 	.endm
+
+	.macro multi_do_pbl type:req
+	setvar VAR_0x8005, \type
+	callnative BattleSetup_StartMultiBattle
+	waitstate
+	@ setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SAVE_PARTY
+	@ special CallFrontierUtilFunc
+	@ special LoadPlayerParty
+	callnative ClearSelectedPartyOrder
+	.endm
+
+	.macro multi_2_vs_2_pbl trainer1Id:req, trainer1LoseText:req, trainer2Id:req, trainer2LoseText:req, partnerId:req
+	@ special SavePlayerParty
+	setmultitrainerbattle \trainer1Id, \trainer1LoseText, \trainer2Id, \trainer2LoseText, \partnerId
+	multi_do_pbl MULTI_BATTLE_2_VS_2
+	.endm
