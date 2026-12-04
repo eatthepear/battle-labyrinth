@@ -6,6 +6,34 @@ mapscripts Zone13B_MapScripts {
 	}
 }
 
+script Zone13B_EventScript_Doctor {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE13B_DOCTOR_USED)) {
+		setspeaker("Joseph")
+		msgbox(format("Doctors such as myself often carry medicine just in case."))
+		release
+		end
+	}
+	if (!defeated(TRAINER_PBL_JOSEPH_DOCTOR_13B)) {
+		setspeaker("Joseph")
+		msgbox(format("Hello, trainer. Do your Pokémon need medical care?"))
+		trainerbattle_no_intro(TRAINER_PBL_JOSEPH_DOCTOR_13B, format("Your Pokémon are healthy!"))
+	}
+	setspeaker("Joseph")
+	msgbox(format("Do your Pokémon need medical care? I can refill your Pokévial with medicine."), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		release
+		end
+	}
+	setspeaker(SP_NAME_NONE)
+	pokevialrefill
+	msgbox(format("Your Pokévial has been refilled."))
+	setflag(FLAG_ZONE13B_DOCTOR_USED)
+	release
+	end
+}
+
 script Zone13B_EventScript_MagmaGrunt1 {
 	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_13B_1, format("Hey! You're not a scientist, nor a member of Team Magma.\pThat must mean you're a threat to be eliminated!"), format("I couldn't win!"))
 	msgbox(format("I won't be the one to stop you, but my comrades will!\pFor Team Magma!"), MSGBOX_AUTOCLOSE)

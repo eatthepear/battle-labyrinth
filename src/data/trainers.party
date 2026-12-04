@@ -2099,6 +2099,17 @@ Party Size: 3
 Pool Prune: Non Bug
 Copy Pool: TRAINER_POOL_ZONE_13_AND_14
 
+=== TRAINER_PBL_JOSEPH_DOCTOR_13B ===
+Name: Joseph
+Class: Doctor
+Pic: Doctor
+Music: Male
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+
+Audino
+Level: 29
+
 === TRAINER_PBL_SERENA_BOSS_13 ===
 Name: Serena
 Class: Rival

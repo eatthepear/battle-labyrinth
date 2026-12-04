@@ -4702,6 +4702,7 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !HasTrainerBeenFought(TRAINER_PBL_JOSEPH_DOCTOR_13B);
         count += !FlagGet(FLAG_BEAT_BOSS_13);
         for (trainer = TRAINER_PBL_MAGMA_GRUNT_13B_1; trainer <= TRAINER_PBL_MAGMA_GRUNT_14B_3; trainer++) {
             if (!HasTrainerBeenFought(trainer))
