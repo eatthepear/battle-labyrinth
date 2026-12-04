@@ -4656,6 +4656,7 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !HasTrainerBeenFought(TRAINER_PBL_EDWARD_DOCTOR_7A);
         count += !HasTrainerBeenFought(TRAINER_PBL_MELINDA_OPTIONAL_7);
         count += !FlagGet(FLAG_BEAT_BOSS_7);
         for (trainer = TRAINER_PBL_GALACTIC_GRUNT_8C_1; trainer <= TRAINER_PBL_GALACTIC_GRUNT_8C_4; trainer++) {

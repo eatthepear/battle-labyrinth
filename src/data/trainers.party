@@ -1155,6 +1155,17 @@ Party Size: 3
 Pool Prune: Non Ground Rock
 Copy Pool: TRAINER_POOL_ZONE_7_AND_8
 
+=== TRAINER_PBL_EDWARD_DOCTOR_7A ===
+Name: Edward
+Class: Doctor
+Pic: Doctor
+Music: Male
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+
+Happiny
+Level: 18
+
 === TRAINER_PBL_MELINDA_OPTIONAL_7 ===
 Name: Betty
 Class: Lady

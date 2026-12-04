@@ -38,28 +38,3 @@ script Zone7B_EventScript_BossBattle {
 text Zone7B_Text_MelindaPost {
 	format("{COLOR GREEN}Natural Gift{COLOR DARK_GRAY} is a great TM to use with Berries!\pIt consumes a held Berry to deal damage, and changes type and power based on the type of berry!\pI know a Pecha Berry deals Electric damage and a Cheri Berry deals Fire damage.\pCounterintuitive, right?")
 }
-
-script Zone7B_EventScript_Lady {
-	lock
-	faceplayer
-	if ((flag(FLAG_ZONE7B_HEAL_USED) == FALSE) && (var(VAR_DIFFICULTY) < DIFFICULTY_BRUTAL)) {
-		msgbox(format("Greetings, child.\nTo ease your journey, I can heal your Pokémon and refill your Pokévial, but I only have enough medicine to do so once.\pIs now a good time to rest?"), MSGBOX_YESNO)
-		if (var(VAR_RESULT) == YES) {
-			msgbox(format("Rest well, child."))
-			closemessage
-			fadescreen(FADE_TO_BLACK)
-			playfanfare(MUS_HEAL)
-			waitfanfare
-			special(HealPlayerParty)
-			fadescreen(FADE_FROM_BLACK)
-			setflag(FLAG_ZONE7B_HEAL_USED)
-		} else {
-			msgbox(format("Come back when you need to rest, child."))
-			release
-			end
-		}
-	}
-	msgbox(format("Best of luck on your journey, child."))
-	release
-	end
-}
