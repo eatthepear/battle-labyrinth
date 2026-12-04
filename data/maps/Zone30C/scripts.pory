@@ -36,21 +36,73 @@ script Zone30C_EventScript_Courtney {
 
 script Zone30C_EventScript_TagBattle {
     lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 4) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight2)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30C_TagBattle_WallyLeft)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 5) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 6) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 7) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft2)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30C_TagBattle_WallyRight)
+		waitmovement(0)
+	}
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
+	turnobject(OBJ_EVENT_ID_NPC_FOLLOWER, DIR_NORTH)
+	delay(8)
+	playbgm(MUS_ENCOUNTER_MAGMA, TRUE)
+	turnobject(LOCALID_TABITHA_30C, DIR_SOUTH)
+	turnobject(LOCALID_COURTNEY_30C, DIR_SOUTH)
+	applymovement(LOCALID_TABITHA_30C, Common_Movement_ExclamationMark)
+	applymovement(LOCALID_COURTNEY_30C, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
     setspeaker("Tabitha")
     msgbox(format("DIALOGUE!"))
-    setspeaker("Wally")
-    msgbox(format("DIALOGUE!"))
     setspeaker("Courtney")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Wally")
     msgbox(format("DIALOGUE!"))
     call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
     multi_2_vs_2(TRAINER_PBL_TABITHA_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_COURTNEY_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_WALLY_30)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    setspeaker("Tabitha")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Courtney")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Wally")
+    msgbox(format("DIALOGUE!"))
+	applymovement(LOCALID_TABITHA_30C, Common_Movement_WalkLeft)
+	applymovement(LOCALID_COURTNEY_30C, Common_Movement_WalkRight)
+	waitmovement(0)
+	turnobject(LOCALID_TABITHA_30C, DIR_EAST)
+	turnobject(LOCALID_COURTNEY_30C, DIR_WEST)
     destroyfollowernpc
 	setflag(FLAG_BEAT_BOSS_30_MAGMA)
     setvar(VAR_ZONE_30_STATE, 3)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
     releaseall
     end
+}
+
+movement Zone30C_TagBattle_WallyLeft {
+	walk_up
+	walk_right
+}
+
+movement Zone30C_TagBattle_WallyRight {
+	walk_up
+	walk_right
 }
 
 script Zone30C_EventScript_Door1 {

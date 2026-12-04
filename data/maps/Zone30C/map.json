@@ -67,6 +67,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_COURTNEY_30C",
       "graphics_id": "OBJ_EVENT_GFX_COURTNEY",
       "x": 6,
       "y": 13,
@@ -80,6 +81,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_TABITHA_30C",
       "graphics_id": "OBJ_EVENT_GFX_TABITHA",
       "x": 5,
       "y": 13,
