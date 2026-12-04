@@ -67,9 +67,10 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_SHELLY_30E",
       "graphics_id": "OBJ_EVENT_GFX_SHELLY",
       "x": 32,
-      "y": 15,
+      "y": 14,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -80,9 +81,10 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_MATT_30E",
       "graphics_id": "OBJ_EVENT_GFX_MATT",
       "x": 37,
-      "y": 15,
+      "y": 14,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,

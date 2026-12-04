@@ -114,19 +114,93 @@ script Zone30E_EventScript_Matt {
 
 script Zone30E_EventScript_TagBattle {
     lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 33) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight2)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30E_TagBattle_BlueLeft)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 34) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 35) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 36) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft2)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30E_TagBattle_BlueRight)
+		waitmovement(0)
+	}
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
+	turnobject(OBJ_EVENT_ID_NPC_FOLLOWER, DIR_NORTH)
+	delay(8)
+	playbgm(MUS_ENCOUNTER_AQUA, TRUE)
+	turnobject(LOCALID_SHELLY_30E, DIR_SOUTH)
+	turnobject(LOCALID_MATT_30E, DIR_SOUTH)
+	applymovement(LOCALID_SHELLY_30E, Common_Movement_ExclamationMark)
+	applymovement(LOCALID_MATT_30E, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+	applymovement(LOCALID_SHELLY_30E, Common_Movement_WalkRight2)
+	applymovement(LOCALID_MATT_30E, Common_Movement_WalkLeft2)
+	waitmovement(0)
+	turnobject(LOCALID_SHELLY_30E, DIR_SOUTH)
+	turnobject(LOCALID_MATT_30E, DIR_SOUTH)
     setspeaker("Shelly")
-    msgbox(format("DIALOGUE!"))
-    setspeaker("Wally")
     msgbox(format("DIALOGUE!"))
     setspeaker("Matt")
     msgbox(format("DIALOGUE!"))
+    setspeaker("Blue")
+    msgbox(format("DIALOGUE!"))
     call(EventScript_HealPreBoss)
+	applymovement(LOCALID_SHELLY_30E, Common_Movement_WalkDown)
+	applymovement(LOCALID_MATT_30E, Common_Movement_WalkDown)
+	applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    multi_2_vs_2_pbl(TRAINER_PBL_SHELLY_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_MATT_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_BLUE_30)
+    multi_2_vs_2(TRAINER_PBL_SHELLY_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_MATT_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_BLUE_30)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    setspeaker("Shelly")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Matt")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Blue")
+    msgbox(format("DIALOGUE!"))
+	closemessage
+	applymovement(LOCALID_SHELLY_30E, Common_Movement_WalkLeft)
+	applymovement(LOCALID_MATT_30E, Common_Movement_WalkRight)
+	waitmovement(0)
+	turnobject(LOCALID_SHELLY_30E, DIR_SOUTH)
+	turnobject(LOCALID_MATT_30E, DIR_SOUTH)
+	facefollowernpc
+    setspeaker("Blue")
+    msgbox(format("DIALOGUE!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_TM_PSYCHIC)
+    setspeaker("Blue")
+    msgbox(format("DIALOGUE!"))
+	closemessage
+	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkDown6)
+	waitmovement(0)
     destroyfollowernpc
 	setflag(FLAG_BEAT_BOSS_30_AQUA)
     setvar(VAR_ZONE_30_STATE, 5)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
     releaseall
     end
+}
+
+movement Zone30E_TagBattle_BlueLeft {
+	walk_up
+	walk_right
+}
+
+movement Zone30E_TagBattle_BlueRight {
+	walk_up
+	walk_right
 }

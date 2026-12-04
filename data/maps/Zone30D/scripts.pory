@@ -96,18 +96,23 @@ script Zone30D_EventScript_Door3 {
 
 script Zone30D_EventScript_Blue_Intro {
 	lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_1) == 4) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_WEST)
+	}
 	playbgm(MUS_BW_FRIEND, 0)
-	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_FaceLeft)
-	waitmovement(0)
+	turnobject(LOCALID_BLUE_ZONE30D, DIR_EAST)
 	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
 	waitmovement(0)
 	waitse
+	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_WalkRight4)
+	waitmovement(0)
 	setspeaker("Blue")
 	msgbox(format("Oh, poor Blue, all alone in these woods.\pWon't you help show me the way out?"))
 	closemessage
-	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_WalkRight3)
-	waitmovement(0)
 	setspeaker(SP_NAME_NONE)
 	msgbox(format("{PLAYER} agreed to help {COLOR BLUE}Blue{COLOR DARK_GRAY}!"))
 	setspeaker("Blue")
