@@ -15100,7 +15100,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .teachableLearnset = sChanseyTeachableLearnset,
         .eggMoveLearnset = sChanseyEggMoveLearnset,
     #if P_GEN_2_CROSS_EVOS
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_BLISSEY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_BLISSEY}),
     #endif
     },
 
