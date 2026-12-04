@@ -4786,6 +4786,7 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !HasTrainerBeenFought(TRAINER_PBL_HIPPOCRATES_DOCTOR_28B);
         count += !FlagGet(FLAG_BEAT_BOSS_27);
         count += !FlagGet(FLAG_BEAT_BOSS_28);
         break;

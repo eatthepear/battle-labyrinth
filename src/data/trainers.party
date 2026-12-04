@@ -5049,6 +5049,17 @@ Party Size: 4
 Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_27_AND_28
 
+=== TRAINER_PBL_HIPPOCRATES_DOCTOR_28B ===
+Name: Hippocrates
+Class: Doctor
+Pic: Doctor
+Music: Male
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+
+Blissey
+Level: 52
+
 === TRAINER_PBL_BLUE_BOSS_27 ===
 Name: Blue
 Class: Rival

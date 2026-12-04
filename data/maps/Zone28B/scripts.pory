@@ -23,6 +23,34 @@ mapscripts Zone28B_MapScripts {
     }
 }
 
+script Zone28B_EventScript_Doctor {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE28B_DOCTOR_USED)) {
+		setspeaker("Hippocrates")
+		msgbox(format("Doctors such as myself often carry medicine just in case."))
+		release
+		end
+	}
+	if (!defeated(TRAINER_PBL_HIPPOCRATES_DOCTOR_28B)) {
+		setspeaker("Hippocrates")
+		msgbox(format("Hello, trainer. Do your Pokémon need medical care?"))
+		trainerbattle_no_intro(TRAINER_PBL_HIPPOCRATES_DOCTOR_28B, format("Your Pokémon are healthy!"))
+	}
+	setspeaker("Hippocrates")
+	msgbox(format("Do your Pokémon need medical care? I can refill your Pokévial with medicine."), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		release
+		end
+	}
+	setspeaker(SP_NAME_NONE)
+	pokevialrefill
+	msgbox(format("Your Pokévial has been refilled."))
+	setflag(FLAG_ZONE28B_DOCTOR_USED)
+	release
+	end
+}
+
 script Zone28B_EventScript_Fernando {
 	trainerbattle_single(TRAINER_PBL_FERNANDO, format("You may think doing a cookout inside a volcano is overkill.\pYou would be wrong! Everyone needs to eat!"), format("Haumph!"))
 	msgbox(format("You want a slice of barbecue? I'll save you a plate!"), MSGBOX_AUTOCLOSE)

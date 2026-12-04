@@ -223,6 +223,7 @@ enum CustomScriptsFlags {
     FLAG_HIDE_ZONE35L_COLRESS,
     FLAG_ZONE18A_DOCTOR_USED, // move on full release
     FLAG_ZONE24A_DOCTOR_USED, // move on full release
+    FLAG_ZONE28B_DOCTOR_USED, // move on full release
 };
 
 // Hidden Items
