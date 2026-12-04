@@ -17,8 +17,8 @@
     {
       "local_id": "LOCALID_WALLY_ZONE30B",
       "graphics_id": "OBJ_EVENT_GFX_WALLY",
-      "x": 37,
-      "y": 22,
+      "x": 34,
+      "y": 21,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -56,7 +56,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
-      "x": 23,
+      "x": 25,
       "y": 4,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -114,8 +114,8 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 35,
-      "y": 23,
+      "x": 33,
+      "y": 24,
       "elevation": 0,
       "var": "VAR_ZONE_30_STATE",
       "var_value": "1",
@@ -123,26 +123,8 @@
     },
     {
       "type": "trigger",
-      "x": 35,
-      "y": 22,
-      "elevation": 0,
-      "var": "VAR_ZONE_30_STATE",
-      "var_value": "1",
-      "script": "Zone30B_EventScript_Wally_Intro"
-    },
-    {
-      "type": "trigger",
-      "x": 35,
-      "y": 21,
-      "elevation": 0,
-      "var": "VAR_ZONE_30_STATE",
-      "var_value": "1",
-      "script": "Zone30B_EventScript_Wally_Intro"
-    },
-    {
-      "type": "trigger",
-      "x": 35,
-      "y": 20,
+      "x": 34,
+      "y": 24,
       "elevation": 0,
       "var": "VAR_ZONE_30_STATE",
       "var_value": "1",
