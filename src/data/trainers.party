@@ -3036,6 +3036,17 @@ Party Size: 3
 Pool Prune: Non Fire
 Copy Pool: TRAINER_POOL_ZONE_18_AND_19
 
+=== TRAINER_PBL_ALEXANDER_DOCTOR_18A ===
+Name: Alexander
+Class: Doctor
+Pic: Doctor
+Music: Male
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+
+Chansey
+Level: 35
+
 === TRAINER_PBL_LARRY_BOSS_18 ===
 Name: Larry
 Class: Leader

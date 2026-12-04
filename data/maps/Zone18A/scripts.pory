@@ -150,6 +150,34 @@ mart Zone18A_Shop_SodaPop {
 	ITEM_SODA_POP
 }
 
+script Zone18A_EventScript_Doctor {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE18A_DOCTOR_USED)) {
+		setspeaker("Alexander")
+		msgbox(format("Doctors such as myself often carry medicine just in case."))
+		release
+		end
+	}
+	if (!defeated(TRAINER_PBL_ALEXANDER_DOCTOR_18A)) {
+		setspeaker("Alexander")
+		msgbox(format("Hello, trainer. Do your Pokémon need medical care?"))
+		trainerbattle_no_intro(TRAINER_PBL_ALEXANDER_DOCTOR_18A, format("Your Pokémon are healthy!"))
+	}
+	setspeaker("Alexander")
+	msgbox(format("Do your Pokémon need medical care? I can refill your Pokévial with medicine."), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		release
+		end
+	}
+	setspeaker(SP_NAME_NONE)
+	pokevialrefill
+	msgbox(format("Your Pokévial has been refilled."))
+	setflag(FLAG_ZONE18A_DOCTOR_USED)
+	release
+	end
+}
+
 script Zone18A_EventScript_LinkingCord {
 	lock
 	if (flag(FLAG_ITEM_ZONE18A_LINKING_CORD)) {

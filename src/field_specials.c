@@ -4729,6 +4729,7 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !HasTrainerBeenFought(TRAINER_PBL_ALEXANDER_DOCTOR_18A);
         count += !FlagGet(FLAG_BEAT_BOSS_18);
         count += 3 * !FlagGet(FLAG_BEAT_BOSS_19);
         break;
