@@ -1747,6 +1747,7 @@ script EventScript_Shop_MartEmployee {
 		case 23:
 		case 24:
 		case 25:
+			pokemart(Shop_Mart_5)
 		case 26:
 		case 27:
 		case 28:
@@ -1758,7 +1759,7 @@ script EventScript_Shop_MartEmployee {
 		case 34:
 		case 35:
 		default:
-			pokemart(Shop_Mart_5)
+			pokemart(Shop_Mart_7)
 	}
 	msgbox("Please come again!")
 	fadedefaultbgm
@@ -1802,6 +1803,7 @@ mart Shop_Mart_4 {
 	ITEM_BURN_HEAL
 	ITEM_ICE_HEAL
 	ITEM_FULL_HEAL
+	ITEM_ETHER
 }
 
 mart Shop_Mart_5 {
@@ -1819,6 +1821,30 @@ mart Shop_Mart_5 {
 	ITEM_BURN_HEAL
 	ITEM_ICE_HEAL
 	ITEM_FULL_HEAL
+	ITEM_ETHER
+	ITEM_ELIXIR
+}
+
+mart Shop_Mart_7 {
+	ITEM_POKE_BALL
+	ITEM_GREAT_BALL
+	ITEM_ULTRA_BALL
+	ITEM_POTION
+	ITEM_SUPER_POTION
+	ITEM_HYPER_POTION
+	ITEM_MAX_POTION
+	ITEM_FULL_RESTORE
+	ITEM_REVIVE
+	ITEM_ANTIDOTE
+	ITEM_PARALYZE_HEAL
+	ITEM_AWAKENING
+	ITEM_BURN_HEAL
+	ITEM_ICE_HEAL
+	ITEM_FULL_HEAL
+	ITEM_ETHER
+	ITEM_ELIXIR
+	ITEM_MAX_ETHER
+	ITEM_MAX_ELIXIR
 }
 
 script EventScript_Shop_Varrick {
