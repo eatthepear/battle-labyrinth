@@ -83,3 +83,11 @@ script Zone30H_EventScript_TagBattle {
     releaseall
     end
 }
+
+script Zone30H_EventScript_SetupPartners {
+	lockall
+	msgbox(format("Pick a partner to go forward!"))
+	setfollowernpc(LOCALID_SERENA_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_SERENA_30) // wip for now
+	setvar(VAR_ZONE_30_STATE, 8)
+	releaseall
+}
