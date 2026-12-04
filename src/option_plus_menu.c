@@ -418,7 +418,10 @@ static bool8 CheckConditions(int selection)
         {
         default:                            return FALSE;
         case MENUITEM_DIFFICULTY_DIFFICULTY:      return TRUE;
-        case MENUITEM_DIFFICULTY_NUZLOCKE:       return TRUE;
+        case MENUITEM_DIFFICULTY_NUZLOCKE:
+            if (FlagGet(FLAG_SETTINGS_NUZLOCKE) == FALSE)
+                return FALSE;
+            return TRUE;
         case MENUITEM_DIFFICULTY_PUZZLES:      return TRUE;
         case MENUITEM_DIFFICULTY_CANCEL:          return TRUE;
         case MENUITEM_DIFFICULTY_COUNT:           return TRUE;
@@ -566,7 +569,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledGeneral[MENUITEM_GENER
 static const u8 *const sOptionMenuItemDescriptionsDisabledDifficulty[MENUITEM_DIFFICULTY_COUNT] =
 {
     [MENUITEM_DIFFICULTY_DIFFICULTY]  = sText_Empty,
-    [MENUITEM_DIFFICULTY_NUZLOCKE] = sText_Empty,
+    [MENUITEM_DIFFICULTY_NUZLOCKE] = COMPOUND_STRING("Nuzlocke mode can only be\nenabled at the start of the game."),
     [MENUITEM_DIFFICULTY_PUZZLES]  = sText_Empty,
     [MENUITEM_DIFFICULTY_CANCEL]      = sText_Empty,
 };
@@ -1354,10 +1357,7 @@ static void Task_OptionMenuSave(u8 taskId)
 
     SetCurrentDifficultyLevel(sOptions->sel_difficulty[MENUITEM_DIFFICULTY_DIFFICULTY]);
     if (sOptions->sel_difficulty[MENUITEM_DIFFICULTY_NUZLOCKE])
-    {
-        if (DISABLED_ON_RELEASE) // can only enable Nuzlocke from here when it's non-release version, otherwise you must have set at beginning of game
-            FlagSet(FLAG_SETTINGS_NUZLOCKE);
-    }
+        FlagSet(FLAG_SETTINGS_NUZLOCKE);
     else
         FlagClear(FLAG_SETTINGS_NUZLOCKE);
     VarSet(VAR_PUZZLE_DIFFICULTY, sOptions->sel_difficulty[MENUITEM_DIFFICULTY_PUZZLES]);
@@ -1691,10 +1691,19 @@ static void DrawChoices_Nuzlocke(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_NUZLOCKE);
     u8 styles[2] = {0};
-    styles[selection] = 1;
 
-    DrawOptionMenuChoice(COMPOUND_STRING("Off"), 104, y, styles[0], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("On"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("On"), 198), y, styles[1], active);
+    if (active)
+    {
+        styles[selection] = 1;
+        DrawOptionMenuChoice(COMPOUND_STRING("Off"), 104, y, styles[0], active);
+        DrawOptionMenuChoice(COMPOUND_STRING("On"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("On"), 198), y, styles[1], active);
+    }
+    else
+    {
+        styles[0] = 1;
+        DrawOptionMenuChoice(COMPOUND_STRING("Off"), 104, y, styles[0], TRUE);
+        DrawOptionMenuChoice(COMPOUND_STRING("On"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("On"), 198), y, styles[1], FALSE);
+    }
 }
 
 static void DrawChoices_Puzzles(int selection, int y)
