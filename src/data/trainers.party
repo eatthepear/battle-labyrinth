@@ -133,7 +133,7 @@ Name: Cori
 Class: Rising Star
 Pic: School Kid F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 Difficulty: Normal
@@ -159,7 +159,7 @@ Name: Cori
 Class: Rising Star
 Pic: School Kid F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 Difficulty: Brutal
@@ -193,7 +193,7 @@ Name: Cori
 Class: Rising Star
 Pic: School Kid F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 Difficulty: Normal
@@ -219,7 +219,7 @@ Name: Cori
 Class: Rising Star
 Pic: School Kid F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 Difficulty: Brutal
@@ -253,7 +253,7 @@ Name: Cori
 Class: Rising Star
 Pic: School Kid F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 Difficulty: Normal
@@ -279,7 +279,7 @@ Name: Cori
 Class: Rising Star
 Pic: School Kid F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 Difficulty: Brutal
@@ -357,7 +357,7 @@ Name: Shaun
 Class: Rising Star
 Pic: Youngster
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Bunnelby @ Oran Berry
@@ -381,7 +381,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Early Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -410,7 +410,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Early Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -505,7 +505,7 @@ Name: Fern
 Class: Lass
 Pic: Lass
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Sandshrew @ Pecha Berry
@@ -529,7 +529,7 @@ Name: Grant
 Class: Leader
 Pic: Grant
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
@@ -559,7 +559,7 @@ Name: Grant
 Class: Leader
 Pic: Grant
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 Difficulty: Brutal
@@ -672,7 +672,7 @@ Name: Bill
 Class: Rich Boy
 Pic: Rich Boy
 Music: Rich
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Pidove @ Scope Lens
@@ -707,7 +707,7 @@ Name: Proton
 Class: Rainbow Rocket Executive
 Pic: Proton
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 
@@ -736,7 +736,7 @@ Name: Proton
 Class: Rainbow Rocket Executive
 Pic: Proton
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 Difficulty: Brutal
@@ -842,7 +842,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Pink
 
@@ -881,7 +881,7 @@ Name: Liza
 Class: Leader
 Pic: Liza
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 
@@ -920,7 +920,7 @@ Name: Liza
 Class: Leader
 Pic: Liza
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 Difficulty: Brutal
@@ -1014,7 +1014,7 @@ Name: Mina
 Class: Tuber F
 Pic: Tuber F
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Finneon
@@ -1031,7 +1031,7 @@ Name: Zack
 Class: Tuber M
 Pic: Tuber M
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Pyukumuku
@@ -1048,7 +1048,7 @@ Name: Coby
 Class: Swimmer F
 Pic: Swimmer F
 Music: Swimmer
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Goldeen
@@ -1171,7 +1171,7 @@ Name: Betty
 Class: Lady
 Pic: Lady
 Music: Rich
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -1207,7 +1207,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -1246,7 +1246,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -1336,7 +1336,7 @@ Name: Mars
 Class: Galactic Commander
 Pic: Mars
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -1375,7 +1375,7 @@ Name: Mars
 Class: Galactic Commander
 Pic: Mars
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
@@ -1480,7 +1480,7 @@ Name: Jackie
 Class: Battle Girl
 Pic: Battle Girl
 Music: Intense
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Hitmonlee @ Chesto Berry
@@ -1515,7 +1515,7 @@ Name: Ari
 Class: Winstrate
 Pic: Camper
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Squawkabilly
@@ -1532,7 +1532,7 @@ Name: Bertha
 Class: Winstrate
 Pic: Picnicker
 Music: Girl
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Carnivine
@@ -1549,7 +1549,7 @@ Name: Cassandra
 Class: Winstrate
 Pic: Pokefan F
 Music: Twins
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Wailmer
@@ -1566,7 +1566,7 @@ Name: Cassandra
 Class: Winstrate
 Pic: Pokefan F
 Music: Twins
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Difficulty: Brutal
 
@@ -1593,7 +1593,7 @@ Name: Dominic
 Class: Winstrate
 Pic: Pokefan M
 Music: Twins
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Morpeko
@@ -1676,7 +1676,7 @@ Name: Jasmine
 Class: Leader
 Pic: Jasmine
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 
@@ -1725,7 +1725,7 @@ Name: Jasmine
 Class: Leader
 Pic: Jasmine
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 Difficulty: Brutal
@@ -1849,7 +1849,7 @@ Name: Archer
 Class: Rainbow Rocket Executive
 Pic: Archer
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 
@@ -1888,7 +1888,7 @@ Name: Archer
 Class: Rainbow Rocket Executive
 Pic: Archer
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 Difficulty: Brutal
@@ -2026,7 +2026,7 @@ Name: Inver
 Class: Proprietor
 Pic: Psychic M
 Music: Intense
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -2037,7 +2037,7 @@ Name: Inver
 Class: Proprietor
 Pic: Psychic M
 Music: Intense
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Difficulty: Brutal
 Party Size: 5
@@ -2115,7 +2115,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -2164,7 +2164,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -2334,7 +2334,7 @@ Class: Magma Admin
 Pic: Magma Admin F
 Music: Magma
 Double Battle: No
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Normal
 				
@@ -2384,7 +2384,7 @@ Class: Magma Admin
 Pic: Magma Admin F
 Music: Magma
 Double Battle: No
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Brutal
 				
@@ -2443,7 +2443,7 @@ Name: Declan
 Class: Aspiring Leader
 Pic: Bug Maniac
 Music: Suspicious
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Kricketune @ Focus Sash
@@ -2577,7 +2577,7 @@ Name: Jupiter
 Class: Galactic Commander
 Pic: Jupiter
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -2626,7 +2626,7 @@ Name: Jupiter
 Class: Galactic Commander
 Pic: Jupiter
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
@@ -2686,7 +2686,7 @@ Name: Charles
 Class: Aspiring Leader
 Pic: Bird Keeper
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Fearow @ Scope Lens
@@ -2734,7 +2734,7 @@ Name: Lacey?
 Class: Pkmn Trainer 2
 Pic: Lacey
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -2783,7 +2783,7 @@ Name: Lacey?
 Class: Pkmn Trainer 2
 Pic: Lacey
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
@@ -3052,7 +3052,7 @@ Name: Larry
 Class: Leader
 Pic: Larry
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 
@@ -3101,7 +3101,7 @@ Name: Larry
 Class: Leader
 Pic: Larry
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 Difficulty: Brutal
@@ -3161,7 +3161,7 @@ Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt M
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Qwilfish
 Careful Nature
@@ -3188,7 +3188,7 @@ Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt F
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Chatot
 Timid Nature
@@ -3215,7 +3215,7 @@ Name: Matt
 Class: Aqua Admin
 Pic: Aqua Admin M
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Pelipper @ Damp Rock
@@ -3253,7 +3253,7 @@ Name: Matt
 Class: Aqua Admin
 Pic: Aqua Admin M
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Brutal
 
@@ -3390,7 +3390,7 @@ Name: Cilan
 Class: Leader
 Pic: Cilan
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -3439,7 +3439,7 @@ Name: Cilan
 Class: Leader
 Pic: Cilan
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -3499,7 +3499,7 @@ Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -3548,7 +3548,7 @@ Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -3608,7 +3608,7 @@ Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -3657,7 +3657,7 @@ Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -3805,7 +3805,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Pink
 
@@ -3854,7 +3854,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Pink
 Difficulty: Brutal
@@ -4002,7 +4002,7 @@ Name: Amelia
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Emolga @ Magnet
@@ -4050,7 +4050,7 @@ Name: Maylene
 Class: Leader
 Pic: Maylene
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 
@@ -4109,7 +4109,7 @@ Name: Maylene
 Class: Leader
 Pic: Maylene
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
 Difficulty: Brutal
@@ -4267,7 +4267,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -4326,7 +4326,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Starting Status: Grassy Terrain
@@ -4463,7 +4463,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -4522,7 +4522,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
@@ -4712,7 +4712,7 @@ Name: Ariana
 Class: Rainbow Rocket Executive
 Pic: Ariana
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -4771,7 +4771,7 @@ Name: Ariana
 Class: Rainbow Rocket Executive
 Pic: Ariana
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
@@ -4841,7 +4841,7 @@ Name: Henry
 Class: Aspiring Leader
 Pic: Worker
 Music: Hiker
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 
 Hippowdon @ Smooth Rock
@@ -5010,7 +5010,7 @@ Name: Michael
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -5021,7 +5021,7 @@ Name: Greta
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -5032,7 +5032,7 @@ Name: Luca
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -5043,7 +5043,7 @@ Name: Izzy
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -5065,7 +5065,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
 
 Pidgeot @ Clear Amulet
@@ -5123,7 +5123,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
 Difficulty: Brutal
 
@@ -5192,7 +5192,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
 
 Talonflame @ Muscle Band
@@ -5250,7 +5250,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
 Difficulty: Brutal
 
@@ -5319,7 +5319,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
 
 Vivillon @ Charti Berry
@@ -5377,7 +5377,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
 Difficulty: Brutal
 
@@ -5446,7 +5446,7 @@ Name: Raihan
 Class: Leader
 Pic: Raihan
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Purple
 
@@ -5515,7 +5515,7 @@ Name: Raihan
 Class: Leader
 Pic: Raihan
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Purple
 Difficulty: Brutal
@@ -5585,7 +5585,7 @@ Name: Thaddeus
 Class: Aspiring Leader
 Pic: Roughneck
 Music: Intense
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
 Liepard @ Dark Gem
@@ -5633,7 +5633,7 @@ Name: Zuki
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5652,7 +5652,7 @@ Name: Arita
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5671,7 +5671,7 @@ Name: Saito
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5690,7 +5690,7 @@ Name: Emiko
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5709,7 +5709,7 @@ Name: Naoko
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5728,7 +5728,7 @@ Name: Miki
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5747,7 +5747,7 @@ Name: Sayo
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -5766,7 +5766,7 @@ Name: Kuni
 Class: Kimono Girl
 Pic: Kimono Girl
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
@@ -6105,7 +6105,7 @@ Name: Proton
 Class: Rainbow Rocket Executive
 Pic: Proton
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6116,7 +6116,7 @@ Name: Mars
 Class: Galactic Commander
 Pic: Mars
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6126,7 +6126,7 @@ Name: Jupiter
 Class: Galactic Commander
 Pic: Jupiter
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6136,7 +6136,7 @@ Name: Courtney
 Class: Magma Admin
 Pic: Magma Admin F
 Music: Magma
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6146,7 +6146,7 @@ Name: Tabitha
 Class: Magma Admin
 Pic: Magma Admin
 Music: Magma
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6156,7 +6156,7 @@ Name: Matt
 Class: Aqua Admin
 Pic: Aqua Admin M
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6166,7 +6166,7 @@ Name: Shelly
 Class: Aqua Admin
 Pic: Aqua Admin F
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6176,7 +6176,7 @@ Name: Archer
 Class: Rainbow Rocket Executive
 Pic: Archer
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6186,7 +6186,7 @@ Name: Ariana
 Class: Rainbow Rocket Executive
 Pic: Ariana
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Bulbasaur
@@ -6196,7 +6196,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6207,7 +6207,7 @@ Name: Olivia
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6218,7 +6218,7 @@ Name: Jacob
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6229,7 +6229,7 @@ Name: Rosanne
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6240,7 +6240,7 @@ Name: Reed
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6251,7 +6251,7 @@ Name: Margo
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6262,7 +6262,7 @@ Name: Isaiah
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6273,7 +6273,7 @@ Name: Haley
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6284,7 +6284,7 @@ Name: Trent
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6295,7 +6295,7 @@ Name: Fabiola
 Class: Cooltrainer
 Pic: Ace Trainer F
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6306,7 +6306,7 @@ Name: Hideo
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6317,7 +6317,7 @@ Name: Madeline
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6328,7 +6328,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6339,7 +6339,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6350,7 +6350,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6361,7 +6361,7 @@ Name: Gabriel
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
@@ -6372,7 +6372,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -6383,7 +6383,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -6394,7 +6394,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
@@ -6705,7 +6705,7 @@ Name: Maxie
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Music: Magma
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6716,7 +6716,7 @@ Name: Archie
 Class: Aqua Leader
 Pic: Aqua Leader Archie
 Music: Aqua
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6727,7 +6727,7 @@ Name: Cyrus
 Class: Galactic Boss
 Pic: Cyrus
 Music: Galactic
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 
@@ -6738,7 +6738,7 @@ Name: Giovanni
 Class: Rainbow Rocket Boss
 Pic: Rainbow Rocket Giovanni
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6749,7 +6749,7 @@ Name: Giovanni
 Class: Rainbow Rocket Boss
 Pic: Rainbow Rocket Giovanni
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6760,7 +6760,7 @@ Name: Giovanni
 Class: Rainbow Rocket Boss
 Pic: Rainbow Rocket Giovanni
 Music: Rocket
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6771,7 +6771,7 @@ Name: Lacey
 Class: Elite Four
 Pic: Lacey
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 
@@ -6840,7 +6840,7 @@ Name: Glacia
 Class: Elite Four
 Pic: Elite Four Glacia
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6909,7 +6909,7 @@ Name: Koga
 Class: Elite Four
 Pic: Leader Koga Frlg
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -6978,7 +6978,7 @@ Name: Shauntal
 Class: Elite Four
 Pic: Shauntal
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -7047,7 +7047,7 @@ Name: Cynthia
 Class: Champion
 Pic: Cynthia
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
@@ -7116,7 +7116,7 @@ Name: Cynthia
 Class: Champion
 Pic: Cynthia
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
@@ -7186,7 +7186,7 @@ Name: Colress
 Class: Colress
 Pic: Colress
 Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Starting Status: Electric Terrain
