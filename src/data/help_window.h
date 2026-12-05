@@ -980,10 +980,10 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_SIGN_POKEMON_CHANGES] =
     {
-        .header = COMPOUND_STRING("Pokémon Changes"),
-        .desc = COMPOUND_STRING("Many Pokémon have minor adjustments to\n"
-                                "their evolution methods and abilities from\n"
-                                "vanilla Pokémon games.\n\n"
+        .header = COMPOUND_STRING("Evolution Changes"),
+        .desc = COMPOUND_STRING("Some Pokémon have minor adjustments to\n"
+                                "their evolution methods from standard\n"
+                                "Pokémon games.\n\n"
                                 "Consult the {COLOR GREEN}Notes{COLOR DARK_GRAY} for these changes."),
     },
 
