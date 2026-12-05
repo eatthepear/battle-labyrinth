@@ -272,7 +272,7 @@ struct // MENU_GENERAL
     int (*processInput)(int selection);
 } static const sItemFunctionsGeneral[MENUITEM_GENERAL_COUNT] =
 {
-    [MENUITEM_GENERAL_TEXTSPEED]    = {DrawChoices_TextSpeed,   ProcessInput_Options_Three},
+    [MENUITEM_GENERAL_TEXTSPEED]    = {DrawChoices_TextSpeed,   ProcessInput_Options_Four},
     [MENUITEM_GENERAL_BATTLESTYLE]  = {DrawChoices_BattleStyle, ProcessInput_Options_Two},
     [MENUITEM_GENERAL_BATTLESCENE]  = {DrawChoices_BattleScene, ProcessInput_Options_Two},
     [MENUITEM_GENERAL_BUTTONMODE]   = {DrawChoices_ButtonMode,  ProcessInput_Options_Three},
@@ -462,7 +462,7 @@ static bool8 CheckConditions(int selection)
 // General
 static const u8 sText_Empty[]                   = _("");
 static const u8 sText_Desc_Save[]               = _("Save your settings.");
-static const u8 sText_Desc_TextSpeed[]          = _("Choose one of the three text-display\nspeeds.");
+static const u8 sText_Desc_TextSpeed[]          = _("Choose one of the four text-display\nspeeds.");
 static const u8 sText_Desc_BattleScene_On[]     = _("Show the Pokémon battle animations.");
 static const u8 sText_Desc_BattleScene_Off[]    = _("Skip the Pokémon battle animations.");
 static const u8 sText_Desc_BattleStyle_Shift[]  = _("Get the option to switch your\nPokémon after the enemies faints.");
@@ -1658,16 +1658,11 @@ static void ReDrawAll(void)
 }
 
 // Process Input functions ****SPECIFIC****
+static const u8 *const sTextSpeedStrings[] = {COMPOUND_STRING("Slow"), COMPOUND_STRING("Medium"), COMPOUND_STRING("Fast"), COMPOUND_STRING("Insta")};
 static void DrawChoices_TextSpeed(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_GENERAL_TEXTSPEED);
-    u8 styles[3] = {0};
-    int xMid = GetMiddleX(COMPOUND_STRING("Slow"), COMPOUND_STRING("Medium"), COMPOUND_STRING("Fast"));
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(COMPOUND_STRING("Slow"), 104, y, styles[0], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("Medium"), xMid, y, styles[1], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("Fast"), GetStringRightAlignXOffset(1, COMPOUND_STRING("Fast"), 198), y, styles[2], active);
+    DrawChoices_Options_Four(sTextSpeedStrings, selection, y, active);
 }
 
 static void DrawChoices_BattleScene(int selection, int y)
