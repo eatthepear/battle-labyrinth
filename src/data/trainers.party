@@ -571,7 +571,7 @@ Level: 10
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Tomb
 - Bite
-- Tail Whip
+- Rock Smash
 - Scary Face
 
 Tirtouga @ Eviolite
@@ -591,7 +591,7 @@ Level: 11
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Tomb
 - Icy Wind
-- Growl
+- Sleep Talk
 - Thunder Wave
 
 === TRAINER_PBL_RALPH ===
