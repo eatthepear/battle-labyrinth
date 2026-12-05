@@ -190,7 +190,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 3 Optional"),
         .desc = COMPOUND_STRING("Lass {COLOR BLUE}Fern{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Bidoof{COLOR DARK_GRAY}, {COLOR GREEN}Sandshrew{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Sandshrew{COLOR DARK_GRAY}, {COLOR GREEN}Bidoof{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Rollout{COLOR DARK_GRAY}"),
     },
 
