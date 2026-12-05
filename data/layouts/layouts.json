@@ -11124,6 +11124,17 @@
       "border_filepath": "data/layouts/Zone25M/border.bin",
       "blockdata_filepath": "data/layouts/Zone25M/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ZONE12B",
+      "name": "Zone12B_Layout",
+      "width": 19,
+      "height": 21,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/Zone12B/border.bin",
+      "blockdata_filepath": "data/layouts/Zone12B/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

@@ -2094,3 +2094,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/HiddenGrotto_Zone31B/scripts.inc"
 
 	.include "data/maps/Zone25M/scripts.inc"
+
+	.include "data/maps/Zone12B/scripts.inc"
