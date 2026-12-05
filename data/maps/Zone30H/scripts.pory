@@ -127,6 +127,7 @@ script Zone30H_EventScript_TagBattle {
     msgbox(format("DIALOGUE!"))
     setspeaker("Ariana")
     msgbox(format("DIALOGUE!"))
+	closemessage
 	applymovement(LOCALID_CAMERA, Common_Movement_WalkDown3)
 	applymovement(LOCALID_ARCHER_30H, Zone30H_Movement_Archer_WalkDown)
 	applymovement(LOCALID_ARIANA_30H, Zone30H_Movement_Ariana_WalkDown)
@@ -204,6 +205,10 @@ script Zone30H_EventScript_TagBattle {
 	waitmovement(0)
     destroyfollowernpc
 	setflag(FLAG_BEAT_BOSS_30_ROCKET)
+	setflag(FLAG_HIDE_ZONE30H_GRUNTS)
+	setflag(FLAG_HIDE_ZONE30H_SERENA)
+	setflag(FLAG_HIDE_ZONE30H_BLUE)
+	setflag(FLAG_HIDE_ZONE30H_WALLY)
     setvar(VAR_ZONE_30_STATE, 9)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
@@ -233,7 +238,7 @@ movement Zone30H_Movement_Ariana_WalkDown {
 	walk_down
 	walk_right * 2
 	walk_down * 4
-	walk_left * 2
+	walk_left * 3
 	face_down
 }
 
@@ -290,7 +295,7 @@ script Zone30H_EventScript_SetupPartners {
     switch (var(VAR_RESULT)) {
         case 1:
 			closemessage
-			applymovement(LOCALID_BLUE_ZONE30H, Common_Movement_FaceDown)
+			applymovement(LOCALID_BLUE_ZONE30H, Common_Movement_WalkDown)
 			waitmovement(0)
             setspeaker("Blue")
             msgbox(format("Yeah, they don't stand a chance with us working together!"))
