@@ -87,21 +87,160 @@ script Zone30H_EventScript_Door2 {
 
 script Zone30H_EventScript_TagBattle {
     lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 3) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 4) {
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30H_Movement_PartnerWalkUp)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 5) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30H_Movement_PartnerWalkRight)
+		waitmovement(0)
+	}
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
+	turnobject(OBJ_EVENT_ID_NPC_FOLLOWER, DIR_NORTH)
+	delay(8)
+	playbgm(MUS_HG_ENCOUNTER_ROCKET, TRUE)
+	special(SpawnCameraObject)
+	applymovement(LOCALID_CAMERA, Common_Movement_WalkUp3)
+	waitmovement(0)
+	applymovement(LOCALID_ARCHER_30H, Common_Movement_ExclamationMark)
+	applymovement(LOCALID_ARIANA_30H, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+		case 1:
+			setspeaker("Blue")
+			msgbox(format("DIALOGUE!"))
+		case 2:
+			setspeaker("Wally")
+			msgbox(format("DIALOGUE!"))
+		case 3:
+			setspeaker("Serena")
+			msgbox(format("DIALOGUE!"))
+	}
     setspeaker("Archer")
-    msgbox(format("DIALOGUE!"))
-    setspeaker("???")
     msgbox(format("DIALOGUE!"))
     setspeaker("Ariana")
     msgbox(format("DIALOGUE!"))
+	applymovement(LOCALID_CAMERA, Common_Movement_WalkDown3)
+	applymovement(LOCALID_ARCHER_30H, Zone30H_Movement_Archer_WalkDown)
+	applymovement(LOCALID_ARIANA_30H, Zone30H_Movement_Ariana_WalkDown)
+	waitmovement(0)
+	special(RemoveCameraObject)
+    setspeaker("Archer")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Ariana")
+    msgbox(format("DIALOGUE!"))
+	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+		case 1:
+			setspeaker("Blue")
+			msgbox(format("DIALOGUE!"))
+		case 2:
+			setspeaker("Wally")
+			msgbox(format("DIALOGUE!"))
+		case 3:
+			setspeaker("Serena")
+			msgbox(format("DIALOGUE!"))
+	}
     call(EventScript_HealPreBoss)
+	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    multi_2_vs_2_pbl(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_BLUE_30)
+	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+		case 1:
+    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_BLUE_30)
+		case 2:
+    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_WALLY_30)
+		case 3:
+    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_SERENA_30)
+	}
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    setspeaker("Archer")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Ariana")
+    msgbox(format("DIALOGUE!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_MASTER_BALL)
+	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+		case 1:
+			setspeaker("Blue")
+			msgbox(format("DIALOGUE!"))
+		case 2:
+			setspeaker("Wally")
+			msgbox(format("DIALOGUE!"))
+		case 3:
+			setspeaker("Serena")
+			msgbox(format("DIALOGUE!"))
+	}
+    setspeaker("Archer")
+    msgbox(format("DIALOGUE!"))
+    setspeaker("Ariana")
+    msgbox(format("DIALOGUE!"))
+	closemessage
+	applymovement(LOCALID_ARCHER_30H, Common_Movement_WalkLeft)
+	applymovement(LOCALID_ARIANA_30H, Common_Movement_WalkRight)
+	waitmovement(0)
+	turnobject(LOCALID_ARCHER_30H, DIR_SOUTH)
+	turnobject(LOCALID_ARIANA_30H, DIR_SOUTH)
+	facefollowernpc
+	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+		case 1:
+			setspeaker("Blue")
+			msgbox(format("DIALOGUE!"))
+		case 2:
+			setspeaker("Wally")
+			msgbox(format("DIALOGUE!"))
+		case 3:
+			setspeaker("Serena")
+			msgbox(format("DIALOGUE!"))
+	}
+	closemessage
+	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30H_Movement_Partner_Leave)
+	waitmovement(0)
     destroyfollowernpc
 	setflag(FLAG_BEAT_BOSS_30_ROCKET)
     setvar(VAR_ZONE_30_STATE, 9)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
     releaseall
     end
+}
+
+movement Zone30H_Movement_PartnerWalkUp {
+	walk_left
+	walk_up
+}
+
+movement Zone30H_Movement_PartnerWalkRight {
+	walk_left * 2
+	walk_up
+}
+
+movement Zone30H_Movement_Archer_WalkDown {
+	walk_down
+	walk_left * 2
+	walk_down * 4
+	walk_right * 2
+	face_down
+}
+
+movement Zone30H_Movement_Ariana_WalkDown {
+	walk_down
+	walk_right * 2
+	walk_down * 4
+	walk_left * 2
+	face_down
+}
+
+movement Zone30H_Movement_Partner_Leave {
+	walk_down * 4
+	walk_left * 2
+	walk_down * 2
 }
 
 script Zone30H_EventScript_SetupPartners {

@@ -93,6 +93,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_ARCHER_30H",
       "graphics_id": "OBJ_EVENT_GFX_ARCHER",
       "x": 3,
       "y": 3,
@@ -106,6 +107,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_ARIANA_30H",
       "graphics_id": "OBJ_EVENT_GFX_ARIANA",
       "x": 5,
       "y": 3,
@@ -264,7 +266,7 @@
     {
       "type": "trigger",
       "x": 3,
-      "y": 10,
+      "y": 9,
       "elevation": 0,
       "var": "VAR_ZONE_30_STATE",
       "var_value": "8",
@@ -273,7 +275,7 @@
     {
       "type": "trigger",
       "x": 4,
-      "y": 10,
+      "y": 9,
       "elevation": 0,
       "var": "VAR_ZONE_30_STATE",
       "var_value": "8",
@@ -282,7 +284,7 @@
     {
       "type": "trigger",
       "x": 5,
-      "y": 10,
+      "y": 9,
       "elevation": 0,
       "var": "VAR_ZONE_30_STATE",
       "var_value": "8",
