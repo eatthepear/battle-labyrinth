@@ -1,0 +1,10 @@
+mapscripts Zone12C_MapScripts {}
+
+script Zone12C_EventScript_Bed {
+	lockall
+	msgbox(format("There's a bed… Let's take a rest."))
+	closemessage
+	call(Common_EventScript_OutOfCenterPartyHeal)
+	releaseall
+	end
+}

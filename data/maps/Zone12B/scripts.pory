@@ -1,1 +1,9 @@
 mapscripts Zone12B_MapScripts {}
+
+script Zone12B_EventScript_Grunt {
+    lock
+    faceplayer
+    msgbox(format("I am NOT letting you get through.\pI'm on guard duty for ALL of the Admins and Bosses here. I'm responsible for not letting anyone through.\pSee ya, chump!"))
+    release
+    end
+}
