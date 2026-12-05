@@ -1,4 +1,24 @@
 mapscripts Zone30H_MapScripts {
+	MAP_SCRIPT_ON_TRANSITION {
+		if (var(VAR_ZONE_30_STATE) == 8) {
+			switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+				case 1:
+					setobjectxyperm(LOCALID_SERENA_ZONE30H, 25, 11)
+					setobjectxyperm(LOCALID_WALLY_ZONE30H, 27, 11)
+				case 2:
+					setobjectxyperm(LOCALID_SERENA_ZONE30H, 25, 11)
+					setobjectxyperm(LOCALID_BLUE_ZONE30H, 27, 11)
+				case 3:
+					setobjectxyperm(LOCALID_BLUE_ZONE30H, 25, 11)
+					setobjectxyperm(LOCALID_WALLY_ZONE30H, 27, 11)
+			}
+			setobjectxyperm(LOCALID_GRUNT_30H_1, 24, 11)
+			setobjectxyperm(LOCALID_GRUNT_30H_2, 25, 12)
+			setobjectxyperm(LOCALID_GRUNT_30H_3, 26, 11)
+			setobjectxyperm(LOCALID_GRUNT_30H_4, 27, 12)
+			setobjectxyperm(LOCALID_GRUNT_30H_5, 28, 11)
+		}
+	}
 	MAP_SCRIPT_ON_LOAD {
 		if (flag(FLAG_ZONE_30H_DOOR_1) == FALSE) {
 			setmetatile(9, 17, METATILE_RocketCo_VerticalBarrier_TopLeft, 1)
@@ -86,8 +106,260 @@ script Zone30H_EventScript_TagBattle {
 
 script Zone30H_EventScript_SetupPartners {
 	lockall
-	msgbox(format("Pick a partner to go forward!"))
-	setfollowernpc(LOCALID_SERENA_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_SERENA_30) // wip for now
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 24) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight2)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 25) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 27) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		waitmovement(0)
+	} elif (var(VAR_TEMP_0) == 28) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft2)
+		waitmovement(0)
+	}
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
+	turnobject(LOCALID_BLUE_ZONE30H, DIR_SOUTH)
+	turnobject(LOCALID_WALLY_ZONE30H, DIR_SOUTH)
+	turnobject(LOCALID_SERENA_ZONE30H, DIR_SOUTH)
+	playbgm(MUS_BW_FRIEND, FALSE)
+
+    applymovement(LOCALID_BLUE_ZONE30H, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_WALLY_ZONE30H, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_SERENA_ZONE30H, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+    setspeaker("Blue")
+    msgbox(format("Hey {PLAYER}! You're still struggling along back here?"))
+    setspeaker("Serena")
+    msgbox(format("{COLOR BLUE}Blue{COLOR DARK_GRAY}!\pBe nice!"))
+    setspeaker("Blue")
+    msgbox(format("Yeah yeah, good to see ya!"))
+    setspeaker("Wally")
+    msgbox(format("Um… Hi, {PLAYER}."))
+	setspeaker(SP_NAME_NONE)
+    message(format("Choose your partner."))
+    waitmessage
+    dynmultipush("Blue", 1)
+    dynmultipush("Wally", 2)
+    dynmultipush("Serena", 3)
+    dynmultipush("Not ready", 4)
+    dynmultistack(0, 0, FALSE, 4, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+    switch (var(VAR_RESULT)) {
+        case 1:
+			closemessage
+			applymovement(LOCALID_BLUE_ZONE30H, Common_Movement_FaceDown)
+			waitmovement(0)
+            setspeaker("Blue")
+            msgbox(format("Yeah, they don't stand a chance with us working together!"))
+            setvar(VAR_ZONE_30_STATE_PARTNER, 1)
+        case 2:
+			closemessage
+			applymovement(LOCALID_BLUE_ZONE30H, Zone30H_Movement_Blue_WalkRight)
+			applymovement(LOCALID_WALLY_ZONE30H, Zone30H_Movement_Wally_WalkMiddle)
+			waitmovement(0)
+            setspeaker("Wally")
+            msgbox(format("Oh… really? You'd pick me? I'm honored, {PLAYER}… I won't let you down!"))
+            setvar(VAR_ZONE_30_STATE_PARTNER, 2)
+        case 3:
+			closemessage
+			applymovement(LOCALID_BLUE_ZONE30H, Zone30H_Movement_Blue_WalkLeft)
+			applymovement(LOCALID_SERENA_ZONE30H, Zone30H_Movement_Serena_WalkMiddle)
+			waitmovement(0)
+            setspeaker("Serena")
+            msgbox(format("Great! Let's team up, {PLAYER}! If we work together, I'm sure we'll win."))
+            setvar(VAR_ZONE_30_STATE_PARTNER, 3)
+        case 4:
+        case MULTI_B_PRESSED:
+			setspeaker("Serena")
+			msgbox(format("Oh, {PLAYER}, if you're not ready, that's ok, if a bit disappointing…"))
+			setspeaker("Wally")
+			msgbox(format("Take your time, {PLAYER}…"))
+			setspeaker("Blue")
+			msgbox(format("Aww, {PLAYER} needs more time to prepare! We'll be here, waiting!"))
+			closemessage
+			applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
+			waitmovement(0)
+			fadedefaultbgm
+			releaseall
+			end
+	}
+	closemessage
+	playbgm(MUS_HG_ENCOUNTER_ROCKET, FALSE)
+	clearflag(FLAG_HIDE_ZONE30H_GRUNTS)
+	addobject(LOCALID_GRUNT_30H_1)
+	addobject(LOCALID_GRUNT_30H_2)
+	addobject(LOCALID_GRUNT_30H_3)
+	addobject(LOCALID_GRUNT_30H_4)
+	addobject(LOCALID_GRUNT_30H_5)
+	turnobject(LOCALID_PLAYER, DIR_SOUTH)
+	playse(SE_PIN)
+    applymovement(LOCALID_BLUE_ZONE30H, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_WALLY_ZONE30H, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_SERENA_ZONE30H, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_PLAYER, Common_Movement_ExclamationMark)
+	applymovement(LOCALID_GRUNT_30H_1, Common_Movement_WalkUp5)
+	applymovement(LOCALID_GRUNT_30H_2, Common_Movement_WalkUp5)
+	applymovement(LOCALID_GRUNT_30H_3, Common_Movement_WalkUp5)
+	applymovement(LOCALID_GRUNT_30H_4, Common_Movement_WalkUp5)
+	applymovement(LOCALID_GRUNT_30H_5, Common_Movement_WalkUp5)
+	waitse
+	waitmovement(0)
+	setobjectxyperm(LOCALID_GRUNT_30H_1, 24, 11)
+	setobjectxyperm(LOCALID_GRUNT_30H_2, 25, 12)
+	setobjectxyperm(LOCALID_GRUNT_30H_3, 26, 11)
+	setobjectxyperm(LOCALID_GRUNT_30H_4, 27, 12)
+	setobjectxyperm(LOCALID_GRUNT_30H_5, 28, 11)
+	setspeaker("Grunts")
+	msgbox(format("WAHAHA!"))
+	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
+		case 1:
+			setspeaker("Serena")
+			msgbox(format("I HOLD THEM OFF!"))
+			closemessage
+			applymovement(LOCALID_SERENA_ZONE30H, Zone30H_Movement_Left_WalkDown)
+			waitmovement(0)
+			setobjectxyperm(LOCALID_SERENA_ZONE30H, 25, 11)
+			turnobject(LOCALID_GRUNT_30H_1, DIR_EAST)
+			turnobject(LOCALID_GRUNT_30H_3, DIR_WEST)
+			setspeaker("Wally")
+			msgbox(format("I HOLD THEM OFF!"))
+			closemessage
+			applymovement(LOCALID_WALLY_ZONE30H, Zone30H_Movement_Right_WalkDown)
+			waitmovement(0)
+			setobjectxyperm(LOCALID_WALLY_ZONE30H, 27, 11)
+			turnobject(LOCALID_GRUNT_30H_5, DIR_WEST)
+			setfollowernpc(LOCALID_BLUE_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_BLUE_30)
+			facefollowernpc
+			setspeaker("Blue")
+			msgbox(format("LETS GO!"))
+			closemessage
+		case 2:
+			setspeaker("Serena")
+			msgbox(format("I HOLD THEM OFF!"))
+			closemessage
+			applymovement(LOCALID_SERENA_ZONE30H, Zone30H_Movement_Left_WalkDown)
+			waitmovement(0)
+			setobjectxyperm(LOCALID_SERENA_ZONE30H, 25, 11)
+			turnobject(LOCALID_GRUNT_30H_1, DIR_EAST)
+			turnobject(LOCALID_GRUNT_30H_3, DIR_WEST)
+			setspeaker("Blue")
+			msgbox(format("I HOLD THEM OFF!"))
+			closemessage
+			applymovement(LOCALID_BLUE_ZONE30H, Zone30H_Movement_Right_WalkDown)
+			waitmovement(0)
+			setobjectxyperm(LOCALID_BLUE_ZONE30H, 27, 11)
+			turnobject(LOCALID_GRUNT_30H_5, DIR_WEST)
+			setfollowernpc(LOCALID_WALLY_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_WALLY_30)
+			facefollowernpc
+			setspeaker("Wally")
+			msgbox(format("LETS GO!"))
+			closemessage
+		case 3:
+			setspeaker("Blue")
+			msgbox(format("I HOLD THEM OFF!"))
+			closemessage
+			applymovement(LOCALID_BLUE_ZONE30H, Zone30H_Movement_Left_WalkDown)
+			waitmovement(0)
+			setobjectxyperm(LOCALID_BLUE_ZONE30H, 25, 11)
+			turnobject(LOCALID_GRUNT_30H_1, DIR_EAST)
+			turnobject(LOCALID_GRUNT_30H_3, DIR_WEST)
+			setspeaker("Wally")
+			msgbox(format("I HOLD THEM OFF!"))
+			closemessage
+			applymovement(LOCALID_WALLY_ZONE30H, Zone30H_Movement_Right_WalkDown)
+			waitmovement(0)
+			setobjectxyperm(LOCALID_WALLY_ZONE30H, 27, 11)
+			turnobject(LOCALID_GRUNT_30H_5, DIR_WEST)
+			setfollowernpc(LOCALID_SERENA_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_SERENA_30)
+			facefollowernpc
+			setspeaker("Serena")
+			msgbox(format("LETS GO!"))
+			closemessage
+	}
+	fadedefaultbgm
 	setvar(VAR_ZONE_30_STATE, 8)
 	releaseall
+}
+
+script Zone30H_EventScript_Blue {
+	lock
+	faceplayer
+	if (var(VAR_ZONE_30_STATE_PARTNER) == 1) {
+		call_if_eq(VAR_PUZZLE_DIFFICULTY, 1, EventScript_PuzzleHint)
+		call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
+	}
+	setspeaker("Blue")
+	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	release
+	end
+}
+
+script Zone30H_EventScript_Wally {
+	lock
+	faceplayer
+	if (var(VAR_ZONE_30_STATE_PARTNER) == 2) {
+		call_if_eq(VAR_PUZZLE_DIFFICULTY, 1, EventScript_PuzzleHint)
+		call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
+	}
+	setspeaker("Wally")
+	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	release
+	end
+}
+
+script Zone30H_EventScript_Serena {
+	lock
+	faceplayer
+	if (var(VAR_ZONE_30_STATE_PARTNER) == 3) {
+		call_if_eq(VAR_PUZZLE_DIFFICULTY, 1, EventScript_PuzzleHint)
+		call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
+	}
+	setspeaker("Serena")
+	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	release
+	end
+}
+
+script Zone30H_EventScript_RocketGrunt {
+	lock
+	setspeaker("Grunt")
+	msgbox(format("HAHAHA!"), MSGBOX_AUTOCLOSE)
+	release
+	end
+}
+
+movement Zone30H_Movement_Blue_WalkLeft {
+	walk_left * 2
+	face_down
+}
+
+movement Zone30H_Movement_Blue_WalkRight {
+	walk_right * 2
+	face_down
+}
+
+movement Zone30H_Movement_Wally_WalkMiddle {
+	walk_down
+	walk_left * 2
+	face_down
+}
+
+movement Zone30H_Movement_Serena_WalkMiddle {
+	walk_down
+	walk_right * 2
+	face_down
+}
+
+movement Zone30H_Movement_Left_WalkDown {
+	walk_right
+	walk_down * 3
+}
+
+movement Zone30H_Movement_Right_WalkDown {
+	walk_left
+	walk_down * 3
 }

@@ -15,7 +15,7 @@
   "connections": null,
   "object_events": [
     {
-      "local_id": "LOCALID_GRUNT_30H_1",
+      "local_id": "LOCALID_GRUNT_34H_1",
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_M",
       "x": 2,
       "y": 3,
@@ -29,7 +29,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_GRUNT_30H_2",
+      "local_id": "LOCALID_GRUNT_34H_2",
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_M",
       "x": 4,
       "y": 3,

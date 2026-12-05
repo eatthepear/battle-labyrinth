@@ -232,6 +232,14 @@ script EventScript_NextZone {
 				setvar(VAR_ZONE_30_STATE, 5)
 				clearflag(FLAG_HIDE_ZONE30G_SERENA)
 			}
+			if (flag(FLAG_BEAT_BOSS_30_ROCKET) == FALSE) { // if you wiped in the Zone before finishing Rocket, re-creates all relevant scripts so you aren't soft-locked
+				setvar(VAR_ZONE_30_STATE_PARTNER, 0)
+				setvar(VAR_ZONE_30_STATE, 7)
+				setflag(FLAG_HIDE_ZONE30H_GRUNTS)
+				clearflag(FLAG_HIDE_ZONE30H_SERENA)
+				clearflag(FLAG_HIDE_ZONE30H_BLUE)
+				clearflag(FLAG_HIDE_ZONE30H_WALLY)
+			}
 			warp(MAP_ZONE30A, WARP_ZONE_30)
 		case 31:
 			warp(MAP_ZONE31A, WARP_ZONE_31)
