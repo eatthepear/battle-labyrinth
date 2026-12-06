@@ -1060,7 +1060,7 @@ static bool32 HasRelearnerLevelUpMoves(struct BoxPokemon *boxMon)
         {
             if (learnset[i].level > level)
                 break;
-            if (IsMoveRestricted(learnset[i].move))
+            if (IsMoveRestricted(learnset[i].move) && (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL))
                 continue;
 
             if (!BoxMonKnowsMove(boxMon, learnset[i].move))

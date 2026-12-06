@@ -3,6 +3,7 @@
 #include "item.h"
 #include "malloc.h"
 #include "pokemon.h"
+#include "difficulty.h"
 #include "random.h"
 #include "random_mon_generation.h"
 #include "script.h"
@@ -494,7 +495,7 @@ static void AssignDefaultMove(enum Species species, u32 level, enum Move *moves,
             break;
         if (learnset[j].level == 0)
             continue;
-        if (IsMoveRestricted(learnset[j].move))
+        if (IsMoveRestricted(learnset[j].move) && (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL))
             continue;
 
         if (!IS_DUPLICATE_MOVE(learnset[j].move))

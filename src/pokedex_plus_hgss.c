@@ -2305,7 +2305,7 @@ static void PrintStatsScreen_Moves_Top(u8 taskId)
     }
 
     //Move name
-    if (IsMoveRestricted(move))
+    if (IsMoveRestricted(move) && (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL))
     {
         StringCopy(gStringVar1, GetMoveName(move));
         StringExpandPlaceholders(gStringVar4, gText_RestrictedMove);

@@ -1547,6 +1547,8 @@ void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon) //Credit: AsparagusEdua
             break;
         if (learnset[i].level == 0)
             continue;
+        // This is the only instance of IsMoveRestricted that isn't gated behind Brutal difficulty. This is because we want to prevent the random trainer pokemon from having these moves as well.
+        // This does have the side effect of making all caught pokemon not have any restricted moves, even on non-Brutal difficulty. But I think that's a feature, not a bug.
         if (IsMoveRestricted(learnset[i].move))
             continue;
 
@@ -1668,7 +1670,7 @@ enum Move MonTryLearningNewMoveAtLevel(struct Pokemon *mon, bool32 firstMove, u3
     {
         gMoveToLearn = learnset[sLearningMoveTableID].move;
         sLearningMoveTableID++;
-        if (IsMoveRestricted(gMoveToLearn))
+        if (IsMoveRestricted(gMoveToLearn) && (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL))
             return MOVE_NONE;
         retVal = GiveMoveToMon(mon, gMoveToLearn);
     }
@@ -3086,9 +3088,6 @@ static const u16 RestrictedMoves[] =
 
 bool32 IsMoveRestricted(enum Move move)
 {
-    if (GetCurrentDifficultyLevel() != DIFFICULTY_BRUTAL)
-        return FALSE;
-
     for (u32 i = 0; i < ARRAY_COUNT(RestrictedMoves); i++)
     {
         if (move == RestrictedMoves[i])
@@ -4879,7 +4878,7 @@ bool32 CanLearnTeachableMove(enum Species species, enum Move move)
     if (species == SPECIES_EGG)
         return FALSE;
 
-    if (IsMoveRestricted(move))
+    if (IsMoveRestricted(move) && (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL))
         return FALSE;
 
     for (u32 i = 0; teachableLearnset[i] != MOVE_UNAVAILABLE; i++)
