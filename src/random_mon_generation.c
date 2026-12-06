@@ -494,6 +494,8 @@ static void AssignDefaultMove(enum Species species, u32 level, enum Move *moves,
             break;
         if (learnset[j].level == 0)
             continue;
+        if (IsMoveRestricted(learnset[j].move))
+            continue;
 
         if (!IS_DUPLICATE_MOVE(learnset[j].move))
             moves[index] = learnset[j].move;
