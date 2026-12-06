@@ -3017,6 +3017,9 @@ static const u16 RestrictedMoves[] =
     MOVE_TRAILBLAZE,
     MOVE_CHARGE_BEAM,
     MOVE_FLAME_CHARGE,
+    // evasion ones
+    MOVE_DOUBLE_TEAM,
+    MOVE_MINIMIZE,
     // weak ones
     MOVE_WITHDRAW,
     MOVE_HARDEN,
