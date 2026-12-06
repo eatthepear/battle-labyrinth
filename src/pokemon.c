@@ -3020,6 +3020,7 @@ static const u16 RestrictedMoves[] =
     // evasion ones
     MOVE_DOUBLE_TEAM,
     MOVE_MINIMIZE,
+    MOVE_ACUPRESSURE,
     // weak ones
     MOVE_WITHDRAW,
     MOVE_HARDEN,
