@@ -1179,6 +1179,7 @@ script EventScript_Notebook_Evolutions {
         dynmultipush("Combee - Lv. 16", SPECIES_COMBEE)
         dynmultipush("Kirlia - Evo Stone", SPECIES_KIRLIA)
         dynmultipush("Snorunt - Evo Stone", SPECIES_SNORUNT)
+		dynmultipush("Stantler - Move", SPECIES_STANTLER)
         dynmultipush("Salandit - Lv. 33", SPECIES_SALANDIT)
 		dynmultipush("Igglybuff - Lv. 10", SPECIES_IGGLYBUFF)
 		dynmultipush("Cleffa - Lv. 10", SPECIES_CLEFFA)
@@ -1226,10 +1227,8 @@ script EventScript_Notebook_Evolutions {
 		dynmultipush("Lechonk - Lv. 16", SPECIES_LECHONK)
         dynmultipush("Smoliv - Lv. 16", SPECIES_SMOLIV)
         dynmultipush("Pawmi - Lv. 16", SPECIES_PAWMI)
-		dynmultipush("Mantyke - Lv. 28", SPECIES_MANTYKE)
 		dynmultipush("Meowth Alola - Lv. 28", SPECIES_MEOWTH_ALOLA)
 		dynmultipush("Swadloon - Lv. 28", SPECIES_SWADLOON)
-		dynmultipush("Stantler - Lv. 28", SPECIES_STANTLER)
 		dynmultipush("Pawmo - Lv. 28", SPECIES_PAWMO)
 		dynmultipush("Bramblin - Lv. 28", SPECIES_BRAMBLIN)
 		dynmultipush("Rellor - Lv. 28", SPECIES_RELLOR)
@@ -1238,6 +1237,7 @@ script EventScript_Notebook_Evolutions {
 		dynmultipush("Munchlax - Lv. 30", SPECIES_MUNCHLAX)
 		dynmultipush("Togepi - Lv. 30", SPECIES_TOGEPI)
 		dynmultipush("Basculin White - Lv. 30", SPECIES_BASCULIN_WHITE_STRIPED)
+		dynmultipush("Mantyke - Lv. 30", SPECIES_MANTYKE)
 		dynmultipush("Karrablast - Lv. 30", SPECIES_KARRABLAST)
 		dynmultipush("Shelmet - Lv. 30", SPECIES_SHELMET)
 		dynmultipush("Golbat - Lv. 30", SPECIES_GOLBAT)
@@ -1289,6 +1289,8 @@ script EventScript_Notebook_Evolutions {
 				msgbox(format("Snorunt now evolves into Froslass regardless of gender."))
 			case SPECIES_SALANDIT:
 				msgbox(format("Salandit now evolves into Salazzle regardless of gender."))
+			case SPECIES_STANTLER:
+				msgbox(format("Stantler now evolves into Wyrdeer when it levels up knowing Psyshield Bash."))
 			case SPECIES_RUFFLET:
 				bufferspeciesname(0, VAR_RESULT)
 				msgbox(format("{STR_VAR_1} now evolves using a level up evolution at a new level, and can evolve into its regional variant in Quiet Field."))
