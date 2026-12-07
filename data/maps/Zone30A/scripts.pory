@@ -192,14 +192,14 @@ script Zone30_EventScript_Door1 {
 }
 
 script Zone30_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_1, format("Huh? An intruder? In {COLOR GREEN}Rainbow Rocket Co.{COLOR DARK_GRAY}?"), format("All teams alert! Intruder in the building! Uh, just kidding, I don't have any way to sound the alarm."))
+	msgbox(format("I'm sure my comrades will run into you soon enough!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_RocketGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_2, format("A kid? In the foremost office of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}? What is today, opposite day?"), format("Whoah, slow down! This kid has got hands!"))
+	msgbox(format("You really messed up my team, you know that?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
@@ -240,20 +240,20 @@ script Zone30_EventScript_RocketGrunt_8 {
 }
 
 script Zone30_EventScript_MagmaGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_2, format("Welcome to the Magma section of the building. You better not be messing with our Admins!"), format("Wah!"))
+	msgbox(format("There's some other children running around in the building too!\pThe whole building is filled with newcomers. This is bad news for us!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_2, format("Take this! Magma strike!"), format("You countered my move!"))
+	msgbox(format("{COLOR GREEN}Team Magma{COLOR DARK_GRAY} has always been independent and ultra focused on our goals. {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} just helps fund us, in exchange for our help occasionally."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_3 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_3, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_3, format("I just lost to some kid… Wait, another intruder!\pLet me take you on and show the Admins I'm fit for promotion!"), format("Disaster! Abort!"))
+	msgbox(format("Finding a project for promotion is so hard!\pTurns out, it doesn't matter how hard I work, they need me to show impact on something that generates business value. Pfft!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
