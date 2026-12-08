@@ -111,12 +111,12 @@ script Zone30D_EventScript_Blue_Intro {
 	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_WalkRight4)
 	waitmovement(0)
 	setspeaker("Blue")
-	msgbox(format("Oh, poor Blue, all alone in these woods.\pWon't you help show me the way out?"))
+	msgbox(format("What kept you, {PLAYER}?\pHahaha! I thought you'd turn up if I waited here! I guess Team Aqua slowed you down!\pSay, I bet combined we could trounce on Team Aqua, show them what's up! What do you say?"))
 	closemessage
 	setspeaker(SP_NAME_NONE)
 	msgbox(format("{PLAYER} agreed to help {COLOR BLUE}Blue{COLOR DARK_GRAY}!"))
 	setspeaker("Blue")
-	msgbox(format("LETS GO!"))
+	msgbox(format("Yeah, let's give them a reckoning they won't forget!"))
 	closemessage
 	setfollowernpc(LOCALID_BLUE_ZONE30D, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_BLUE_30)
 	facefollowernpc
@@ -131,7 +131,7 @@ script Zone30D_EventScript_Blue {
 	call_if_eq(VAR_PUZZLE_DIFFICULTY, 1, EventScript_PuzzleHint)
 	call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
 	setspeaker("Blue")
-	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("I'm gonna go fast, {PLAYER}! Don't hold me back!"), MSGBOX_AUTOCLOSE)
 	release
 	end
 }

@@ -21,7 +21,7 @@ mapscripts Zone30C_MapScripts {
 script Zone30C_EventScript_Tabitha {
     lock
     faceplayer
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Hehehe! You might have beaten me, but you don't stand a chance against our Boss!\pThat's right, the one and only Maxie!"))
     release
     end
 }
@@ -29,7 +29,7 @@ script Zone30C_EventScript_Tabitha {
 script Zone30C_EventScript_Courtney {
     lock
     faceplayer
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Say, are you interested in going out after all this is over?\pHaha, just kidding! Unless…"))
     release
     end
 }
@@ -65,12 +65,12 @@ script Zone30C_EventScript_TagBattle {
 	playse(SE_PIN)
 	waitmovement(0)
 	waitse
-    setspeaker("Tabitha")
-    msgbox(format("DIALOGUE!"))
     setspeaker("Courtney")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Hey! You're that cutie from a while ago.\pAnd a new friend, it seems! What's your name, sweetie?"))
     setspeaker("Wally")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Um… I don't give my name to strangers, especially not to villains like yourself."))
+    setspeaker("Tabitha")
+    msgbox(format("Hehehe… Children roaming our floors, defeating Grunts left and right? We underestimated you! But this is it!\pUs Admins are a cut above the Grunts you've seen so far. We're not stalling for time. We're going to pulverize both of you!"))
     call(EventScript_HealPreBoss)
 	applymovement(LOCALID_TABITHA_30C, Common_Movement_WalkDown)
 	applymovement(LOCALID_COURTNEY_30C, Common_Movement_WalkDown)
@@ -78,14 +78,19 @@ script Zone30C_EventScript_TagBattle {
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
 	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    multi_2_vs_2(TRAINER_PBL_TABITHA_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_COURTNEY_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_WALLY_30)
+    multi_2_vs_2(TRAINER_PBL_TABITHA_BOSS_30, format("Hehehe… So, I lost, too…"), TRAINER_PBL_COURTNEY_BOSS_30, format("Aww… lost again to some cutie pies…"), PARTNER_PBL_WALLY_30)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Tabitha")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Courtney! We would have won if you had not lost focus!"))
     setspeaker("Courtney")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Oh, come on, Tabi, be nice!\pThey beat us fair and square, so let's give them what they came for."))
+	playfanfare(MUS_OBTAIN_ITEM)
+	setspeaker(SP_NAME_NONE)
+	message(format("{PLAYER}'s {COLOR GREEN}Card Key{COLOR DARK_GRAY} was upgraded! It can now access Team Magma's floors."))
+	waitmessage
+	waitfanfare
     setspeaker("Wally")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Um… thank you, miss!"))
 	closemessage
 	applymovement(LOCALID_TABITHA_30C, Common_Movement_WalkLeft)
 	applymovement(LOCALID_COURTNEY_30C, Common_Movement_WalkRight)
@@ -94,11 +99,11 @@ script Zone30C_EventScript_TagBattle {
 	turnobject(LOCALID_COURTNEY_30C, DIR_WEST)
 	facefollowernpc
     setspeaker("Wally")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("{PLAYER}, without you, I would never have been able to make it this far.\pWe even defeated these villains together!\pI want you to have this, to show my appreciation."))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_THUNDERBOLT)
     setspeaker("Wally")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("I'm going to go back and check to see if we missed anything. You go on ahead without me!"))
 	closemessage
 	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkDown6)
