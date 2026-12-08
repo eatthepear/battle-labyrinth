@@ -1,4 +1,11 @@
 mapscripts Zone30F_MapScripts {
+	MAP_SCRIPT_ON_RESUME {
+		if (flag(FLAG_ITEM_ZONE30F_EJECT_BUTTON)) {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+		} else {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
+		}
+	}
 	MAP_SCRIPT_ON_LOAD {
 		if (flag(FLAG_ZONE_30F_DOOR_1) == FALSE) {
 			setmetatile(23, 17, METATILE_RocketCo_VerticalBarrier_TopLeft, 1)
@@ -31,5 +38,22 @@ script Zone30F_EventScript_Door1 {
 	waitse
 	special(SetHiddenItemFlag)
 	releaseall
+	end
+}
+
+script Zone30F_EventScript_EjectButton {
+	lock
+	if (flag(FLAG_ITEM_ZONE30F_EJECT_BUTTON)) {
+		msgbox(gText_ItemChestIsEmpty)
+		release
+		end
+	}
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+	setflag(FLAG_ITEM_ZONE30F_EJECT_BUTTON)
+	addobject(VAR_LAST_TALKED)
+	finditem(ITEM_EJECT_BUTTON, 1)
+	release
 	end
 }

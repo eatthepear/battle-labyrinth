@@ -2150,6 +2150,9 @@ script Debug_CheatStart_PBL_GiveItems {
 	if (var(VAR_ZONE) == 30) {
 		return
 	}
+	additem(ITEM_TM_WILD_CHARGE)
+	additem(ITEM_EJECT_PACK)
+	additem(ITEM_EJECT_BUTTON)
 	additem(ITEM_CARD_KEY)
 	additem(ITEM_TM_THUNDERBOLT)
 	additem(ITEM_TM_PSYCHIC)
