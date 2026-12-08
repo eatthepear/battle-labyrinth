@@ -74,7 +74,7 @@ script Zone35L_EventScript_EnterHallOfFame {
 	setvar(VAR_TEMP_1, 1)
 	special(SetChampionSaveWarp)
 	call(EventScript_ResetEliteFour_PBL)
-	setrespawn(HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F)
+	setrespawn(HEAL_LOCATION_PBL)
 	fadescreenspeed(FADE_TO_BLACK, 24)
 	special(GameClear)
 	releaseall
