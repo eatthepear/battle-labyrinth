@@ -204,38 +204,38 @@ script Zone30_EventScript_RocketGrunt_2 {
 }
 
 script Zone30_EventScript_RocketGrunt_3 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_3, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_3, format("We've been waiting for you, intruders! Taste {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s might!"), format("A Grunt like me is not that mighty…"))
+	msgbox(format("{COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} is stronger than all the other teams combined!\pThat's why they all work for us, not the other way around!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_RocketGrunt_4 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_4, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_4, format("There they are! Get them, comrade!"), format("Err… are you out of Pokémon too?"))
+	msgbox(format("{COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s Boss is not here today. You're lucky.\pStill though, the {COLOR GREEN}Executives{COLOR DARK_GRAY} will wipe the floor with you."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_RocketGrunt_5 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_5, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_5, format("Did you know? {COLOR GREEN}Team Magma{COLOR DARK_GRAY} and {COLOR GREEN}Team Aqua{COLOR DARK_GRAY} are sworn enemies, but they don't even realize they work for the same employer! Hahaha!"), format("Hmm… I wonder if my personal enemies work for Team Rainbow Rocket as well…"))
+	msgbox(format("{COLOR GREEN}Team Magma{COLOR DARK_GRAY} and {COLOR GREEN}Team Aqua{COLOR DARK_GRAY} have opposite goals.\pThe former wants to increase the world's land mass, while the latter wants to increase the size of the sea."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_RocketGrunt_6 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_6, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_6, format("{COLOR GREEN}Team Galactic{COLOR DARK_GRAY} is a recent addition to the {COLOR GREEN}Rainbow Rocket{COLOR DARK_GRAY} roster!\pThey've provided us with huge amounts of energy for our various projects!"), format("We're all out of energy, just like our Pokémon…"))
+	msgbox(format("{COLOR GREEN}Team Galactic{COLOR DARK_GRAY} actually approached {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} first.\pIt was only through cunning negotiation that our Boss ended up on top, commanding everyone!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_RocketGrunt_7 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_7, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_7, format("{COLOR GREEN}Executives{COLOR DARK_GRAY} of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} are among the mightiest in the world - no, all worlds!"), format("Us Grunts, we are the mightiest of all the Grunts!"))
+	msgbox(format("{COLOR BLUE}Proton{COLOR DARK_GRAY}, {COLOR BLUE}Archer{COLOR DARK_GRAY}, and {COLOR BLUE}Ariana{COLOR DARK_GRAY} form our three Executives.\pMost of us Grunts actually think {COLOR BLUE}Archer{COLOR DARK_GRAY} or {COLOR BLUE}Ariana{COLOR DARK_GRAY} are stronger than anyone else in {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, other than the Boss!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_RocketGrunt_8 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_8, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_30_8, format("Our Boss has recruited leaders of the various teams we've absorbed.\pYou children stand alone against the greatest of minds!"), format("My mind is not that sharp… Sorry Boss!"))
+	msgbox(format("The {COLOR GREEN}Executives{COLOR DARK_GRAY} are quite sharp themselves! You don't stand a chance!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
@@ -252,134 +252,134 @@ script Zone30_EventScript_MagmaGrunt_2 {
 }
 
 script Zone30_EventScript_MagmaGrunt_3 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_3, format("I just lost to some kid… Wait, another intruder!\pLet me take you on and show the Admins I'm fit for promotion!"), format("Disaster! Abort!"))
-	msgbox(format("Finding a project for promotion is so hard!\pTurns out, it doesn't matter how hard I work, they need me to show impact on something that generates business value. Pfft!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_3, format("{COLOR GREEN}Team Magma{COLOR DARK_GRAY} seeks to expand the world's landmass, increasing the space for all people and Pokémon to live!"), format("Team Magma exists for the good of all!"))
+	msgbox(format("More land means more places to live, less competition for resources!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_4 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_4, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_4, format("I just lost to some kid… Wait, another intruder!\pLet me take you on and show the Admins I'm fit for promotion!"), format("Disaster! Abort!"))
+	msgbox(format("Finding a project for promotion is so hard!\pTurns out, it doesn't matter how hard I work, they need me to show impact on something that generates business value. Pfft!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_5 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_5, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_5, format("Intruders! Cease resistance!"), format("Us grunts were defeated by the intruders…"))
+	msgbox(format("You're just children! Why mess with {COLOR GREEN}Team Magma{COLOR DARK_GRAY}'s business?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_6 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_6, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_6, format("Intruders! Identify yourselves!"), format("Us grunts don't have the power to take on these intruders…"))
+	msgbox(format("My fellow Grunts will stop you from reaching the {COLOR GREEN}Admins{COLOR DARK_GRAY} !"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_7 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_7, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_7, format("{COLOR GREEN}Team Magma{COLOR DARK_GRAY} is proudly sponsored by {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}.\pNow get out of the building!"), format("Team Rainbow Rocket provides, and we deliver!"))
+	msgbox(format("{COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} supplies many resources to {COLOR GREEN}Team Magma{COLOR DARK_GRAY}, such as funds and equipment.\pIn turn, {COLOR GREEN}Team Magma{COLOR DARK_GRAY} offers its expertise and might."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_MagmaGrunt_8 {
-	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_8, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAGMA_GRUNT_30_8, format("Our {COLOR GREEN}Admins{COLOR DARK_GRAY} are up ahead.\pIf I stop you, I can get promoted!"), format("No! My job! I can't lose this job!"))
+	msgbox(format("You won't tell the {COLOR GREEN}Admins{COLOR DARK_GRAY} we lost to you, right?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_1, format("Welcome to Team Aqua's section of the building! Prepare to be washed away!"), format("I'm drowning instead… Glub glub glub…"))
+	msgbox(format("Technically, we're only allowed on our assigned floors.\pI have no idea what goes on in the other floors."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_2, format("{COLOR GREEN}Team Aqua{COLOR DARK_GRAY} deigns to increase the size of the sea.\pThe sea is the source of all life, after all!"), format("The sea is a bounty of life!"))
+	msgbox(format("Join {COLOR GREEN}Team Aqua{COLOR DARK_GRAY}! You can witness the magnificence of the ocean!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_3 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_3, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_3, format("Our floors are designed with currents in my mind, to mirror the flow of water!"), format("Unfortunately, I'm ultra confused every time I lose track of where I am!"))
+	msgbox(format("Don't tell the {COLOR GREEN}Admins{COLOR DARK_GRAY}, but I think this complicated floor plan is more trouble than it's worth."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_4 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_4, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_4, format("Only the {COLOR GREEN}Admins{COLOR DARK_GRAY} of {COLOR GREEN}Team Aqua{COLOR DARK_GRAY} can enable a {COLOR GREEN}Card Key{COLOR DARK_GRAY} to work for their floors.\pIf you get trapped, you're done for!"), format("I'm done for!"))
+	msgbox(format("Us Grunts lose access as soon as we lose a battle. It's a safety precaution so intruders like you don't just beat us and steal our keys."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_5 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_5, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_5, format("Arr! Tremble afore me!"), format("Ye be squiffy!"))
+	msgbox(format("Me partner be less smart than I am!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_6 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_6, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_6, format("Some of {COLOR GREEN}Team Aqua{COLOR DARK_GRAY} are recruited from pirate crews around the world, so it's a bit difficult to get them out of their speaking habits!"), format("Can you just talk normally, please?"))
+	msgbox(format("I don't get paid enough to deal with this all the time…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_7 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_7, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_7, format("No more path forward for you! Ye' be walking the plank soon!"), format("Arr!"))
+	msgbox(format("I try t' speak normally, but ole habits be hard t' break!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_AquaGrunt_8 {
-	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_8, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_AQUA_GRUNT_30_8, format("Our {COLOR GREEN}Admins{COLOR DARK_GRAY} will never lose to you!"), format("We Grunts might lose to you though…"))
+	msgbox(format("It's hard being a Grunt, but we serve an important goal: to increase the size of the sea and help life flourish!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_1, format("You picked the wrong set of floors to enter, intruder!\pYou're in {COLOR GREEN}Team Galactic{COLOR DARK_GRAY}'s domain now!"), format("Great. And here I get owned by some kid…"))
+	msgbox(format("I wasn't expecting a kid like you to be such a strong trainer!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_2, format("{COLOR GREEN}Team Galactic{COLOR DARK_GRAY} will create new space! No, we'll turn back time!"), format("I have no idea what our goals are!"))
+	msgbox(format("I need to listen to more of our leadership's speeches…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_3 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_3, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_3, format("You're a stubborn one! {COLOR GREEN}Team Galactic{COLOR DARK_GRAY} is too strong for you!"), format("Team Galactic is strong because of its strong support!"))
+	msgbox(format("{COLOR GREEN}Team Galactic{COLOR DARK_GRAY} is supported by {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, of course!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_4 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_4, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_4, format("Surprise! Intruder, I'll take you down!"), format("An agonizing defeat!"))
+	msgbox(format("At least I slowed you down!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_5 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_5, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_5, format("These are kids! Get out of here, stinky kids!"), format("I was the stinky one…"))
+	msgbox(format("Children always smell bad!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_6 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_6, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_6, format("Oh my gosh, children! They're so ugly! Away, away!"), format("My words were ugly… as is my haircut…"))
+	msgbox(format("We're required to get these haircuts when we join.\pIt's probably the worst part of the job, and that's saying a lot."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_7 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_7, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_7, format("Sorry, intruders! The {COLOR GREEN}Commanders{COLOR DARK_GRAY} are having their usual bickering session.\pNo one is allowed to interrupt, least of all you!"), format("No! Don't interrupt the Commanders!"))
+	msgbox(format("If you interrupt their bickering, we Grunts will lose out on a vital source of entertainment!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone30_EventScript_GalacticGrunt_8 {
-	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_8, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GALACTIC_GRUNT_30_8, format("Stop! In the name of {COLOR GREEN}Team Galactic{COLOR DARK_GRAY}, stop!\pThe Commanders are discussing important things!"), format("I kind of want to hear what they're discussing though…"))
+	msgbox(format("If you can maybe just tell us what they're talking about, at least? Everyone is extremely curious!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
