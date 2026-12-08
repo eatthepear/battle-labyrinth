@@ -43,7 +43,7 @@ script EventScript_Colress_Menu {
 }
 
 script EventScript_Version {
-	msgbox(format("This is v0.1.2 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pPlease save your game so that you can transfer your save to the next beta version.\pIf you're playing this version in 2027 or later, please instead find the full release on HackDex!"))
+	msgbox(format("This is v0.2.0 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pPlease save your game so that you can transfer your save to the next beta version.\pIf you're playing this version in 2027 or later, please instead find the full release on HackDex!"))
 	return
 }
 
@@ -102,21 +102,21 @@ script EventScript_NextZone {
 			if (var(VAR_RESULT) == NO) {
 				return
 			}
-		// remove when not in release mode
-		case 26:
-			msgbox(format("This is the end of v0.1.2 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pBeta versions are released frequently until the full release of the game in early January 2027.\pPlease save your game so that you can transfer your save to the next beta version."))
-			closemessage
-			msgbox(format("Save your game?"), MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				forcesave
-			}
-			return
 		case 27:
 			setspeaker(SP_NAME_COLRESS)
 			msgbox(format("Are you prepared? You will be entering {COLOR GREEN}Zone 27 - Cinder Hike{COLOR DARK_GRAY} and {COLOR GREEN}Zone 28 - Mt. Cinder{COLOR DARK_GRAY}."), MSGBOX_YESNO)
 			if (var(VAR_RESULT) == NO) {
 				return
 			}
+		// remove when not in release mode
+		case 30:
+			msgbox(format("This is the end of v0.2.0 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pBeta versions are released frequently until the full release of the game in early January 2027.\pPlease save your game so that you can transfer your save to the next beta version."))
+			closemessage
+			msgbox(format("Save your game?"), MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				forcesave
+			}
+			return
 		case 31:
 			setspeaker(SP_NAME_COLRESS)
 			msgbox(format("Are you prepared? You will be entering {COLOR GREEN}Zone 31 - Victory Road{COLOR DARK_GRAY} and {COLOR GREEN}Zone 32 - Victory Cavern{COLOR DARK_GRAY}."), MSGBOX_YESNO)
