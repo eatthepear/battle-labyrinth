@@ -5,6 +5,11 @@ mapscripts Zone30F_MapScripts {
 		} else {
 			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
 		}
+		if (flag(FLAG_ITEM_ZONE30F_RANDOM_1)) {
+			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+		} else {
+			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST)
+		}
 	}
 	MAP_SCRIPT_ON_LOAD {
 		if (flag(FLAG_ZONE_30F_DOOR_1) == FALSE) {
@@ -54,6 +59,24 @@ script Zone30F_EventScript_EjectButton {
 	setflag(FLAG_ITEM_ZONE30F_EJECT_BUTTON)
 	addobject(VAR_LAST_TALKED)
 	finditem(ITEM_EJECT_BUTTON, 1)
+	release
+	end
+}
+
+script Zone30F_EventScript_Random1 {
+	lock
+	if (flag(FLAG_ITEM_ZONE30F_RANDOM_1)) {
+		msgbox(gText_ItemChestIsEmpty)
+		release
+		end
+	}
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+	setflag(FLAG_ITEM_ZONE30F_RANDOM_1)
+	addobject(VAR_LAST_TALKED)
+	specialvar(VAR_TEMP_1, RandomItemChest)
+	finditem(VAR_TEMP_1, VAR_TEMP_0)
 	release
 	end
 }

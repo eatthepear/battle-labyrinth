@@ -1,4 +1,12 @@
-mapscripts Zone30G_MapScripts {}
+mapscripts Zone30G_MapScripts {
+	MAP_SCRIPT_ON_RESUME {
+		if (flag(FLAG_ITEM_ZONE30G_RANDOM_1)) {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+		} else {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
+		}
+	}
+}
 
 script Zone30G_EventScript_Serena_Intro {
 	lockall
@@ -206,4 +214,22 @@ movement Zone30G_TagBattle_SerenaLeave {
 	walk_up * 4
 	walk_left * 2
 	walk_up * 2
+}
+
+script Zone30G_EventScript_Random1 {
+	lock
+	if (flag(FLAG_ITEM_ZONE30G_RANDOM_1)) {
+		msgbox(gText_ItemChestIsEmpty)
+		release
+		end
+	}
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
+	setflag(FLAG_ITEM_ZONE30G_RANDOM_1)
+	addobject(VAR_LAST_TALKED)
+	specialvar(VAR_TEMP_1, RandomItemChest)
+	finditem(VAR_TEMP_1, VAR_TEMP_0)
+	release
+	end
 }
