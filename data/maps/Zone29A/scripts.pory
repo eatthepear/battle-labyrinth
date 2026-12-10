@@ -134,6 +134,9 @@ script Zone29A_EventScript_ZukiBattle {
 			end
 		}
 	}
+	setspeaker("Zuki")
+	msgbox(format("Very well, let us begin."))
+	closemessage
     getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
     if (var(VAR_TEMP_1) == 2) {
         applymovement(OBJ_EVENT_ID_PLAYER, Common_Movement_WalkRight)
@@ -244,6 +247,7 @@ script Zone29A_EventScript_ZukiBattle {
 	waitmovement(0)
 	setspeaker("Zuki")
 	msgbox(format("We were not wrong about you.\nYou are indeed worthy…\pSister {COLOR BLUE}Sakura{COLOR DARK_GRAY}!"))
+	closemessage
 	applymovement(LOCALID_SISTER, Zone29A_Movement_SisterRunUp)
 	waitmovement(0)
 	turnobject(LOCALID_ZUKI, DIR_WEST)
