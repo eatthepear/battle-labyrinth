@@ -3242,6 +3242,7 @@ script EventScript_Shop_Lelouch_IVTraining {
 	waitse
 	setspeaker("Lelouch")
 	msgbox(format("Your Pokémon's IVs have been changed."))
+	setspeaker(SP_NAME_NONE)
 	msgbox(gText_Lelouch_PayItem)
 	removeitem(VAR_TEMP_F, 1)
 }
@@ -3293,6 +3294,7 @@ script EventScript_Shop_Lelouch_MoveReminder {
 		}
 		buffernumberstring(1, 1)
 		bufferitemnameplural(2, ITEM_HEART_SCALE, 1)
+		setspeaker(SP_NAME_NONE)
 		msgbox(gText_Lelouch_PayItem)
 		removeitem(ITEM_HEART_SCALE)
 		break
@@ -3347,6 +3349,7 @@ script EventScript_Shop_Lelouch_EggMoveTutor {
 		}
 		buffernumberstring(1, 1)
 		bufferitemnameplural(2, ITEM_HEART_SCALE, 1)
+		setspeaker(SP_NAME_NONE)
 		msgbox(gText_Lelouch_PayItem)
 		removeitem(ITEM_HEART_SCALE)
 		break
@@ -3892,6 +3895,7 @@ script EventScript_Shop_Lelouch_MoveTutor_TeachMove {
 	}
 	buffernumberstring(1, VAR_TEMP_1)
 	bufferitemnameplural(2, VAR_TEMP_2, VAR_TEMP_1)
+	setspeaker(SP_NAME_NONE)
 	msgbox(gText_Lelouch_PayItem)
 	removeitem(VAR_TEMP_2, VAR_TEMP_1)
 	return

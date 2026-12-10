@@ -120,6 +120,7 @@ script Zone29A_Trigger_PreBattleCutscene {
 
 script Zone29A_EventScript_ZukiBattle {
 	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+		setspeaker("Zuki")
 		msgbox(format("My sisters and I will test you to see if you are a good Trainer.\pAre you ready, {PLAYER}?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == NO) {
 			msgbox(format("That is fine…\nWe will wait for you to get ready."))
@@ -127,6 +128,7 @@ script Zone29A_EventScript_ZukiBattle {
 			end
 		}
 	} else {
+		setspeaker("Zuki")
 		msgbox(format("My sisters will test you to see if you are a good Trainer.\pAre you ready, {PLAYER}?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == NO) {
 			msgbox(format("That is fine…\nWe will wait for you to get ready."))
