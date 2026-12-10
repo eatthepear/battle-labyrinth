@@ -776,22 +776,25 @@ static void Task_SaveFromStartMenuFull(u8 taskId)
 {
     s16 *state = gTasks[taskId].data;
 
-    if (!gPaletteFade.active)
+    if (WaitForWeatherFadeIn() == TRUE)
     {
-        switch (*state)
+        if (!gPaletteFade.active)
         {
-            case 0:
-                ShowSaveInfoWindow();
-                *state = 1;
-                break;
-            case 1:
-                ShowSaveMessage(gText_SavingDontTurnOff, SaveDoSaveCallback);
-                *state = 2;
-                break;
-            case 2:
-                if (SaveCallback())
-                    DestroyTask(taskId);
-                break;
+            switch (*state)
+            {
+                case 0:
+                    ShowSaveInfoWindow();
+                    *state = 1;
+                    break;
+                case 1:
+                    ShowSaveMessage(gText_SavingDontTurnOff, SaveDoSaveCallback);
+                    *state = 2;
+                    break;
+                case 2:
+                    if (SaveCallback())
+                        DestroyTask(taskId);
+                    break;
+            }
         }
     }
 }
