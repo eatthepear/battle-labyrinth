@@ -300,16 +300,16 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 8 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Mars{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Impidimp{COLOR DARK_GRAY}, {COLOR GREEN}Stunfisk{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
-                                "Theme: Ugly Pokémon"),
+                                "{COLOR GREEN}Roggenrola{COLOR DARK_GRAY}, {COLOR GREEN}Bronzor{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Mars{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_8_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 8 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Mars{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Impidimp{COLOR DARK_GRAY}, {COLOR GREEN}Stunfisk{COLOR DARK_GRAY}, {COLOR GREEN}Bruxish{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
-                                "Theme: Ugly Pokémon"),
+                                "{COLOR GREEN}Roggenrola{COLOR DARK_GRAY}, {COLOR GREEN}Bronzor{COLOR DARK_GRAY}, {COLOR GREEN}Sableye{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Mars{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_9] =
@@ -474,18 +474,18 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 16 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Jupiter{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Oinkologne{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Victreebel{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Tangela{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
-                                "Theme: Smelly Pokémon"),
+                                "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_16_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 16 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Jupiter{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Oinkologne{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Victreebel{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Garbodor{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
-                                "Theme: Smelly Pokémon"),
+                                "{COLOR GREEN}Tangela{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Slowbro{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_17] =
@@ -592,6 +592,14 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_21] =
+    {
+        .header = COMPOUND_STRING("Zone 21 Optional (requires all Gym Badges)"),
+        .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Thaddeus{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY}, {COLOR GREEN}Obstagoon{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR GREEN}Dark{COLOR DARK_GRAY}-type specialist"),
+    },
+
     [HELP_NOTEBOOK_BOSS_22] =
     {
         .header = COMPOUND_STRING("Zone 22 Boss"),
@@ -665,7 +673,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 25 Boss"),
         .desc = COMPOUND_STRING("Rainbow Rocket Executive {COLOR BLUE}Ariana{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Arbok{COLOR DARK_GRAY}, {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Gliscor{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Arbok{COLOR DARK_GRAY}, {COLOR GREEN}Honchkrow{COLOR DARK_GRAY}, {COLOR GREEN}Gliscor{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Vileplume{COLOR DARK_GRAY}, {COLOR GREEN}Mawile-Mega{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ariana{COLOR DARK_GRAY}"),
     },
@@ -674,7 +682,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 25 Boss"),
         .desc = COMPOUND_STRING("Rainbow Rocket Executive {COLOR BLUE}Ariana{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Arbok{COLOR DARK_GRAY}, {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Gliscor{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Arbok{COLOR DARK_GRAY}, {COLOR GREEN}Honchkrow{COLOR DARK_GRAY}, {COLOR GREEN}Gliscor{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Vileplume{COLOR DARK_GRAY}, {COLOR GREEN}Gothitelle{COLOR DARK_GRAY}, {COLOR GREEN}Mawile-Mega{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ariana{COLOR DARK_GRAY}"),
     },
@@ -767,6 +775,124 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Flareon{COLOR DARK_GRAY}, {COLOR GREEN}Jolteon{COLOR DARK_GRAY}, {COLOR GREEN}Vaporeon{COLOR DARK_GRAY} respectively\n"
                                 "Each Eeveelution starts with +1 to all stats\n"
                                 "Theme: Kimono Girl"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_PROTON] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Proton"),
+        .desc = COMPOUND_STRING("Rainbow Rocket Executive {COLOR BLUE}Proton{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Weezing{COLOR DARK_GRAY}, {COLOR GREEN}Hypno{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion-Hisui{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Jellicent{COLOR DARK_GRAY}, {COLOR GREEN}Beedrill-Mega{COLOR DARK_GRAY}\n\n"
+                                "Theme: Status Spreaders"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_PROTON_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Proton"),
+        .desc = COMPOUND_STRING("Rainbow Rocket Executive {COLOR BLUE}Proton{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Weezing{COLOR DARK_GRAY}, {COLOR GREEN}Hypno{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion-Hisui{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Jellicent{COLOR DARK_GRAY}, {COLOR GREEN}Sigilyph{COLOR DARK_GRAY}, {COLOR GREEN}Beedrill-Mega{COLOR DARK_GRAY}\n\n"
+                                "Theme: Status Spreaders"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_MAGMA] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Magma Admins"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Courtney{COLOR DARK_GRAY}: {COLOR GREEN}Thievul{COLOR DARK_GRAY}, {COLOR GREEN}Nidoqueen{COLOR DARK_GRAY}, {COLOR GREEN}Swoobat{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Tsareena{COLOR DARK_GRAY}, {COLOR GREEN}Pyroar-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Tabitha{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Victreebel{COLOR DARK_GRAY}, {COLOR GREEN}Crustle{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Donphan{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Love the Sun{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Wally{COLOR DARK_GRAY})\n"
+                                "{COLOR BLUE}Wally{COLOR DARK_GRAY}: {COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Gallade-Mega{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_MAGMA_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Magma Admins"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Courtney{COLOR DARK_GRAY}: {COLOR GREEN}Thievul{COLOR DARK_GRAY}, {COLOR GREEN}Nidoqueen{COLOR DARK_GRAY}, {COLOR GREEN}Swoobat{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Tsareena{COLOR DARK_GRAY}, {COLOR GREEN}Salazzle{COLOR DARK_GRAY}, {COLOR GREEN}Pyroar-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Tabitha{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Victreebel{COLOR DARK_GRAY}, {COLOR GREEN}Crustle{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Donphan{COLOR DARK_GRAY}, {COLOR GREEN}Incineroar{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Love the Sun!{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with Wally)\n"
+                                "{COLOR BLUE}Wally{COLOR DARK_GRAY}: {COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Gallade-Mega{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_AQUA] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Aqua Admins"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Floatzel{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Dragalge{COLOR DARK_GRAY}, {COLOR GREEN}Eelektross-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Shelly{COLOR DARK_GRAY}: {COLOR GREEN}Crawdaunt{COLOR DARK_GRAY}, {COLOR GREEN}Armaldo{COLOR DARK_GRAY}, {COLOR GREEN}Escavalier{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Cloyster{COLOR DARK_GRAY}, {COLOR GREEN}Golisopod-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Shells on a Rainy Day!{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Blue{COLOR DARK_GRAY})\n"
+                                "{COLOR BLUE}Blue{COLOR DARK_GRAY}: {COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Blastoise-Mega{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_AQUA_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Aqua Admins"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Floatzel{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Dragalge{COLOR DARK_GRAY}, {COLOR GREEN}Huntail{COLOR DARK_GRAY}, {COLOR GREEN}Eelektross-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Shelly{COLOR DARK_GRAY}: {COLOR GREEN}Crawdaunt{COLOR DARK_GRAY}, {COLOR GREEN}Armaldo{COLOR DARK_GRAY}, {COLOR GREEN}Escavalier{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Cloyster{COLOR DARK_GRAY}, {COLOR GREEN}Gorebyss{COLOR DARK_GRAY}, {COLOR GREEN}Golisopod-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Shells on a Rainy Day!{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Blue{COLOR DARK_GRAY})\n"
+                                "{COLOR BLUE}Blue{COLOR DARK_GRAY}: {COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Blastoise-Mega{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_GALACTIC] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Magma Admins"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Courtney{COLOR DARK_GRAY}: {COLOR GREEN}Thievul{COLOR DARK_GRAY}, {COLOR GREEN}Nidoqueen{COLOR DARK_GRAY}, {COLOR GREEN}Swoobat{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Tsareena{COLOR DARK_GRAY}, {COLOR GREEN}Pyroar-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Tabitha{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Victreebel{COLOR DARK_GRAY}, {COLOR GREEN}Crustle{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Donphan{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Sun{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with Wally)\n"
+                                "{COLOR BLUE}Wally{COLOR DARK_GRAY}: {COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Gallade-Mega{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_GALACTIC_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Galactic Commanders"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Farigiraf{COLOR DARK_GRAY}, {COLOR GREEN}Sableye-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Dusknoir{COLOR DARK_GRAY}, {COLOR GREEN}Slowbro-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"
+                                "{COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Goodra-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}, {COLOR GREEN}Delphox-Mega{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_ROCKET] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Rainbow Rocket Executives"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Archer{COLOR DARK_GRAY}: {COLOR GREEN}Scrafty{COLOR DARK_GRAY}, {COLOR GREEN}Corviknight{COLOR DARK_GRAY}, {COLOR GREEN}Inteleon{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Decidueye{COLOR DARK_GRAY}, {COLOR GREEN}Toxicroak{COLOR DARK_GRAY}, {COLOR GREEN}Houndoom-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Ariana{COLOR DARK_GRAY}: {COLOR GREEN}Gliscor{COLOR DARK_GRAY}, {COLOR GREEN}Gothitelle{COLOR DARK_GRAY}, {COLOR GREEN}Vileplume{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Honchkrow{COLOR DARK_GRAY}, {COLOR GREEN}Arbok{COLOR DARK_GRAY}, {COLOR GREEN}Mawile-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Rainbow Tailwind{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_30_ROCKET_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 30 Boss: Rainbow Rocket Executives"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Archer{COLOR DARK_GRAY}: {COLOR GREEN}Scrafty{COLOR DARK_GRAY}, {COLOR GREEN}Corviknight{COLOR DARK_GRAY}, {COLOR GREEN}Inteleon{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Decidueye{COLOR DARK_GRAY}, {COLOR GREEN}Okidogi{COLOR DARK_GRAY}, {COLOR GREEN}Houndoom-Mega{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Ariana{COLOR DARK_GRAY}: {COLOR GREEN}Gliscor{COLOR DARK_GRAY}, {COLOR GREEN}Gothitelle{COLOR DARK_GRAY}, {COLOR GREEN}Vileplume{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Honchkrow{COLOR DARK_GRAY}, {COLOR GREEN}Fezandipiti{COLOR DARK_GRAY}, {COLOR GREEN}Mawile-Mega{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR GREEN}Rainbow Tailwind{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"),
     },
 
     [HELP_CHANGES_ACCURACY] =

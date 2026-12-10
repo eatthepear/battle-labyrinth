@@ -48,7 +48,7 @@ Name: Cilan
 Class: Leader
 Pic: Cilan
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Simisage @ Occa Berry
 Ability: Overgrow
@@ -95,7 +95,7 @@ Name: Cilan
 Class: Leader
 Pic: Cilan
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Difficulty: Brutal
 
 Simisage @ Occa Berry
@@ -153,7 +153,7 @@ Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Simisear @ Passho Berry
 Ability: Blaze
@@ -200,7 +200,7 @@ Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Difficulty: Brutal
 
 Simisear @ Passho Berry
@@ -258,7 +258,7 @@ Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Simipour @ Rindo Berry
 Ability: Torrent
@@ -305,7 +305,7 @@ Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Difficulty: Brutal
 
 Simipour @ Rindo Berry
@@ -363,7 +363,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Pidgeot @ Clear Amulet
 Ability: Tangled Feet
@@ -420,7 +420,7 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Difficulty: Brutal
 
 Pidgeot @ Clear Amulet
@@ -488,7 +488,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Talonflame @ Muscle Band
 Ability: Flame Body
@@ -545,7 +545,7 @@ Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Difficulty: Brutal
 
 Talonflame @ Muscle Band
@@ -613,7 +613,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
 Vivillon @ Charti Berry
 Ability: Compound Eyes
@@ -670,7 +670,7 @@ Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 Difficulty: Brutal
 
 Vivillon @ Charti Berry
@@ -738,48 +738,198 @@ Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
-Raichu-Alola @ Wise Glasses
-Timid Nature
-Ability: Surge Surfer
-Level: 32
+Pidgeot @ Clear Amulet
+Jolly Nature
+Ability: Keen Eye
+Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Volt Switch
+- Brave Bird
+- Return
+- Tailwind
+- U-Turn
+
+Arcanine @ Sitrus Berry
+Naive Nature
+Ability: Intimidate
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Extreme Speed
+- Wild Charge
+- Snarl
+
+Exeggutor @ Zoom Lens
+Quiet Nature
+Ability: Chlorophyll
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
 - Psychic
-- Surf
-- Fake Out
+- Sleep Powder
+- Low Kick
+
+Machamp @ Assault Vest
+Adamant Nature
+Ability: No Guard
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dynamic Punch
+- Knock Off
+- Poison Jab
+- Stone Edge
+
+Alakazam @ Focus Sash
+Timid Nature
+Ability: Magic Guard
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psyshock
+- Shadow Ball
+- Energy Ball
+- Dazzling Gleam
+
+Blastoise @ Blastoisinite
+Timid Nature
+Ability: Torrent
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Spout
+- Water Pulse
+- Ice Beam
+- Dark Pulse
 
 === PARTNER_PBL_WALLY_30 ===
 Name: Wally
 Class: Rival
 Pic: Wally
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
-Talonflame @ Muscle Band
-Ability: Flame Body
-Level: 40
+Talonflame @ Charti Berry
 Adamant Nature
+Ability: Flame Body
+Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blaze Kick
-- Dual Wingbeat
+- Flare Blitz
+- Brave Bird
 - Will-O-Wisp
 - Tailwind
+
+Roserade @ Focus Sash
+Timid Nature
+Ability: Poison Point
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Shadow Ball
+
+Azumarill @ Sitrus Berry
+Adamant Nature
+Ability: Huge Power
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Play Rough
+- Ice Punch
+- Aqua Jet
+
+Magnezone @ Magnet
+Timid Nature
+Ability: Sturdy
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Volt Switch
+- Flash Cannon
+- Thunderbolt
+- Thunder Wave
+
+Flygon @ Dragon Fang
+Jolly Nature
+Ability: Levitate
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Earthquake
+- Rock Slide
+- Fire Punch
+
+Gallade @ Galladite
+Jolly Nature
+Ability: Sharpness
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Zen Headbutt
+- Knock Off
+- Poison Jab
 
 === PARTNER_PBL_SERENA_30 ===
 Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
-AI: AI_FLAG_SMART_TRAINER
+AI: AI_FLAG_SMART_TRAINER_PBL
 
-Vivillon @ Silver Powder
+Vivillon @ Focus Sash
 Timid Nature
 Ability: Compound Eyes
-Level: 30
+Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Slash
-- Bug Buzz
-- Draining Kiss
 - Sleep Powder
+- Rage Powder
+- Hurricane
+- Tailwind
+
+Clawitzer @ Wacan Berry
+Modest Nature
+Ability: Mega Launcher
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Heal Pulse
+
+Gogoat @ Sitrus Berry
+Jolly Nature
+Ability: Sap Sipper
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- High Horsepower
+- Rock Slide
+- Bulk Up
+
+Goodra-Hisui @ Assault Vest
+Modest Nature
+Ability: Gooey
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flash Cannon
+- Dragon Pulse
+- Thunderbolt
+- Flamethrower
+
+Mamoswine @ Passho Berry
+Adamant Nature
+Ability: Thick Fat
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Ice Shard
+- Icicle Crash
+- Rock Slide
+
+Delphox @ Delphoxite
+Timid Nature
+Ability: Blaze
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Psyshock
+- Shadow Ball
+- Grass Knot

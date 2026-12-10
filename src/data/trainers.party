@@ -1340,25 +1340,25 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Impidimp @ Cheri Berry
-Sassy Nature
-Ability: Prankster
+Roggenrola @ Hard Stone
+Adamant Nature
+Ability: Sturdy
 Level: 19
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Draining Kiss
-- Fake Out
-- Parting Shot
+- Rock Blast
+- Bulldoze
+- Sleep Talk
+- Stealth Rock
 
-Stunfisk @ Chesto Berry
-Modest Nature
-Ability: Static
+Bronzor @ Eviolite
+Bold Nature
+Ability: Levitate
 Level: 19
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shock Wave
-- Mud Bomb
-- Water Pulse
-- Yawn
+- Psywave
+- Rest
+- Sleep Talk
+- Hypnosis
 
 Purugly @ Sitrus Berry
 Jolly Nature
@@ -1380,35 +1380,35 @@ Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
 
-Impidimp @ Cheri Berry
-Sassy Nature
+Roggenrola @ Hard Stone
+Adamant Nature
+Ability: Sturdy
+Level: 19
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Blast
+- Bulldoze
+- Sleep Talk
+- Stealth Rock
+
+Bronzor @ Eviolite
+Bold Nature
+Ability: Levitate
+Level: 19
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psywave
+- Rest
+- Sleep Talk
+- Hypnosis
+
+Sableye @ Leftovers
+Careful Nature
 Ability: Prankster
 Level: 19
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Draining Kiss
-- Fake Out
-- Parting Shot
-
-Stunfisk @ Chesto Berry
-Modest Nature
-Ability: Static
-Level: 19
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shock Wave
-- Mud Bomb
-- Water Pulse
-- Yawn
-
-Bruxish @ Colbur Berry
-Naive Nature
-Ability: Dazzling
-Level: 19
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aqua Jet
-- Ice Fang
-- Confusion
-- Bite
+- Night Shade
+- Brick Break
+- Recover
+- Will-O-Wisp
 
 Purugly @ Sitrus Berry
 Jolly Nature
@@ -2338,7 +2338,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Normal
 				
-Thievul (F) @ Dark Gem
+Thievul (F) @ Wise Glasses
 Timid Nature
 Ability: Stakeout
 Level: 30
@@ -2388,7 +2388,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Brutal
 				
-Thievul (F) @ Dark Gem
+Thievul (F) @ Wise Glasses
 Timid Nature
 Ability: Stakeout
 Level: 30
@@ -2581,15 +2581,15 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Oinkologne @ Chople Berry
-Jolly Nature
-Ability: Lingering Aroma
+Tangela @ Eviolite
+Sassy Nature
+Ability: Regenerator
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Body Slam
-- Zen Headbutt
-- Bullet Seed
-- Stomping Tantrum
+- Giga Drain
+- Knock Off
+- Sludge Bomb
+- Sleep Powder
 
 Aromatisse @ Wise Glasses
 Modest Nature
@@ -2601,15 +2601,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Charge Beam
 - Wish
 
-Victreebel @ Occa Berry
-Hasty Nature
-Ability: Chlorophyll
+Gastrodon @ Rindo Berry
+Modest Nature
+Ability: Storm Drain
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Seed Bomb
-- Poison Jab
-- Weather Ball
-- Sunny Day
+- Scald
+- Mud Shot
+- Icy Wind
+- Recover
 
 Skuntank @ Sitrus Berry
 Naive Nature
@@ -2631,15 +2631,15 @@ Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
 
-Oinkologne @ Chople Berry
-Jolly Nature
-Ability: Lingering Aroma
+Tangela @ Eviolite
+Sassy Nature
+Ability: Regenerator
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Body Slam
-- Zen Headbutt
-- Bullet Seed
-- Stomping Tantrum
+- Giga Drain
+- Knock Off
+- Sludge Bomb
+- Sleep Powder
 
 Aromatisse @ Wise Glasses
 Modest Nature
@@ -2651,25 +2651,25 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Charge Beam
 - Wish
 
-Victreebel @ Occa Berry
-Hasty Nature
-Ability: Chlorophyll
+Gastrodon @ Rindo Berry
+Modest Nature
+Ability: Storm Drain
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Seed Bomb
-- Poison Jab
-- Weather Ball
-- Sunny Day
+- Scald
+- Mud Shot
+- Icy Wind
+- Recover
 
-Garbodor @ Shuca Berry
-Careful Nature
-Ability: Aftermath
+Slowbro @ Wacan Berry
+Sassy Nature
+Ability: Regenerator
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Toxic Spikes
-- Body Slam
-- Poison Jab
-- Stomping Tantrum
+- Scald
+- Psyshock
+- Ice Beam
+- Teleport
 
 Skuntank @ Sitrus Berry
 Naive Nature
@@ -2699,12 +2699,12 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Return
 - Focus Energy
 
-Bombirdier @ Rock Gem
+Bombirdier @ King's Rock
 Jolly Nature
 Ability: Rocky Payload
 Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Acrobatics
+- Dual Wingbeat
 - Knock Off
 - Rock Slide
 - Roost
@@ -4726,14 +4726,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Aqua Tail
 
-Samurott-Hisui @ Wacan Berry
-Ability: Sharpness
+Honchkrow @ Scope Lens
+Ability: Super Luck
 Level: 48
-Adamant Nature
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ceaseless Edge
-- Razor Shell
-- Sacred Sword
+- Night Slash
+- Drill Peck
+- Heat Wave
 - Taunt
 
 Gliscor @ Toxic Orb
@@ -4786,14 +4786,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Aqua Tail
 
-Samurott-Hisui @ Wacan Berry
-Ability: Sharpness
+Honchkrow @ Scope Lens
+Ability: Super Luck
 Level: 48
-Adamant Nature
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ceaseless Edge
-- Razor Shell
-- Sacred Sword
+- Night Slash
+- Drill Peck
+- Heat Wave
 - Taunt
 
 Gliscor @ Toxic Orb
@@ -5588,7 +5588,7 @@ Music: Intense
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 
-Liepard @ Dark Gem
+Liepard @ Focus Sash
 Rash Nature
 Ability: Unburden
 Level: 1
@@ -5618,15 +5618,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aqua Tail
 - Earthquake
 
-Honchkrow @ Life Orb
-Naive Nature
-Ability: Moxie
+Obstagoon @ Flame Orb
+Jolly Nature
+Ability: Guts
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Brave Bird
-- Dark Pulse
-- Superpower
-- Sucker Punch
+- Facade
+- Knock Off
+- Close Combat
+- Bulk Up
 
 === TRAINER_PBL_ZUKI_BOSS_29 ===
 Name: Zuki
@@ -6109,27 +6109,125 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Bulbasaur
+Weezing @ Payapa Berry
+Timid Nature
+Ability: Levitate
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Will-O-Wisp
+- Pain Split
+- Toxic Spikes
 
-=== TRAINER_PBL_MARS_BOSS_30 ===
-Name: Mars
-Class: Galactic Commander
-Pic: Mars
-Music: Galactic
+Hypno @ Kasib Berry
+Modest Nature
+Ability: Insomnia
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hypnosis
+- Psychic
+- Future Sight
+- Dazzling Gleam
+
+Typhlosion-Hisui @ Focus Sash
+Timid Nature
+Ability: Blaze
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Infernal Parade
+- Lava Plume
+- Focus Blast
+- Fire Spin
+
+Jellicent @ Colbur Berry
+Bold Nature
+Ability: Cursed Body
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Hex
+- Toxic
+- Recover
+
+Beedrill @ Beedrillite
+Jolly Nature
+Ability: Sniper
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U-Turn
+- Poison Jab
+- Drill Run
+- Knock Off
+
+=== TRAINER_PBL_PROTON_BOSS_30 ===
+Name: Proton
+Class: Rainbow Rocket Executive
+Pic: Proton
+Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
 Mugshot: Blue
+Difficulty: Brutal
 
-Bulbasaur
+Weezing @ Payapa Berry
+Timid Nature
+Ability: Levitate
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Will-O-Wisp
+- Pain Split
+- Toxic Spikes
 
-=== TRAINER_PBL_JUPITER_BOSS_30 ===
-Name: Jupiter
-Class: Galactic Commander
-Pic: Jupiter
-Music: Galactic
-AI: AI_FLAG_SMART_TRAINER_PBL
-Mugshot: Blue
+Hypno @ Kasib Berry
+Modest Nature
+Ability: Insomnia
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hypnosis
+- Psychic
+- Future Sight
+- Dazzling Gleam
 
-Bulbasaur
+Typhlosion-Hisui @ Focus Sash
+Timid Nature
+Ability: Blaze
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Infernal Parade
+- Lava Plume
+- Focus Blast
+- Fire Spin
+
+Jellicent @ Colbur Berry
+Bold Nature
+Ability: Cursed Body
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Hex
+- Toxic
+- Recover
+
+Sigilyph @ Flame Orb
+Timid Nature
+Ability: Magic Guard
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Psyshock
+- Heat Wave
+- Psycho Shift
+
+Beedrill @ Beedrillite
+Jolly Nature
+Ability: Sniper
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U-Turn
+- Poison Jab
+- Drill Run
+- Knock Off
 
 === TRAINER_PBL_COURTNEY_BOSS_30 ===
 Name: Courtney
@@ -6139,7 +6237,124 @@ Music: Magma
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
-Bulbasaur
+Thievul (F) @ Chople Berry
+Modest Nature
+Ability: Unburden
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Snarl
+- Dark Pulse
+- Grass Knot
+- Burning Jealousy
+
+Nidoqueen @ Life Orb
+Bold Nature
+Ability: Sheer Force
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Earth Power
+- Ice Beam
+- Thunderbolt
+
+Swoobat @ Covert Cloak
+Timid Nature
+Ability: Simple
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Psychic
+- Heat Wave
+- Calm Mind
+
+Tsareena @ Clear Amulet
+Jolly Nature
+Ability: Queenly Majesty
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Knock Off
+- Triple Axel
+- U-Turn
+
+Pyroar @ Pyroarite
+Timid Nature
+Ability: Moxie
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Solar Beam
+- Flamethrower
+- Sleep Talk
+
+=== TRAINER_PBL_COURTNEY_BOSS_30 ===
+Name: Courtney
+Class: Magma Admin
+Pic: Magma Admin F
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Thievul (F) @ Chople Berry
+Modest Nature
+Ability: Unburden
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Snarl
+- Dark Pulse
+- Grass Knot
+- Burning Jealousy
+
+Nidoqueen @ Life Orb
+Bold Nature
+Ability: Sheer Force
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Earth Power
+- Ice Beam
+- Thunderbolt
+
+Swoobat @ Covert Cloak
+Timid Nature
+Ability: Simple
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Air Slash
+- Psychic
+- Heat Wave
+- Calm Mind
+
+Tsareena @ Clear Amulet
+Jolly Nature
+Ability: Queenly Majesty
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Knock Off
+- Triple Axel
+- U-Turn
+
+Salazzle @ Focus Sash
+Timid Nature
+Ability: Corrosion
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Sludge Bomb
+- Dragon Pulse
+- Nasty Plot
+
+Pyroar @ Pyroarite
+Timid Nature
+Ability: Moxie
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Solar Beam
+- Flamethrower
+- Sleep Talk
 
 === TRAINER_PBL_TABITHA_BOSS_30 ===
 Name: Tabitha
@@ -6149,7 +6364,65 @@ Music: Magma
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
-Bulbasaur
+Torkoal @ Heat Rock
+Quiet Nature
+Ability: Drought
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Solar Beam
+- Earth Power
+- Sunny Day
+
+Victreebel @ Focus Sash
+Hasty Nature
+Ability: Chlorophyll
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Sludge Bomb
+- Weather Ball
+- Sunny Day
+
+Crustle @ Charti Berry
+Adamant Nature
+Ability: Sturdy
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- X-Scissor
+- Solar Blade
+- Wide Guard
+
+Donphan @ Clear Amulet
+Adamant Nature
+Ability: Sturdy
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Rock Slide
+- Fire Fang
+- Sunny Day
+
+Incineroar @ Sitrus Berry
+Careful Nature
+Ability: Intimidate
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Throat Chop
+- Parting Shot
+- Fake Out
+
+Scovillain @ Scovillainite
+Bold Nature
+Ability: Chlorophyll
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Flamethrower
+- Leech Seed
+- Rage Powder
 
 === TRAINER_PBL_MATT_BOSS_30 ===
 Name: Matt
@@ -6159,7 +6432,124 @@ Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
-Bulbasaur
+Pelipper @ Damp Rock
+Timid Nature
+Ability: Drizzle
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Hurricane
+- Wide Guard
+- Rain Dance
+
+Perrserker @ Chople Berry
+Careful Nature
+Ability: Steely Spirit
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Iron Head
+- Close Combat
+- Play Rough
+
+Floatzel @ Clear Amulet
+Jolly Nature
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wave Crash
+- Ice Spinner
+- Flip Turn
+- Rain Dance
+
+Dragalge @ Assault Vest
+Modest Nature
+Ability: Adaptability
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Dragon Pulse
+- Scald
+- Electroweb
+
+Eelektross @ Eelektrossite
+Modest Nature
+Ability: Levitate
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Muddy Water
+- Giga Drain
+- Electroweb
+
+=== TRAINER_PBL_MATT_BOSS_30 ===
+Name: Matt
+Class: Aqua Admin
+Pic: Aqua Admin M
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Pelipper @ Damp Rock
+Timid Nature
+Ability: Drizzle
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Hurricane
+- Wide Guard
+- Rain Dance
+
+Perrserker @ Chople Berry
+Careful Nature
+Ability: Steely Spirit
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Iron Head
+- Close Combat
+- Play Rough
+
+Floatzel @ Clear Amulet
+Jolly Nature
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wave Crash
+- Ice Spinner
+- Flip Turn
+- Rain Dance
+
+Dragalge @ Assault Vest
+Modest Nature
+Ability: Adaptability
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Dragon Pulse
+- Scald
+- Electroweb
+
+Huntail @ Focus Sash
+Jolly Nature
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Tail
+- Crunch
+- Facade
+- Shell Smash
+
+Eelektross @ Eelektrossite
+Modest Nature
+Ability: Levitate
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Muddy Water
+- Giga Drain
+- Electroweb
 
 === TRAINER_PBL_SHELLY_BOSS_30 ===
 Name: Shelly
@@ -6169,7 +6559,378 @@ Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
-Bulbasaur
+Crawdaunt @ Covert Cloak
+Adamant Nature
+Ability: Adaptability
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Crabhammer
+- Close Combat
+- Aqua Jet
+
+Armaldo @ Life Orb
+Jolly Nature
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- X-Scissor
+- Aqua Tail
+- Aqua Jet
+
+Escavalier @ Clear Amulet
+Brave Nature
+Ability: Overcoat
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Iron Head
+- Drill Run
+- Close Combat
+
+Cloyster @ White Herb
+Careful Nature
+Ability: Skill Link
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Spear
+- Rock Blast
+- Liquidation
+- Shell Smash
+
+Golisopod @ Golisopite
+Adamant Nature
+Ability: Emergency Exit
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leech Life
+- Iron Head
+- Liquidation
+- Drill Run
+
+=== TRAINER_PBL_SHELLY_BOSS_30 ===
+Name: Shelly
+Class: Aqua Admin
+Pic: Aqua Admin F
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Crawdaunt @ Covert Cloak
+Adamant Nature
+Ability: Adaptability
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Crabhammer
+- Close Combat
+- Aqua Jet
+
+Armaldo @ Life Orb
+Jolly Nature
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- X-Scissor
+- Aqua Tail
+- Aqua Jet
+
+Escavalier @ Clear Amulet
+Brave Nature
+Ability: Overcoat
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Megahorn
+- Iron Head
+- Drill Run
+- Close Combat
+
+Cloyster @ White Herb
+Careful Nature
+Ability: Skill Link
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Spear
+- Rock Blast
+- Liquidation
+- Shell Smash
+
+Gorebyss @ Focus Sash
+Timid Nature
+Ability: Swift Swim
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Muddy Water
+- Ice Beam
+- Shell Smash
+
+Golisopod @ Golisopite
+Adamant Nature
+Ability: Emergency Exit
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leech Life
+- Iron Head
+- Liquidation
+- Drill Run
+
+=== TRAINER_PBL_MARS_BOSS_30 ===
+Name: Mars
+Class: Galactic Commander
+Pic: Mars
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+
+Purugly @ Life Orb
+Jolly Nature
+Ability: Defiant
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Double-Edge
+- Knock Off
+- Hypnosis
+
+Bronzong @ Mental Herb
+Sassy Nature
+Ability: Levitate
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heavy Slam
+- Hypnosis
+- Gravity
+- Trick Room
+
+Gigalith @ Weakness Policy
+Brave Nature
+Ability: Sand Stream
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Stone Edge
+- Heavy Slam
+- Wide Guard
+
+Beheeyem @ Kasib Berry
+Quiet Nature
+Ability: Analytic
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Gravity
+- Trick Room
+
+Sableye @ Sablenite
+Relaxed Nature
+Ability: Stall
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dark Pulse
+- Recover
+- Calm Mind
+- Will-O-Wisp
+
+=== TRAINER_PBL_MARS_BOSS_30 ===
+Name: Mars
+Class: Galactic Commander
+Pic: Mars
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Purugly @ Life Orb
+Jolly Nature
+Ability: Defiant
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Double-Edge
+- Knock Off
+- Hypnosis
+
+Bronzong @ Mental Herb
+Sassy Nature
+Ability: Levitate
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heavy Slam
+- Hypnosis
+- Gravity
+- Trick Room
+
+Gigalith @ Weakness Policy
+Brave Nature
+Ability: Sand Stream
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Stone Edge
+- Heavy Slam
+- Wide Guard
+
+Beheeyem @ Kasib Berry
+Quiet Nature
+Ability: Analytic
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Gravity
+- Trick Room
+
+Farigiraf @ Sitrus Berry
+Relaxed Nature
+Ability: Armor Tail
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hyper Voice
+- Psychic
+- Gravity
+- Trick Room
+
+Sableye @ Sablenite
+Relaxed Nature
+Ability: Stall
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dark Pulse
+- Recover
+- Calm Mind
+- Will-O-Wisp
+
+=== TRAINER_PBL_JUPITER_BOSS_30 ===
+Name: Jupiter
+Class: Galactic Commander
+Pic: Jupiter
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+
+Aromatisse @ Covert Cloak
+Relaxed Nature
+Ability: Aroma Veil
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Moonblast
+- Heal Pulse
+- Helping Hand
+- Trick Room
+
+Skuntank @ Clear Amulet
+Brave Nature
+Ability: Aftermath
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sucker Punch
+- Gunk Shot
+- Fire Blast
+- Play Rough
+
+Gastrodon @ Rindo Berry
+Quiet Nature
+Ability: Storm Drain
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Sleep Talk
+
+Tangrowth @ Assault Vest
+Sassy Nature
+Ability: Regenerator
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Knock Off
+- Sludge Bomb
+- Focus Blast
+
+Slowbro @ Slowbronite
+Sassy Nature
+Ability: Own Tempo
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Psyshock
+- Recover
+- Trick Room
+
+=== TRAINER_PBL_JUPITER_BOSS_30 ===
+Name: Jupiter
+Class: Galactic Commander
+Pic: Jupiter
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Aromatisse @ Covert Cloak
+Relaxed Nature
+Ability: Aroma Veil
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Moonblast
+- Heal Pulse
+- Helping Hand
+- Trick Room
+
+Skuntank @ Clear Amulet
+Brave Nature
+Ability: Aftermath
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sucker Punch
+- Gunk Shot
+- Fire Blast
+- Play Rough
+
+Gastrodon @ Rindo Berry
+Quiet Nature
+Ability: Storm Drain
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Sleep Talk
+
+Tangrowth @ Assault Vest
+Sassy Nature
+Ability: Regenerator
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Knock Off
+- Sludge Bomb
+- Focus Blast
+
+Dusknoir @ Colbur Berry
+Brave Nature
+Ability: Pressure
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poltergeist
+- Hammer Arm
+- Gravity
+- Trick Room
+
+Slowbro @ Slowbronite
+Sassy Nature
+Ability: Own Tempo
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Psyshock
+- Recover
+- Trick Room
 
 === TRAINER_PBL_ARCHER_BOSS_30 ===
 Name: Archer
@@ -6179,7 +6940,134 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
-Bulbasaur
+Scrafty @ Clear Amulet
+Adamant Nature
+Ability: Intimidate
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Drain Punch
+- Ice Punch
+- Fake Out
+
+Corviknight @ Occa Berry
+Careful Nature
+Ability: Mirror Armor
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Body Press
+- Iron Defense
+- Tailwind
+
+Inteleon @ Scope Lens
+Timid Nature
+Ability: Sniper
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Snipe Shot
+- Ice Beam
+- Dark Pulse
+- Icy Wind
+
+Decidueye @ Colbur Berry
+Jolly Nature
+Ability: Long Reach
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spirit Shackle
+- Leaf Blade
+- Shadow Sneak
+- Brave Bird
+
+Toxicroak @ Assault Vest
+Adamant Nature
+Ability: Poison Touch
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Poison Jab
+- Knock Off
+- Ice Punch
+
+Houndoom @ Houndoominite
+Timid Nature
+Ability: Flash Fire
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Dark Pulse
+- Heat Wave
+- Sludge Bomb
+
+=== TRAINER_PBL_ARCHER_BOSS_30 ===
+Name: Archer
+Class: Rainbow Rocket Executive
+Pic: Archer
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Scrafty @ Clear Amulet
+Adamant Nature
+Ability: Intimidate
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Drain Punch
+- Ice Punch
+- Fake Out
+
+Corviknight @ Occa Berry
+Careful Nature
+Ability: Mirror Armor
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Body Press
+- Iron Defense
+- Tailwind
+
+Inteleon @ Scope Lens
+Timid Nature
+Ability: Sniper
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Snipe Shot
+- Ice Beam
+- Dark Pulse
+- Icy Wind
+
+Decidueye @ Colbur Berry
+Jolly Nature
+Ability: Long Reach
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spirit Shackle
+- Leaf Blade
+- Shadow Sneak
+- Brave Bird
+
+Okidogi @ Assault Vest
+Adamant Nature
+Ability: Guard Dog
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Poison Jab
+- Knock Off
+- High Horsepower
+
+Houndoom @ Houndoominite
+Timid Nature
+Ability: Flash Fire
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Dark Pulse
+- Heat Wave
+- Sludge Bomb
 
 === TRAINER_PBL_ARIANA_BOSS_30 ===
 Name: Ariana
@@ -6189,7 +7077,134 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
-Bulbasaur
+Gliscor @ Covert Cloak
+Jolly Nature
+Ability: Hyper Cutter
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Dual Wingbeat
+- Crabhammer
+- Tailwind
+
+Gothitelle @ Colbur Berry
+Timid Nature
+Ability: Competitive
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Thunderbolt
+- Grass Knot
+
+Vileplume @ Assault Vest
+Bold Nature
+Ability: Effect Spore
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Pollen Puff
+
+Honchkrow @ Clear Amulet
+Naive Nature
+Ability: Moxie
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Dark Pulse
+- Superpower
+- Tailwind
+
+Arbok @ Life Orb
+Jolly Nature
+Ability: Intimidate
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Knock Off
+- Stomping Tantrum
+- Aqua Tail
+
+Mawile @ Mawilite
+Adamant Nature
+Ability: Intimidate
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Play Rough
+- Iron Head
+- Rock Slide
+- Knock Off
+
+=== TRAINER_PBL_ARIANA_BOSS_30 ===
+Name: Ariana
+Class: Rainbow Rocket Executive
+Pic: Ariana
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
+
+Gliscor @ Covert Cloak
+Jolly Nature
+Ability: Hyper Cutter
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Dual Wingbeat
+- Crabhammer
+- Tailwind
+
+Gothitelle @ Colbur Berry
+Timid Nature
+Ability: Competitive
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Thunderbolt
+- Grass Knot
+
+Vileplume @ Assault Vest
+Bold Nature
+Ability: Effect Spore
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Pollen Puff
+
+Honchkrow @ Clear Amulet
+Naive Nature
+Ability: Moxie
+Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Dark Pulse
+- Superpower
+- Tailwind
+
+Fezandipiti @ Life Orb
+Jolly Nature
+Ability: Toxic Chain
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Play Rough
+- Brave Bird
+- Tailwind
+
+Mawile @ Mawilite
+Adamant Nature
+Ability: Intimidate
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Play Rough
+- Iron Head
+- Rock Slide
+- Knock Off
 
 === TRAINER_PBL_GABRIEL ===
 Name: Gabriel

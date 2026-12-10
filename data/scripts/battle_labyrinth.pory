@@ -826,10 +826,14 @@ script EventScript_Notebook_ZoneInfo {
 		case 25:
 			msgbox(format("{COLOR GREEN}Zone 24{COLOR DARK_GRAY} is a valley of badlands and its surrounding cliffs, while {COLOR GREEN}Zone 25{COLOR DARK_GRAY} is a tower from ancient times."))
 		case 26:
+			msgbox(format("{COLOR GREEN}Zone 26{COLOR DARK_GRAY} is an abandoned grocery store."))
 		case 27:
 		case 28:
+			msgbox(format("{COLOR GREEN}Zone 27{COLOR DARK_GRAY} is a hike leading up to {COLOR GREEN}Zone 28{COLOR DARK_GRAY}, a massive volcano."))
 		case 29:
+			msgbox(format("{COLOR GREEN}Zone 29{COLOR DARK_GRAY} is a dance theater."))
 		case 30:
+			msgbox(format("{COLOR GREEN}Zone 30{COLOR DARK_GRAY} is a corporate headquarters."))
 		case 31:
 		case 32:
 		case 33:
@@ -1044,6 +1048,10 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_21)
 			}
+			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				helpwindow(HELP_NOTEBOOK_OPTIONAL_21)
+			}
 		case 22:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_22_BRUTAL)
@@ -1099,6 +1107,35 @@ script EventScript_Notebook_ZoneInfo {
 				helpwindow(HELP_NOTEBOOK_BOSS_29)
 			}
 		case 30:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_PROTON_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_PROTON)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET)
+			}
 		case 31:
 		case 32:
 		case 33:
@@ -3427,6 +3464,15 @@ script EventScript_Honchkrow {
 	faceplayer
 	playmoncry(SPECIES_HONCHKROW, CRY_MODE_NORMAL)
 	msgbox(format("Krow!"))
+	waitmoncry
+	release
+}
+
+script EventScript_Obstagoon {
+	lock
+	faceplayer
+	playmoncry(SPECIES_OBSTAGOON, CRY_MODE_NORMAL)
+	msgbox(format("Obsta!"))
 	waitmoncry
 	release
 }
