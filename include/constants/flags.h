@@ -2025,10 +2025,10 @@ enum CustomItemFlags {
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)
 #define FLAG_DAILY_UNOWN_RECEIVED                   (DAILY_FLAGS_START + 0x3)  // Unused Flag
 #define FLAG_DAILY_ZONE13B_POKEBALL_RECEIVED        (DAILY_FLAGS_START + 0x4)  // Unused Flag
-#define FLAG_UNUSED_0x925                           (DAILY_FLAGS_START + 0x5)  // Unused Flag
-#define FLAG_UNUSED_0x926                           (DAILY_FLAGS_START + 0x6)  // Unused Flag
-#define FLAG_UNUSED_0x927                           (DAILY_FLAGS_START + 0x7)  // Unused Flag
-#define FLAG_UNUSED_0x928                           (DAILY_FLAGS_START + 0x8)  // Unused Flag
+#define FLAG_DAILY_ZONE30_DITTO_ROCKET              (DAILY_FLAGS_START + 0x5)  // Unused Flag
+#define FLAG_DAILY_ZONE30_DITTO_MAGMA               (DAILY_FLAGS_START + 0x6)  // Unused Flag
+#define FLAG_DAILY_ZONE30_DITTO_AQUA                (DAILY_FLAGS_START + 0x7)  // Unused Flag
+#define FLAG_DAILY_ZONE30_DITTO_GALACTIC            (DAILY_FLAGS_START + 0x8)  // Unused Flag
 #define FLAG_UNUSED_0x929                           (DAILY_FLAGS_START + 0x9)  // Unused Flag
 #define FLAG_DAILY_PICKED_LOTO_TICKET               (DAILY_FLAGS_START + 0xA)
 #define FLAG_DAILY_ROUTE_114_RECEIVED_BERRY         (DAILY_FLAGS_START + 0xB)

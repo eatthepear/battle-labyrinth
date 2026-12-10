@@ -520,3 +520,18 @@ script Zone30A_EventScript_Random1 {
 	release
 	end
 }
+
+script Zone30_EventScript_Ditto {
+	lock
+	faceplayer
+	waitse
+	message(format("Ditto!"))
+	playmoncry(SPECIES_DITTO, CRY_MODE_ENCOUNTER)
+	delay(40)
+	waitmoncry
+	setwildbattle_pbl(SPECIES_DITTO, 50, ITEM_NONE, NUM_NATURES, 32, 0)
+	setflag(FLAG_SYS_CTRL_OBJ_DELETE)
+	dowildbattle
+	clearflag(FLAG_SYS_CTRL_OBJ_DELETE)
+	goto(Common_EventScript_RemoveStaticPokemon)
+}
