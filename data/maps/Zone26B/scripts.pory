@@ -22,6 +22,7 @@ script Zone26B_EventScript_InteractComputerLeft {
 	hidefollower
     msgbox(format("{PLAYER} turned on the computer.\pThe screen's flickering intensified!"))
 	closemessage
+	call(EventScript_HealPreBoss)
 	setflag(FLAG_SYS_NO_RUNNING)
 	setflag(FLAG_SYS_NO_CATCHING)
 	setflag(FLAG_SYS_SMART_WILD_AI_ON)

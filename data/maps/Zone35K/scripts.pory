@@ -16,13 +16,16 @@ mapscripts Zone35K_MapScripts {
 
 script Zone35K_EventScript_EnterRoom {
 	lockall
+	call(EventScript_HealPreBoss)
 	applymovement(LOCALID_PLAYER, Common_Movement_WalkUp5)
 	waitmovement(0)
     playbgm(MUS_DP_ENCOUNTER_CHAMPION, FALSE)
 	delay(40)
 	setspeaker("Cynthia")
 	msgbox(format("One look at you tells me many things about you.\pTogether, you and your Pokémon overcame all the challenges you faced, however difficult.\pIt means that you've triumphed over any personal weaknesses, too.\pThe power you learned…\pI can feel it emanating from you.\pThat's enough talking.\pLet's get on with why you're here.\pAs the Pokémon League Champion, I accept your challenge!\pThere won't be any letup from me!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	trainerbattle_no_intro(TRAINER_PBL_CYNTHIA_BOSS_35, format("…Just a few moments ago, you were the most powerful challenger.\pAnd just now, you became the most powerful of all the Trainers.\pYou are now the newest Champion!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	playse(SE_DOOR)
 	setmetatile(6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE)
 	setmetatile(6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE)

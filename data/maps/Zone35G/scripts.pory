@@ -24,9 +24,12 @@ script Zone35G_EventScript_Koga {
 	faceplayer
 	playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
     if (flag(FLAG_BEAT_BOSS_35_KOGA) == FALSE) {
+        call(EventScript_HealPreBoss)
         setspeaker("NAME")
         msgbox(format("LET'S BATTLE!"))
+	    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	    trainerbattle_no_intro(TRAINER_PBL_KOGA_BOSS_35, format("DEFEAT!"))
+	    clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
         setflag(FLAG_BEAT_BOSS_35_KOGA)
         call(PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles)
     }
