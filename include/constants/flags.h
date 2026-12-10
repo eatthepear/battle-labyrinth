@@ -225,6 +225,7 @@ enum CustomScriptsFlags {
     FLAG_ZONE18A_DOCTOR_USED, // move on full release
     FLAG_ZONE24A_DOCTOR_USED, // move on full release
     FLAG_ZONE28B_DOCTOR_USED, // move on full release
+    FLAG_ZONE30A_NUZLOCKE_BOUGHT_POKEMON, // move on full release
 };
 
 // Hidden Items
