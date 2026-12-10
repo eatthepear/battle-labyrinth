@@ -54,7 +54,7 @@ script Zone30G_EventScript_Serena {
 script Zone30G_EventScript_Jupiter {
     lock
     faceplayer
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Ugh! That idiot {COLOR BLUE}Mars{COLOR DARK_GRAY}! She's so annoying… annoyingly cute…\pUgh, what am I saying? Get out of my face, kid!"))
     release
     end
 }
@@ -62,7 +62,7 @@ script Zone30G_EventScript_Jupiter {
 script Zone30G_EventScript_Mars {
     lock
     faceplayer
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Grr… {COLOR BLUE}Jupiter{COLOR DARK_GRAY} is so mean! It makes me just… want her approval and attention?\pWhat am I saying? You didn't hear anything!"))
     release
     end
 }
@@ -107,7 +107,7 @@ script Zone30G_EventScript_TagBattle {
     msgbox(format("{COLOR BLUE}Mars{COLOR DARK_GRAY}! Shut your yapping! You always talk too much!"))
 	turnobject(LOCALID_MARS_30G, DIR_WEST)
     setspeaker("Mars")
-    msgbox(format("You're not any better! Master Cyrus is always complaining about how you're all talk, no bite!\pStop talking to me, and focus on this battle!"))
+    msgbox(format("You're not any better! Master {COLOR BLUE}Cyrus{COLOR DARK_GRAY} is always complaining about how you're all talk, no bite!\pStop talking to me, and focus on this battle!"))
     setspeaker("Jupiter")
     msgbox(format("Grr… As much as I hate to admit it, you're right…"))
 	turnobject(LOCALID_JUPITER_30G, DIR_SOUTH)

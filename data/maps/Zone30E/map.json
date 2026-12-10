@@ -25,7 +25,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Zone30_EventScript_AquaGrunt_5",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
@@ -38,7 +38,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Zone30_EventScript_AquaGrunt_6",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_F",
@@ -51,7 +51,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "5",
       "script": "Zone30_EventScript_AquaGrunt_7",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_F",
@@ -64,7 +64,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "5",
       "script": "Zone30_EventScript_AquaGrunt_8",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "local_id": "LOCALID_SHELLY_30E",
@@ -78,7 +78,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone30E_EventScript_Shelly",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "local_id": "LOCALID_MATT_30E",
@@ -92,7 +92,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone30E_EventScript_Matt",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     }
   ],
   "warp_events": [

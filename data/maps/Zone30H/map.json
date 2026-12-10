@@ -25,7 +25,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "Zone30_EventScript_RocketGrunt_3",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_M",
@@ -38,7 +38,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "Zone30_EventScript_RocketGrunt_4",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_M",
@@ -51,7 +51,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "Zone30_EventScript_RocketGrunt_5",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_M",
@@ -64,7 +64,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "Zone30_EventScript_RocketGrunt_6",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_F",
@@ -77,7 +77,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "Zone30_EventScript_RocketGrunt_7",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_F",
@@ -90,7 +90,7 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "Zone30_EventScript_RocketGrunt_8",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "local_id": "LOCALID_ARCHER_30H",
@@ -104,7 +104,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "local_id": "LOCALID_ARIANA_30H",
@@ -118,7 +118,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NULL",
-      "flag": "0"
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(PORYGON)",

@@ -115,100 +115,163 @@ script Zone30H_EventScript_TagBattle {
 	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
 		case 1:
 			setspeaker("Blue")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("There they are! Hey, you two! Quit your evil-doing, or whatever!"))
 		case 2:
 			setspeaker("Wally")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("Oh, there they are… Um… Stop, bad people!"))
 		case 3:
 			setspeaker("Serena")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("There! That's them! {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, your evil deeds are at an end!"))
 	}
     setspeaker("Archer")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Oh! So, the intruders made it all the way here.\p{COLOR GREEN}Team Magma{COLOR DARK_GRAY}, {COLOR GREEN}Team Aqua{COLOR DARK_GRAY}, {COLOR GREEN}Team Galactic{COLOR DARK_GRAY}… Useless all of them, useless!"))
     setspeaker("Ariana")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("Now now, {COLOR BLUE}Archer{COLOR DARK_GRAY}, let's just relish in the fact that we can give them a proper thrashing now."))
 	closemessage
 	applymovement(LOCALID_CAMERA, Common_Movement_WalkDown3)
 	applymovement(LOCALID_ARCHER_30H, Zone30H_Movement_Archer_WalkDown)
 	applymovement(LOCALID_ARIANA_30H, Zone30H_Movement_Ariana_WalkDown)
 	waitmovement(0)
 	special(RemoveCameraObject)
-    setspeaker("Archer")
-    msgbox(format("DIALOGUE!"))
-    setspeaker("Ariana")
-    msgbox(format("DIALOGUE!"))
 	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
 		case 1:
 			setspeaker("Blue")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("{PLAYER}! Let's take them on!"))
 		case 2:
 			setspeaker("Wally")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("{PLAYER}! I trust you, just like I hope you trust me!"))
 		case 3:
 			setspeaker("Serena")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("{PLAYER}! I've got your back!"))
 	}
+    setspeaker("Archer")
+    msgbox(format("I have been with {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} since the beginning.\pI was there when our leader, {COLOR BLUE}Giovanni{COLOR DARK_GRAY}, created history by building the first multiuniversal travel machine.\pI was there when he used it to conquere {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s first world, the first of many.\pI have seen many things, defeated many foes, but never witnessed children standing up to me this way.\pYour journey ends here, trainer. There's no coming back."))
+    setspeaker("Ariana")
+    msgbox(format("With the might of a thousand conquered worlds in our grasp, you stand no chance.\pThere is no one in the whole multiverse that can stand up to {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} anymore.\pLeast of all, you.\pNow, it's good that you made this far, yes.\pI can finally take my long awaited revenge on you.\pPrepare to be annihilated!"))
     call(EventScript_HealPreBoss)
 	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
 		case 1:
-    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_BLUE_30)
+    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("No! Forgive me, Giovanni!"), TRAINER_PBL_ARIANA_BOSS_30, format("Aaaieeeee! This can't be happening!"), PARTNER_PBL_BLUE_30)
 		case 2:
-    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_WALLY_30)
+    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("No! Forgive me, Giovanni!"), TRAINER_PBL_ARIANA_BOSS_30, format("Aaaieeeee! This can't be happening!"), PARTNER_PBL_WALLY_30)
 		case 3:
-    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("DEFEATED 1!"), TRAINER_PBL_ARIANA_BOSS_30, format("DEFEATED 2!"), PARTNER_PBL_SERENA_30)
+    		multi_2_vs_2(TRAINER_PBL_ARCHER_BOSS_30, format("No! Forgive me, Giovanni!"), TRAINER_PBL_ARIANA_BOSS_30, format("Aaaieeeee! This can't be happening!"), PARTNER_PBL_SERENA_30)
 	}
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Archer")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("No! Impossible! How could this happen?"))
     setspeaker("Ariana")
-    msgbox(format("DIALOGUE!"))
+    msgbox(format("We lost… Even with our superior resources…\pTake this, children. A souvenir for you. A mere fragment of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s power."))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_MASTER_BALL)
 	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
 		case 1:
 			setspeaker("Blue")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("Woah! A Master Ball! Wait, this is a fragment of {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s power?\pHow many of these things do you have?"))
 		case 2:
 			setspeaker("Wally")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("What? A Master Ball?\pThose are supposed to be one of a kind, only one in the world!"))
 		case 3:
 			setspeaker("Serena")
-			msgbox(format("DIALOGUE!"))
+			msgbox(format("Huh? A Master Ball?\pDoes that mean… {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} has many of these?"))
 	}
     setspeaker("Archer")
-    msgbox(format("DIALOGUE!"))
-    setspeaker("Ariana")
-    msgbox(format("DIALOGUE!"))
-	closemessage
-	applymovement(LOCALID_ARCHER_30H, Common_Movement_WalkLeft)
-	applymovement(LOCALID_ARIANA_30H, Common_Movement_WalkRight)
+    msgbox(format("Foolish children. {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} has the resources of a thousand worlds.\pNow, I will sound the retreat. This building is lost."))
+	applymovement(LOCALID_ARCHER_30H, Common_Movement_WalkLeft2)
+	waitmovement(0)
+	setspeaker("Archer")
+    msgbox(format("Attention {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, all {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} members.\pRetreat to the {COLOR GREEN}Castle{COLOR DARK_GRAY}, effective immediately.\pAll Card Keys have been remotely given access to all floors for a faster evacuation.\pDo it now, in the name of our leader {COLOR BLUE}Giovanni{COLOR DARK_GRAY}."))
+	applymovement(LOCALID_ARCHER_30H, Common_Movement_WalkRight2)
 	waitmovement(0)
 	turnobject(LOCALID_ARCHER_30H, DIR_SOUTH)
-	turnobject(LOCALID_ARIANA_30H, DIR_SOUTH)
-	facefollowernpc
-	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
-		case 1:
-			setspeaker("Blue")
-			msgbox(format("DIALOGUE!"))
-		case 2:
-			setspeaker("Wally")
-			msgbox(format("DIALOGUE!"))
-		case 3:
-			setspeaker("Serena")
-			msgbox(format("DIALOGUE!"))
-	}
+    setspeaker("Ariana")
+    msgbox(format("Know that {COLOR GREEN}Rainbow Rocket Co.{COLOR DARK_GRAY} is just our corporate headquarters.\pIf you truly want to stop {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}, then come to {COLOR GREEN}Rainbow Rocket Castle{COLOR DARK_GRAY}.\pThe Bosses will be waiting."))
 	closemessage
-	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
-	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30H_Movement_Partner_Leave)
-	waitmovement(0)
+	fadescreenswapbuffers(FADE_TO_BLACK)
     destroyfollowernpc
+	removeobject(LOCALID_ARCHER_30H)
+	removeobject(LOCALID_ARIANA_30H)
 	setflag(FLAG_BEAT_BOSS_30_ROCKET)
+	settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_1)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_2)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_3)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_4)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_5)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_6)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_7)
+    settrainerflag(TRAINER_PBL_AQUA_GRUNT_30_8)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_1)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_2)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_3)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_4)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_5)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_6)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_7)
+    settrainerflag(TRAINER_PBL_MAGMA_GRUNT_30_8)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_1)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_2)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_3)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_4)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_5)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_6)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_7)
+    settrainerflag(TRAINER_PBL_GALACTIC_GRUNT_30_8)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_1)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_2)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_3)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_4)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_5)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_6)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_7)
+    settrainerflag(TRAINER_PBL_ROCKET_GRUNT_30_8)
+	clearflag(FLAG_HIDE_ZONE30H_SERENA)
+	clearflag(FLAG_HIDE_ZONE30H_BLUE)
+	clearflag(FLAG_HIDE_ZONE30H_WALLY)
+	addobject(LOCALID_BLUE_ZONE30H)
+	addobject(LOCALID_WALLY_ZONE30H)
+	addobject(LOCALID_SERENA_ZONE30H)
+	setobjectxy(LOCALID_BLUE_ZONE30H, 3, 8)
+	setobjectxy(LOCALID_WALLY_ZONE30H, 4, 8)
+	setobjectxy(LOCALID_SERENA_ZONE30H, 5, 8)
+	turnobject(LOCALID_BLUE_ZONE30H, DIR_SOUTH)
+	turnobject(LOCALID_WALLY_ZONE30H, DIR_SOUTH)
+	turnobject(LOCALID_SERENA_ZONE30H, DIR_SOUTH)
+	fadescreenswapbuffers(FADE_FROM_BLACK)
+	setspeaker("Blue")
+	msgbox(format("Looks like they fled! Haha, yeah, run!"))
+	setspeaker("Wally")
+	msgbox(format("Somehow, that's not surprising…"))
+	setspeaker("Serena")
+	msgbox(format("Evil always runs away from good!"))
+	closemessage
+	delay(16)
+	setspeaker("Blue")
+	msgbox(format("So until we find their Castle, there's really nothing to do, yeah? Just continue forward?"))
+	setspeaker("Serena")
+	msgbox(format("We can always prepare, and grow stronger as trainers. I heard the best place to do just that is {COLOR GREEN}Victory Road{COLOR DARK_GRAY}."))
+	setspeaker("Wally")
+	msgbox(format("Um… Sounds a little scary, but I think I can do it!"))
+	setspeaker("Blue")
+	msgbox(format("Yeah, I bet I'll get through it before all of you! The race is on!"))
+	setspeaker("Serena")
+	msgbox(format("I accept this challenge. It'll help me grow even more skilled as a trainer."))
+	setspeaker("Wally")
+	msgbox(format("Alright, I'll do my best. We'll see you there, {PLAYER}…"))
+	closemessage
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(LOCALID_BLUE_ZONE30H)
+	removeobject(LOCALID_WALLY_ZONE30H)
+	removeobject(LOCALID_SERENA_ZONE30H)
 	setflag(FLAG_HIDE_ZONE30H_GRUNTS)
 	setflag(FLAG_HIDE_ZONE30H_SERENA)
 	setflag(FLAG_HIDE_ZONE30H_BLUE)
 	setflag(FLAG_HIDE_ZONE30H_WALLY)
+	fadescreenswapbuffers(FADE_FROM_BLACK)
+	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30H_Movement_Partner_Leave)
+	waitmovement(0)
     setvar(VAR_ZONE_30_STATE, 9)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
@@ -277,13 +340,11 @@ script Zone30H_EventScript_SetupPartners {
 	waitmovement(0)
 	waitse
     setspeaker("Blue")
-    msgbox(format("Hey {PLAYER}! You're still struggling along back here?"))
-    setspeaker("Serena")
-    msgbox(format("{COLOR BLUE}Blue{COLOR DARK_GRAY}!\pBe nice!"))
-    setspeaker("Blue")
-    msgbox(format("Yeah yeah, good to see ya!"))
+    msgbox(format("{PLAYER}! You made it! Can't believe it, I thought you would have lost to some Grunt or something by now!"))
     setspeaker("Wally")
-    msgbox(format("Um… Hi, {PLAYER}."))
+    msgbox(format("Um… Hi, {PLAYER}. I made it up here too, if you can believe it."))
+    setspeaker("Serena")
+    msgbox(format("{PLAYER}, we made it to the top floor. Now we should go confront the two remaining Executives: {COLOR BLUE}Archer{COLOR DARK_GRAY} and {COLOR BLUE}Ariana{COLOR DARK_GRAY}. I've heard they're the most fearsome. Who do you feel most comfortable battling with?"))
 	setspeaker(SP_NAME_NONE)
     message(format("Choose your partner."))
     waitmessage
@@ -298,7 +359,7 @@ script Zone30H_EventScript_SetupPartners {
 			applymovement(LOCALID_BLUE_ZONE30H, Common_Movement_WalkDown)
 			waitmovement(0)
             setspeaker("Blue")
-            msgbox(format("Yeah, they don't stand a chance with us working together!"))
+            msgbox(format("Yeah, you think I'm the best, I knew it!"))
             setvar(VAR_ZONE_30_STATE_PARTNER, 1)
         case 2:
 			closemessage
@@ -306,7 +367,7 @@ script Zone30H_EventScript_SetupPartners {
 			applymovement(LOCALID_WALLY_ZONE30H, Zone30H_Movement_Wally_WalkMiddle)
 			waitmovement(0)
             setspeaker("Wally")
-            msgbox(format("Oh… really? You'd pick me? I'm honored, {PLAYER}… I won't let you down!"))
+            msgbox(format("Um… wow, {PLAYER}… I promise to stand by your side!"))
             setvar(VAR_ZONE_30_STATE_PARTNER, 2)
         case 3:
 			closemessage
@@ -314,16 +375,16 @@ script Zone30H_EventScript_SetupPartners {
 			applymovement(LOCALID_SERENA_ZONE30H, Zone30H_Movement_Serena_WalkMiddle)
 			waitmovement(0)
             setspeaker("Serena")
-            msgbox(format("Great! Let's team up, {PLAYER}! If we work together, I'm sure we'll win."))
+            msgbox(format("I think we make a good team, {PLAYER}! Let's finish this together!"))
             setvar(VAR_ZONE_30_STATE_PARTNER, 3)
         case 4:
         case MULTI_B_PRESSED:
 			setspeaker("Serena")
-			msgbox(format("Oh, {PLAYER}, if you're not ready, that's ok, if a bit disappointing…"))
-			setspeaker("Wally")
-			msgbox(format("Take your time, {PLAYER}…"))
+			msgbox(format("I suppose you need time to think about it…"))
 			setspeaker("Blue")
-			msgbox(format("Aww, {PLAYER} needs more time to prepare! We'll be here, waiting!"))
+			msgbox(format("{PLAYER}, that's lame! You should just pick me and get it over with!"))
+			setspeaker("Wally")
+			msgbox(format("Um… Okay, we'll be here…"))
 			closemessage
 			applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
 			waitmovement(0)
@@ -358,11 +419,11 @@ script Zone30H_EventScript_SetupPartners {
 	setobjectxyperm(LOCALID_GRUNT_30H_4, 27, 12)
 	setobjectxyperm(LOCALID_GRUNT_30H_5, 28, 11)
 	setspeaker("Grunts")
-	msgbox(format("WAHAHA!"))
+	msgbox(format("You're surrounded! There's no going back now! Grunts, attack!"))
 	switch (var(VAR_ZONE_30_STATE_PARTNER)) {
 		case 1:
 			setspeaker("Serena")
-			msgbox(format("I HOLD THEM OFF!"))
+			msgbox(format("Grunts! Let me take care of them!"))
 			closemessage
 			applymovement(LOCALID_SERENA_ZONE30H, Zone30H_Movement_Left_WalkDown)
 			waitmovement(0)
@@ -370,7 +431,7 @@ script Zone30H_EventScript_SetupPartners {
 			turnobject(LOCALID_GRUNT_30H_1, DIR_EAST)
 			turnobject(LOCALID_GRUNT_30H_3, DIR_WEST)
 			setspeaker("Wally")
-			msgbox(format("I HOLD THEM OFF!"))
+			msgbox(format("There are too many! I'll help you!"))
 			closemessage
 			applymovement(LOCALID_WALLY_ZONE30H, Zone30H_Movement_Right_WalkDown)
 			waitmovement(0)
@@ -379,11 +440,11 @@ script Zone30H_EventScript_SetupPartners {
 			setfollowernpc(LOCALID_BLUE_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_BLUE_30)
 			facefollowernpc
 			setspeaker("Blue")
-			msgbox(format("LETS GO!"))
+			msgbox(format("Looks like they're holding them off for us.\pLet's get moving!"))
 			closemessage
 		case 2:
 			setspeaker("Serena")
-			msgbox(format("I HOLD THEM OFF!"))
+			msgbox(format("Grunts! Let me take care of them!"))
 			closemessage
 			applymovement(LOCALID_SERENA_ZONE30H, Zone30H_Movement_Left_WalkDown)
 			waitmovement(0)
@@ -391,7 +452,7 @@ script Zone30H_EventScript_SetupPartners {
 			turnobject(LOCALID_GRUNT_30H_1, DIR_EAST)
 			turnobject(LOCALID_GRUNT_30H_3, DIR_WEST)
 			setspeaker("Blue")
-			msgbox(format("I HOLD THEM OFF!"))
+			msgbox(format("I'll handle these ones!"))
 			closemessage
 			applymovement(LOCALID_BLUE_ZONE30H, Zone30H_Movement_Right_WalkDown)
 			waitmovement(0)
@@ -400,11 +461,11 @@ script Zone30H_EventScript_SetupPartners {
 			setfollowernpc(LOCALID_WALLY_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_WALLY_30)
 			facefollowernpc
 			setspeaker("Wally")
-			msgbox(format("LETS GO!"))
+			msgbox(format("Um… we should go while they're holding off the Grunts…"))
 			closemessage
 		case 3:
 			setspeaker("Blue")
-			msgbox(format("I HOLD THEM OFF!"))
+			msgbox(format("I'll handle these ones!"))
 			closemessage
 			applymovement(LOCALID_BLUE_ZONE30H, Zone30H_Movement_Left_WalkDown)
 			waitmovement(0)
@@ -412,7 +473,7 @@ script Zone30H_EventScript_SetupPartners {
 			turnobject(LOCALID_GRUNT_30H_1, DIR_EAST)
 			turnobject(LOCALID_GRUNT_30H_3, DIR_WEST)
 			setspeaker("Wally")
-			msgbox(format("I HOLD THEM OFF!"))
+			msgbox(format("There are too many! I'll help you!"))
 			closemessage
 			applymovement(LOCALID_WALLY_ZONE30H, Zone30H_Movement_Right_WalkDown)
 			waitmovement(0)
@@ -421,7 +482,7 @@ script Zone30H_EventScript_SetupPartners {
 			setfollowernpc(LOCALID_SERENA_ZONE30H, FOLLOWER_NPC_FLAG_ALL, 0, PARTNER_PBL_SERENA_30)
 			facefollowernpc
 			setspeaker("Serena")
-			msgbox(format("LETS GO!"))
+			msgbox(format("Our friends seem to be handling themselves, let's move forward!"))
 			closemessage
 	}
 	fadedefaultbgm
@@ -437,7 +498,7 @@ script Zone30H_EventScript_Blue {
 		call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
 	}
 	setspeaker("Blue")
-	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("I'm gonna go fast, {PLAYER}! Don't hold me back!"), MSGBOX_AUTOCLOSE)
 	release
 	end
 }
@@ -450,7 +511,7 @@ script Zone30H_EventScript_Wally {
 		call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
 	}
 	setspeaker("Wally")
-	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Um… I hope I'm pulling my weight…"), MSGBOX_AUTOCLOSE)
 	release
 	end
 }
@@ -463,7 +524,7 @@ script Zone30H_EventScript_Serena {
 		call_if_eq(VAR_PUZZLE_DIFFICULTY, 2, EventScript_PuzzleSkip)
 	}
 	setspeaker("Serena")
-	msgbox(format("DIALOGUE!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Let's keep moving! Who knows what surprises they have in store for us."), MSGBOX_AUTOCLOSE)
 	release
 	end
 }
@@ -471,7 +532,7 @@ script Zone30H_EventScript_Serena {
 script Zone30H_EventScript_RocketGrunt {
 	lock
 	setspeaker("Grunt")
-	msgbox(format("HAHAHA!"), MSGBOX_AUTOCLOSE)
+	msgbox(format("Haha! There are far more of us than there are of you!"), MSGBOX_AUTOCLOSE)
 	release
 	end
 }
