@@ -3605,9 +3605,17 @@ static u32 GetTrainerMoneyToGive(u16 trainerId)
     {
         const struct TrainerMon *party = GetTrainerPartyFromId(trainerId);
         if (party == NULL)
+        {
             lastMonLevel = GetEndlessCandyLevelCap() - 2;
+        }
         else
+        {
             lastMonLevel = party[GetTrainerPartySizeFromId(trainerId) - 1].lvl;
+            if (lastMonLevel == 0) // i.e. ace of optional scaling trainer
+            {
+                lastMonLevel = GetCurrentLevelCap();
+            }
+        }
         trainerMoney = gTrainerClasses[GetTrainerClassFromId(trainerId)].money ?: 5;
 
         if (GetTrainerMugshotColorFromId(trainerId) == MUGSHOT_COLOR_GREEN) // i.e. it's a Boss but not a Leader, Admin, or Rival
