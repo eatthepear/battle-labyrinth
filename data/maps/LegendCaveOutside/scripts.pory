@@ -1,9 +1,26 @@
-mapscripts LegendCaveOutside_MapScripts {}
+mapscripts LegendCaveOutside_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION {
+		if (flag(FLAG_BEAT_BOSS_29)) {
+			setobjectxyperm(LOCALID_KIMONO_GIRL_LEGEND_CAVE, 15, 7)
+		}
+    }
+}
 
 script LegendCaveOutside_EventScript_KimonoGirl {
     lock
     faceplayer
-    msgbox(format("Greetings, young Trainer.\pThis mysterious cave is known as Legend Cave, for it seems to entice various Legendary Pokémon to visit.\pI cannot allow you to pass until you have completed the trial of the Kimono Girls."))
+    setspeaker("Kimono Girl")
+    msgbox(format("Greetings, young Trainer.\pThis mysterious cave is known as Legend Cave, for it seems to entice various Legendary Pokémon to visit."))
+    if (flag(FLAG_BEAT_BOSS_29)) {
+        msgbox(format("I cannot allow you to pass until you have completed the trial of the Kimono Girls."))
+    } else {
+        if ((var(VAR_LEGEND_CAVE_SPECIES) == 0) || (flag(FLAG_DAILY_LEGENDARY_SPAWNED) == TRUE)) {
+            msgbox(format("You have completed the trial of the Kimono Girls, so you are permitted to enter.\pThough there is no Legendary Pokémon present today. Perhaps wait until tomorrow."))
+            release
+            end
+        }
+        msgbox(format("You have completed the trial of the Kimono Girls, so you are permitted to enter.\pBe warned, Legendary Pokémon are not to be trifled with."))
+    }
     release
     end
 }
