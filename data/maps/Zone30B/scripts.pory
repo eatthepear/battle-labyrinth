@@ -55,7 +55,7 @@ script Zone30B_EventScript_Wally_Intro {
 	applymovement(LOCALID_WALLY_ZONE30B, Common_Movement_WalkDown2)
 	waitmovement(0)
 	setspeaker("Wally")
-	msgbox(format("Um… {PLAYER}, I bet you're a little surprised to see me here.\pThis place is full of bad guys, right? I wanted to help…\pSay, let's team up together… We can have safety in numbers…"))
+	msgbox(format("Um… Hi {PLAYER}, I bet you're a little surprised to see me here.\pThis place is full of bad guys, right? I wanted to help…\pSay, let's team up together… We can have safety in numbers…"))
 	closemessage
 	setspeaker(SP_NAME_NONE)
 	msgbox(format("{PLAYER} agreed to help {COLOR BLUE}Wally{COLOR DARK_GRAY}!"))

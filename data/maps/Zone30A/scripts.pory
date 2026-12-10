@@ -114,6 +114,9 @@ script Zone30A_EventScript_Proton {
 	playse(SE_PIN)
 	waitmovement(0)
 	waitse
+	setspeaker("Proton")
+	msgbox(format("You! I recognize you! What are you doing here?!"))
+	closemessage
 	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 	if (var(VAR_TEMP_0) == 5) {
 		applymovement(LOCALID_PROTON_30A, Common_Movement_WalkDown)
@@ -130,17 +133,21 @@ script Zone30A_EventScript_Proton {
 		waitmovement(0)
 	}
 	setspeaker("Proton")
-	msgbox(format("BATTLE!"))
+	msgbox(format("You little runt, snooping around in {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s corporate headquarters, who do you think you are?\pYou know, you messed me up real bad when I lost to you!\pEveryone thinks I'm now inferior to the other {COLOR GREEN}Executives{COLOR DARK_GRAY}. I've been left in the dust!\pBecause of you, my life is ruined! I'll get my revenge right here, right now!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_PROTON_BOSS_30, format("DEFEAT!"))
+	trainerbattle_no_intro(TRAINER_PBL_PROTON_BOSS_30, format("How could this happen again?!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Proton")
-	msgbox(format("ARGH!"))
+	msgbox(format("Argh! Idiot! Stupid! {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s worst {COLOR GREEN}Executive{COLOR DARK_GRAY}, that's who I am, losing to a kid like you!\pFine, you want to get through the building? Here! Take it!"))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_CARD_KEY)
 	setspeaker("Proton")
-	msgbox(format("RUN AWAY!"))
+	msgbox(format("Each suborganization for {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} has its own set of floors. That {COLOR GREEN}Card Key{COLOR DARK_GRAY} only has swipe access for this floor.\pIf you want to use it more, you'll have to get it upgraded, which only team Admins can do."))
+	closemessage
+	delay(16)
+	setspeaker("Proton")
+	msgbox(format("Ah, what am I doing, blabbering to you?\pYou'll regret entering {COLOR GREEN}Rainbow Rocket Co.{COLOR DARK_GRAY}\pTake this as your only warning!"))
     closemessage
 	if (var(VAR_TEMP_0) == 5) {
 		applymovement(LOCALID_PROTON_30A, Common_Movement_WalkUp)
