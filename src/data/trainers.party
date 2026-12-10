@@ -5627,7 +5627,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Sylveon
+Sylveon @ Fairy Feather
 Ability: Pixilate
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5646,7 +5646,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Glaceon
+Glaceon @ Occa Berry
 Ability: Snow Cloak
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5665,7 +5665,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Leafeon
+Leafeon @ Life Orb
 Ability: Chlorophyll
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5684,7 +5684,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Umbreon
+Umbreon @ Leftovers
 Ability: Synchronize
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5703,7 +5703,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Espeon
+Espeon @ Twisted Spoon
 Ability: Magic Bounce
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5722,7 +5722,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Flareon
+Flareon @ Toxic Orb
 Ability: Guts
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5741,7 +5741,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Jolteon
+Jolteon @ Magnet
 Ability: Volt Absorb
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5749,7 +5749,7 @@ Modest Nature
 - Thunderbolt
 - Alluring Voice
 - Shadow Ball
-- Substitute
+- Sleep Talk
 
 === TRAINER_PBL_KUNI_BOSS_29 ===
 Name: Kuni
@@ -5760,7 +5760,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
 
-Vaporeon
+Vaporeon @ Wacan Berry
 Ability: Water Absorb
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5768,7 +5768,7 @@ Sassy Nature
 - Scald
 - Ice Beam
 - Wish
-- Yawn
+- Acid Armor
 
 === TRAINER_PBL_AQUA_GRUNT_30_1 ===
 Name: Grunt
