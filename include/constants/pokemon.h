@@ -163,7 +163,7 @@ enum __attribute__((packed)) Stat
 #define METLOC_RECEIVED_UNOWN      0xF6
 #define METLOC_REVIVED_FOSSIL      0xF7
 // #define METLOC_ZONE10B_GIFT        0xF8
-#define METLOC_BOUGHT_EXPERIMENT   0xF9
+#define METLOC_ZONE_30_PORYGON   0xF9
 #define METLOC_BOUGHT_PIKA_CLONE   0xFA
 #define METLOC_BOUGHT_BUG          0xFB
 // #define METLOC_DAYCARE_GIVEAWAY    0xFC
