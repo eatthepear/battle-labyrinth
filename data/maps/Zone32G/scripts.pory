@@ -4,11 +4,11 @@ script Zone32G_EventScript_Blue {
 	lock
 	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 	if (var(VAR_TEMP_1) == 5) {
-		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
 		waitmovement(0)
 		turnobject(LOCALID_PLAYER, DIR_EAST)
 	} elif (var(VAR_TEMP_1) == 7) {
-		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
 		waitmovement(0)
 		turnobject(LOCALID_PLAYER, DIR_EAST)
 	}

@@ -2,37 +2,46 @@ mapscripts Zone32F_MapScripts {}
 
 script Zone32F_EventScript_Wally {
 	lock
-	faceplayer
-	playbgm(MUS_BW_FRIEND, TRUE)
-	setspeaker("Wally")
-	msgbox(format("Hi! My name's {COLOR BLUE}Wally{COLOR DARK_GRAY}.\pIf you want to go forward, you'll have to beat me!\pSo, are you ready for our battle?"), MSGBOX_YESNO)
-	if (var(VAR_RESULT) == NO) {
-	    setspeaker("Wally")
-		msgbox(format("Okay. You just let me know when you're ready!"))
-		closemessage
-		fadedefaultbgm
-		release
-		end
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_1) == 4) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkDown)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_EAST)
+	} elif (var(VAR_TEMP_1) == 6) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkUp)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_EAST)
 	}
-    setspeaker("Wally")
-	msgbox(format("Good luck!"))
+	playbgm(MUS_BW_FRIEND, TRUE)
+	applymovement(LOCALID_WALLY_32F, Common_Movement_WalkLeft4)
+	waitmovement(0)
+	setspeaker("Wally")
+	msgbox(format("Ah! {PLAYER}! I bet you must be surprised to see me in a place like this!\pIt was really all thanks to you that I could make it this far, {PLAYER}.\pIt was only because I lost to you back then that I could become even stronger.\pI'm sure that you and your Pokémon must have had to overcome a lot, too… To make it all the way here. Right, {PLAYER}?\pEveryone's grown so much… And now we'll get to see just what we all can do.\pStanding here facing you again gives me chills… …But I won't give up! I won't lose anymore.\pMy Pokémon have given me the courage and strength to fight. I have to win for their sake!\pSo get ready… Here I come!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_WALLY_BOSS_32, format("Defeat!"))
+	trainerbattle_no_intro(TRAINER_PBL_WALLY_BOSS_32, format("… I've lost…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Wally")
-	msgbox(format("I thought if I had a variety of types, I would be able to win.\pI guess there's more to battling than just having different Pokémon!\pAs a reward for beating me, take this TM!\pIt's useful for catching new Pokémon."))
+	msgbox(format("… … Arghhh!!!\p… … …Hah.\p{PLAYER}, you… And your Pokémon, too…\pThank you for not holding back when you battled against us… For not holding back when you beat us… And… Gallade… Everyone…. Thank you so much…\pI feel like I've been able to take another step forward thanks to you! Oh! I know! I'll give you this to keep. I hope it will always remind you of your battle with me… and with Gallade and the rest of my team."))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_HM_ROCK_SMASH)
+	giveitem(ITEM_CHOICE_BAND)
 	setspeaker("Wally")
-	msgbox(format("Good job! That was a great battle. I think I'll wait here for more challengers to pass through, you should go on ahead! I want to battle them all."))
+	msgbox(format("I couldn't beat you this time, {PLAYER}.\pBut I'll stay here and continue training.\pAnd one day… Look out! I swear I'll catch up to you one day!\pWhen I do, promise we'll battle again! That's a promise I intend to live up to!"))
 	closemessage
-	fadescreenswapbuffers(FADE_TO_BLACK)
+	applymovement(LOCALID_WALLY_32F, Zone32F_Movement_Wally_WalkAway)
+	waitmovement(0)
 	removeobject(LOCALID_WALLY_32F)
 	setflag(FLAG_BEAT_BOSS_32_WALLY)
-	fadescreenswapbuffers(FADE_FROM_BLACK)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
+    setvar(VAR_ZONE_32_STATE, 1)
 	releaseall
 	end
+}
+
+movement Zone32F_Movement_Wally_WalkAway {
+	walk_up
+	walk_left * 5
+	walk_down
+	walk_left * 4
 }
