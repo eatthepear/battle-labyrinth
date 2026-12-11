@@ -2509,12 +2509,12 @@ static u32 CheckTargetTypeEffectiveness(enum BattlerId battler)
 static void MoveSelectionDisplayMoveEffectiveness(u32 foeEffectiveness, enum BattlerId battler)
 {
     static const u8 noIcon[] =  _("");
-    static const u8 effectiveIcon[] =  _("{CIRCLE_HOLLOW}{COLOR LIGHT_GREEN}1x");
-    static const u8 extremeleyEffectiveIcon[] =  _("{STAR}{COLOR GREEN}4x");
-    static const u8 superEffectiveIcon[] =  _("{CIRCLE_DOT}{COLOR GREEN}2x");
-    static const u8 notVeryEffectiveIcon[] =  _("{TRIANGLE}{COLOR RED}.5x");
-    static const u8 mostlyIneffectiveIcon[] =  _("{TRIANGLE_UPSIDE_DOWN}{COLOR RED}.25x");
-    static const u8 immuneIcon[] =  _("{BIG_MULT_X}{COLOR LIGHT_GRAY}0x");
+    static const u8 effectiveIcon[] =  _("{COLOR LIGHT_GREEN}1x");
+    static const u8 extremeleyEffectiveIcon[] =  _("{COLOR GREEN}4x");
+    static const u8 superEffectiveIcon[] =  _("{COLOR GREEN}2x");
+    static const u8 notVeryEffectiveIcon[] =  _("{COLOR RED}.5x");
+    static const u8 mostlyIneffectiveIcon[] =  _("{COLOR RED}.25x");
+    static const u8 immuneIcon[] =  _("{COLOR LIGHT_GRAY}0x");
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleResources->bufferA[battler][4]);
     u8 *txtPtr;
 
