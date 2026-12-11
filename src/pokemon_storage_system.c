@@ -1720,6 +1720,9 @@ void ResetPokemonStorageSystem(void)
         SetBoxWallpaper(boxId, boxId % (MAX_DEFAULT_WALLPAPER + 1));
     SetBoxWallpaper(TOTAL_BOXES_COUNT - 1, WALLPAPER_SKY);
 
+    for (u32 fusions = 0; fusions < MAX_FUSION_STORAGE; fusions++)
+        ZeroMonData(&gPokemonStoragePtr->fusions[fusions]);
+
     ResetWaldaWallpaper();
 }
 
