@@ -5,29 +5,10 @@ script Zone31C_EventScript_Serena {
 	faceplayer
 	playbgm(MUS_BW_FRIEND, TRUE)
 	setspeaker("Serena")
-	msgbox(format("Hi! My name's {COLOR BLUE}Serena{COLOR DARK_GRAY}.\pIf you want to go forward, you'll have to beat me!\pSo, are you ready for our battle?"), MSGBOX_YESNO)
-	if (var(VAR_RESULT) == NO) {
-	    setspeaker("Serena")
-		msgbox(format("Okay. You just let me know when you're ready!"))
-		closemessage
-		fadedefaultbgm
-		release
-		end
-	}
-    setspeaker("Serena")
-	msgbox(format("Good luck!"))
+	msgbox(format("{PLAYER}! I was waiting for you here.\pLooks like I'm the first to reach the end, huh?\pI've been thinking… What makes a TODO?"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-		setweather(WEATHER_SNOW)
-		doweather
-		setspeaker(SP_NAME_NONE)
-		msgbox("It suddenly began to snow!")
-        closemessage
-	}
-	trainerbattle_no_intro(TRAINER_PBL_SERENA_BOSS_31, format("Defeat!"))
-	resetweather
-	doweather
+	trainerbattle_no_intro(TRAINER_PBL_SERENA_BOSS_31, format("So, I still can't beat you…\pYou know, it's because I met you that I was able to get this far…\pWell, our journey's not over yet! Who knows how strong we'll get."))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Serena")
 	msgbox(format("I thought if I had a variety of types, I would be able to win.\pI guess there's more to battling than just having different Pokémon!\pAs a reward for beating me, take this TM!\pIt's useful for catching new Pokémon."))
