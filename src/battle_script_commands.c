@@ -3611,9 +3611,9 @@ static u32 GetTrainerMoneyToGive(u16 trainerId)
         else
         {
             lastMonLevel = party[GetTrainerPartySizeFromId(trainerId) - 1].lvl;
-            if (lastMonLevel == 0) // i.e. ace of optional scaling trainer
+            if (lastMonLevel < 5) // i.e. ace of optional scaling trainer
             {
-                lastMonLevel = GetCurrentLevelCap();
+                lastMonLevel = GetCurrentLevelCap() - lastMonLevel;
             }
         }
         trainerMoney = gTrainerClasses[GetTrainerClassFromId(trainerId)].money ?: 5;
