@@ -1,28 +1,54 @@
 mapscripts Zone31C_MapScripts {}
 
 script Zone31C_EventScript_Serena {
-	lock
-	faceplayer
+	lockall
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_0) == 14) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_NORTH)
+	} elif (var(VAR_TEMP_0) == 16) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_NORTH)
+	}
 	playbgm(MUS_BW_FRIEND, TRUE)
+	applymovement(LOCALID_SERENA_31C, Common_Movement_WalkDown2)
+	waitmovement(0)
 	setspeaker("Serena")
-	msgbox(format("{PLAYER}! I was waiting for you here.\pLooks like I'm the first to reach the end, huh?\pI've been thinking… What makes a TODO?"))
+	msgbox(format("{PLAYER}! I was waiting for you here.\pLooks like I'm the first to reach the end, huh?\pI've been thinking… Why do people battle? Is it the thrill of victory? Is it so they can prove themselves?\pFor me, I don't want to battle just to win but to see how you and your Pokémon think and feel!\pThat's the kind of Pokémon battle I'm going to have with you right now!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_SERENA_BOSS_31, format("So, I still can't beat you…\pYou know, it's because I met you that I was able to get this far…\pWell, our journey's not over yet! Who knows how strong we'll get."))
+	trainerbattle_no_intro(TRAINER_PBL_SERENA_BOSS_31, format("So, I still can't beat you…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Serena")
-	msgbox(format("I thought if I had a variety of types, I would be able to win.\pI guess there's more to battling than just having different Pokémon!\pAs a reward for beating me, take this TM!\pIt's useful for catching new Pokémon."))
+	msgbox(format("You know, it's because I met you that I was able to get this far…\pWell, our journey's not over yet! Who knows how strong we'll get.\pHere, this item should prove useful for you."))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_HM_ROCK_SMASH)
+	giveitem(ITEM_CHOICE_SCARF)
 	setspeaker("Serena")
-	msgbox(format("Good job! That was a great battle. I think I'll wait here for more challengers to pass through, you should go on ahead! I want to battle them all."))
+	msgbox(format("It's hard to put a finger on it exactly, but I feel like you and I are alike.\pAnd that's why I didn't want to lose to you.\pBut I think the reason we're so alike is because we have so many things in common. I'm really happy that we're friends…"))
 	closemessage
-	fadescreenswapbuffers(FADE_TO_BLACK)
+	delay(16)
+	applymovement(LOCALID_SERENA_31C, Common_Movement_WalkInPlaceLeft)
+	waitmovement(0)
+	delay(16)
+	applymovement(LOCALID_SERENA_31C, Common_Movement_WalkInPlaceDown)
+	waitmovement(0)
+	setspeaker("Serena")
+	msgbox(format("I'm renewing my rivalry with you today!\pSince you're my rival, I want you to become a stronger and stronger Pokémon Trainer.\pMy Pokémon and I will keep getting stronger, too, of course!\pI suppose the first step is mastering the power that comes from the bond between me and my Pokémon, just like you did!\pDo your best at the Pokémon League! An awesome Trainer like you can handle it!"))
+	closemessage
+	applymovement(LOCALID_SERENA_31C, Zone31C_Movement_Serena_WalkAway)
+	waitmovement(0)
 	removeobject(LOCALID_SERENA_31C)
 	setflag(FLAG_BEAT_BOSS_31_SERENA)
-	fadescreenswapbuffers(FADE_FROM_BLACK)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
+	setvar(VAR_ZONE_31_STATE, 1)
 	releaseall
 	end
+}
+
+movement Zone31C_Movement_Serena_WalkAway {
+	walk_left
+	walk_down * 7
 }
