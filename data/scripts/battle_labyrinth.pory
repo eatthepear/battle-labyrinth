@@ -1861,7 +1861,7 @@ script Debug_CheatStart_PBL_SetFlags {
 		return
 	}
 	setflag(FLAG_UNLIMITED_BOX_LINK)
-	setflag(FLAG_BEAT_BOSS_31_BLUE)
+	setflag(FLAG_BEAT_BOSS_32_BLUE)
 	setflag(FLAG_BEAT_BOSS_32_WALLY)
 	setflag(FLAG_BEAT_BOSS_31_SERENA)
 
@@ -2204,6 +2204,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_OVERHEAT)
 	additem(ITEM_TM_DRACO_METEOR)
 	additem(ITEM_TM_EARTHQUAKE)
+	additem(ITEM_CHOICE_SPECS)
 	additem(ITEM_CHOICE_SCARF)
 	additem(ITEM_LEFTOVERS)
 

@@ -4811,8 +4811,8 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
-        count += !FlagGet(FLAG_BEAT_BOSS_31_BLUE);
         count += !FlagGet(FLAG_BEAT_BOSS_32_WALLY);
+        count += !FlagGet(FLAG_BEAT_BOSS_32_BLUE);
         count += !FlagGet(FLAG_BEAT_BOSS_31_SERENA);
         break;
     case 33:

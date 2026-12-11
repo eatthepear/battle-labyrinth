@@ -21,20 +21,6 @@
   ],
   "object_events": [
     {
-      "local_id": "LOCALID_BLUE_31B",
-      "graphics_id": "OBJ_EVENT_GFX_BLUE",
-      "x": 42,
-      "y": 5,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone31B_EventScript_Blue",
-      "flag": "FLAG_BEAT_BOSS_31_BLUE"
-    },
-    {
       "graphics_id": "OBJ_EVENT_GFX_MAN_2",
       "x": 70,
       "y": 45,

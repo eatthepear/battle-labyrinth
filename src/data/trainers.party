@@ -7372,10 +7372,10 @@ Party Size: 4
 Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
-=== TRAINER_PBL_BLUE_BOSS_31 ===
-Name: Blue
+=== TRAINER_PBL_WALLY_BOSS_32 ===
+Name: Wally
 Class: Rival
-Pic: Rival Late Frlg
+Pic: Wally
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
@@ -7383,10 +7383,10 @@ Mugshot: Pink
 
 Bulbasaur
 
-=== TRAINER_PBL_WALLY_BOSS_32 ===
-Name: Wally
+=== TRAINER_PBL_BLUE_BOSS_32 ===
+Name: Blue
 Class: Rival
-Pic: Wally
+Pic: Rival Late Frlg
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No

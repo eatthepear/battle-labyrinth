@@ -1,1 +1,45 @@
 mapscripts Zone32G_MapScripts {}
+
+script Zone32G_EventScript_Blue {
+	lock
+	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+	if (var(VAR_TEMP_1) == 5) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkRight)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_EAST)
+	} elif (var(VAR_TEMP_1) == 7) {
+		applymovement(LOCALID_PLAYER, Common_Movement_WalkLeft)
+		waitmovement(0)
+		turnobject(LOCALID_PLAYER, DIR_EAST)
+	}
+	playbgm(MUS_BW_FRIEND, TRUE)
+	applymovement(LOCALID_BLUE_32G, Common_Movement_WalkLeft4)
+	waitmovement(0)
+	setspeaker("Blue")
+	msgbox(format("What? {PLAYER}! What a surprise to see you here! Haha!\pSo you're going to the Pokémon League? That's cool!\pThen I'll battle you, {PLAYER}, as a warm-up for the Pokémon League! Come on!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_BLUE_BOSS_32, format("What!? I was just careless, you!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Blue")
+	msgbox(format("That loosened me up. I'm ready for anything!\p{PLAYER}, you need more practice! But hey, you know that!\pHey, I know, you should take this!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_CHOICE_SPECS)
+	setspeaker("Blue")
+	msgbox(format("Well, I'm out of here. I'm gonna catch just a few more Pokémon!\pSmell ya!"))
+	closemessage
+	applymovement(LOCALID_BLUE_32G, Zone32G_Movement_Blue_WalkAway)
+	waitmovement(0)
+	removeobject(LOCALID_BLUE_32G)
+	setflag(FLAG_BEAT_BOSS_32_BLUE)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
+    setvar(VAR_ZONE_32_STATE, 2)
+	releaseall
+	end
+}
+
+movement Zone32G_Movement_Blue_WalkAway {
+	walk_up
+	walk_left * 9
+}

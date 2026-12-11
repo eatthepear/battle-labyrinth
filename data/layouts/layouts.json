@@ -10725,7 +10725,7 @@
     {
       "id": "LAYOUT_ZONE32G",
       "name": "Zone32G_Layout",
-      "width": 19,
+      "width": 33,
       "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_MeteorFalls",
