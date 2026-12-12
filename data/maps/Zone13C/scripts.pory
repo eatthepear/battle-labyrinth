@@ -7,124 +7,42 @@ script Zone13C_EventScript_Fossil_Scientist {
 	if (var(VAR_RESULT) == NO) {
 		goto(Zone13C_EventScript_FossilDone)
 	}
-	msgbox(format("Which fossil would you like me to revive?"))
-	chooseitem(ITEMS_POCKET)
+	message(format("Which fossil would you like me to revive?"))
+	waitmessage
+	chooseitem(POCKET_ITEMS)
 	switch (var(VAR_ITEM_ID)) {
 		case ITEM_HELIX_FOSSIL:
-			bufferspeciesname(1, SPECIES_OMANYTE)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_OMANYTE, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_OMANYTE)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_OMANYTE)
 		case ITEM_DOME_FOSSIL:
-			bufferspeciesname(1, SPECIES_KABUTO)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_KABUTO, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_KABUTO)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_KABUTO)
 		case ITEM_OLD_AMBER:
-			bufferspeciesname(1, SPECIES_AERODACTYL)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_AERODACTYL, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_AERODACTYL)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_AERODACTYL)
 		case ITEM_ROOT_FOSSIL:
-			bufferspeciesname(1, SPECIES_LILEEP)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_LILEEP, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_LILEEP)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_LILEEP)
 		case ITEM_CLAW_FOSSIL:
-			bufferspeciesname(1, SPECIES_ANORITH)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_ANORITH, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_ANORITH)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_ANORITH)
 		case ITEM_ARMOR_FOSSIL:
-			bufferspeciesname(1, SPECIES_SHIELDON)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_SHIELDON, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_SHIELDON)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_SHIELDON)
 		case ITEM_SKULL_FOSSIL:
-			bufferspeciesname(1, SPECIES_CRANIDOS)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_CRANIDOS, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_CRANIDOS)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_CRANIDOS)
 		case ITEM_COVER_FOSSIL:
-			bufferspeciesname(1, SPECIES_TIRTOUGA)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_TIRTOUGA, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_TIRTOUGA)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_TIRTOUGA)
 		case ITEM_PLUME_FOSSIL:
-			bufferspeciesname(1, SPECIES_ARCHEN)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_ARCHEN, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_ARCHEN)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_ARCHEN)
 		case ITEM_JAW_FOSSIL:
-			bufferspeciesname(1, SPECIES_TYRUNT)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_TYRUNT, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_TYRUNT)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_TYRUNT)
 		case ITEM_SAIL_FOSSIL:
-			bufferspeciesname(1, SPECIES_AMAURA)
-			call(Zone13C_EventScript_CommonFossilIntro)
-			givemon(SPECIES_AMAURA, 20, metLocation=METLOC_REVIVED_FOSSIL)
-			setvar(VAR_TEMP_1, SPECIES_AMAURA)
-			call(Zone10B_EventScript_ReceivedFossilMonFanfare)
-			goto(Zone10B_EventScript_SendFossilMonParty)
+			setvar(VAR_TEMP_0, SPECIES_AMAURA)
 		default:
 			msgbox(format("That ain't no fossil! Kids these days!"))
 			turnobject(LOCALID_FOSSIL_REVIVER, DIR_NORTH)
 			release
 			end
 	}
-	goto(Zone13C_EventScript_FossilDone)
-}
-
-script Zone10B_EventScript_SendFossilMonParty {
-	msgbox(format("Would you like to give a nickname to {STR_VAR_1}?"), MSGBOX_YESNO)
-	if (var(VAR_RESULT) == YES) {
-		call(Common_EventScript_GetGiftMonPartySlot)
-		call(Common_EventScript_NameReceivedPartyMon)
-	}
-	goto(Zone13C_EventScript_FossilDone)
-}
-
-script Zone10B_EventScript_ReceivedFossilMonFanfare {
-	playfanfare(MUS_OBTAIN_ITEM)
-	message(format("Received the Fossil Pokémon {STR_VAR_2}!"))
-	waitmessage
-	waitfanfare
-	return
-}
-
-script Zone13C_EventScript_CommonFossilIntro {
 	bufferitemname(0, VAR_ITEM_ID)
 	msgbox("You want me to turn that\n{STR_VAR_1} back into a Pokémon?", MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		goto(Zone13C_EventScript_FossilDone)
-	}
-	specialvar(VAR_TEMP_2, CalculatePlayerPartyCount)
-	if (var(VAR_TEMP_2) == PARTY_SIZE) {
-		msgbox(format("Your party is full. Clear a party slot, then come back."))
-		turnobject(LOCALID_FOSSIL_REVIVER, DIR_NORTH)
-		release
-		end
 	}
 	removeitem(VAR_ITEM_ID)
 	msgbox("Alright. Gimme a moment…")
@@ -133,7 +51,39 @@ script Zone13C_EventScript_CommonFossilIntro {
 	delay(192)
 	faceplayer
 	msgbox("There. Here's your Pokémon.")
-	return
+	bufferspeciesname(0, VAR_TEMP_0)
+	playfanfare(MUS_OBTAIN_ITEM)
+	message(format("Received the Fossil Pokémon {STR_VAR_1}!"))
+	waitmessage
+	waitfanfare
+	specialvar(VAR_TEMP_2, CalculatePlayerPartyCount)
+	if (var(VAR_TEMP_2) == PARTY_SIZE) {
+		msgbox(format("Your party is full. Would you like to send a party Pokémon to the PC and add {STR_VAR_1} to your party?"), MSGBOX_YESNO)
+		if (var(VAR_RESULT) == YES) {
+			call(EventScript_ChoosePartyMonToSend)
+		}
+	}
+	givemon(VAR_TEMP_0, 20, metLocation=METLOC_REVIVED_FOSSIL)
+	if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
+		bufferspeciesname(0, VAR_TEMP_0)
+		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+		if (var(VAR_RESULT) == YES) {
+			call(Common_EventScript_GetGiftMonPartySlot)
+			call(Common_EventScript_NameReceivedPartyMon)
+		}
+	} else {
+		bufferspeciesname(0, VAR_TEMP_0)
+		copyvar(VAR_TEMP_TRANSFERRED_SPECIES, VAR_TEMP_0)
+		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+		if (var(VAR_RESULT) == YES) {
+			call(Common_EventScript_NameReceivedBoxMon)
+		}
+		call(Common_EventScript_TransferredToPC)
+	}
+	msgbox(format("Take care of your {STR_VAR_1}!"))
+	turnobject(LOCALID_FOSSIL_REVIVER, DIR_NORTH)
+	release
+	end
 }
 
 script Zone13C_EventScript_FossilDone {
