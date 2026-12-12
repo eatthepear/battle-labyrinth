@@ -8098,7 +8098,135 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Bulbasaur
+Camerupt @ Cameruptite
+Modest Nature
+Ability: Solid Rock
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Earth Power
+- Solar Beam
+- Stealth Rock
+
+Venusaur @ Life Orb
+Modest Nature
+Ability: Chlorophyll
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Weather Ball
+- Sunny Day
+
+Hydreigon @ White Herb
+Timid Nature
+Ability: Levitate
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Dark Pulse
+- Fire Blast
+- Flash Cannon
+
+Conkeldurr @ Flame Orb
+Adamant Nature
+Ability: Guts
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Facade
+- Knock Off
+- Mach Punch
+
+Coalossal @ Focus Sash
+Modest Nature
+Ability: Steam Engine
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Power Gem
+- Earth Power
+- Rapid Spin
+
+Groudon @ Muscle Band
+Jolly Nature
+Ability: Drought
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Precipice Blades
+- Stone Edge
+- Heat Crash
+- Bulk Up
+
+=== TRAINER_PBL_MAXIE_BOSS_34 ===
+Name: Maxie
+Class: Magma Leader
+Pic: Magma Leader Maxie
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Camerupt @ Charcoal
+Modest Nature
+Ability: Solid Rock
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Earth Power
+- Solar Beam
+- Stealth Rock
+
+Venusaur @ Life Orb
+Modest Nature
+Ability: Chlorophyll
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Weather Ball
+- Growth
+
+Hydreigon @ White Herb
+Timid Nature
+Ability: Levitate
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Dark Pulse
+- Fire Blast
+- Flash Cannon
+
+Conkeldurr @ Flame Orb
+Adamant Nature
+Ability: Guts
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Facade
+- Knock Off
+- Mach Punch
+
+Arcanine-Hisui @ Focus Sash
+Jolly Nature
+Ability: Rock Head
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Head Smash
+- Flare Blitz
+- Extreme Speed
+- Double Edge
+
+Groudon @ Red Orb
+Jolly Nature
+Ability: Drought
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Precipice Blades
+- Stone Edge
+- Heat Crash
+- Bulk Up
 
 === TRAINER_PBL_ARCHIE_BOSS_34 ===
 Name: Archie
@@ -8109,7 +8237,135 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Bulbasaur
+Sharpedo @ Sharpedonite
+Adamant Nature
+Ability: Speed Boost
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Liquidation
+- Ice Fang
+- Protect
+
+Overqwil @ Lum Berry
+Adamant Nature
+Ability: Swift Swim
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Crunch
+- Liquidation
+- Rain Dance
+
+Kilowattrel @ Life Orb
+Timid Nature
+Ability: Volt Absorb
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Hurricane
+- Weather Ball
+- Volt Switch
+
+Dhelmise @ Colbur Berry
+Adamant Nature
+Ability: Steelworker
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Poltergeist
+- Liquidation
+- Anchor Shot
+
+Huntail @ Mystic Water
+Lonely Nature
+Ability: Swift Swim
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Tail
+- Crunch
+- Facade
+- Ice Beam
+
+Kyogre @ Wise Glasses
+Timid Nature
+Ability: Drizzle
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Origin Pulse
+- Thunder
+- Ice Beam
+- Calm Mind
+
+=== TRAINER_PBL_ARCHIE_BOSS_34 ===
+Name: Archie
+Class: Aqua Leader
+Pic: Aqua Leader Archie
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Sharpedo @ Focus Sash
+Adamant Nature
+Ability: Speed Boost
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Liquidation
+- Ice Fang
+- Protect
+
+Overqwil @ Lum Berry
+Adamant Nature
+Ability: Swift Swim
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Crunch
+- Liquidation
+- Spikes
+
+Kilowattrel @ Life Orb
+Timid Nature
+Ability: Volt Absorb
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Hurricane
+- Weather Ball
+- Volt Switch
+
+Dhelmise @ Colbur Berry
+Adamant Nature
+Ability: Steelworker
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Poltergeist
+- Liquidation
+- Anchor Shot
+
+Huntail @ Mystic Water
+Lonely Nature
+Ability: Swift Swim
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Tail
+- Crunch
+- Facade
+- Ice Beam
+
+Kyogre @ Blue Orb
+Timid Nature
+Ability: Drizzle
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Origin Pulse
+- Thunder
+- Ice Beam
+- Calm Mind
 
 === TRAINER_PBL_CYRUS_BOSS_34 ===
 Name: Cyrus
@@ -8119,8 +8375,138 @@ Music: Galactic
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
+Starting Status: Trick Room
 
-Bulbasaur
+Musharna @ Kasib Berry
+Relaxed Nature
+Ability: Telepathy
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hypnosis
+- Psychic
+- Gravity
+- Sleep Talk
+
+Golem-Alola @ Focus Sash
+Brave Nature
+Ability: Galvanize
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Explosion
+- Facade
+- Stone Edge
+- Sleep Talk
+
+Flapple @ Sitrus Berry
+Relaxed Nature
+Ability: Hustle
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Grav Apple
+- Dragon Rush
+- Facade
+- Sleep Talk
+
+Ursaluna @ Flame Orb
+Brave Nature
+Ability: Guts
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- High Horsepower
+- Facade
+- Protect
+
+Dialga @ Lum Berry
+Relaxed Nature
+Ability: Telepathy
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Roar of Time
+- Flash Cannon
+- Focus Blast
+- Fire Blast
+
+Palkia @ Lum Berry
+Sassy Nature
+Ability: Telepathy
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spacial Rend
+- Surf
+- Focus Blast
+- Thunder
+
+=== TRAINER_PBL_CYRUS_BOSS_34 ===
+Name: Cyrus
+Class: Galactic Boss
+Pic: Cyrus
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Blue
+Starting Status: Trick Room / Gravity
+Difficulty: Brutal
+
+Musharna @ Kasib Berry
+Relaxed Nature
+Ability: Telepathy
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hypnosis
+- Psychic
+- Dazzling Gleam
+- Sleep Talk
+
+Golem-Alola @ Focus Sash
+Brave Nature
+Ability: Galvanize
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Explosion
+- Facade
+- Stone Edge
+- Sleep Talk
+
+Flapple @ Sitrus Berry
+Relaxed Nature
+Ability: Hustle
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Grav Apple
+- Dragon Rush
+- Facade
+- Sleep Talk
+
+Ursaluna @ Flame Orb
+Brave Nature
+Ability: Guts
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- High Horsepower
+- Facade
+- Protect
+
+Dialga-Origin @ Lum Berry
+Relaxed Nature
+Ability: Telepathy
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Roar of Time
+- Flash Cannon
+- Focus Blast
+- Fire Blast
+
+Palkia-Origin @ Lum Berry
+Sassy Nature
+Ability: Telepathy
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spacial Rend
+- Surf
+- Focus Blast
+- Thunder
 
 === TRAINER_PBL_GIOVANNI_BOSS_34 ===
 Name: Giovanni
@@ -8131,7 +8517,65 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Bulbasaur
+Tyranitar @ Focus Sash
+Adamant Nature
+Ability: Sand Stream
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Stone Edge
+- Knock Off
+- Earthquake
+
+Rhyperior @ Assault Vest
+Careful Nature
+Ability: Solid Rock
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Earthquake
+- Temper Flare
+- Ice Punch
+
+Gholdengo @ Air Balloon
+Timid Nature
+Ability: Good as Gold
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Make It Rain
+- Shadow Ball
+- Dazzling Gleam
+- Recover
+
+Kingambit @ Life Orb
+Adamant Nature
+Ability: Supreme Overlord
+Level: 
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Low Kick
+
+Salamence @ Life Orb
+Naive Nature
+Ability: Moxie
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Dual Wingbeat
+- Earthquake
+- Fire Blast
+
+Kangaskhan @ Kangaskhanite
+Jolly Nature
+Ability: Inner Focus
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Body Slam
+- Power-Up Punch
+- Crunch
 
 === TRAINER_PBL_GIOVANNI_BOSS_34_MEWTWO_Y ===
 Name: Giovanni
@@ -8141,8 +8585,17 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Starting Status: Psychic Terrain
 
 Mewtwo @ Mewtwonite Y
+Timid Nature
+Ability: Pressure
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psystrike
+- Flamethrower
+- Ice Beam
+- Aura Sphere
 
 === TRAINER_PBL_GIOVANNI_BOSS_34_MEWTWO_X ===
 Name: Giovanni
@@ -8152,8 +8605,17 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Starting Status: Psychic Terrain
 
 Mewtwo @ Mewtwonite X
+Jolly Nature
+Ability: Pressure
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Zen Headbutt
+- Drain Punch
+- Knock Off
+- Bulk Up
 
 === TRAINER_PBL_LACEY_BOSS_35 ===
 Name: Lacey
