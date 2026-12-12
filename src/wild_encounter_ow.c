@@ -368,7 +368,7 @@ void StartWildBattleWithOWE(struct ScriptContext *ctx)
     u32 headerId = GetCurrentMapWildMonHeaderId();
     struct ObjectEvent *owe = &gObjectEvents[objEventId];
     enum CategoryOWE category = GetOWECategory(owe);
-    bool32 isZone33PorygonZ = gMapHeader.mapLayoutId == LAYOUT_ZONE33A;
+    bool32 isZone33PorygonZ = (gMapHeader.mapLayoutId == LAYOUT_ZONE33A) || (gMapHeader.mapLayoutId == LAYOUT_ZONE33B) || (gMapHeader.mapLayoutId == LAYOUT_ZONE33C) || (gMapHeader.mapLayoutId == LAYOUT_ZONE33D);
 
     Script_RequestEffects(SCREFF_V1 | SCREFF_HARDWARE);
 

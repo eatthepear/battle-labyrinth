@@ -954,6 +954,17 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
     },
 
+    [HELP_NOTEBOOK_BOSS_33] =
+    {
+        .header = COMPOUND_STRING("Zone 33 Guardians"),
+        .desc = COMPOUND_STRING("{COLOR BLUE}Porygon-Z{COLOR DARK_GRAY}\n"
+                                "In Zone 33, untamed Porygon-Z roam around,\n"
+                                "attacking all potential threats.\n"
+                                "They cannot be caught or reasoned with.\n"
+                                "Better to avoid them.\n\n"
+                                "Theme: {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY}"),
+    },
+
     [HELP_NOTEBOOK_BOSS_34_MAXIE] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Maxie"),
