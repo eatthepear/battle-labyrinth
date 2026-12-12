@@ -839,9 +839,9 @@ script EventScript_Notebook_ZoneInfo {
 			msgbox(format("{COLOR GREEN}Zone 31{COLOR DARK_GRAY} is the road to the Pokémon League, while {COLOR GREEN}Zone 32{COLOR DARK_GRAY} is its cave interior."))
 		case 33:
 		case 34:
+			msgbox(format("{COLOR GREEN}Zone 33{COLOR DARK_GRAY} is a virtual bridge connecting to {COLOR GREEN}Zone 34{COLOR DARK_GRAY}, a dangerous castle."))
 		case 35:
-			msgbox(format("This text hasn't been finished yet!"))
-			return
+			msgbox(format("{COLOR GREEN}Zone 35{COLOR DARK_GRAY} is the Pokémon League."))
 	}
 	msgbox(format("The next page shows the level cap in {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}.\lRead on?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
