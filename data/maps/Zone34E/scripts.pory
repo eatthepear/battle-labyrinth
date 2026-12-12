@@ -31,7 +31,7 @@ script Zone34E_EventScript_MaxieBattle {
 	trainerbattle_no_intro(TRAINER_PBL_MAXIE_BOSS_34, format("I fell behind, but only by an inch…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Maxie")
-    msgbox(format("So you defeated the master of the land—the great Maxie!\pStill, I wonder… What makes you so adept at handling Pokémon?\pThere has to be some reason I was defeated… That's what you're trying to say, aren't you?\p… … …\p… Hmph… You think I didn't know that? This isn't my own world, after all.\pIf you truly wish to continue farther into Team Rocket's Castle, then I will allow you to proceed further."))
+    msgbox(format("So you defeated the master of the land - the great Maxie!\pStill, I wonder… What makes you so adept at handling Pokémon?\pThere has to be some reason I was defeated… That's what you're trying to say, aren't you?\p… … …\p… Hmph… You think I didn't know that? This isn't my own world, after all.\pIf you truly wish to continue farther into Team Rocket's Castle, then I will allow you to proceed further."))
     turnobject(LOCALID_MAXIE, DIR_NORTH)
     setspeaker(SP_NAME_NONE)
     msgbox(format("Maxie pressed a button under the table."))
