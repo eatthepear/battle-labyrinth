@@ -776,7 +776,7 @@ script EventScript_Notebook_ZoneInfo {
 	waitmessage
 	dynmultipush("Current Zone", 0)
 	setvar(VAR_TEMP_0, 1)
-	while (var(VAR_TEMP_0) != 35) {
+	while (var(VAR_TEMP_0) != 36) {
 		call(EventScript_BufferZoneName)
 		dynmultipush("{STR_VAR_1}", VAR_TEMP_0)
 		addvar(VAR_TEMP_0, 1)
@@ -1243,7 +1243,54 @@ script EventScript_Notebook_ZoneInfo {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_GIOVANNI)
 			}
 		case 35:
-			msgbox(format("This text hasn't been finished yet!"))
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				return
+			}
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				return
+			}
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				return
+			}
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				return
+			}
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_CYNTHIA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_CYNTHIA)
+			}
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+				if (var(VAR_RESULT) == NO) {
+					return
+				}
+				helpwindow(HELP_NOTEBOOK_BOSS_35_COLRESS)
+			}
 	}
 }
 
