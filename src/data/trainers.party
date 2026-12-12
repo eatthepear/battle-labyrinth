@@ -6677,10 +6677,10 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 
 Purugly @ Life Orb
-Jolly Nature
+Brave Nature
 Ability: Defiant
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Fake Out
 - Double-Edge
 - Knock Off
@@ -6690,7 +6690,7 @@ Bronzong @ Mental Herb
 Sassy Nature
 Ability: Levitate
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Heavy Slam
 - Hypnosis
 - Gravity
@@ -6700,7 +6700,7 @@ Gigalith @ Weakness Policy
 Brave Nature
 Ability: Sand Stream
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Rock Slide
 - Stone Edge
 - Heavy Slam
@@ -6710,7 +6710,7 @@ Beheeyem @ Kasib Berry
 Quiet Nature
 Ability: Analytic
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Psychic
 - Shadow Ball
 - Gravity
@@ -6720,7 +6720,7 @@ Sableye @ Sablenite
 Relaxed Nature
 Ability: Stall
 Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Dark Pulse
 - Recover
 - Calm Mind
@@ -6736,10 +6736,10 @@ Mugshot: Blue
 Difficulty: Brutal
 
 Purugly @ Life Orb
-Jolly Nature
+Brave Nature
 Ability: Defiant
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Fake Out
 - Double-Edge
 - Knock Off
@@ -6749,7 +6749,7 @@ Bronzong @ Mental Herb
 Sassy Nature
 Ability: Levitate
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Heavy Slam
 - Hypnosis
 - Gravity
@@ -6759,7 +6759,7 @@ Gigalith @ Weakness Policy
 Brave Nature
 Ability: Sand Stream
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Rock Slide
 - Stone Edge
 - Heavy Slam
@@ -6769,7 +6769,7 @@ Beheeyem @ Kasib Berry
 Quiet Nature
 Ability: Analytic
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Psychic
 - Shadow Ball
 - Gravity
@@ -6779,7 +6779,7 @@ Farigiraf @ Sitrus Berry
 Relaxed Nature
 Ability: Armor Tail
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Hyper Voice
 - Psychic
 - Gravity
@@ -6789,7 +6789,7 @@ Sableye @ Sablenite
 Relaxed Nature
 Ability: Stall
 Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Dark Pulse
 - Recover
 - Calm Mind
@@ -6807,7 +6807,7 @@ Aromatisse @ Covert Cloak
 Relaxed Nature
 Ability: Aroma Veil
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Moonblast
 - Heal Pulse
 - Helping Hand
@@ -6817,7 +6817,7 @@ Skuntank @ Clear Amulet
 Brave Nature
 Ability: Aftermath
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Sucker Punch
 - Gunk Shot
 - Fire Blast
@@ -6827,7 +6827,7 @@ Gastrodon @ Rindo Berry
 Quiet Nature
 Ability: Storm Drain
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Muddy Water
 - Earth Power
 - Ice Beam
@@ -6837,7 +6837,7 @@ Tangrowth @ Assault Vest
 Sassy Nature
 Ability: Regenerator
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Power Whip
 - Knock Off
 - Sludge Bomb
@@ -6847,7 +6847,7 @@ Slowbro @ Slowbronite
 Sassy Nature
 Ability: Own Tempo
 Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Scald
 - Psyshock
 - Recover
@@ -6866,7 +6866,7 @@ Aromatisse @ Covert Cloak
 Relaxed Nature
 Ability: Aroma Veil
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Moonblast
 - Heal Pulse
 - Helping Hand
@@ -6876,7 +6876,7 @@ Skuntank @ Clear Amulet
 Brave Nature
 Ability: Aftermath
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Sucker Punch
 - Gunk Shot
 - Fire Blast
@@ -6886,7 +6886,7 @@ Gastrodon @ Rindo Berry
 Quiet Nature
 Ability: Storm Drain
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Muddy Water
 - Earth Power
 - Ice Beam
@@ -6896,7 +6896,7 @@ Tangrowth @ Assault Vest
 Sassy Nature
 Ability: Regenerator
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Power Whip
 - Knock Off
 - Sludge Bomb
@@ -6906,7 +6906,7 @@ Dusknoir @ Colbur Berry
 Brave Nature
 Ability: Pressure
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Poltergeist
 - Hammer Arm
 - Gravity
@@ -6916,7 +6916,7 @@ Slowbro @ Slowbronite
 Sassy Nature
 Ability: Own Tempo
 Level: 59
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Scald
 - Psyshock
 - Recover
@@ -8381,7 +8381,7 @@ Musharna @ Kasib Berry
 Relaxed Nature
 Ability: Telepathy
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Hypnosis
 - Psychic
 - Gravity
@@ -8391,7 +8391,7 @@ Golem-Alola @ Focus Sash
 Brave Nature
 Ability: Galvanize
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Explosion
 - Facade
 - Stone Edge
@@ -8401,7 +8401,7 @@ Flapple @ Sitrus Berry
 Relaxed Nature
 Ability: Hustle
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Grav Apple
 - Dragon Rush
 - Facade
@@ -8411,7 +8411,7 @@ Ursaluna @ Flame Orb
 Brave Nature
 Ability: Guts
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Earthquake
 - High Horsepower
 - Facade
@@ -8421,7 +8421,7 @@ Dialga @ Lum Berry
 Relaxed Nature
 Ability: Telepathy
 Level: 70
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Roar of Time
 - Flash Cannon
 - Focus Blast
@@ -8431,7 +8431,7 @@ Palkia @ Lum Berry
 Sassy Nature
 Ability: Telepathy
 Level: 70
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Spacial Rend
 - Surf
 - Focus Blast
@@ -8452,7 +8452,7 @@ Musharna @ Kasib Berry
 Relaxed Nature
 Ability: Telepathy
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Hypnosis
 - Psychic
 - Dazzling Gleam
@@ -8462,7 +8462,7 @@ Golem-Alola @ Focus Sash
 Brave Nature
 Ability: Galvanize
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Explosion
 - Facade
 - Stone Edge
@@ -8472,7 +8472,7 @@ Flapple @ Sitrus Berry
 Relaxed Nature
 Ability: Hustle
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Grav Apple
 - Dragon Rush
 - Facade
@@ -8482,7 +8482,7 @@ Ursaluna @ Flame Orb
 Brave Nature
 Ability: Guts
 Level: 68
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Earthquake
 - High Horsepower
 - Facade
@@ -8492,7 +8492,7 @@ Dialga-Origin @ Lum Berry
 Relaxed Nature
 Ability: Telepathy
 Level: 70
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Roar of Time
 - Flash Cannon
 - Focus Blast
@@ -8502,7 +8502,7 @@ Palkia-Origin @ Lum Berry
 Sassy Nature
 Ability: Telepathy
 Level: 70
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Spacial Rend
 - Surf
 - Focus Blast
