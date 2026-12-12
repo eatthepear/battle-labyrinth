@@ -7350,7 +7350,7 @@ Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 === TRAINER_PBL_MADELINE ===
 Name: Madeline
 Class: Cooltrainer
-Pic: Ace Trainer M
+Pic: Ace Trainer F
 Music: Cool
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
@@ -7359,7 +7359,7 @@ Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
 === TRAINER_PBL_JARED ===
-Name: Gabriel
+Name: Jared
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
@@ -7370,9 +7370,9 @@ Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
 === TRAINER_PBL_LILA ===
-Name: Gabriel
+Name: Lila
 Class: Cooltrainer
-Pic: Ace Trainer M
+Pic: Ace Trainer F
 Music: Cool
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
@@ -7381,9 +7381,9 @@ Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
 === TRAINER_PBL_HECTOR ===
-Name: Gabriel
+Name: Hector
 Class: Cooltrainer
-Pic: Ace Trainer M
+Pic: Ace Trainer F
 Music: Cool
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
@@ -7392,9 +7392,9 @@ Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
 === TRAINER_PBL_ANDROMEDA ===
-Name: Gabriel
+Name: Andromeda
 Class: Cooltrainer
-Pic: Ace Trainer M
+Pic: Ace Trainer F
 Music: Cool
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
@@ -7403,7 +7403,7 @@ Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
 === TRAINER_PBL_JULIAN ===
-Name: Gabriel
+Name: Julian
 Class: Cooltrainer
 Pic: Ace Trainer M
 Music: Cool
@@ -7414,9 +7414,9 @@ Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
 === TRAINER_PBL_MAYA ===
-Name: Gabriel
+Name: Maya
 Class: Cooltrainer
-Pic: Ace Trainer M
+Pic: Ace Trainer F
 Music: Cool
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No

@@ -56,3 +56,111 @@ script Zone31B_EventScript_Random1 {
 	release
 	end
 }
+
+script Zone31_EventScript_Gabriel {
+	trainerbattle_single(TRAINER_PBL_GABRIEL, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Olivia {
+	trainerbattle_single(TRAINER_PBL_OLIVIA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Jacob {
+	trainerbattle_single(TRAINER_PBL_JACOB, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Rosanne {
+	trainerbattle_single(TRAINER_PBL_ROSANNE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Reed {
+	trainerbattle_single(TRAINER_PBL_REED, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Margo {
+	trainerbattle_single(TRAINER_PBL_MARGO, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Isaiah {
+	trainerbattle_single(TRAINER_PBL_ISAIAH, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Haley {
+	trainerbattle_single(TRAINER_PBL_HALEY, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Trent {
+	trainerbattle_single(TRAINER_PBL_TRENT, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Fabiola {
+	trainerbattle_single(TRAINER_PBL_FABIOLA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Hideo {
+	trainerbattle_single(TRAINER_PBL_HIDEO, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Madeline {
+	trainerbattle_single(TRAINER_PBL_MADELINE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Jared {
+	trainerbattle_single(TRAINER_PBL_JARED, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Lila {
+	trainerbattle_single(TRAINER_PBL_LILA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Hector {
+	trainerbattle_single(TRAINER_PBL_HECTOR, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Andromeda {
+	trainerbattle_single(TRAINER_PBL_ANDROMEDA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Julian {
+	trainerbattle_single(TRAINER_PBL_JULIAN, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
+
+script Zone31_EventScript_Maya {
+	trainerbattle_single(TRAINER_PBL_MAYA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
+	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	end
+}
