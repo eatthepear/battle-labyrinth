@@ -28,5 +28,6 @@ u8* ConvertMonHeightToString(u32 height);
 u8* ConvertMonWeightToString(u32 weight);
 bool32 ShouldSkipPokedexListEntry(enum NationalDexOrder dexNum);
 void Task_ClosePokedexToSummaryScreen(u8 taskId);
+void ResetBattledFlags(void);
 
 #endif // GUARD_POKEDEX_H
