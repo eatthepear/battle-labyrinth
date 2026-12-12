@@ -22,18 +22,22 @@ mapscripts Zone35G_MapScripts {
 script Zone35G_EventScript_Koga {
 	lock
 	faceplayer
-	playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
     if (flag(FLAG_BEAT_BOSS_35_KOGA) == FALSE) {
+	    playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
+        setspeaker("Koga")
+        msgbox(format("Fwahahahaha! I am {COLOR BLUE}Koga{COLOR DARK_GRAY} of the Elite Four.\pI live in shadows--a ninja!\pMy intricate style will confound and destroy you!\pHazards, trapping, poison… Prepare to be the victim of my sinister techniques! Fwahahahaha!\pPokémon are not merely about brute force--you shall see soon enough!"))
         call(EventScript_HealPreBoss)
-        setspeaker("NAME")
-        msgbox(format("LET'S BATTLE!"))
 	    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	    trainerbattle_no_intro(TRAINER_PBL_KOGA_BOSS_35, format("DEFEAT!"))
+	    trainerbattle_no_intro(TRAINER_PBL_KOGA_BOSS_35, format("Ah! You've proven your worth!"))
 	    clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
         setflag(FLAG_BEAT_BOSS_35_KOGA)
+        setspeaker("Koga")
+        msgbox(format("I subjected you to everything I could muster.\pBut my efforts failed. I must hone my skills."))
+        closemessage
         call(PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles)
     }
-	msgbox(format("DEFEATED!"))
+    setspeaker("Koga")
+	msgbox(format("Go on to the next room, and put your abilities to the test!"))
 	release
 	end
 }

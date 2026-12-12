@@ -22,18 +22,22 @@ mapscripts Zone35E_MapScripts {
 script Zone35E_EventScript_Glacia {
 	lock
 	faceplayer
-	playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
     if (flag(FLAG_BEAT_BOSS_35_GLACIA) == FALSE) {
+	    playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
+        setspeaker("Glacia")
+        msgbox(format("Welcome. My name is {COLOR BLUE}Glacia{COLOR DARK_GRAY} of the Elite Four.\pI've traveled from afar so that I may hone my Ice-type moves.\pBut all I have seen are challenges by weak Trainers and their Pokémon.\pI wonder what you will show me.\pWhat a relief it would be if I could, for once, have a serious battle against an opponent!"))
         call(EventScript_HealPreBoss)
-        setspeaker("NAME")
-        msgbox(format("LET'S BATTLE!"))
 	    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	    trainerbattle_no_intro(TRAINER_PBL_GLACIA_BOSS_35, format("DEFEAT!"))
+	    trainerbattle_no_intro(TRAINER_PBL_GLACIA_BOSS_35, format("You and your Pokémon… How hot your spirits burn!"))
 	    clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
         setflag(FLAG_BEAT_BOSS_35_GLACIA)
+        setspeaker("Glacia")
+        msgbox(format("You and your Pokémon… How fiercely your spirits burn!\pMy icy moves pale in the face of such all-consuming flames."))
+        closemessage
         call(PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles)
     }
-	msgbox(format("DEFEATED!"))
+    setspeaker("Glacia")
+	msgbox(format("Advance to the next room. There you will learn how fearsome the Pokémon League can truly be!"))
 	release
 	end
 }

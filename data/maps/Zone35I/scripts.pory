@@ -22,18 +22,22 @@ mapscripts Zone35I_MapScripts {
 script Zone35I_EventScript_Shauntal {
 	lock
 	faceplayer
-	playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
     if (flag(FLAG_BEAT_BOSS_35_SHAUNTAL) == FALSE) {
+	    playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
+        setspeaker("Shauntal")
+        msgbox(format("'Eyes alight with the thrill of discovery, this man rejected everything other than his research in order to discover the ultimate truth…'\pThat's part of a novel I'm writing.\pI was inspired by a man I once met with a curious mind, and somehow I got a little sad…\pExcuse me. You're a challenger, right?\pI'm the Elite Four's Ghost-type Pokémon user, {COLOR BLUE}Shauntal{COLOR DARK_GRAY}, and I shall be your opponent.'"))
         call(EventScript_HealPreBoss)
-        setspeaker("NAME")
-        msgbox(format("LET'S BATTLE!"))
 	    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	    trainerbattle_no_intro(TRAINER_PBL_SHAUNTAL_BOSS_35, format("DEFEAT!"))
+	    trainerbattle_no_intro(TRAINER_PBL_SHAUNTAL_BOSS_35, format("Do you ever feel at a loss for words when something greatly moves you?\pTo tell the truth… I'm a writer, but right now I'm having trouble putting my feelings into words.\pYou were just that impressive!"))
 	    clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
         setflag(FLAG_BEAT_BOSS_35_SHAUNTAL)
+        setspeaker("Shauntal")
+        msgbox(format("Every person who works with Pokémon has a Pokémon story to tell.\pI've found that stories where people and Pokémon help each other out are far more interesting than stories about only people, or only Pokémon!"))
+        closemessage
         call(PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles)
     }
-	msgbox(format("DEFEATED!"))
+    setspeaker("Shauntal")
+	msgbox(format("Challenger, if you defeat the entire Elite Four of the Pokémon League, you can go on to challenge the Champion. And you have earned that right.\pYour story is yours and yours alone. Please weave a wonderful tale!"))
 	release
 	end
 }
