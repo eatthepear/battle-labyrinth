@@ -3,9 +3,9 @@ mapscripts Zone21C_MapScripts {}
 script Zone21C_EventScript_Thaddeus {
 	lock
 	faceplayer
-	if (flag(FLAG_BADGE08_GET) == FALSE) {
+	if (flag(FLAG_BADGE07_GET) == FALSE) {
 		setspeaker("Thaddeus")
-		msgbox(format("I don't battle anyone with less than 8 Gym Badges. Get lost, kid."))
+		msgbox(format("I don't battle anyone with less than 7 Gym Badges. Get lost, kid."))
 		release
 		end
 	}

@@ -594,7 +594,7 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_NOTEBOOK_OPTIONAL_21] =
     {
-        .header = COMPOUND_STRING("Zone 21 Optional (requires all Gym Badges)"),
+        .header = COMPOUND_STRING("Zone 21 Optional (requires 7th Gym Badge)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Thaddeus{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY}, {COLOR GREEN}Obstagoon{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Dark{COLOR DARK_GRAY}-type specialist"),
