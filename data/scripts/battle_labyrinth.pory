@@ -348,10 +348,29 @@ script EventScript_PuzzleSkip {
 				setflag(FLAG_ZONE34C_PUZZLE_COMPLETED)
 			}
 		case PBL_PUZZLE_ZONE_34F:
+			msgbox(format("Skip this room's puzzle?"), MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				msgbox(format("{PLAYER} spent some time getting all spun around!"))
+				if (defeated(TRAINER_PBL_ROCKET_GRUNT_34_9) == FALSE) {
+					warp(MAP_ZONE34F, 1, 10)
+					waitstate
+				}
+				warp(MAP_ZONE34F, 1, 6)
+				waitstate
+			} else {
+				closemessage
+				return
+			}
 		case PBL_PUZZLE_ZONE_34G:
 			msgbox(format("Skip this room's puzzle?"), MSGBOX_YESNO)
 			if (var(VAR_RESULT) == YES) {
-				msgbox(format("TODO SKIP"))
+				msgbox(format("{PLAYER} spent some time getting all spun around!"))
+				if (defeated(TRAINER_PBL_ROCKET_GRUNT_34_12) == FALSE) {
+					warp(MAP_ZONE34G, 12, 13)
+					waitstate
+				}
+				warp(MAP_ZONE34F, 8, 6)
+				waitstate
 			} else {
 				closemessage
 				return
