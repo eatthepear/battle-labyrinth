@@ -2362,6 +2362,8 @@ script Debug_CheatStart_PBL_GiveItems {
 		return
 	}
 	additem(ITEM_TM_TRICK_ROOM)
+	additem(ITEM_TM_EXPLOSION)
+	additem(ITEM_TM_TOXIC)
 	additem(ITEM_LIFE_ORB)
 	additem(ITEM_LEFTOVERS)
 

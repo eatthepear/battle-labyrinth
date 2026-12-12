@@ -5,6 +5,13 @@ mapscripts Zone34N_MapScripts {
             turnobject(LOCALID_PLAYER, DIR_NORTH)
         }
     ]
+	MAP_SCRIPT_ON_RESUME {
+		if (flag(FLAG_ITEM_ZONE34N_TM_TOXIC)) {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_TM_CHEST_OPEN)
+		} else {
+			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_TM_CHEST)
+		}
+    }
 }
 
 script Zone34N_EventScript_Door {
@@ -30,4 +37,21 @@ script Zone34N_EventScript_Door {
     waitstate
     releaseall
     end
+}
+
+script Zone34N_EventScript_TMToxic {
+	lock
+	if (flag(FLAG_ITEM_ZONE34N_TM_TOXIC)) {
+		msgbox(gText_ItemChestIsEmpty)
+		release
+		end
+	}
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_TM_CHEST_OPEN)
+	setflag(FLAG_ITEM_ZONE34N_TM_TOXIC)
+	addobject(VAR_LAST_TALKED)
+	finditem(ITEM_TM_TOXIC, 1)
+	release
+	end
 }
