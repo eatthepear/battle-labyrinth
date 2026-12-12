@@ -369,7 +369,7 @@ script EventScript_PuzzleSkip {
 					warp(MAP_ZONE34G, 12, 13)
 					waitstate
 				}
-				warp(MAP_ZONE34F, 8, 6)
+				warp(MAP_ZONE34G, 8, 6)
 				waitstate
 			} else {
 				closemessage
