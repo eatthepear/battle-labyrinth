@@ -224,7 +224,7 @@ static const u32 sNumFoes[] =
     53,
     1,
     64, // zone 30
-    70,
+    72,
     70,
     60,
     60,

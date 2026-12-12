@@ -4811,6 +4811,10 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        for (trainer = TRAINER_PBL_JULIAN; trainer <= TRAINER_PBL_MAYA; trainer++) { // move on full release into above loop
+            if (!HasTrainerBeenFought(trainer))
+                count += 1;
+        }
         count += !FlagGet(FLAG_BEAT_BOSS_32_WALLY);
         count += !FlagGet(FLAG_BEAT_BOSS_32_BLUE);
         count += !FlagGet(FLAG_BEAT_BOSS_31_SERENA);

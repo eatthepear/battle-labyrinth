@@ -7402,6 +7402,28 @@ Party Size: 4
 Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_ZONE_31_AND_32
 
+=== TRAINER_PBL_JULIAN ===
+Name: Gabriel
+Class: Cooltrainer
+Pic: Ace Trainer M
+Music: Cool
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Party Size: 4
+Pool Rules: Unique Types
+Copy Pool: TRAINER_POOL_ZONE_31_AND_32
+
+=== TRAINER_PBL_MAYA ===
+Name: Gabriel
+Class: Cooltrainer
+Pic: Ace Trainer M
+Music: Cool
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Party Size: 4
+Pool Rules: Unique Types
+Copy Pool: TRAINER_POOL_ZONE_31_AND_32
+
 === TRAINER_PBL_WALLY_BOSS_32 ===
 Name: Wally
 Class: Rival
