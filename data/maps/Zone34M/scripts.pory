@@ -26,22 +26,27 @@ script Zone34M_EventScript_CyrusBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
     setspeaker("???")
-    msgbox(format("Hmm"))
-    applymovement(LOCALID_CYRUS, Common_Movement_FaceDown)
-    waitmovement(0)
+    msgbox(format("Who…"))
+    turnobject(LOCALID_CYRUS, DIR_SOUTH)
     setspeaker("???")
-    msgbox(format("CYRUS!"))
+    msgbox(format("Who are you…?\pIt seems you are not a member of Team RR.\p…My name is Cyrus."))
+    setspeaker("Cyrus")
+    msgbox(format("I would like to ask you one question. Is this world the new world?"), MSGBOX_YESNO)
+    setspeaker("Cyrus")
+    msgbox(format("I can sense in you the strong desire to protect… something.\pYou have a powerful spirit.\p…That must mean this isn't the world I desired.\pI used the power of the Pokémon that control time and space to create a perfect world, where the human spirit does not exist.\pThat was when a great shadow appeared and engulfed me… And brought me to this world.\pI cannot stop now. I must remove the weak, incomplete human spirit from this new world and bring it perfection!\pHow foolish it was for you to come here…\pI will not let anyone get in my way!"))
     closemessage
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-        setstartingstatus(STARTING_STATUS_GRAVITY)
-        setstartingstatus(STARTING_STATUS_TRICK_ROOM)
-    }
-	trainerbattle_no_intro(TRAINER_PBL_CYRUS_BOSS_34, format("DEFEAT!"))
+	trainerbattle_no_intro(TRAINER_PBL_CYRUS_BOSS_34, format("Impressive. Your prowess is notable."))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Cyrus")
-    msgbox(format("DEFEAT!"))
+    msgbox(format("Why are you able to create such strong bonds with your Pokémon? And how are you able to turn those bonds into strength?\p…I see. I will not do anything to this world.\pI believe I shall return to the perfect world I created. But before that… take this key."))
+    setspeaker(SP_NAME_NONE)
+    giveitem(ITEM_SECRET_KEY)
+    turnobject(LOCALID_CYRUS, DIR_NORTH)
+    setspeaker(SP_NAME_NONE)
+    msgbox(format("Cyrus pressed a button under the table."))
+    closemessage
     special(SpawnCameraObject)
     applymovement(LOCALID_CAMERA, Zone34M_Camera_MoveRightUp)
     waitmovement(0)
@@ -53,7 +58,9 @@ script Zone34M_EventScript_CyrusBattle {
     applymovement(LOCALID_CAMERA, Zone34M_Camera_MoveLeftDown)
     waitmovement(0)
     special(RemoveCameraObject)
-    giveitem(ITEM_SECRET_KEY)
+    turnobject(LOCALID_CYRUS, DIR_SOUTH)
+    setspeaker("Cyrus")
+    msgbox(format("Had I met you sooner… would things have been different for me?"))
     setflag(FLAG_BEAT_BOSS_34_CYRUS)
     setvar(VAR_ZONE_34_STATE_CYRUS, 2)
     releaseall
@@ -65,6 +72,15 @@ movement Zone34M_Camera_MoveRightUp {
 
 movement Zone34M_Camera_MoveLeftDown {
     walk_diag_southwest * 2
+}
+
+script Zone34M_EventScript_Cyrus {
+    lock
+    faceplayer
+    setspeaker("Cyrus")
+    msgbox(format("Had I met you sooner… would things have been different for me?"))
+    release
+    end
 }
 
 script Zone34M_EventScript_TMExplosion {

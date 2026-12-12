@@ -19,18 +19,23 @@ script Zone34E_EventScript_MaxieBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
     setspeaker("???")
-    msgbox(format("Hmm"))
-    applymovement(LOCALID_MAXIE, Common_Movement_FaceDown)
-    waitmovement(0)
+    msgbox(format("Hmm… who would be so foolish as to bother me without prior notice?"))
+    turnobject(LOCALID_MAXIE, DIR_SOUTH)
     setspeaker("???")
-    msgbox(format("MAXIE!"))
+    msgbox(format("Hah! All this ruckus was caused by a child?\pI am Team Magma's Maxie."))
+    setspeaker("Maxie")
+    msgbox(format("I had finally realized my grand design, only to be swallowed by a great fissure that appeared beneath me… When I awoke, I was in this world.\pI'm enjoying this experience so far, though. The knowledge in this world is… fascinating.\pI do intend to return to my own world eventually, but first… I have decided to bring my grand design to this world, as well!\pI will use the magma-controlling power of the Continent Pokémon Groudon to shrink the oceans and create more glorious landmass!\pWith more dry land to live on, the creatures of the land will no longer have to fight for territory!\pThis is the ideal world for people and Pokémon! A world without conflict!\pDo you mean to interfere with my plans? You're just like that fool from Team Aqua.\pI can't allow an ignorant child like you to get in our way. I, Maxie, will show you the consequences of meddling!"))
     closemessage
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_MAXIE_BOSS_34, format("DEFEAT!"))
+	trainerbattle_no_intro(TRAINER_PBL_MAXIE_BOSS_34, format("I fell behind, but only by an inch…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Maxie")
-    msgbox(format("DEFEAT!"))
+    msgbox(format("So you defeated the master of the land—the great Maxie!\pStill, I wonder… What makes you so adept at handling Pokémon?\pThere has to be some reason I was defeated… That's what you're trying to say, aren't you?\p… … …\p… Hmph… You think I didn't know that? This isn't my own world, after all.\pIf you truly wish to continue farther into Team Rocket's Castle, then I will allow you to proceed further."))
+    turnobject(LOCALID_MAXIE, DIR_NORTH)
+    setspeaker(SP_NAME_NONE)
+    msgbox(format("Maxie pressed a button under the table."))
+    closemessage
     special(SpawnCameraObject)
     applymovement(LOCALID_CAMERA, Zone34E_Camera_MoveRightUp)
     waitmovement(0)
@@ -42,6 +47,9 @@ script Zone34E_EventScript_MaxieBattle {
     applymovement(LOCALID_CAMERA, Zone34E_Camera_MoveLeftDown)
     waitmovement(0)
     special(RemoveCameraObject)
+    turnobject(LOCALID_MAXIE, DIR_SOUTH)
+    setspeaker("Maxie")
+    msgbox(format("I have my noble cause! To expand the landmass, for the advancement of humankind and Pokémon!"))
     setflag(FLAG_BEAT_BOSS_34_MAXIE)
     setvar(VAR_ZONE_34_STATE_MAXIE, 2)
     releaseall
@@ -53,4 +61,13 @@ movement Zone34E_Camera_MoveRightUp {
 
 movement Zone34E_Camera_MoveLeftDown {
     walk_diag_southwest * 2
+}
+
+script Zone34E_EventScript_Maxie {
+    lock
+    faceplayer
+    setspeaker("Maxie")
+    msgbox(format("Team Magma's cause is noble and pure… With the aid of Team Rainbow Rocket, we will expand the landmass in all worlds, for the advancement of humankind and Pokémon!"))
+    release
+    end
 }

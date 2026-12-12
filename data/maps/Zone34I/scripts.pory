@@ -19,18 +19,23 @@ script Zone34I_EventScript_ArchieBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
     setspeaker("???")
-    msgbox(format("Hmm"))
-    applymovement(LOCALID_ARCHIE, Common_Movement_FaceDown)
-    waitmovement(0)
+    msgbox(format("Someone here to see me?"))
+    turnobject(LOCALID_ARCHIE, DIR_SOUTH)
     setspeaker("???")
-    msgbox(format("ARCHIE!"))
+    msgbox(format("Hm, what's this? You defeated the Team RR goons, did you now?\pWell, that's a shame. They weren't my real crew, but they were still mine for the moment.\p…The name's Archie. I'm the leader of Team Aqua."))
+    setspeaker("Archie")
+    msgbox(format("Just when I completed my great plan, I got swallowed up by a giant wave… And when I came 'round, I was in this world.\pThe boss of Team RR was kind enough to let me use this room as my own.\pI've been tryin' to figure out a way to get back to my own home.\pAnd I do want to go back eventually, but I find myself thinkin'… maybe I should make this world more like my ideal while I'm here anyway!\pI've got the Sea Basin Pokémon, Kyogre… With its power to control the rains, I'll call down a great deluge to wash away this world's land!\pAll life is born from the sea! If we help the ocean to expand, we're creating the cradle for future life to grow and thrive!\pThe best possible future for people and Pokémon, don't you think?!\pOh, so you want to get in my way just like that buffoon from Team Magma.\pWell then, you little scamp… It's the rope's end for you and your Pokémon!"))
     closemessage
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_ARCHIE_BOSS_34, format("DEFEAT!"))
+	trainerbattle_no_intro(TRAINER_PBL_ARCHIE_BOSS_34, format("Like I figured…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Archie")
-    msgbox(format("DEFEAT!"))
+    msgbox(format("Well, would you look at that!\pI control the ocean and all its power, and yet here I am, beaten by a little tyke!\pAll right, all right… You've made your point. I can see you are not one to be trifled with.\pIf you want to get farther into Team Rocket's Castle, though, you'll need me to press this button here."))
+    turnobject(LOCALID_ARCHIE, DIR_NORTH)
+    setspeaker(SP_NAME_NONE)
+    msgbox(format("Archie pressed a button under the table."))
+    closemessage
     special(SpawnCameraObject)
     applymovement(LOCALID_CAMERA, Zone34I_Camera_MoveLeftUp)
     waitmovement(0)
@@ -42,6 +47,8 @@ script Zone34I_EventScript_ArchieBattle {
     applymovement(LOCALID_CAMERA, Zone34I_Camera_MoveRightDown)
     waitmovement(0)
     special(RemoveCameraObject)
+    setspeaker("Archie")
+    msgbox(format("It makes me wonder… If there was a Trainer like you back in my old world, would I have ever been able to pull off my great dream?"))
     setflag(FLAG_BEAT_BOSS_34_ARCHIE)
     setvar(VAR_ZONE_34_STATE_ARCHIE, 2)
     releaseall
@@ -53,4 +60,13 @@ movement Zone34I_Camera_MoveLeftUp {
 
 movement Zone34I_Camera_MoveRightDown {
     walk_diag_southeast * 2
+}
+
+script Zone34I_EventScript_Archie {
+    lock
+    faceplayer
+    setspeaker("Archie")
+    msgbox(format("All life comes from the ocean, and I expanded it, but… If there was a Trainer like you back in my old world, would I have ever been able to pull off my great dream?"))
+    release
+    end
 }
