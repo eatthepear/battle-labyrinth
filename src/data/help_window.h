@@ -363,7 +363,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 10 Optional (requires Rock Climb)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Henry{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Hippowdon{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY}, {COLOR GREEN}Sandslash{COLOR DARK_GRAY}, {COLOR GREEN}Nidoking{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Golem{COLOR DARK_GRAY}, {COLOR GREEN}Palossand{COLOR DARK_GRAY}, {COLOR GREEN}Sandaconda{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Hippowdon{COLOR DARK_GRAY}, {COLOR GREEN}Nidoking{COLOR DARK_GRAY}\n\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}, {COLOR GREEN}Permanent Sand{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ground{COLOR DARK_GRAY}-type specialist"),
     },
@@ -410,7 +411,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 12 Optional (requires Strength)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Charles{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Fearow{COLOR DARK_GRAY}, {COLOR GREEN}Bombirdier{COLOR DARK_GRAY}, {COLOR GREEN}Swanna{COLOR DARK_GRAY}, {COLOR GREEN}Hawlucha{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Fearow{COLOR DARK_GRAY}, {COLOR GREEN}Bombirdier{COLOR DARK_GRAY}, {COLOR GREEN}Swanna{COLOR DARK_GRAY}, {COLOR GREEN}Tropius{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Hawlucha{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Flying{COLOR DARK_GRAY}-type specialist"),
     },
 
@@ -596,7 +598,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 21 Optional (requires 7th Gym Badge)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Thaddeus{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY}, {COLOR GREEN}Obstagoon{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Malamar{COLOR DARK_GRAY},  {COLOR GREEN}Obstagoon{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Dark{COLOR DARK_GRAY}-type specialist"),
     },
 

@@ -2719,7 +2719,17 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 - Rain Dance
 
-Hawlucha @ Sitrus Berry
+Tropius @ Sitrus Berry
+Hasty Nature
+Ability: Harvest
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Air Slash
+- Leech Seed
+- Roost
+
+Hawlucha @ White Herb
 Adamant Nature
 Ability: Unburden
 Level: 0
@@ -4844,25 +4854,25 @@ Music: Hiker
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 
-Hippowdon @ Smooth Rock
-Sassy Nature
-Ability: Sand Stream
+Golem @ Bright Powder
+Adamant Nature
+Ability: Sand Veil
 Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
 - High Horsepower
-- Body Press
-- Slack Off
-- Facade
+- Thunder Punch
+- Wide Guard
 
-Gastrodon @ Rindo Berry
+Palossand @ Passho Berry
 Modest Nature
-Ability: Storm Drain
+Ability: Water Compaction
 Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Muddy Water
 - Earth Power
-- Ice Beam
-- Weather Ball
+- Shadow Ball
+- Giga Drain
+- Shore Up
 
 Sandaconda @ Lum Berry
 Careful Nature
@@ -4873,6 +4883,16 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Body Press
 - Coil
+
+Hippowdon @ Soft Sand
+Sassy Nature
+Ability: Sand Stream
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Body Press
+- Slack Off
+- Facade
 
 Nidoking @ Life Orb
 Timid Nature
@@ -5607,6 +5627,16 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Cross Poison
 - Aqua Tail
 - Earthquake
+
+Malamar @ Tanga Berry
+Jolly Nature
+Ability: Contrary
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Superpower
+- Throat Chop
+- Psycho Cut
+- Poison Jab
 
 Obstagoon @ Flame Orb
 Jolly Nature
