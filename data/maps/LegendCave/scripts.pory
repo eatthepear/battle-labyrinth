@@ -29,6 +29,7 @@ script LegendCave_EventScript_LegendaryPokemon {
 	playmoncry(VAR_LEGEND_CAVE_SPECIES, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
+	settotemboost(B_POSITION_OPPONENT_LEFT, 1, 1, 1, 1, 1)
 	setwildbattle_pbl(VAR_LEGEND_CAVE_SPECIES, 60)
 	setflag(FLAG_SYS_CTRL_OBJ_DELETE)
 	special(BattleSetup_StartLegendaryBattle)
