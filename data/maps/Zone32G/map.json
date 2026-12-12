@@ -100,5 +100,38 @@
       "script": "Zone32G_EventScript_Blue"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 11,
+      "y": 27,
+      "elevation": 3,
+      "item": "ITEM_NORMAL_TERA_SHARD",
+      "flag": "FLAG_HIDDEN_SHARD_ZONE31_26"
+    },
+    {
+      "type": "hidden_item",
+      "x": 1,
+      "y": 29,
+      "elevation": 3,
+      "item": "ITEM_NORMAL_TERA_SHARD",
+      "flag": "FLAG_HIDDEN_SHARD_ZONE31_27"
+    },
+    {
+      "type": "hidden_item",
+      "x": 11,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_NORMAL_TERA_SHARD",
+      "flag": "FLAG_HIDDEN_SHARD_ZONE31_28"
+    },
+    {
+      "type": "hidden_item",
+      "x": 31,
+      "y": 6,
+      "elevation": 3,
+      "item": "ITEM_NORMAL_TERA_SHARD",
+      "flag": "FLAG_HIDDEN_SHARD_ZONE31_29"
+    }
+  ]
 }

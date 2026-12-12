@@ -100,5 +100,22 @@
       "script": "Zone32F_EventScript_Wally"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 25,
+      "y": 4,
+      "elevation": 3,
+      "item": "ITEM_NORMAL_TERA_SHARD",
+      "flag": "FLAG_HIDDEN_SHARD_ZONE31_24"
+    },
+    {
+      "type": "hidden_item",
+      "x": 26,
+      "y": 6,
+      "elevation": 3,
+      "item": "ITEM_NORMAL_TERA_SHARD",
+      "flag": "FLAG_HIDDEN_SHARD_ZONE31_25"
+    }
+  ]
 }
