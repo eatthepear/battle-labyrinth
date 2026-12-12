@@ -5,3 +5,11 @@ mapscripts Zone35J_MapScripts {
         }
     ]
 }
+
+script Zone35J_EventScript_HealPreBoss {
+    lockall
+	call(EventScript_HealPreBoss)
+    setvar(VAR_ZONE_35_STATE, 6)
+    releaseall
+    end
+}

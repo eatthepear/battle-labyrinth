@@ -1,8 +1,8 @@
 mapscripts Zone35K_MapScripts {
     MAP_SCRIPT_ON_FRAME_TABLE [
-        VAR_ZONE_35_STATE, 5 {
+        VAR_ZONE_35_STATE, 6 {
             lockall
-            setvar(VAR_ZONE_35_STATE, 6)
+            setvar(VAR_ZONE_35_STATE, 7)
             call(Zone35K_EventScript_EnterRoom)
             releaseall
         }
@@ -16,7 +16,6 @@ mapscripts Zone35K_MapScripts {
 
 script Zone35K_EventScript_EnterRoom {
 	lockall
-	call(EventScript_HealPreBoss)
 	applymovement(LOCALID_PLAYER, Common_Movement_WalkUp5)
 	waitmovement(0)
     playbgm(MUS_DP_ENCOUNTER_CHAMPION, FALSE)

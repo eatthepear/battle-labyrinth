@@ -44,6 +44,16 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 3,
+      "elevation": 0,
+      "var": "VAR_ZONE_35_STATE",
+      "var_value": "5",
+      "script": "Zone35J_EventScript_HealPreBoss"
+    }
+  ],
   "bg_events": []
 }
