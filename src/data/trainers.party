@@ -7381,7 +7381,135 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
-Bulbasaur
+Talonflame @ Charti Berry
+Adamant Nature
+Ability: Gale Wings
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Flare Blitz
+- Will-O-Wisp
+- Roost
+
+Flygon @ Life Orb
+Hasty Nature
+Ability: Levitate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Earthquake
+- Flamethrower
+- U-Turn
+
+Roserade @ Focus Sash
+Timid Nature
+Ability: Technician
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Grass Knot
+- Sludge Bomb
+- Sleep Powder
+- Dazzling Gleam
+
+Magnezone @ Assault Vest
+Modest Nature
+Ability: Analytic
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Body Press
+
+Azumarill @ Choice Band
+Adamant Nature
+Ability: Huge Power
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Play Rough
+- Aqua Jet
+- Ice Punch
+
+Gallade @ Galladite
+Jolly Nature
+Ability: Sharpness
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Zen Headbutt
+- Knock Off
+- Swords Dance
+
+=== TRAINER_PBL_WALLY_BOSS_32 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Brutal
+
+Moltres @ Charti Berry
+Timid Nature
+Ability: Flame Body
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hurricane
+- Fire Blast
+- U-Turn
+- Roost
+
+Flygon @ Life Orb
+Hasty Nature
+Ability: Levitate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Claw
+- Earthquake
+- Flamethrower
+- U-Turn
+
+Roserade @ Focus Sash
+Timid Nature
+Ability: Technician
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Grass Knot
+- Sludge Bomb
+- Sleep Powder
+- Dazzling Gleam
+
+Magnezone @ Assault Vest
+Modest Nature
+Ability: Analytic
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Body Press
+
+Azumarill @ Choice Band
+Adamant Nature
+Ability: Huge Power
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Liquidation
+- Play Rough
+- Aqua Jet
+- Ice Punch
+
+Gallade @ Galladite
+Jolly Nature
+Ability: Sharpness
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Zen Headbutt
+- Knock Off
+- Swords Dance
 
 === TRAINER_PBL_BLUE_BOSS_32 ===
 Name: Blue
@@ -7392,7 +7520,135 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
-Bulbasaur
+Pidgeot @ Life Orb
+Naive Nature
+Ability: Keen Eye
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Return
+- U-Turn
+- Heat Wave
+
+Arcanine @ Leftovers
+Jolly Nature
+Ability: Intimidate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Wild Charge
+- Close Combat
+- Extreme Speed
+
+Exeggutor @ Choice Specs
+Modest Nature
+Ability: Chlorophyll
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Storm
+- Psyshock
+- Giga Drain
+- Future Sight
+
+Machamp @ Assault Vest
+Adamant Nature
+Ability: No Guard
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dynamic Punch
+- Stone Edge
+- Knock Off
+- Poison Jab
+
+Alakazam @ Focus Sash
+Timid Nature
+Ability: Magic Guard
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psyshock
+- Focus Blast
+- Shadow Ball
+- Dazzling Gleam
+
+Blastoise @ Blastoisinite
+Modest Nature
+Ability: Torrent
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shell Smash
+- Water Pulse
+- Dark Pulse
+- Ice Beam
+
+=== TRAINER_PBL_BLUE_BOSS_32 ===
+Name: Blue
+Class: Rival
+Pic: Rival Late Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Brutal
+
+Zapdos @ Wide Lens
+Timid Nature
+Ability: Static
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Hurricane
+- Heat Wave
+- Roost
+
+Arcanine @ Leftovers
+Jolly Nature
+Ability: Intimidate
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Wild Charge
+- Close Combat
+- Extreme Speed
+
+Exeggutor @ Choice Specs
+Modest Nature
+Ability: Chlorophyll
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Storm
+- Psyshock
+- Giga Drain
+- Future Sight
+
+Machamp @ Assault Vest
+Adamant Nature
+Ability: No Guard
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dynamic Punch
+- Stone Edge
+- Knock Off
+- Poison Jab
+
+Alakazam @ Focus Sash
+Timid Nature
+Ability: Magic Guard
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psyshock
+- Focus Blast
+- Shadow Ball
+- Dazzling Gleam
+
+Blastoise @ Blastoisinite
+Modest Nature
+Ability: Torrent
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shell Smash
+- Water Pulse
+- Dark Pulse
+- Ice Beam
 
 === TRAINER_PBL_SERENA_BOSS_31 ===
 Name: Serena
@@ -7403,7 +7659,135 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
 
-Bulbasaur
+Vivillon @ Focus Sash
+Timid Nature
+Ability: Compound Eyes
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sleep Powder
+- Hurricane
+- Energy Ball
+- Quiver Dance
+
+Clawitzer @ Choice Scarf
+Timid Nature
+Ability: Mega Launcher
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Dark Pulse
+- Aura Sphere
+- Ice Beam
+
+Gogoat @ Leftovers
+Jolly Nature
+Ability: Sap Sipper
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- Earthquake
+- Rock Slide
+- Bulk Up
+
+Goodra-Hisui @ Lum Berry
+Relaxed Nature
+Ability: Gooey
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Heavy Slam
+- Body Press
+- Shelter
+
+Mamoswine @ Life Orb
+Jolly Nature
+Ability: Thick Fat
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Dazzling Gleam
+
+Delphox @ Delphoxite
+Timid Nature
+Ability: Blaze
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Psyshock
+- Dazzling Gleam
+- Nasty Plot
+
+=== TRAINER_PBL_SERENA_BOSS_31 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Brutal
+
+Articuno @ Bright Powder
+Timid Nature
+Ability: Snow Cloak
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Freeze-Dry
+- Blizzard
+- Substitute
+- Roost
+
+Clawitzer @ Choice Scarf
+Timid Nature
+Ability: Mega Launcher
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Dark Pulse
+- Aura Sphere
+- Ice Beam
+
+Gogoat @ Leftovers
+Jolly Nature
+Ability: Sap Sipper
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- Earthquake
+- Rock Slide
+- Bulk Up
+
+Goodra-Hisui @ Lum Berry
+Relaxed Nature
+Ability: Gooey
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Heavy Slam
+- Body Press
+- Shelter
+
+Mamoswine @ Life Orb
+Jolly Nature
+Ability: Thick Fat
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Dazzling Gleam
+
+Delphox @ Delphoxite
+Timid Nature
+Ability: Blaze
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Psyshock
+- Dazzling Gleam
+- Nasty Plot
 
 === TRAINER_PBL_ROCKET_GRUNT_34_1 ===
 Name: Grunt

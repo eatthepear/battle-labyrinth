@@ -836,6 +836,7 @@ script EventScript_Notebook_ZoneInfo {
 			msgbox(format("{COLOR GREEN}Zone 30{COLOR DARK_GRAY} is a corporate headquarters."))
 		case 31:
 		case 32:
+			msgbox(format("{COLOR GREEN}Zone 31{COLOR DARK_GRAY} is the road to the Pokémon League, while {COLOR GREEN}Zone 32{COLOR DARK_GRAY} is its cave interior."))
 		case 33:
 		case 34:
 		case 35:
@@ -1138,6 +1139,23 @@ script EventScript_Notebook_ZoneInfo {
 			}
 		case 31:
 		case 32:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_32_WALLY_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_32_WALLY)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE)
+			}
+			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_31_SERENA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_31_SERENA)
+			}
 		case 33:
 		case 34:
 		case 35:

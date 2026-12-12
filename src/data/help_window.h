@@ -895,6 +895,62 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"),
     },
 
+    [HELP_NOTEBOOK_BOSS_32_WALLY] =
+    {
+        .header = COMPOUND_STRING("Zone 32 Boss: Wally"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade-Mega{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_32_WALLY_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 32 Boss: Wally"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Moltres{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade-Mega{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_32_BLUE] =
+    {
+        .header = COMPOUND_STRING("Zone 32 Boss: Blue"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Blastoise-Mega{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_32_BLUE_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 32 Boss: Blue"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Zapdos{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Blastoise-Mega{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_31_SERENA] =
+    {
+        .header = COMPOUND_STRING("Zone 31 Boss: Serena"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Sliggoo-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Delphox-Mega{COLOR DARK_GRAY}\n\n"
+                                "Conditions: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_31_SERENA_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 31 Boss: Serena"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Articuno{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Sliggoo-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Delphox-Mega{COLOR DARK_GRAY}\n\n"
+                                "Conditions: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+    },
+
     [HELP_CHANGES_ACCURACY] =
     {
         .header = COMPOUND_STRING("Battle Changes: Accuracy"),
