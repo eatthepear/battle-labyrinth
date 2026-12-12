@@ -447,33 +447,6 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_TM_ROCK_SLIDE)
 		case 29:
-			msgbox(format("The {COLOR GREEN}Amulet Coin{COLOR DARK_GRAY}!"))
-			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_AMULET_COIN)
-		case 30:
-			msgbox(format("The {COLOR GREEN}Pokévial{COLOR DARK_GRAY}!"))
-			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_POKEVIAL)
-			// TODO: helpwindow
-		case 31:
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 31 - Victory Road{COLOR DARK_GRAY} is…"))
-			msgbox(format("The {COLOR GREEN}Leftovers{COLOR DARK_GRAY}!"))
-			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_LEFTOVERS)
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 32 - Victory Cavern{COLOR DARK_GRAY} is…"))
-			msgbox(format("An upgraded {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY}!"))
-			playfanfare(MUS_OBTAIN_ITEM)
-			setspeaker(SP_NAME_NONE)
-			message(format("{PLAYER}'s {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY} was upgraded to unlimited uses!"))
-			waitmessage
-			waitfanfare
-			setflag(FLAG_UNLIMITED_BOX_LINK)
-		case 33:
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} is…"))
-			msgbox(format("A {COLOR GREEN}Gold Bottle Cap{COLOR DARK_GRAY}!"))
-			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_GOLD_BOTTLE_CAP)
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 34 - Rainbow Rocket Co.{COLOR DARK_GRAY} is…"))
 			msgbox(format("An upgraded {COLOR GREEN}Pokévial{COLOR DARK_GRAY}!"))
 			playfanfare(MUS_OBTAIN_ITEM)
 			setspeaker(SP_NAME_NONE)
@@ -484,8 +457,32 @@ script Sanctuary_EventScript_EnterSanctuary {
 			pokevialincreasesize
 			pokevialincreasesize
 			pokevialincreasesize
-		case 35:
-			msgbox(format("Ultra Balls!"))
+		case 30:
+			msgbox(format("A {COLOR GREEN}Gold Bottle Cap{COLOR DARK_GRAY}!"))
+			setspeaker(SP_NAME_NONE)
+			giveitem(ITEM_GOLD_BOTTLE_CAP)
+		case 31:
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 31 - Victory Road{COLOR DARK_GRAY} is…"))
+			msgbox(format("The {COLOR GREEN}Assault Vest{COLOR DARK_GRAY}!"))
+			setspeaker(SP_NAME_NONE)
+			giveitem(ITEM_ASSAULT_VEST)
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 32 - Victory Cavern{COLOR DARK_GRAY} is…"))
+			msgbox(format("An upgraded {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY}!"))
+			playfanfare(MUS_OBTAIN_ITEM)
+			setspeaker(SP_NAME_NONE)
+			message(format("{PLAYER}'s {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY} was upgraded to unlimited uses!"))
+			waitmessage
+			waitfanfare
+			setflag(FLAG_UNLIMITED_BOX_LINK)
+		case 33:
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} is…"))
+			msgbox(format("The {COLOR GREEN}Life Orb{COLOR DARK_GRAY}!"))
+			setspeaker(SP_NAME_NONE)
+			giveitem(ITEM_LIFE_ORB)
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 34 - Rainbow Rocket Castle{COLOR DARK_GRAY} is…"))
+			msgbox(format("The {COLOR GREEN}Leftovers{COLOR DARK_GRAY}!"))
+			setspeaker(SP_NAME_NONE)
+			giveitem(ITEM_LEFTOVERS)
 	}
 	switch(var(VAR_ZONE)) {
 		case 1:

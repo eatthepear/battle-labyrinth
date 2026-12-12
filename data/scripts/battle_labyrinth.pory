@@ -1995,6 +1995,10 @@ script Debug_CheatStart_PBL_SetFlags {
 	if (var(VAR_ZONE) == 29) {
 		return
 	}
+	pokevialincreasesize
+	pokevialincreasesize
+	pokevialincreasesize
+	pokevialincreasesize
 	setflag(FLAG_BEAT_BOSS_29)
 
 	if (var(VAR_ZONE) == 30) {
@@ -2009,18 +2013,14 @@ script Debug_CheatStart_PBL_SetFlags {
 	if (var(VAR_ZONE) == 31) {
 		return
 	}
-	setflag(FLAG_UNLIMITED_BOX_LINK)
 	setflag(FLAG_BEAT_BOSS_32_BLUE)
 	setflag(FLAG_BEAT_BOSS_32_WALLY)
 	setflag(FLAG_BEAT_BOSS_31_SERENA)
+	setflag(FLAG_UNLIMITED_BOX_LINK)
 
 	if (var(VAR_ZONE) == 33) {
 		return
 	}
-	pokevialincreasesize
-	pokevialincreasesize
-	pokevialincreasesize
-	pokevialincreasesize
     setflag(FLAG_BEAT_BOSS_34_MAXIE)
     setflag(FLAG_BEAT_BOSS_34_ARCHIE)
     setflag(FLAG_BEAT_BOSS_34_CYRUS)
@@ -2331,7 +2331,6 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_NASTY_PLOT)
 	additem(ITEM_TM_ROCK_POLISH)
 	additem(ITEM_TM_SWORDS_DANCE)
-	additem(ITEM_AMULET_COIN)
 
 	if (var(VAR_ZONE) == 30) {
 		return
@@ -2344,7 +2343,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_PSYCHIC)
 	additem(ITEM_TM_TRIPLE_AXEL)
 	additem(ITEM_MASTER_BALL)
-	additem(ITEM_POKEVIAL)
+	additem(ITEM_GOLD_BOTTLE_CAP)
 
 	if (var(VAR_ZONE) == 31) {
 		return
@@ -2357,13 +2356,14 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_CHOICE_BAND)
 	additem(ITEM_CHOICE_SPECS)
 	additem(ITEM_CHOICE_SCARF)
-	additem(ITEM_LEFTOVERS)
+	additem(ITEM_ASSAULT_VEST)
 
 	if (var(VAR_ZONE) == 33) {
 		return
 	}
 	additem(ITEM_TM_TRICK_ROOM)
-	additem(ITEM_GOLD_BOTTLE_CAP)
+	additem(ITEM_LIFE_ORB)
+	additem(ITEM_LEFTOVERS)
 
 	if (var(VAR_ZONE) == 35) {
 		return
