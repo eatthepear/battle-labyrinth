@@ -2353,6 +2353,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_OVERHEAT)
 	additem(ITEM_TM_DRACO_METEOR)
 	additem(ITEM_TM_EARTHQUAKE)
+	additem(ITEM_TM_STONE_EDGE)
 	additem(ITEM_CHOICE_BAND)
 	additem(ITEM_CHOICE_SPECS)
 	additem(ITEM_CHOICE_SCARF)
