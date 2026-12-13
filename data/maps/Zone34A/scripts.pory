@@ -409,54 +409,6 @@ script Zone30_EventScript_RocketGrunt_Block {
 	end
 }
 
-script Zone34_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_1, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_2 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_2, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_3 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_3, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_4 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_4, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_5 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_5, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_6 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_6, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_7 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_7, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_8 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_8, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
 script Zone34_EventScript_RocketGrunt_9 {
 	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_9, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
 	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
@@ -493,18 +445,6 @@ script Zone34_EventScript_RocketGrunt_14 {
 	end
 }
 
-script Zone34_EventScript_RocketGrunt_15 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_15, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_16 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_16, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
 script Zone34_EventScript_RocketGrunt_17 {
 	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_17, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
 	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
@@ -537,18 +477,6 @@ script Zone34_EventScript_RocketGrunt_21 {
 
 script Zone34_EventScript_RocketGrunt_22 {
 	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_22, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_23 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_23, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
-	end
-}
-
-script Zone34_EventScript_RocketGrunt_24 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_24, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
 	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
 	end
 }

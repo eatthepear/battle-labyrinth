@@ -24,20 +24,20 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "6",
-      "script": "Zone34_EventScript_RocketGrunt_17",
+      "script": "Zone34_EventScript_RocketGrunt_9",
       "flag": "0"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_F",
-      "x": 7,
-      "y": 3,
+      "x": 8,
+      "y": 6,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN_UP_AND_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone34_EventScript_RocketGrunt_18",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Zone34_EventScript_RocketGrunt_10",
       "flag": "0"
     },
     {
@@ -50,7 +50,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "6",
-      "script": "Zone34_EventScript_RocketGrunt_19",
+      "script": "Zone34_EventScript_RocketGrunt_11",
       "flag": "0"
     }
   ],

@@ -7844,7 +7844,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 === TRAINER_PBL_ROCKET_GRUNT_34_1 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7874,7 +7874,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_4 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7884,7 +7884,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_5 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7914,7 +7914,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_8 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7924,7 +7924,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_9 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7964,7 +7964,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_13 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7974,7 +7974,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_14 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -7984,7 +7984,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_15 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8014,7 +8014,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_18 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8044,7 +8044,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_21 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8054,7 +8054,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_22 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8074,7 +8074,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_24 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8084,7 +8084,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_25 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8094,7 +8094,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_26 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8124,7 +8124,7 @@ Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 === TRAINER_PBL_ROCKET_GRUNT_34_29 ===
 Name: Grunt
 Class: Rainbow Rocket
-Pic: Rainbow Rocket Grunt F
+Pic: Rainbow Rocket Grunt M
 Music: Rocket
 AI: AI_FLAG_BASIC_TRAINER
 Double Battle: No
@@ -8132,6 +8132,26 @@ Party Size: 2
 Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
 
 === TRAINER_PBL_ROCKET_GRUNT_34_30 ===
+Name: Grunt
+Class: Rainbow Rocket
+Pic: Rainbow Rocket Grunt F
+Music: Rocket
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+Party Size: 2
+Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
+
+=== TRAINER_PBL_ROCKET_GRUNT_34_31 ===
+Name: Grunt
+Class: Rainbow Rocket
+Pic: Rainbow Rocket Grunt M
+Music: Rocket
+AI: AI_FLAG_BASIC_TRAINER
+Double Battle: No
+Party Size: 2
+Copy Pool: TRAINER_POOL_ZONE_34_GRUNTS
+
+=== TRAINER_PBL_ROCKET_GRUNT_34_32 ===
 Name: Grunt
 Class: Rainbow Rocket
 Pic: Rainbow Rocket Grunt F

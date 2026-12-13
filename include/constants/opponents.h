@@ -343,6 +343,8 @@ enum {
     TRAINER_PBL_HIPPOCRATES_DOCTOR_28B, // move on full release
     TRAINER_PBL_JULIAN, // move on full release, part of 31/32
     TRAINER_PBL_MAYA, // move on full release, part of 31/32
+    TRAINER_PBL_ROCKET_GRUNT_34_31, // move on full release
+    TRAINER_PBL_ROCKET_GRUNT_34_32, // move on full release
     TRAINER_POOL_ZONE_1,
     TRAINER_POOL_ZONE_2,
     TRAINER_POOL_ZONE_3,
