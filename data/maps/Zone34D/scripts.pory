@@ -6,11 +6,11 @@ script Zone34D_EventScript_GruntsBattle {
     applymovement(LOCALID_GRUNT_30D_1, Common_Movement_FaceRight)
     applymovement(LOCALID_GRUNT_30D_2, Common_Movement_FaceLeft)
     waitmovement
-    setspeaker("Grunt")
-    msgbox(format("BATTLE!"))
-    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_7, format("DEFEAT!"), TRAINER_PBL_ROCKET_GRUNT_34_8, format("DEFEAT!"))
-    setspeaker("Grunt")
-    msgbox(format("DEFEATED!"))
+    setspeaker("Grunts")
+    msgbox(format("Wow, it's hot here on guard duty. Wait, hey you!\pYou're not to disturb Team Rainbow Rocket's special guests!"))
+    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_23, format("Yeah, yeah, you can talk to them, whatever!"), TRAINER_PBL_ROCKET_GRUNT_34_24, format("I can't stop you…"))
+    setspeaker("Grunts")
+    msgbox(format("You can move forward!"))
     applymovement(LOCALID_GRUNT_30D_1, Common_Movement_FaceDown)
     applymovement(LOCALID_GRUNT_30D_2, Common_Movement_FaceDown)
     waitmovement

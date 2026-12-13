@@ -396,7 +396,7 @@ script Zone34A_EventScript_Door {
 script Zone30_EventScript_RocketGrunt_Guard {
     lock
 	setspeaker("Grunt")
-	msgbox(format("GUARD!"))
+	msgbox(format("I'm a guard for Team Rainbow Rocket!"))
 	release
 	end
 }
@@ -404,115 +404,115 @@ script Zone30_EventScript_RocketGrunt_Guard {
 script Zone30_EventScript_RocketGrunt_Block {
     lock
 	setspeaker("Grunt")
-	msgbox(format("BLOCK!"))
+	msgbox(format("Grunt Wall! You can't get past us! Hahaha!"))
 	release
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_9 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_9, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_9, format("Welcome to Rainbow Rocket Castle, or RR Castle for short!\pPrepare to meet your doom!"), format("You've doomed my chances at promotion!"))
+	msgbox(format("RR Castle is the ultimate headquarters for an organization so massive as Team Rainbow Rocket!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_10 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_10, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_10, format("Confused? You'll get even more confused after I defeat you quicker than a flash!"), format("In a flash, I was defeated…"))
+	msgbox(format("This button here in the center, I wonder what it even does?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_11 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_11, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_11, format("No no! Don't even think about going forward just another inch!"), format("Give an inch, they take a mile!"))
+	msgbox(format("If you use the metric system instead, the saying could be give a centimeter, take a kilometer.\pBut that just doesn't have the same ring, does it?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_12 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_12, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_12, format("Haha! Surprised? We Rocket Grunts are masters at ambushes!"), format("The element of surprise was insufficient!"))
+	msgbox(format("My one trick, ruined…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_13 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_13, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_13, format("We were warned that you were coming by another Grunt! Haha!"), format("Even knowing you were arriving, we were still unprepared…"))
+	msgbox(format("How was I supposed to know you were that strong a Trainer?\pYou might be as good as one of the Executives!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_14 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_14, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_14, format("Did you solve the puzzles? They're easy, aren't they?"), format("Yeah, super easy! Blue, red, blue, uh…"))
+	msgbox(format("I need a hint or something to solve these puzzles.\pMaybe the Options menu?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_17 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_17, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_17, format("Welcome to RR Castle! The RR stands for Rainbow Rocket!\pNow, I'll crush you beneath my boots!"), format("I was squashed like a Bug…"))
+	msgbox(format("RR Castle is the seat of Rainbow Rocket's power!\pWe simply outmatch everyone else!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_18 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_18, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_18, format("Are you dizzy yet?"), format("My head is spinning!"))
+	msgbox(format("My head is spinning just watching you!\pI'm not good with dizziness…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_19 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_19, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_19, format("Huh? A kid? Oh right, someone told me about you!"), format("Even knowing about you, I was caught unprepared!"))
+	msgbox(format("You'll never make it through this room!\pIt's far too confusing for a kid like you! Haha"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_20 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_20, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_20, format("Team-up time! Us Grunts work together!"), format("We didn't work together well enough…"))
+	msgbox(format("They don't train us Grunts to work as a team very well."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_21 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_21, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_21, format("Yeah, you're going down! It's two versus one!"), format("Two versus one meant nothing! You're so strong!"))
+	msgbox(format("Maybe if we went three versus one, that would work out better next time!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_22 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_22, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_22, format("Sometimes, when everyone else is on break, I come out here to mess with the spin tiles!"), format("You messed me up!"))
+	msgbox(format("Spin tiles are real fun, don't you think! Haha!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_25 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_25, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_25, format("Which room am I in again? Oh, the intruder! Take this!"), format("Now I don't know where I am, nor what to do!"))
+	msgbox(format("They just told me to stand guard here.\pBut where is here? I have no idea!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_26 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_26, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_26, format("Rainbow Rocket will take over your world!\pOr maybe it has already! I don't know where you're from!"), format("Yowch!"))
+	msgbox(format("In the name of multiversal conquest, I will always be a devoted follower!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_27 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_27, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_27, format("The next set of rooms is ahead… Will you get confused on where to go?"), format("At least, I think the next set of rooms is ahead!"))
+	msgbox(format("It's tricky keeping track of which room is which, isn't it?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_28 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_28, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_28, format("Take this! Hyper Beam!"), format("False Surrender! I mean, I surrender!"))
+	msgbox(format("Sucker Punch!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_29 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_29, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_29, format("In the name of our Boss, I will take you on!"), format("Argh!"))
+	msgbox(format("Technically, I'm under Executive Proton. So that means the Boss is actually my boss's boss."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone34_EventScript_RocketGrunt_30 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_30, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT  TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_34_30, format("Don't you know what is to come? Don't get in Rainbow Rocket's way!"), format("The future is inevitable!"))
+	msgbox(format("Rainbow Rocket will conquer all worlds, across all time and space!"), MSGBOX_AUTOCLOSE)
 	end
 }

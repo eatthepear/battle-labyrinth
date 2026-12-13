@@ -6,11 +6,11 @@ script Zone34H_EventScript_GruntsBattle {
     applymovement(LOCALID_GRUNT_34H_1, Common_Movement_FaceRight)
     applymovement(LOCALID_GRUNT_34H_2, Common_Movement_FaceLeft)
     waitmovement
-    setspeaker("Grunt")
-    msgbox(format("BATTLE!"))
-    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_15, format("DEFEAT!"), TRAINER_PBL_ROCKET_GRUNT_34_16, format("DEFEAT!"))
-    setspeaker("Grunt")
-    msgbox(format("DEFEATED!"))
+    setspeaker("Grunts")
+    msgbox(format("Why is it always so moist out here? Oh, the intruder!\pYou're banned from here! Don't even think about getting through!"))
+    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_23, format("My plans were sunk…"), TRAINER_PBL_ROCKET_GRUNT_34_24, format("We were just a speed bump…"))
+    setspeaker("Grunts")
+    msgbox(format("Fine, go on!"))
     applymovement(LOCALID_GRUNT_34H_1, Common_Movement_FaceDown)
     applymovement(LOCALID_GRUNT_34H_2, Common_Movement_FaceDown)
     waitmovement
@@ -20,7 +20,7 @@ script Zone34H_EventScript_GruntsBattle {
 
 script Zone34H_EventScript_Door {
     lockall
-    msgbox(format("The door is slick with water, and there's water coming through the bottom…\pGo through it anyways?"), MSGBOX_YESNO)
+    msgbox(format("The door is slick with moisture, and there's water coming through the bottom…\pGo through it anyways?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         releaseall
         end

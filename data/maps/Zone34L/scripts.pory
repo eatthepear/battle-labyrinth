@@ -6,11 +6,11 @@ script Zone34L_EventScript_GruntsBattle {
     applymovement(LOCALID_GRUNT_30L_1, Common_Movement_FaceRight)
     applymovement(LOCALID_GRUNT_30L_2, Common_Movement_FaceLeft)
     waitmovement
-    setspeaker("Grunt")
-    msgbox(format("BATTLE!"))
-    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_23, format("DEFEAT!"), TRAINER_PBL_ROCKET_GRUNT_34_24, format("DEFEAT!"))
-    setspeaker("Grunt")
-    msgbox(format("DEFEATED!"))
+    setspeaker("Grunts")
+    msgbox(format("How long have we been here? Where are we? Oh, the intruder!\pWe're here to guard this door, and make sure no one makes their way through!"))
+    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_23, format("Argh! Fine, you can pass!"), TRAINER_PBL_ROCKET_GRUNT_34_24, format("My Pokémon can't battle anymore, you can pass!"))
+    setspeaker("Grunts")
+    msgbox(format("We'll let you pass! Begrudgingly…"))
     applymovement(LOCALID_GRUNT_30L_1, Common_Movement_FaceDown)
     applymovement(LOCALID_GRUNT_30L_2, Common_Movement_FaceDown)
     waitmovement
@@ -20,7 +20,7 @@ script Zone34L_EventScript_GruntsBattle {
 
 script Zone34L_EventScript_Door {
     lockall
-    msgbox(format("There's an amazing heat coming from the other side of the door…\pGo through it anyways?"), MSGBOX_YESNO)
+    msgbox(format("Your perception of time seems warped as you approach the door, and the door itself seems to warp in space…\pGo through it anyways?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         releaseall
         end
