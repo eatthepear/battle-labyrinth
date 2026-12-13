@@ -125,7 +125,7 @@ script EventScript_NextZone {
 			}
 		case 33:
 			setspeaker(SP_NAME_COLRESS)
-			msgbox(format("Are you prepared? You will be entering {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} and {COLOR GREEN}Zone 34 - Rainbow Rocket Castle{COLOR DARK_GRAY}."), MSGBOX_YESNO)
+			msgbox(format("Are you prepared? You will be entering {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} and {COLOR GREEN}Zone 34 - RR Castle{COLOR DARK_GRAY}."), MSGBOX_YESNO)
 			if (var(VAR_RESULT) == NO) {
 				return
 			}
@@ -484,7 +484,7 @@ script Sanctuary_EventScript_EnterSanctuary {
 			msgbox(format("The {COLOR GREEN}Life Orb{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_LIFE_ORB)
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 34 - Rainbow Rocket Castle{COLOR DARK_GRAY} is…"))
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 34 - RR Castle{COLOR DARK_GRAY} is…"))
 			msgbox(format("The {COLOR GREEN}Leftovers{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_LEFTOVERS)
@@ -597,7 +597,7 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setflag(FLAG_HIDE_ZONE31B_MAX)
 			setvar(VAR_ZONE, 33)
 			setspeaker(SP_NAME_COLRESS)
-			msgbox(format("The next two zones, {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} and {COLOR GREEN}Zone 34 - Rainbow Rocket Castle{COLOR DARK_GRAY}, are combined.\pYou will not be able to access the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} in between the Zones."), MSGBOX_DEFAULT)
+			msgbox(format("The next two zones, {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} and {COLOR GREEN}Zone 34 - RR Castle{COLOR DARK_GRAY}, are combined.\pYou will not be able to access the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} in between the Zones."), MSGBOX_DEFAULT)
 		case 33:
 		case 34:
 			setflag(FLAG_HIDE_ZONE33D_MAX)
