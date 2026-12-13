@@ -3625,6 +3625,8 @@ static u32 GetTrainerMoneyToGive(u16 trainerId)
     }
 
     if (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL)
+        moneyReward /= 4;
+    else if (GetCurrentDifficultyLevel() == DIFFICULTY_HARD)
         moneyReward /= 2;
     else if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
         moneyReward *= 2;
