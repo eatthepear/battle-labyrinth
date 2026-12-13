@@ -196,109 +196,109 @@ script Zone31B_EventScript_Random7 {
 }
 
 script Zone31_EventScript_Gabriel {
-	trainerbattle_single(TRAINER_PBL_GABRIEL, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_GABRIEL, format("What is the Victory Road and Victory Cavern?\pI'll tell you if you win!"), format("Okay!\nWell done!"))
+	msgbox(format("Victory Road and Victory Cavern are entertwined areas.\pGetting through both safely--that's the final test for any Trainer aiming to become the Pokémon Champion.\pThat's why they have Victory in their names."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Olivia {
-	trainerbattle_single(TRAINER_PBL_OLIVIA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_OLIVIA, format("I can see you're good. Let me see exactly how good!"), format("I had a chance…"))
+	msgbox(format("Tch!\nI concede, you are better than I!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Jacob {
-	trainerbattle_single(TRAINER_PBL_JACOB, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_JACOB, format("I have nothing to say to anyone that's come this far. Come on!"), format("This is a disgrace…"))
+	msgbox(format("Humph, go right on ahead. See if I care."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Rosanne {
-	trainerbattle_single(TRAINER_PBL_ROSANNE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ROSANNE, format("I wonder if you are good enough for me?"), format("I lost out…"))
+	msgbox(format("I never wanted to lose to anybody, especially to a younger kid…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Reed {
-	trainerbattle_single(TRAINER_PBL_REED, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_REED, format("These ruins sure are interesting, but I'm far more interested in a battle!"), format("Thank you for indulging my interest!"))
+	msgbox(format("I've always wondered how ruins like these change over time."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Margo {
-	trainerbattle_single(TRAINER_PBL_MARGO, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MARGO, format("Victory Cavern is the name of the interior of this mountain.\pIt's not for the faint of heart!"), format("You possess great will!"))
+	msgbox(format("Victory Road and Victory Cavern present great challenges to trainers.\pCan you overcome them?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Isaiah {
-	trainerbattle_single(TRAINER_PBL_ISAIAH, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ISAIAH, format("You shouldn't get complacent just because you have a lot of Gym Badges.\pThere's always going to be someone who's better than you!"), format("You're better than me!"))
+	msgbox(format("Reflect on your journey and remember the challenges you've faced."), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Haley {
-	trainerbattle_single(TRAINER_PBL_HALEY, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_HALEY, format("I've come to Victory Cavern to train my Pokémon.\pYou look like a great sparring partner!"), format("Ok, that's enough! My Pokémon are tired!"))
+	msgbox(format("We'll do more training so one day we can defeat you!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Trent {
-	trainerbattle_single(TRAINER_PBL_TRENT, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_TRENT, format("Some young kids like you came through earlier. Are you as good as them?"), format("I think you're even better!"))
+	msgbox(format("Yeah, they really wiped the floor with me, just like you.\pYou kids must be some prodigies or something, right?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Fabiola {
-	trainerbattle_single(TRAINER_PBL_FABIOLA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_FABIOLA, format("Have you heard of the Elite Four in the Pokémon League?\pI aspire to be like them!"), format("The Elite Four take their losses with honor…"))
+	msgbox(format("The Pokémon League challenge is composed of five trainers: the Elite Four, then the Champion.\pTo become Champion, you have to defeat all five of them in a row.\pEach Elite Four member specializes in a certain type, while the Champion uses a mix of types!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Hideo {
-	trainerbattle_single(TRAINER_PBL_HIDEO, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_HIDEO, format("The thought that I'm getting closer to the Pokémon League…\pI'm getting stage fright…"), format("I couldn't do a thing…"))
+	msgbox(format("The Pokémon League became distant again… What a letdown…"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Madeline {
-	trainerbattle_single(TRAINER_PBL_MADELINE, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MADELINE, format("You must be getting a little tired."), format("No signs of tiring at all!"))
+	msgbox(format("Victory Road and Victory Cavern are long and grueling challenges. Beware of fatigue!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Jared {
-	trainerbattle_single(TRAINER_PBL_JARED, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_JARED, format("Okay, no need to get your back up! Relax, let's take it easy!"), format("Whoa!\nWonderful!"))
+	msgbox(format("Sure, this is Victory Cavern.\pBut it's not all that different from the path you've taken so far.\pTry to enjoy things the rest of the way!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Lila {
-	trainerbattle_single(TRAINER_PBL_LILA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_LILA, format("You may have worked hard to get here, but your journey is stopping right here!"), format("Wah! You worked too hard! You're unstoppable!"))
+	msgbox(format("You inspire me to work hard too! I'll train with my Pokémon until we can defeat you!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Hector {
-	trainerbattle_single(TRAINER_PBL_HECTOR, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_HECTOR, format("Almost at the end, surely… It takes guts and persistence to make it this far."), format("I won't quit just because I lost here!"))
+	msgbox(format("I'll keep pushing forward until I make it through! If I put my mind to it, I can accomplish anything!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Andromeda {
-	trainerbattle_single(TRAINER_PBL_ANDROMEDA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ANDROMEDA, format("The elite among the elite gather in this cave.\pHow are you finding it?"), format("Not rattled in the least bit!"))
+	msgbox(format("You do have guts! I like that! Keep it going!"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Julian {
-	trainerbattle_single(TRAINER_PBL_JULIAN, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_JULIAN, format("Wait up! My sister and I want to battle you!"), format("I'm sorry, sister! I failed you!"))
+	msgbox(format("The end is near. You can feel it, right, sister?"), MSGBOX_AUTOCLOSE)
 	end
 }
 
 script Zone31_EventScript_Maya {
-	trainerbattle_single(TRAINER_PBL_MAYA, format("BATTLE INTRO TEXT TODO!"), format("DEFEAT TEXT TODO!"))
-	msgbox(format("DEFEATED TEXT TODO!"), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_MAYA, format("Hold on! My brother and I want to battle you!"), format("I'm sorry, brother! This trainer is too strong!"))
+	msgbox(format("Brother, I can sense the road's end, up ahead, can you sense it as well?"), MSGBOX_AUTOCLOSE)
 	end
 }
