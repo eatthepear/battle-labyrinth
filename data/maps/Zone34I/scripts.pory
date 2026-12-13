@@ -19,6 +19,7 @@ script Zone34I_EventScript_ArchieBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
     waitmovement(0)
+    playbgm(MUS_ENCOUNTER_AQUA, FALSE)
     setspeaker("???")
     msgbox(format("Someone here to see me?"))
     turnobject(LOCALID_ARCHIE, DIR_SOUTH)

@@ -26,6 +26,7 @@ script Zone34M_EventScript_CyrusBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
     waitmovement(0)
+    playbgm(MUS_DP_CATASTROPHE, FALSE)
     setspeaker("???")
     msgbox(format("Who…"))
     turnobject(LOCALID_CYRUS, DIR_SOUTH)

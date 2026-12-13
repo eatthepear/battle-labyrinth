@@ -19,6 +19,7 @@ script Zone34E_EventScript_MaxieBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
     waitmovement(0)
+    playbgm(MUS_ENCOUNTER_MAGMA, FALSE)
     setspeaker("???")
     msgbox(format("Hmm… who would be so foolish as to bother me without prior notice?"))
     turnobject(LOCALID_MAXIE, DIR_SOUTH)

@@ -6,8 +6,14 @@ mapscripts Zone34O_MapScripts {
 
 script Zone34O_EventScript_GiovanniBattle {
     lockall
+    fadeoutbgm(1)
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp6)
     waitmovement(0)
+    playbgm(MUS_BW_GHETSIS, TRUE)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_CAMERA, Common_Movement_WalkUp2)
+    waitmovement(0)
+    delay(10)
     setspeaker("???")
     msgbox(format("Well, well…\pI had been informed of an intruder, but not that they were a kid like you!\pI had allowed the other bosses and organizations to do as they wished, hoping they would be of use…\pBut it seems you have defeated all of them. I am impressed you got here."))
     closemessage
@@ -33,6 +39,9 @@ script Zone34O_EventScript_GiovanniBattle {
     msgbox(format("But in order for this precious dream to be realized, I needed resources - the resources of other worlds!\pI will drain each feeble, crumbling world of its wealth, its knowledge, its spirit, until there are none left to resist me."))
     closemessage
     delay(10)
+    applymovement(LOCALID_CAMERA, Common_Movement_WalkDown2)
+    waitmovement(0)
+    special(RemoveCameraObject)
     setspeaker("Giovanni")
     msgbox(format("Having a kid stand in front of me like this…\pSuch a thing should never happen.\pBut for some reason, it also makes me feel nostalgic."))
     closemessage
@@ -67,6 +76,8 @@ script Zone34O_EventScript_GiovanniBattle {
     removeobject(LOCALID_GIOVANNI)
     delay(10)
     fadescreenswapbuffers(FADE_FROM_BLACK)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
     releaseall
 }
 
