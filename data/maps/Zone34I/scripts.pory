@@ -18,6 +18,7 @@ mapscripts Zone34I_MapScripts {
 script Zone34I_EventScript_ArchieBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
+    waitmovement(0)
     setspeaker("???")
     msgbox(format("Someone here to see me?"))
     turnobject(LOCALID_ARCHIE, DIR_SOUTH)
@@ -47,10 +48,12 @@ script Zone34I_EventScript_ArchieBattle {
     applymovement(LOCALID_CAMERA, Zone34I_Camera_MoveRightDown)
     waitmovement(0)
     special(RemoveCameraObject)
+    turnobject(LOCALID_ARCHIE, DIR_SOUTH)
     setspeaker("Archie")
     msgbox(format("It makes me wonder… If there was a Trainer like you back in my old world, would I have ever been able to pull off my great dream?"))
     setflag(FLAG_BEAT_BOSS_34_ARCHIE)
     setvar(VAR_ZONE_34_STATE_ARCHIE, 2)
+    clearflag(FLAG_HIDE_ZONE34A_GRUNTS_56)
     releaseall
 }
 

@@ -12,3 +12,33 @@ mapscripts Zone33D_MapScripts {
         setflag(FLAG_FORCE_BATTLE_ANIM_ON)
     }
 }
+
+script Zone33D_EventScript_WarpZone34A {
+    lockall
+    if (var(VAR_ZONE_34_STATE) == 0) {
+        warp(MAP_ZONE34A, 0)
+        waitstate
+        releaseall
+        end
+    } elif (var(VAR_ZONE_34_STATE_MAXIE) == 2) {
+        warp(MAP_ZONE34A, 1)
+        waitstate
+        releaseall
+        end
+    } elif (var(VAR_ZONE_34_STATE_ARCHIE) == 2) {
+        warp(MAP_ZONE34A, 2)
+        waitstate
+        releaseall
+        end
+    } elif (var(VAR_ZONE_34_STATE_CYRUS) == 2) {
+        warp(MAP_ZONE34A, 3)
+        waitstate
+        releaseall
+        end
+    } else {
+        warp(MAP_ZONE34A, 0)
+        waitstate
+        releaseall
+        end
+    }
+}

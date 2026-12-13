@@ -82,20 +82,6 @@
   ],
   "warp_events": [
     {
-      "x": 70,
-      "y": 24,
-      "elevation": 0,
-      "dest_map": "MAP_ZONE34A",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 70,
-      "y": 25,
-      "elevation": 0,
-      "dest_map": "MAP_ZONE34A",
-      "dest_warp_id": "0"
-    },
-    {
       "x": 0,
       "y": 24,
       "elevation": 0,
@@ -110,6 +96,25 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 70,
+      "y": 24,
+      "elevation": 0,
+      "var": "VAR_GENERIC",
+      "var_value": "0",
+      "script": "Zone33D_EventScript_WarpZone34A"
+    },
+    {
+      "type": "trigger",
+      "x": 70,
+      "y": 25,
+      "elevation": 0,
+      "var": "VAR_GENERIC",
+      "var_value": "0",
+      "script": "Zone33D_EventScript_WarpZone34A"
+    }
+  ],
   "bg_events": []
 }

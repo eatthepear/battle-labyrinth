@@ -99,14 +99,14 @@
       "y": 10,
       "elevation": 0,
       "dest_map": "MAP_ZONE33D",
-      "dest_warp_id": "2"
+      "dest_warp_id": "0"
     },
     {
       "x": 54,
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_ZONE33D",
-      "dest_warp_id": "3"
+      "dest_warp_id": "1"
     },
     {
       "x": 0,

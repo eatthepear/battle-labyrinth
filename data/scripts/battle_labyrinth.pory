@@ -28,6 +28,9 @@ script EventScript_GameIntro_SetStartingVariablesAndFlags {
 	setflag(FLAG_HIDE_ZONE29A_PORYGON)
 	setflag(FLAG_HIDE_ZONE30A_PROTON)
 	setflag(FLAG_HIDE_ZONE30H_GRUNTS)
+	setflag(FLAG_HIDE_ZONE34A_GRUNTS_34)
+	setflag(FLAG_HIDE_ZONE34A_GRUNTS_56)
+	setflag(FLAG_HIDE_ZONE34A_GRUNTS_78)
 }
 
 text gText_YouDontHaveEnoughMoney {

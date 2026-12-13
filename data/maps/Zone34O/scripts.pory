@@ -1,6 +1,6 @@
 mapscripts Zone34O_MapScripts {
 	MAP_SCRIPT_ON_FRAME_TABLE [
-		VAR_ZONE_34_STATE, 7: Zone34O_EventScript_GiovanniBattle
+		VAR_ZONE_34_STATE, 1: Zone34O_EventScript_GiovanniBattle
 	]
 }
 

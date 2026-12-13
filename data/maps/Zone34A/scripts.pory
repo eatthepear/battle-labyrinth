@@ -1,4 +1,9 @@
 mapscripts Zone34A_MapScripts {
+	MAP_SCRIPT_ON_LOAD {
+		if ((var(VAR_ZONE_34_STATE_MAXIE) == 3) && (var(VAR_ZONE_34_STATE_ARCHIE) == 3)) {
+            setmetatile(7, 8, METATILE_RocketCastle_Warp, 0)
+		}
+    }
     MAP_SCRIPT_ON_TRANSITION {
         clearflag(FLAG_SYS_NO_RUNNING)
         clearflag(FLAG_SYS_NO_CATCHING)
@@ -6,11 +11,14 @@ mapscripts Zone34A_MapScripts {
         clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     }
 	MAP_SCRIPT_ON_FRAME_TABLE [
-		VAR_ZONE_34_STATE, 0: Zone34A_EventScript_RocketCastle1
+		VAR_ZONE_34_STATE, 0: Zone34A_EventScript_InitialAmbush
+		VAR_ZONE_34_STATE_MAXIE, 2: Zone34A_EventScript_PostMaxieAmbush
+		VAR_ZONE_34_STATE_ARCHIE, 2: Zone34A_EventScript_PostArchieAmbush
+		VAR_ZONE_34_STATE_CYRUS, 2: Zone34A_EventScript_PostCyrusAmbush
 	]
 }
 
-script Zone34A_EventScript_RocketCastle1 {
+script Zone34A_EventScript_InitialAmbush {
 	lockall
     playbgm(MUS_HG_ENCOUNTER_ROCKET, TRUE)
     applymovement(LOCALID_GRUNT_34A_1, Common_Movement_FaceUp)
@@ -85,17 +93,290 @@ movement Zone34A_Movement_Grunt2_RunAway {
 	walk_faster_right * 3
 }
 
+script Zone34A_EventScript_PostMaxieAmbush {
+	lockall
+    playbgm(MUS_HG_ENCOUNTER_ROCKET, TRUE)
+    applymovement(LOCALID_GRUNT_34A_3, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_GRUNT_34A_4, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+	delay(40)
+    applymovement(LOCALID_GRUNT_34A_3, Common_Movement_WalkDown2)
+    applymovement(LOCALID_GRUNT_34A_4, Common_Movement_WalkUp2)
+    waitmovement(0)
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+    applymovement(LOCALID_GRUNT_34A_4, Common_Movement_WalkInPlaceUp)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("There they are! Attack, comrade!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceUp)
+    applymovement(LOCALID_GRUNT_34A_3, Common_Movement_WalkInPlaceDown)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Yes! Haha! Rocket Ambush, go!"))
+	trainerbattle_no_intro(TRAINER_PBL_ROCKET_GRUNT_34_3, format("Darn it!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+    applymovement(LOCALID_GRUNT_34A_4, Common_Movement_WalkInPlaceUp)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Don't worry! I'll attack right after!"))
+	trainerbattle_no_intro(TRAINER_PBL_ROCKET_GRUNT_34_4, format("I fumbled it!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceUp)
+    applymovement(LOCALID_GRUNT_34A_3, Common_Movement_WalkInPlaceDown)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Retreat! Ambush failed!"))
+	closemessage
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+    applymovement(LOCALID_GRUNT_34A_4, Common_Movement_WalkInPlaceUp)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Go back! Go back!"))
+	closemessage
+	if (flag(FLAG_BEAT_BOSS_34_ARCHIE)) {
+        special(SpawnCameraObject)
+        applymovement(LOCALID_CAMERA, Zone34A_Movement_CameraMoveDownLeft)
+        waitmovement(0)
+        setmetatile(7, 8, METATILE_RocketCastle_Warp, 0)
+        playse(SE_EXP_MAX)
+        special(DrawWholeMapView)
+        waitse
+        delay(10)
+        applymovement(LOCALID_CAMERA, Zone34A_Movement_CameraMoveUpRight)
+        waitmovement(0)
+        special(RemoveCameraObject)
+		applymovement(LOCALID_GRUNT_34A_3, Zone34A_Movement_Grunt3_RunBottom)
+		waitmovement(0)
+		playse(SE_WARP_IN)
+		waitse
+		removeobject(LOCALID_GRUNT_34A_3)
+		applymovement(LOCALID_GRUNT_34A_4, Zone34A_Movement_Grunt4_RunBottom)
+		waitmovement(0)
+		removeobject(LOCALID_GRUNT_34A_4)
+		setflag(FLAG_HIDE_ZONE34A_GRUNTS_34)
+		playse(SE_WARP_IN)
+		waitse
+	} else {
+		applymovement(LOCALID_GRUNT_34A_3, Zone34A_Movement_Grunt34_RunLeft)
+		applymovement(LOCALID_GRUNT_34A_4, Zone34A_Movement_Grunt34_RunLeft)
+		waitmovement(0)
+		removeobject(LOCALID_GRUNT_34A_3)
+		removeobject(LOCALID_GRUNT_34A_4)
+		setflag(FLAG_HIDE_ZONE34A_GRUNTS_34)
+		playse(SE_WARP_IN)
+		waitse
+	}
+    setvar(VAR_ZONE_34_STATE_MAXIE, 3)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
+    releaseall
+}
+
+movement Zone34A_Movement_Grunt34_RunLeft {
+	walk_faster_left * 8
+}
+
+movement Zone34A_Movement_CameraMoveDownLeft {
+    walk_left * 5
+    walk_down * 2
+}
+
+movement Zone34A_Movement_CameraMoveUpRight {
+    walk_up * 2
+    walk_right * 5
+}
+
+movement Zone34A_Movement_Grunt3_RunBottom {
+	walk_faster_left * 5
+	walk_faster_down * 3
+}
+
+movement Zone34A_Movement_Grunt4_RunBottom {
+	walk_faster_down
+	walk_faster_left * 5
+}
+
+script Zone34A_EventScript_PostArchieAmbush {
+	lockall
+    playbgm(MUS_HG_ENCOUNTER_ROCKET, TRUE)
+    applymovement(LOCALID_GRUNT_34A_5, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_GRUNT_34A_6, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+	delay(40)
+    applymovement(LOCALID_GRUNT_34A_5, Common_Movement_WalkDown2)
+    applymovement(LOCALID_GRUNT_34A_6, Common_Movement_WalkUp2)
+    waitmovement(0)
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+    applymovement(LOCALID_GRUNT_34A_6, Common_Movement_WalkInPlaceUp)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("ALL THIS TEXT TODO!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceUp)
+    applymovement(LOCALID_GRUNT_34A_5, Common_Movement_WalkInPlaceDown)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Yes! Haha! Rocket Ambush, go!"))
+	trainerbattle_no_intro(TRAINER_PBL_ROCKET_GRUNT_34_5, format("Darn it!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+    applymovement(LOCALID_GRUNT_34A_6, Common_Movement_WalkInPlaceUp)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Don't worry! I'll attack right after!"))
+	trainerbattle_no_intro(TRAINER_PBL_ROCKET_GRUNT_34_6, format("I fumbled it!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceUp)
+    applymovement(LOCALID_GRUNT_34A_5, Common_Movement_WalkInPlaceDown)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Retreat! Ambush failed!"))
+	closemessage
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+    applymovement(LOCALID_GRUNT_34A_6, Common_Movement_WalkInPlaceUp)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Go back! Go back!"))
+	closemessage
+	if (flag(FLAG_BEAT_BOSS_34_MAXIE)) {
+        special(SpawnCameraObject)
+        applymovement(LOCALID_CAMERA, Zone34A_Movement_CameraMoveDownRight)
+        waitmovement(0)
+        setmetatile(7, 8, METATILE_RocketCastle_Warp, 0)
+        playse(SE_EXP_MAX)
+        special(DrawWholeMapView)
+        waitse
+        delay(10)
+        applymovement(LOCALID_CAMERA, Zone34A_Movement_CameraMoveUpLeft)
+        waitmovement(0)
+        special(RemoveCameraObject)
+		applymovement(LOCALID_GRUNT_34A_5, Zone34A_Movement_Grunt5_RunBottom)
+		waitmovement(0)
+		removeobject(LOCALID_GRUNT_34A_5)
+		playse(SE_WARP_IN)
+		waitse
+		applymovement(LOCALID_GRUNT_34A_6, Zone34A_Movement_Grunt6_RunBottom)
+		waitmovement(0)
+		removeobject(LOCALID_GRUNT_34A_6)
+		playse(SE_WARP_IN)
+		waitse
+		setflag(FLAG_HIDE_ZONE34A_GRUNTS_56)
+	} else {
+		applymovement(LOCALID_GRUNT_34A_5, Zone34A_Movement_Grunt56_RunRight)
+		applymovement(LOCALID_GRUNT_34A_6, Zone34A_Movement_Grunt56_RunRight)
+		waitmovement(0)
+		removeobject(LOCALID_GRUNT_34A_5)
+		removeobject(LOCALID_GRUNT_34A_6)
+		setflag(FLAG_HIDE_ZONE34A_GRUNTS_56)
+		playse(SE_WARP_IN)
+		waitse
+	}
+    setvar(VAR_ZONE_34_STATE_ARCHIE, 3)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
+    releaseall
+}
+
+movement Zone34A_Movement_Grunt56_RunRight {
+	walk_faster_right * 8
+}
+
+movement Zone34A_Movement_CameraMoveDownRight {
+    walk_right * 5
+    walk_down * 2
+}
+
+movement Zone34A_Movement_CameraMoveUpLeft {
+    walk_up * 2
+    walk_left * 5
+}
+
+movement Zone34A_Movement_Grunt5_RunBottom {
+	walk_faster_right * 5
+	walk_faster_down * 3
+}
+
+movement Zone34A_Movement_Grunt6_RunBottom {
+	walk_faster_down
+	walk_faster_right * 5
+}
+
+script Zone34A_EventScript_PostCyrusAmbush {
+	lockall
+    playbgm(MUS_HG_ENCOUNTER_ROCKET, TRUE)
+    applymovement(LOCALID_GRUNT_34A_7, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_GRUNT_34A_8, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+	delay(40)
+    applymovement(LOCALID_GRUNT_34A_7, Common_Movement_WalkRight2)
+    applymovement(LOCALID_GRUNT_34A_8, Common_Movement_WalkLeft2)
+    waitmovement(0)
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceRight)
+    applymovement(LOCALID_GRUNT_34A_8, Common_Movement_WalkInPlaceLeft)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("There they are! Attack, comrade!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceLeft)
+    applymovement(LOCALID_GRUNT_34A_7, Common_Movement_WalkInPlaceRight)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Yes! Haha! Rocket Ambush, go!"))
+	trainerbattle_no_intro(TRAINER_PBL_ROCKET_GRUNT_34_7, format("Darn it!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceRight)
+    applymovement(LOCALID_GRUNT_34A_8, Common_Movement_WalkInPlaceLeft)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Don't worry! I'll attack right after!"))
+	trainerbattle_no_intro(TRAINER_PBL_ROCKET_GRUNT_34_8, format("I fumbled it!"))
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceLeft)
+    applymovement(LOCALID_GRUNT_34A_7, Common_Movement_WalkInPlaceRight)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Retreat! Ambush failed!"))
+	closemessage
+    applymovement(LOCALID_PLAYER, Common_Movement_FaceRight)
+    applymovement(LOCALID_GRUNT_34A_8, Common_Movement_WalkInPlaceLeft)
+    waitmovement(0)
+    setspeaker("Grunt")
+    msgbox(format("Go back! Go back!"))
+	closemessage
+	applymovement(LOCALID_GRUNT_34A_7, Zone34A_Movement_Grunt7_RunAway)
+	applymovement(LOCALID_GRUNT_34A_8, Zone34A_Movement_Grunt8_RunAway)
+	waitmovement(0)
+	removeobject(LOCALID_GRUNT_34A_7)
+	removeobject(LOCALID_GRUNT_34A_8)
+	setflag(FLAG_HIDE_ZONE34A_GRUNTS_34)
+	playse(SE_WARP_IN)
+	waitse
+    setvar(VAR_ZONE_34_STATE_CYRUS, 3)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
+    releaseall
+}
+
+movement Zone34A_Movement_Grunt7_RunAway {
+	walk_faster_left * 4
+	walk_faster_up * 2
+}
+
+movement Zone34A_Movement_Grunt8_RunAway {
+	walk_faster_right * 4
+	walk_faster_up * 2
+}
+
 script Zone34A_EventScript_Door {
     lockall
-	if ((var(VAR_ZONE_34_STATE_MAXIE) < 2) && (var(VAR_ZONE_34_STATE_ARCHIE) < 2)) {
+	if ((var(VAR_ZONE_34_STATE_MAXIE) < 3) && (var(VAR_ZONE_34_STATE_ARCHIE) < 3)) {
 		msgbox(format("The door is locked.\pThere are two blinking icons on the door.\pOne is blue, and one is red."))
         releaseall
         end
-	} elif (var(VAR_ZONE_34_STATE_MAXIE) < 2) {
+	} elif (var(VAR_ZONE_34_STATE_MAXIE) < 3) {
 		msgbox(format("The door is locked.\pThere is one blinking icon on the door, it is red."))
         releaseall
         end
-	} elif (var(VAR_ZONE_34_STATE_ARCHIE) < 2) {
+	} elif (var(VAR_ZONE_34_STATE_ARCHIE) < 3) {
 		msgbox(format("The door is locked.\pThere is one blinking icon on the door, it is blue."))
         releaseall
         end

@@ -18,6 +18,7 @@ mapscripts Zone34E_MapScripts {
 script Zone34E_EventScript_MaxieBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
+    waitmovement(0)
     setspeaker("???")
     msgbox(format("Hmm… who would be so foolish as to bother me without prior notice?"))
     turnobject(LOCALID_MAXIE, DIR_SOUTH)
@@ -52,6 +53,7 @@ script Zone34E_EventScript_MaxieBattle {
     msgbox(format("I have my noble cause! To expand the landmass, for the advancement of humankind and Pokémon!"))
     setflag(FLAG_BEAT_BOSS_34_MAXIE)
     setvar(VAR_ZONE_34_STATE_MAXIE, 2)
+    clearflag(FLAG_HIDE_ZONE34A_GRUNTS_34)
     releaseall
 }
 

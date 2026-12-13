@@ -25,6 +25,7 @@ mapscripts Zone34M_MapScripts {
 script Zone34M_EventScript_CyrusBattle {
     lockall
     applymovement(LOCALID_PLAYER, Common_Movement_WalkUp3)
+    waitmovement(0)
     setspeaker("???")
     msgbox(format("Who…"))
     turnobject(LOCALID_CYRUS, DIR_SOUTH)
@@ -62,6 +63,7 @@ script Zone34M_EventScript_CyrusBattle {
     setspeaker("Cyrus")
     msgbox(format("Had I met you sooner… would things have been different for me?"))
     setflag(FLAG_BEAT_BOSS_34_CYRUS)
+    clearflag(FLAG_HIDE_ZONE34A_GRUNTS_78)
     setvar(VAR_ZONE_34_STATE_CYRUS, 2)
     releaseall
 }

@@ -244,6 +244,11 @@ script EventScript_NextZone {
 		case 31:
 			warp(MAP_ZONE31A, WARP_ZONE_31)
 		case 33:
+			if (var(VAR_ZONE_34_STATE) == 0) {
+				setflag(FLAG_HIDE_ZONE34A_GRUNTS_34) // full release, can remove these
+				setflag(FLAG_HIDE_ZONE34A_GRUNTS_56)
+				setflag(FLAG_HIDE_ZONE34A_GRUNTS_78)
+			}
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				setflag(FLAG_HIDE_ZONE33D_MAX)
 			}
