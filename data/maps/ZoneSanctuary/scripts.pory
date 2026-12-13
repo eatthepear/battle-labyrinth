@@ -691,6 +691,7 @@ script Sanctuary_EventScript_GameIntro {
 	} else {
 		additem(ITEM_POTION, 10)
 		additem(ITEM_POKE_BALL, 15)
+		additem(ITEM_POKEVIAL)
 	}
 	setmonmetlocation(0, METLOC_COLRESS_STARTER)
 	callnative(UpdateFollowingPokemon)
