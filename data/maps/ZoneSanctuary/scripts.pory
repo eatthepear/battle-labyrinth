@@ -3555,6 +3555,7 @@ script EventScript_Shop_Lelouch_MoveTutor_Blue {
 			dynmultipush("Bug Buzz - 8", MOVE_BUG_BUZZ)
 			dynmultipush("Earth Power - 8", MOVE_EARTH_POWER)
 			dynmultipush("Aqua Tail - 8", MOVE_AQUA_TAIL)
+			dynmultipush("Leaf Blade - 8", MOVE_LEAF_BLADE)
 			dynmultipush("Play Rough - 12", MOVE_PLAY_ROUGH)
 			dynmultipush("Heat Wave - 12", MOVE_HEAT_WAVE)
 			dynmultipush("Muddy Water - 12", MOVE_MUDDY_WATER)
@@ -3598,6 +3599,7 @@ script EventScript_Shop_Lelouch_MoveTutor_Blue {
 			case MOVE_BUG_BUZZ:
 			case MOVE_EARTH_POWER:
 			case MOVE_AQUA_TAIL:
+			case MOVE_LEAF_BLADE:
 				copyvar(VAR_TEMP_0, VAR_RESULT)
                 copyvar(VAR_0x8005, VAR_RESULT)
                 setvar(VAR_TEMP_1, 8)
@@ -3963,6 +3965,7 @@ script TutorDummy {
 	setvar(VAR_0x8005, MOVE_BUG_BUZZ)
 	setvar(VAR_0x8005, MOVE_EARTH_POWER)
 	setvar(VAR_0x8005, MOVE_AQUA_TAIL)
+	setvar(VAR_0x8005, MOVE_LEAF_BLADE)
 	setvar(VAR_0x8005, MOVE_PLAY_ROUGH)
 	setvar(VAR_0x8005, MOVE_HEAT_WAVE)
 	setvar(VAR_0x8005, MOVE_MUDDY_WATER)
