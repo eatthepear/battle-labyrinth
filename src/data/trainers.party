@@ -8622,7 +8622,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Kingambit @ Life Orb
 Adamant Nature
 Ability: Supreme Overlord
-Level: 
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Kowtow Cleave
 - Iron Head
@@ -8728,7 +8728,7 @@ Jolly Nature
 - Drain Punch
 - Facade
 
-Mimikyu @ Red Card
+Mimikyu @ Clear Amulet
 Ability: Disguise
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -8738,19 +8738,89 @@ Jolly Nature
 - Play Rough
 - Drain Punch
 
-Scream Tail @ Booster Energy
-Ability: Protosynthesis
-Level: 70
+Wigglytuff @ Light Clay
+Ability: Competitive
+Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Modest Nature
-- Calm Mind
-- Boomburst
-- Flamethrower
-- Psyshock
+Timid Nature
+- Hyper Voice
+- Dazzling Gleam
+- Light Screen
+- Reflect
 
 Excadrill @ Excadrite
 Ability: Sand Force
-Level: 72
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Earthquake
+- Iron Head
+- Rock Slide
+- Swords Dance
+
+=== TRAINER_PBL_LACEY_BOSS_35 ===
+Name: Lacey
+Class: Elite Four
+Pic: Lacey
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Blue
+Difficulty: Brutal
+
+Whimsicott @ Focus Sash
+Ability: Prankster
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Tailwind
+- Encore
+- Giga Drain
+- Moonblast
+
+Primarina @ Throat Spray
+Ability: Liquid Voice
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Hyper Voice
+- Dazzling Gleam
+- Icy Wind
+- Psychic
+
+Slurpuff @ Sitrus Berry
+Ability: Unburden
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Belly Drum
+- Play Rough
+- Drain Punch
+- Facade
+
+Mimikyu @ Clear Amulet
+Ability: Disguise
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Swords Dance
+- Shadow Claw
+- Play Rough
+- Drain Punch
+
+Scream Tail @ Light Clay
+Ability: Protosynthesis
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Hyper Voice
+- Dazzling Gleam
+- Light Screen
+- Reflect
+
+Excadrill @ Excadrite
+Ability: Sand Force
+Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Jolly Nature
 - Earthquake
@@ -8787,6 +8857,16 @@ Adamant Nature
 - Earthquake
 - Ice Shard
 
+Arctozolt @ Lum Berry
+Ability: Slush Rush
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Bolt Beak
+- Blizzard
+- Freeze-Dry
+- Low Kick
+
 Slowking-Galar @ Leftovers
 Ability: Regenerator
 Level: 71
@@ -8796,6 +8876,56 @@ Bold Nature
 - Sludge Bomb
 - Future Sight
 - Flamethrower
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Calm Nature
+- Scald
+- Blizzard
+- Super Fang
+- Protect
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Blizzard
+- Shadow Ball
+- Thunderbolt
+- Will-O-Wisp
+
+=== TRAINER_PBL_GLACIA_BOSS_35 ===
+Name: Glacia
+Class: Elite Four
+Pic: Elite Four Glacia
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Darmanitan-Galar @ Choice Scarf
+Ability: Gorilla Tactics
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Icicle Crash
+- Flare Blitz
+- Earthquake
+- U-Turn
+
+Baxcalibur @ Assault Vest
+Ability: Ice Body
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Glaive Rush
+- Icicle Crash
+- Earthquake
+- Ice Shard
 
 Arctozolt @ Lum Berry
 Ability: Slush Rush
@@ -8807,9 +8937,19 @@ Naive Nature
 - Freeze-Dry
 - Low Kick
 
+Slowking-Galar @ Leftovers
+Ability: Regenerator
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Chilly Reception
+- Sludge Bomb
+- Future Sight
+- Flamethrower
+
 Iron Bundle @ Booster Energy
 Ability: Quark Drive
-Level: 71
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
 - Freeze-Dry
@@ -8819,7 +8959,7 @@ Timid Nature
 
 Froslass @ Froslassite
 Ability: Snow Cloak
-Level: 73
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
 - Blizzard
@@ -8876,9 +9016,79 @@ Adamant Nature
 - Pursuit
 - Fire Punch
 
+Salazzle @ Black Sludge
+Ability: Corrosion
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Flamethrower
+- Sludge Bomb
+- Toxic
+- Substitute
+
+Greninja @ Greninjite
+Ability: Protean
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Surf
+- Dark Pulse
+- Sludge Wave
+- U-Turn
+
+=== TRAINER_PBL_KOGA_BOSS_35 ===
+Name: Koga
+Class: Elite Four
+Pic: Leader Koga Frlg
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Stealth Rock
+- Mortal Spin
+- Power Gem
+- Earth Power
+
+Crobat @ Black Sludge
+Ability: Inner Focus
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Brave Bird
+- U-Turn
+- Roost
+- Taunt
+
+Sneasler @ Protective Pads
+Ability: Poison Touch
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dire Claw
+- Close Combat
+- Throat Chop
+- Fake Out
+
+Muk-Alola @ Assault Vest
+Ability: Poison Touch
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Gunk Shot
+- Knock Off
+- Pursuit
+- Fire Punch
+
 Iron Moth @ Booster Energy
 Ability: Quark Drive
-Level: 72
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
 - Fiery Dance
@@ -8888,7 +9098,7 @@ Timid Nature
 
 Greninja @ Greninjite
 Ability: Protean
-Level: 74
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
 - Surf
@@ -8945,9 +9155,79 @@ Hasty Nature
 - Flamethrower
 - U-Turn
 
+Mismagius @ Life Orb
+Ability: Levitate
+Level: 74
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Shadow Ball
+- Dazzling Gleam
+- Psychic Noise
+- Mystical Fire
+
+Chandelure @ Chandelurite
+Ability: Infiltrator
+Level: 74
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Shadow Ball
+- Flamethrower
+- Energy Ball
+- Psychic
+
+=== TRAINER_PBL_SHAUNTAL_BOSS_35 ===
+Name: Shauntal
+Class: Elite Four
+Pic: Shauntal
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Meowscarada @ Choice Band
+Ability: Protean
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Knock Off
+- Flower Trick
+- Triple Axel
+- U-Turn
+
+Aegislash @ Weakness Policy
+Ability: Stance Change
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Quiet Nature
+- King's Shield
+- Shadow Ball
+- Shadow Sneak
+- Close Combat
+
+Basculegion @ Colbur Berry
+Ability: Adaptability
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Last Respects
+- Wave Crash
+- Flip Turn
+- Aqua Jet
+
+Dragapult @ Life Orb
+Ability: Clear Body
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Hasty Nature
+- Dragon Darts
+- Shadow Ball
+- Flamethrower
+- U-Turn
+
 Flutter Mane @ Booster Energy
 Ability: Protosynthesis
-Level: 73
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
 - Shadow Ball
@@ -8957,7 +9237,7 @@ Timid Nature
 
 Chandelure @ Chandelurite
 Ability: Infiltrator
-Level: 75
+Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
 - Shadow Ball
@@ -9004,16 +9284,6 @@ Timid Nature
 - Aura Sphere
 - Thunder Wave
 
-Lucario @ Life Orb
-Ability: Inner Focus
-Level: 75
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Close Combat
-- Meteor Mash
-- Extreme Speed
-- Swords Dance
-
 Volcarona @ Leftovers
 Ability: Flame Body
 Level: 75
@@ -9023,6 +9293,16 @@ Timid Nature
 - Bug Buzz
 - Giga Drain
 - Quiver Dance
+
+Lucario @ Life Orb
+Ability: Inner Focus
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Swords Dance
 
 Garchomp @ Garchompite
 Ability: Rough Skin
@@ -9086,7 +9366,7 @@ Timid Nature
 
 Lucario @ Lucarionite
 Ability: Inner Focus
-Level: 75
+Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Jolly Nature
 - Close Combat
