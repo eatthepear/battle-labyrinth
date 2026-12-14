@@ -26,7 +26,7 @@ script HiddenGrotto_Zone3A_EventScript_GrottoPokemon {
 	playmoncry(VAR_GROTTO_ZONE3A_SPECIES, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry
-	setwildbattle_pbl(VAR_GROTTO_ZONE3A_SPECIES, 8, ITEM_NONE, NUM_NATURES, 32, 2)
+	setwildbattle_pbl(VAR_GROTTO_ZONE3A_SPECIES, 10, ITEM_NONE, NUM_NATURES, 32, 2)
 	setflag(FLAG_SYS_CTRL_OBJ_DELETE)
 	dowildbattle
 	clearflag(FLAG_SYS_CTRL_OBJ_DELETE)
