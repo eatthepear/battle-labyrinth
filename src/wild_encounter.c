@@ -1257,7 +1257,7 @@ void DebugCheatStartGenerateMon(void)
     bool8 secondaryEncounter = FlagGet(FLAG_TEMP_1);
     bool8 nightEncounter = FlagGet(FLAG_TEMP_2);
     u16 species = SPECIES_NONE;
-    enum TimeOfDay timeOfDay = (nightEncounter && !secondaryEncounter) ? TIME_NIGHT : GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
+    enum TimeOfDay timeOfDay = nightEncounter ? GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND) : TIME_MORNING;
     const struct WildPokemonInfo *landMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo;
     const struct WildPokemonInfo *waterMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo;
     const struct WildPokemonInfo *hiddenMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo;
