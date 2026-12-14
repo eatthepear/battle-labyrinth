@@ -1453,6 +1453,23 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "restored after battle.\n\n"),
     },
 
+    [HELP_SIGN_ESCAPE_ROPE] =
+    {
+        .header = COMPOUND_STRING("Escape Rope"),
+        .desc = COMPOUND_STRING("An Escape Rope can be used to leave a cave\n"
+                                "that you've entered.\n"
+                                "While in a past Zone, you can use it\n"
+                                "anywhere to get back to the Sanctuary."),
+    },
+
+    [HELP_SIGN_PUZZLE_HINT_SKIP] =
+    {
+        .header = COMPOUND_STRING("Puzzles"),
+        .desc = COMPOUND_STRING("Many Zones have puzzles that require navigation.\n"
+                                "In the Options menu, you can enable hints\n"
+                                "for puzzles or skipping puzzles."),
+    },
+
     [HELP_SIGN_TAG_SURVEIL] =
     {
         .header = COMPOUND_STRING("Tag Battles"),

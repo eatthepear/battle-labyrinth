@@ -52,6 +52,7 @@ script Zone5B_EventScript_GymGuide {
     lock
     faceplayer
     msgbox(format("Welcome to {COLOR BLUE}Liza{COLOR DARK_GRAY}'s Pokémon Gym!\pYou'll find some challenging puzzles up ahead to test your mind.\pThe Gym Leader, {COLOR BLUE}Liza{COLOR DARK_GRAY}, is estranged from her brother currently, so be prepared for a single battle!"))
+	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
     release
     end
 }

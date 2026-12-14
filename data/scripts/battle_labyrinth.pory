@@ -1667,6 +1667,10 @@ script EventScript_Notebook_Tips {
 				call(EventScript_Sign_Gauntlet)
 			case HELP_SIGN_RESTORE_HELD_ITEMS:
 				call(EventScript_Sign_RestoreHeldItems)
+			case HELP_SIGN_ESCAPE_ROPE:
+				call(EventScript_Sign_EscapeRope)
+			case HELP_SIGN_PUZZLE_HINT_SKIP:
+				call(EventScript_Sign_PuzzleHintSkip)
 			case HELP_SIGN_TAG_SURVEIL:
 				call(EventScript_Sign_TagSurveil)
 			case 0:
@@ -1747,6 +1751,14 @@ script EventScript_Sign_SanctuaryAreas {
 
 script EventScript_Sign_RestoreHeldItems {
 	helpwindow(HELP_SIGN_RESTORE_HELD_ITEMS)
+}
+
+script EventScript_Sign_EscapeRope {
+	helpwindow(HELP_SIGN_ESCAPE_ROPE)
+}
+
+script EventScript_Sign_PuzzleHintSkip {
+	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
 }
 
 script EventScript_Sign_TagSurveil {

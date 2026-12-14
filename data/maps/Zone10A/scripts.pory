@@ -176,6 +176,7 @@ script Zone10A_EventScript_Jasmine {
 		(flag(FLAG_HIDDEN_ITEM_ZONE10A_BLUE_SHARD_3) == false) ||
 		(flag(FLAG_HIDDEN_ITEM_ZONE10A_BLUE_SHARD_4) == false) ||
 		(flag(FLAG_HIDDEN_ITEM_ZONE10A_BLUE_SHARD_5) == false)) {
+			helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
 			release
 			end
 		}

@@ -367,6 +367,7 @@ script Sanctuary_EventScript_EnterSanctuary {
 			msgbox(format("The {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_ESCAPE_ROPE)
+			helpwindow(HELP_SIGN_ESCAPE_ROPE)
 		case 11:
 			msgbox(format("The {COLOR GREEN}Bright Powder{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)

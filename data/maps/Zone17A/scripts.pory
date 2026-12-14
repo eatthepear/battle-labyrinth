@@ -127,6 +127,7 @@ script Zone17A_EventScript_RiddleSign {
 		}
 	}
 	helpwindow(HELP_INSCRIPTION_ZONE17A)
+	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
 	release
 	end
 }

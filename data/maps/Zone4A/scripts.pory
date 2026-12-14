@@ -36,6 +36,7 @@ script Zone4A_EventScript_KimonoGirl_Intro {
 	closemessage
 	setfollowernpc(LOCALID_KIMONO_GIRL_4A, FOLLOWER_NPC_FLAG_ALL)
 	setvar(VAR_ZONE_4_STATE, 1)
+	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
 	fadedefaultbgm
 	releaseall
 }

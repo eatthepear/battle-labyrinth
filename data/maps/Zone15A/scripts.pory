@@ -56,6 +56,7 @@ script Zone15A_EventScript_SophoclesIntro {
 	removeobject(LOCALID_SOPHOCLES_1)
 	setflag(FLAG_HIDE_ZONE15A_SOPHOCLES_1)
 	setvar(VAR_ZONE_15_STATE, 1)
+	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
 	releaseall
 	end
 }
