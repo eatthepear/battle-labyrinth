@@ -10362,7 +10362,6 @@ static const struct LevelUpMove sPachirisuLevelUpLearnset[] = {
     LEVEL_UP_MOVE(30, MOVE_ELECTRO_BALL),
     LEVEL_UP_MOVE(32, MOVE_DISCHARGE),
     LEVEL_UP_MOVE(34, MOVE_IRON_TAIL),
-    LEVEL_UP_MOVE(36, MOVE_ION_DELUGE),
     LEVEL_UP_MOVE(38, MOVE_FOLLOW_ME),
     LEVEL_UP_MOVE(40, MOVE_THUNDER),
     LEVEL_UP_MOVE(42, MOVE_FLAIL),
@@ -12275,7 +12274,6 @@ static const struct LevelUpMove sZebstrikaLevelUpLearnset[] = {
     LEVEL_UP_MOVE(35, MOVE_DOUBLE_EDGE),
     LEVEL_UP_MOVE(37, MOVE_SNATCH),
     LEVEL_UP_MOVE(40, MOVE_THRASH),
-    LEVEL_UP_MOVE(42, MOVE_ION_DELUGE),
     LEVEL_UP_END
 };
 #endif //P_FAMILY_BLITZLE
@@ -13988,7 +13986,6 @@ static const struct LevelUpMove sEmolgaLevelUpLearnset[] = {
     LEVEL_UP_MOVE(11, MOVE_THUNDER_SHOCK),
     LEVEL_UP_MOVE(13, MOVE_TICKLE),
     LEVEL_UP_MOVE(15, MOVE_SPARK),
-    LEVEL_UP_MOVE(18, MOVE_ION_DELUGE),
     LEVEL_UP_MOVE(20, MOVE_ENCORE),
     LEVEL_UP_MOVE(22, MOVE_ELECTRO_BALL),
     LEVEL_UP_MOVE(24, MOVE_AIR_SLASH),
@@ -14368,7 +14365,6 @@ static const struct LevelUpMove sEelektrikLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sEelektrossLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 1, MOVE_ION_DELUGE),
     LEVEL_UP_MOVE( 1, MOVE_THRASH),
     LEVEL_UP_MOVE( 1, MOVE_CRUNCH),
     LEVEL_UP_MOVE( 1, MOVE_WILD_CHARGE),
