@@ -15250,8 +15250,6 @@ Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
 
-Wobbuffet
-
 Rhydon
 
 Druddigon
@@ -15355,6 +15353,22 @@ Pic: Champion Wallace
 Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
+
+Tangrowth
+
+Noivern
+
+Gyarados
+
+Snorlax
+
+Milotic
+
+Arcanine
+
+Arcanine Hisui
+
+Azumarill
 
 Palafin
 
@@ -15620,20 +15634,6 @@ Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
 
-Wobbuffet
-
-Rhydon
-
-Druddigon
-
-Lycanroc
-
-Lycanroc Midnight
-
-Grafaiai
-
-Scrafty
-
 Electrode
 
 Electrode Hisui
@@ -15643,8 +15643,6 @@ Weezing
 Weezing Galar
 
 Kangaskhan
-
-Electabuzz
 
 Tauros
 
@@ -15704,6 +15702,8 @@ Exeggutor
 
 Exeggutor Alola
 
+Golisopod
+
 Tangrowth
 
 Noivern
@@ -15714,19 +15714,15 @@ Gyarados
 
 Snorlax
 
-Dustox
-
 Arcanine
 
 Arcanine Hisui
 
-Butterfree
-
-Beedrill
-
-Beautifly
+Shiftry
 
 Orthworm
+
+Staraptor
 
 Scolipede
 
@@ -15745,6 +15741,8 @@ Reuniclus
 Golem
 
 Golem Alola
+
+Corviknight
 
 Alakazam
 
@@ -15770,11 +15768,17 @@ Poliwrath
 
 Seismitoad
 
+Coalossal
+
 Hatterene
 
 Grimmsnarl
 
+Gigalith
+
 Eelektross
+
+Flygon
 
 Krookodile
 
@@ -15784,19 +15788,51 @@ Chandelure
 
 Obstagoon
 
+Venusaur
+
+Torterra
+
 Dusknoir
 
 Armarouge
 
 Ceruledge
 
+Emboar
+
+Samurott Hisui
+
+Feraligatr
+
+Sceptile
+
 Aggron
 
 Mamoswine
 
+Greninja
+
+Decidueye
+
+Decidueye Hisui
+
+Incineroar
+
+Inteleon
+
 Basculegion
 
+Meowscarada
+
+Skeledirge
+
 Dondozo
+
+Typhlosion
+
+Typhlosion Hisui
+
+Infernape
 
 Crobat
 
@@ -15806,9 +15842,13 @@ Rhyperior
 
 Annihilape
 
+Kingdra
+
 Electivire
 
 Magmortar
+
+Haxorus
 
 Ursaluna
 
