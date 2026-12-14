@@ -1465,7 +1465,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_PUZZLE_HINT_SKIP] =
     {
         .header = COMPOUND_STRING("Puzzles"),
-        .desc = COMPOUND_STRING("Many Zones have puzzles that require navigation.\n"
+        .desc = COMPOUND_STRING("Many Zones have puzzles that are quite\n"
+                                "tricky to solve.\n"
                                 "In the Options menu, you can enable hints\n"
                                 "for puzzles or skipping puzzles."),
     },
