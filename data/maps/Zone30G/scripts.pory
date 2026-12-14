@@ -24,7 +24,7 @@ script Zone30G_EventScript_Serena_Intro {
 		waitmovement(0)
 		turnobject(LOCALID_PLAYER, DIR_WEST)
 	}
-	playbgm(MUS_BW_FRIEND, 0)
+	playbgm(MUS_DP_DAWN, 0)
 	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_FaceRight)
 	waitmovement(0)
 	applymovement(LOCALID_SERENA_ZONE30G, Common_Movement_ExclamationMark)

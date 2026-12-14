@@ -61,7 +61,7 @@ script Zone2A_EventScript_TriggerBlue {
 	lockall
 	applymovement(LOCALID_BLUE_2A, Common_Movement_FaceUp)
 	waitmovement(0)
-	playbgm(MUS_BW_FRIEND, FALSE)
+	playbgm(MUS_RG_ENCOUNTER_RIVAL, FALSE)
 	applymovement(LOCALID_BLUE_2A, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
 	waitmovement(0)
@@ -123,6 +123,7 @@ script Zone2A_EventScript_TriggerBlue {
 	setspeaker("Blue")
 	msgbox(format("I'm gonna hone my skills so I can take on a Gym Leader.\pThe next time we battle, I'm sure I'll beat you then!\pSmell ya later!"))
 	closemessage
+	playbgm(MUS_RG_RIVAL_EXIT, FALSE)
 	applymovement(LOCALID_BLUE_2A, Common_Movement_WalkDown5)
 	waitmovement(0)
 	setflag(FLAG_BEAT_BOSS_2)

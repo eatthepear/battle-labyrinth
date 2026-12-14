@@ -12,7 +12,7 @@ script Zone31C_EventScript_Serena {
 		waitmovement(0)
 		turnobject(LOCALID_PLAYER, DIR_NORTH)
 	}
-	playbgm(MUS_BW_FRIEND, TRUE)
+	playbgm(MUS_DP_DAWN, TRUE)
 	applymovement(LOCALID_SERENA_31C, Common_Movement_WalkDown2)
 	waitmovement(0)
 	setspeaker("Serena")

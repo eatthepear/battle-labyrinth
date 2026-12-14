@@ -17,7 +17,7 @@ script Zone5A_EventScript_TriggerSerena {
 	lockall
 	applymovement(LOCALID_SERENA_5A, Common_Movement_FaceDown)
 	waitmovement(0)
-	playbgm(MUS_BW_FRIEND, FALSE)
+	playbgm(MUS_DP_DAWN, FALSE)
 	applymovement(LOCALID_SERENA_5A, Common_Movement_ExclamationMark)
 	playse(SE_PIN)
 	waitmovement(0)

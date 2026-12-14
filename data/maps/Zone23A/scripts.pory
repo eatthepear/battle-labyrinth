@@ -36,6 +36,7 @@ mapscripts Zone23A_MapScripts {
 script Zone23A_EventScript_SerenaBattle {
 	lock
 	faceplayer
+	playbgm(MUS_DP_DAWN, TRUE)
 	applymovement(LOCALID_SERENA_23A, Common_Movement_FaceRight)
 	waitmovement(0)
 	applymovement(LOCALID_SERENA_23A, Common_Movement_ExclamationMark)
@@ -69,6 +70,8 @@ script Zone23A_EventScript_SerenaBattle {
 	setvar(VAR_ZONE_23_STATE, 1)
 	setflag(FLAG_BEAT_BOSS_23)
 	removeobject(LOCALID_SERENA_23A)
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
 	release
 	end
 }

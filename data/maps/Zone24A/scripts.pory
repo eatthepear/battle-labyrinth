@@ -72,6 +72,7 @@ movement Zone24A_Movement_Camera_MoveCameraUp {
 script Zone24A_EventScript_Blue {
 	lock
 	faceplayer
+	playbgm(MUS_RG_ENCOUNTER_RIVAL, FALSE)
 	setspeaker("Blue")
 	msgbox(format("Bonjour! What kept you, {PLAYER}?\pHahaha! I thought you'd turn up if I waited here!\pHey, how about a battle to determine who's the stronger between us?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
@@ -89,6 +90,7 @@ script Zone24A_EventScript_Blue {
 	msgbox(format("That loosened me up. I'm ready to tackle this tower!\p{PLAYER}, you need more practice! But hey, you know that!\pHere, this will help your Pokémon escape in case it encounters a foe too strong! Hahaha!"))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_SHED_SHELL)
+	playbgm(MUS_RG_RIVAL_EXIT, FALSE)
 	setspeaker("Blue")
 	msgbox(format("Well, {PLAYER}! I'm moving on up and ahead!\pBy checking my Pokédex, I'm starting to see what's strong and how they evolve! Am I a genius or what?\pAnyways, the tower awaits! I have this trusty {COLOR GREEN}Bike{COLOR DARK_GRAY} to avoid the holes. Bet you'll fall a lot! Smell ya!"))
 	closemessage
@@ -96,6 +98,7 @@ script Zone24A_EventScript_Blue {
 	waitmovement(0)
 	removeobject(LOCALID_BLUE_24A)
 	setflag(FLAG_BEAT_BOSS_24)
+	fadedefaultbgm
 	release
 	end
 }

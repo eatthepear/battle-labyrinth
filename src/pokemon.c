@@ -4997,7 +4997,18 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_RIVAL:
             if (HasAnyBattleFlags(BATTLE_TYPE_FRONTIER))
                 return MUS_VS_RIVAL;
-            return MUS_BW_VS_RIVAL;
+            switch (GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentA))
+            {
+            case TRAINER_PIC_WALLY:
+                return MUS_BW_VS_RIVAL;
+            case TRAINER_PIC_RIVAL_EARLY_FRLG:
+            case TRAINER_PIC_RIVAL_LATE_FRLG:
+                return MUS_RG_VS_TRAINER;
+            case TRAINER_PIC_SERENA:
+                return MUS_DP_VS_RIVAL;
+            default:
+                return MUS_VS_RIVAL;
+            }
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_PKMN_TRAINER_2: // this class is used for the Lacey fight in Zone 17 only
             switch (VarGet(VAR_BOSS_MUSIC))

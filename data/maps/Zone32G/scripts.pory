@@ -38,7 +38,7 @@ script Zone32G_EventScript_Blue {
 		waitmovement(0)
 		turnobject(LOCALID_PLAYER, DIR_EAST)
 	}
-	playbgm(MUS_BW_FRIEND, TRUE)
+	playbgm(MUS_RG_ENCOUNTER_RIVAL, TRUE)
 	applymovement(LOCALID_BLUE_32G, Common_Movement_WalkLeft4)
 	waitmovement(0)
 	setspeaker("Blue")

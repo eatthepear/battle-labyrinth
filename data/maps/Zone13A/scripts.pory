@@ -16,11 +16,14 @@ mapscripts Zone13A_MapScripts {
 script Zone13A_EventScript_Serena {
 	lock
 	faceplayer
+	playbgm(MUS_DP_DAWN, TRUE)
 	setspeaker("Serena")
 	msgbox(format("Oh {PLAYER}! Great timing. Some people in red suits calling themselves Team Magma have taken over this building, so I'm going to head in to stop them.\pI need help though. Would you be able to help? I'll need to test you to see if you're up to the challenge."), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		setspeaker("Serena")
 		msgbox(format("Oh, I get it. You don't just charge right into battle blindly, do you?"))
+		savebgm(MUS_DUMMY)
+		fadedefaultbgm
 		release
 		end
 	}
@@ -47,6 +50,8 @@ script Zone13A_EventScript_Serena {
 	setflag(FLAG_BEAT_BOSS_13)
 	closedoor(20, 18)
 	waitdooranim
+	savebgm(MUS_DUMMY)
+	fadedefaultbgm
 	release
 	end
 }
