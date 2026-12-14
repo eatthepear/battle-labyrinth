@@ -243,7 +243,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Fennekin{COLOR DARK_GRAY}, {COLOR GREEN}Skiddo{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Serena{COLOR DARK_GRAY} will be here until you complete Zone 6."),
     },
 
     [HELP_NOTEBOOK_BOSS_6] =
@@ -388,6 +389,16 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Misty Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Swagger{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_OPTIONAL_11] =
+    {
+        .header = COMPOUND_STRING("Zone 11 Optional"),
+        .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pidgeotto{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Wartortle{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Permanent Misty Terrain{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Blue{COLOR DARK_GRAY} will be here until you complete Zone 15."),
     },
 
     [HELP_NOTEBOOK_BOSS_12] =

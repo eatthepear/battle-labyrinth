@@ -372,9 +372,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_ESCAPE_ROPE)
 		case 11:
-			msgbox(format("{COLOR GREEN}TM94 - Defog{COLOR DARK_GRAY}!"))
+			msgbox(format("The {COLOR GREEN}Bright Powder{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_TM_DEFOG)
+			giveitem(ITEM_BRIGHT_POWDER)
 		case 12:
 			msgbox(format("{COLOR GREEN}3 Heart Scales{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)

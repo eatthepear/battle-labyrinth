@@ -154,7 +154,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone11A_EventScript_BrightPowder",
+      "script": "Zone11A_EventScript_Random3",
       "flag": "0"
     },
     {
@@ -263,6 +263,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone11A_EventScript_TMShadowClaw",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BLUE_11A",
+      "graphics_id": "OBJ_EVENT_GFX_BLUE",
+      "x": 46,
+      "y": 57,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone11A_EventScript_Blue",
+      "flag": "FLAG_BEAT_BOSS_15"
     }
   ],
   "warp_events": [
@@ -308,22 +322,6 @@
       "elevation": 3,
       "item": "ITEM_ORAN_BERRY",
       "flag": "FLAG_HIDDEN_BERRY_ZONE11_4"
-    },
-    {
-      "type": "sign",
-      "x": 46,
-      "y": 56,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "Zone11A_EventScript_CelebiIntro"
-    },
-    {
-      "type": "sign",
-      "x": 47,
-      "y": 56,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "Zone11A_EventScript_CelebiIntro"
     }
   ]
 }

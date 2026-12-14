@@ -4640,7 +4640,10 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
-        count += !HasTrainerBeenFought(TRAINER_PBL_SERENA_OPTIONAL_5);
+        if (FlagGet(FLAG_BEAT_BOSS_15) == FALSE)
+        {
+            count += !HasTrainerBeenFought(TRAINER_PBL_SERENA_OPTIONAL_5);
+        }
         count += !FlagGet(FLAG_BEAT_BOSS_5);
         break;
     case 6:
@@ -4686,6 +4689,10 @@ u16 GetNumTrainersRemaining(void)
         for (trainer = TRAINER_PBL_JEANETTE; trainer <= TRAINER_PBL_ROCKET_GRUNT_11A_2; trainer++) {
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
+        }
+        if (FlagGet(FLAG_BEAT_BOSS_15) == FALSE)
+        {
+            count += !HasTrainerBeenFought(TRAINER_PBL_BLUE_OPTIONAL_11);
         }
         count += !FlagGet(FLAG_BEAT_BOSS_11);
         break;

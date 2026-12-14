@@ -1844,6 +1844,55 @@ Double Battle: No
 Party Size: 2
 Copy Pool: TRAINER_POOL_ZONE_11_GRUNTS
 
+=== TRAINER_PBL_BLUE_OPTIONAL_11 ===
+Name: Blue
+Class: Rival
+Pic: Rival Early Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+
+Pidgeotto @ Sharp Beak
+Ability: Keen Eye
+Level: 23
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Pluck
+- Quick Attack
+- Roost
+
+Arcanine @ Charcoal
+Ability: Intimidate
+Level: 23
+Careful Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fire Fang
+- Extreme Speed
+- Bite
+- Rock Smash
+
+Exeggutor @ Sitrus Berry
+Ability: Chlorophyll
+Level: 23
+Bold Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psyshock
+- Magical Leaf
+- Leech Seed
+- Synthesis
+
+Wartortle @ Eviolite
+Ability: Torrent
+Level: 25
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Icy Wind
+- Bite
+- Rapid Spin
+
 === TRAINER_PBL_ARCHER_BOSS_11 ===
 Name: Archer
 Class: Rainbow Rocket Executive

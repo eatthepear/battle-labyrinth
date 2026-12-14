@@ -1008,6 +1008,10 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_11)
 			}
+			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				helpwindow(HELP_NOTEBOOK_OPTIONAL_11)
+			}
 		case 12:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_12_BRUTAL)
@@ -2153,10 +2157,10 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_FAIRY_FEATHER)
 	additem(ITEM_LEAF_STONE)
 	additem(ITEM_MOON_STONE)
-	additem(ITEM_BRIGHT_POWDER)
 	additem(ITEM_TM_SHADOW_CLAW)
-	additem(ITEM_TM_SWAGGER)
 	additem(ITEM_TM_DEFOG)
+	additem(ITEM_TM_SWAGGER)
+	additem(ITEM_BRIGHT_POWDER)
 
 	if (var(VAR_ZONE) == 12) {
 		return

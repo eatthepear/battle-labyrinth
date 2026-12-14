@@ -81,6 +81,38 @@ script Zone11A_EventScript_Archer {
 	end
 }
 
+script Zone11A_EventScript_Blue {
+	lock
+	applymovement(LOCALID_BLUE_11A, Common_Movement_FacePlayer)
+	waitmovement(0)
+	if (defeated(TRAINER_PBL_BLUE_OPTIONAL_11)) {
+		call(Zone11A_EventScript_Blue_End)
+	}
+	setspeaker("Blue")
+	msgbox(format("{PLAYER}! Hey!\pI'm not lost! I know the way! Just go this way, then that way, then… yeah!\pHey, I've evolved a few of my Pokémon since last time we battled! Want to have a rematch?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("Yeah, I knew it, you're scared!"))
+		release
+		end
+	}
+	msgbox(format("Let's do it!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_BLUE_OPTIONAL_11, format("You just got a little lucky!…"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Blue")
+	msgbox(format("Ah, you got me.\pHey, if you need help getting through the fog, take this!\pIt can clear the Misty Terrain set by this fog!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_TM_DEFOG)
+	call(Zone11A_EventScript_Blue_End)
+}
+
+script Zone11A_EventScript_Blue_End {
+	setspeaker("Blue")
+	msgbox(format("I'll find my way through this place eventually!\pSmell ya later!"))
+	release
+	end
+}
+
 script Zone11A_EventScript_LeafStone {
 	lock
 	if (flag(FLAG_ITEM_ZONE11A_LEAF_STONE)) {
@@ -132,9 +164,9 @@ script Zone11A_EventScript_SpellTag {
 	end
 }
 
-script Zone11A_EventScript_BrightPowder {
+script Zone11A_EventScript_Random3 {
 	lock
-	if (flag(FLAG_ITEM_ZONE11A_BRIGHT_POWDER)) {
+	if (flag(FLAG_ITEM_ZONE11A_RANDOM_3)) {
 		msgbox(gText_ItemChestIsEmpty)
 		release
 		end
@@ -142,9 +174,10 @@ script Zone11A_EventScript_BrightPowder {
 	waitse
 	removeobject(VAR_LAST_TALKED)
 	setvar(VAR_OBJ_GFX_ID_3, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
-	setflag(FLAG_ITEM_ZONE11A_BRIGHT_POWDER)
+	setflag(FLAG_ITEM_ZONE11A_RANDOM_3)
 	addobject(VAR_LAST_TALKED)
-	finditem(ITEM_BRIGHT_POWDER)
+	specialvar(VAR_TEMP_1, RandomItemChest)
+	finditem(VAR_TEMP_1, VAR_TEMP_0)
 	release
 	end
 }
@@ -220,20 +253,6 @@ script Zone11A_EventScript_TMShadowClaw {
 }
 
 raw `
-Zone11A_EventScript_CelebiIntro::
-	lockall
-	goto Zone11A_EventScript_NoCelebi
-	releaseall
-	end
-
-Zone11A_EventScript_NoCelebi:
-	msgbox Zone11A_Text_SacredTree, MSGBOX_AUTOCLOSE
-	releaseall
-	end
-
-Zone11A_Text_SacredTree:
-	.string "This appears to be a sacred tree.$"
-
 Zone11A_EventScript_Jeanette::
 	trainerbattle_single TRAINER_PBL_JEANETTE, Zone11A_Text_JeanetteIntro, Zone11A_Text_JeanetteDefeat
 	msgbox Zone11A_Text_JeanettePostBattle, MSGBOX_AUTOCLOSE
