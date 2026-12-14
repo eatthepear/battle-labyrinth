@@ -191,6 +191,45 @@ movement Zone30A_Movement_Proton_WalkUpToStairs {
     walk_diag_northwest
 }
 
+script Zone30A_EventScript_RocketDoctor {
+	lock
+	faceplayer
+	msgbox(format("I am Rainbow Rocket Co.'s designated doctor on site…\pI am on call for any medical emergencies, and I have a supply of medicine to use for anything I deem necessary…"))
+	closemessage
+	delay(16)
+	showmoneybox(0, 0)
+	msgbox(format("Say, you have a Pokévial, don't you?\pI could use my medicine to refill your Pokévial, for the low price of ¥10000…"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("This is all under the table, of course… Come back if you change your mind."))
+		hidemoneybox
+		release
+		end
+	}
+	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+		msgbox(format("You can't refill your Pokévial on Brutal difficulty."))
+		hidemoneybox
+		release
+		end
+	}
+	checkmoney(10000)
+	if (var(VAR_RESULT) == FALSE) {
+		msgbox(gText_YouDontHaveEnoughMoney)
+		hidemoneybox
+		release
+		end
+	}
+	removemoney(10000)
+	updatemoneybox
+	msgbox(format("Pleasure doing business with you…"))
+	hidemoneybox
+	playse(SE_USE_ITEM)
+	pokevialrefill
+	msgbox(format("{PLAYER}'s Pokévial was refilled!"))
+	waitse
+	release
+	end
+}
+
 // template door script
 script Zone30_EventScript_Door1 {
 	lockall
