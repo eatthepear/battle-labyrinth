@@ -53,6 +53,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_1F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_1F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 2:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_2F)
@@ -60,6 +62,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_2F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_2F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 3:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_3F)
@@ -67,6 +71,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_3F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_3F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 4:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_4F)
@@ -74,6 +80,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_4F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_4F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 5:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_5F)
@@ -81,6 +89,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_5F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_5F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 6:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_6F)
@@ -88,6 +98,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_6F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_6F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 7:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_7F)
@@ -95,6 +107,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_7F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_7F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		case 8:
 			setvar(VAR_0x8006, ZONE30_FLOORNUM_8F)
@@ -102,6 +116,8 @@ script Zone30Z_EventScript_Attendant {
 			if (var(VAR_ZONE_30_FLOOR) != ZONE30_FLOORNUM_8F) {
 				call(Zone30Z_EventScript_MoveElevator)
 				setvar(VAR_ZONE_30_FLOOR, ZONE30_FLOORNUM_8F)
+			} else {
+				msgbox(Zone30Z_Text_SameFloor)
 			}
 		default:
 			msgbox(format("I'm sorry, based on your {COLOR GREEN}Card Key{COLOR DARK_GRAY}, you don't have access to that floor."))
@@ -118,4 +134,8 @@ script Zone30Z_EventScript_MoveElevator {
 	special(MoveElevator)
 	setflag(FLAG_TEMP_2)
 	return
+}
+
+text Zone30Z_Text_SameFloor {
+	format("You're already on this floor.")
 }
