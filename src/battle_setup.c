@@ -866,6 +866,9 @@ enum BattleEnvironments BattleSetup_GetEnvironmentId(void)
     || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ZONE25K) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ZONE25K))
     || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ZONE25L) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ZONE25L)))
         return BATTLE_ENVIRONMENT_CAVE;
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ZONE27A) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ZONE27A))
+        return BATTLE_ENVIRONMENT_MOUNTAIN;
+
     if (MetatileBehavior_IsSandOrDeepSand(tileBehavior))
         return BATTLE_ENVIRONMENT_SAND;
 
