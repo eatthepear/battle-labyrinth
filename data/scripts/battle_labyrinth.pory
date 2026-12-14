@@ -800,6 +800,171 @@ script EventScript_Notebook_ZoneInfo {
 	if (var(VAR_RESULT) == NO) {
 		return
 	}
+	// VAR_TEMP_2 is number of bosses (in help menus), FLAG_TEMP_2 is the presence of an optional or not
+	switch (var(VAR_TEMP_0)) {
+		case 1:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 2:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 3:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 4:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 5:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 6:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 7:
+		case 8:
+			setvar(VAR_TEMP_2, 2)
+			setflag(FLAG_TEMP_2)
+		case 9:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 10:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 11:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 12:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 13:
+		case 14:
+			setvar(VAR_TEMP_2, 2)
+			clearflag(FLAG_TEMP_2)
+		case 15:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 16:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 17:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 18:
+		case 19:
+			setvar(VAR_TEMP_2, 2)
+			clearflag(FLAG_TEMP_2)
+		case 20:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 21:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 22:
+			setvar(VAR_TEMP_2, 1)
+			setflag(FLAG_TEMP_2)
+		case 23:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 24:
+		case 25:
+			setvar(VAR_TEMP_2, 2)
+			clearflag(FLAG_TEMP_2)
+		case 26:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 27:
+		case 28:
+			setvar(VAR_TEMP_2, 2)
+			clearflag(FLAG_TEMP_2)
+		case 29:
+			setvar(VAR_TEMP_2, 1)
+			clearflag(FLAG_TEMP_2)
+		case 30:
+			setvar(VAR_TEMP_2, 5)
+			clearflag(FLAG_TEMP_2)
+		case 31:
+		case 32:
+			setvar(VAR_TEMP_2, 3)
+			clearflag(FLAG_TEMP_2)
+		case 33:
+		case 34:
+			setvar(VAR_TEMP_2, 5) // porygonz count as one
+			clearflag(FLAG_TEMP_2)
+		case 35:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setvar(VAR_TEMP_2, 6)
+			} else {
+				setvar(VAR_TEMP_2, 5)
+			}
+			clearflag(FLAG_TEMP_2)
+	}
+	call(EventScript_Notebook_ZoneInfoSelector)
+	setvar(VAR_TEMP_2, 0)
+	clearflag(FLAG_TEMP_2)
+	return
+}
+
+script EventScript_Notebook_ZoneInfoSelector {
+	while {
+		message(format("{COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}\nSelect which section to read."))
+		waitmessage
+		dynmultipush("Description", 0)
+		dynmultipush("Level Cap", 1)
+		dynmultipush("Num Foes Remaining", 2)
+		if (var(VAR_TEMP_2) == 1) {
+			dynmultipush("Boss", 3)
+		} else {
+			dynmultipush("Boss 1", 3)
+			if (var(VAR_TEMP_2) > 1) {
+				dynmultipush("Boss 2", 4)
+			}
+			if (var(VAR_TEMP_2) > 2) {
+				dynmultipush("Boss 3", 5)
+			}
+			if (var(VAR_TEMP_2) > 3) {
+				dynmultipush("Boss 4", 6)
+			}
+			if (var(VAR_TEMP_2) > 4) {
+				dynmultipush("Boss 5", 7)
+			}
+			if (var(VAR_TEMP_2) > 5) {
+				dynmultipush("Boss 6", 8)
+			}
+		}
+		if (flag(FLAG_TEMP_2)) {
+			dynmultipush("Optional Boss", 9)
+		}
+		dynmultipush("Back", 10)
+		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			case 0:
+				call(EventScript_Notebook_ZoneDescription)
+			case 1:
+				call(EventScript_Notebook_LevelCap)
+			case 2:
+				call(EventScript_Notebook_NumFoesRemaining)
+			case 3:
+				call(EventScript_Notebook_Boss1)
+			case 4:
+				call(EventScript_Notebook_Boss2)
+			case 5:
+				call(EventScript_Notebook_Boss3)
+			case 6:
+				call(EventScript_Notebook_Boss4)
+			case 7:
+				call(EventScript_Notebook_Boss5)
+			case 8:
+				call(EventScript_Notebook_Boss6)
+			case 9:
+				call(EventScript_Notebook_Optional)
+			case 10:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
+}
+
+script EventScript_Notebook_ZoneDescription {
 	switch (var(VAR_TEMP_0)) {
 		case 1:
 			msgbox(format("{COLOR GREEN}Zone 1{COLOR DARK_GRAY} is a simple route through a forested area."))
@@ -865,31 +1030,27 @@ script EventScript_Notebook_ZoneInfo {
 		case 35:
 			msgbox(format("{COLOR GREEN}Zone 35{COLOR DARK_GRAY} is the Pokémon League."))
 	}
-	msgbox(format("The next page shows the level cap in {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}.\lRead on?"), MSGBOX_YESNO)
-	if (var(VAR_RESULT) == NO) {
-		return
-	}
+}
+
+script EventScript_Notebook_LevelCap {
 	special(BufferLevelCap)
 	msgbox("{COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}\nLevel Cap: {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}")
-	msgbox(format("The next page shows the number of opponents in {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}.\lRead on?"), MSGBOX_YESNO)
-	if (var(VAR_RESULT) == NO) {
-		return
-	}
+}
+
+script EventScript_Notebook_NumFoesRemaining {
 	specialvar(VAR_TEMP_1, GetNumTrainersRemaining)
-	buffernumberstring(0, VAR_TEMP_1)
+	buffernumberstring(1, VAR_TEMP_1)
 	switch(var(VAR_TEMP_1)) {
 		case 0:
 			msgbox(format("There are no opponents remaining in the area."))
 		case 1:
 			msgbox(format("There is {COLOR GREEN}1{COLOR DARK_GRAY} opponent remaining in the area."))
 		default:
-			msgbox(format("There are {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY} opponents remaining in the area."))
+			msgbox(format("There are {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY} opponents remaining in the area."))
 	}
-	call(EventScript_BufferZoneName)
-	msgbox(format("The next page talks about a great challenge in {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}.\lRead on?"), MSGBOX_YESNO)
-	if (var(VAR_RESULT) == NO) {
-		return
-	}
+}
+
+script EventScript_Notebook_Boss1 {
 	switch (var(VAR_TEMP_0)) {
 		case 1:
 			switch (var(VAR_STARTER_MON)) {
@@ -918,19 +1079,11 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_2)
 			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_2)
-			}
 		case 3:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_3_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_3)
-			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_3)
 			}
 		case 4:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -938,29 +1091,17 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_4)
 			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_4)
-			}
 		case 5:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_5_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_5)
 			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_5)
-			}
 		case 6:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_6_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_6)
-			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_6)
 			}
 		case 7:
 		case 8:
@@ -969,28 +1110,11 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_7)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_8_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_8)
-			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_7)
-			}
 		case 9:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_9_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_9)
-			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_9)
 			}
 		case 10:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -998,19 +1122,11 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_10)
 			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_10)
-			}
 		case 11:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_11_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_11)
-			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_11)
 			}
 		case 12:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1018,25 +1134,12 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_12)
 			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_12)
-			}
 		case 13:
 		case 14:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_13_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_13)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_14_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_14)
 			}
 		case 15:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1063,15 +1166,6 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_18)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_19_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_19)
-			}
 		case 20:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_20_BRUTAL)
@@ -1084,19 +1178,11 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_21)
 			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_21)
-			}
 		case 22:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_22_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_22)
-			}
-			msgbox(gText_Notebook_OptionalReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == YES) {
-				helpwindow(HELP_NOTEBOOK_OPTIONAL_22)
 			}
 		case 23:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1111,15 +1197,6 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_24)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_25_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_25)
-			}
 		case 26:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_26_BRUTAL)
@@ -1133,15 +1210,6 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_27)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_28_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_28)
-			}
 		case 29:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_29_BRUTAL)
@@ -1154,42 +1222,6 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_PROTON)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET)
-			}
 		case 31:
 		case 32:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1197,19 +1229,94 @@ script EventScript_Notebook_ZoneInfo {
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_WALLY)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
+		case 33:
+		case 34:
+			helpwindow(HELP_NOTEBOOK_BOSS_33)
+		case 35:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY)
 			}
+	}
+}
+
+script EventScript_Notebook_Boss2 {
+	switch (var(VAR_TEMP_0)) {
+		case 7:
+		case 8:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_8_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_8)
+			}
+		case 13:
+		case 14:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_14_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_14)
+			}
+		case 18:
+		case 19:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_19_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_19)
+			}
+		case 24:
+		case 25:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_25_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_25)
+			}
+		case 27:
+		case 28:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_28_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_28)
+			}
+		case 30:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA)
+			}
+		case 31:
+		case 32:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
+		case 33:
+		case 34:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE)
 			}
+		case 35:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
+			}
+	}
+}
+
+script EventScript_Notebook_Boss3 {
+	switch (var(VAR_TEMP_0)) {
+		case 30:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA)
+			}
+		case 31:
+		case 32:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_31_SERENA_BRUTAL)
 			} else {
@@ -1217,35 +1324,54 @@ script EventScript_Notebook_ZoneInfo {
 			}
 		case 33:
 		case 34:
-			helpwindow(HELP_NOTEBOOK_BOSS_33)
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_ARCHIE_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_ARCHIE)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
+		case 35:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
 			}
+	}
+}
+
+script EventScript_Notebook_Boss4 {
+	switch (var(VAR_TEMP_0)) {
+		case 30:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC)
+			}
+		case 33:
+		case 34:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_CYRUS_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_CYRUS)
 			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
+		case 35:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL)
 			}
+	}
+}
+
+script EventScript_Notebook_Boss5 {
+	switch (var(VAR_TEMP_0)) {
+		case 30:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET_BRUTAL)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET)
+			}
+		case 33:
+		case 34:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_GIOVANNI_BRUTAL)
 			} else {
@@ -1253,62 +1379,49 @@ script EventScript_Notebook_ZoneInfo {
 			}
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL_BRUTAL)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL)
-			}
-			msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-			if (var(VAR_RESULT) == NO) {
-				return
-			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_CYNTHIA_BRUTAL)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_CYNTHIA)
 			}
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				msgbox(gText_Notebook_NextBossReadOn, MSGBOX_YESNO)
-				if (var(VAR_RESULT) == NO) {
-					return
-				}
-				helpwindow(HELP_NOTEBOOK_BOSS_35_COLRESS)
-			}
 	}
 }
 
-text gText_Notebook_NextBossReadOn {
-	format("The next page talks about another great challenge. Read on?")
+script EventScript_Notebook_Boss6 {
+	switch (var(VAR_TEMP_0)) {
+		case 35:
+			helpwindow(HELP_NOTEBOOK_BOSS_35_COLRESS)
+	}
 }
 
-text gText_Notebook_OptionalReadOn {
-	format("The next page talks about an optional challenge. Read on?")
+script EventScript_Notebook_Optional {
+	switch (var(VAR_TEMP_0)) {
+		case 2:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_2)
+		case 3:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_3)
+		case 4:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_4)
+		case 5:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_5)
+		case 6:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_6)
+		case 7:
+		case 8:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_7)
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_7)
+		case 9:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_9)
+		case 10:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_10)
+		case 11:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_11)
+		case 12:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_12)
+		case 21:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_21)
+		case 22:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_22)
+	}
 }
 
 script EventScript_Notebook_ChangesFromVanilla {
