@@ -394,9 +394,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_BICYCLE)
 		case 17:
-			msgbox(format("{COLOR GREEN}5 Lum Berries{COLOR DARK_GRAY}!"))
+			msgbox(format("{COLOR GREEN}10 Sitrus Berries{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_LUM_BERRY, 5)
+			giveitem(ITEM_SITRUS_BERRY, 10)
 		case 18:
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 18 - Beach Resort{COLOR DARK_GRAY} is…"))
 			msgbox(format("The {COLOR GREEN}King's Rock{COLOR DARK_GRAY}!"))
@@ -447,16 +447,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_TM_ROCK_SLIDE)
 		case 29:
-			msgbox(format("An upgraded {COLOR GREEN}Pokévial{COLOR DARK_GRAY}!"))
-			playfanfare(MUS_OBTAIN_ITEM)
+			msgbox(format("The {COLOR GREEN}Loaded Dice{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			message(format("{PLAYER}'s {COLOR GREEN}Pokévial{COLOR DARK_GRAY} was upgraded to hold 5 doses!"))
-			waitmessage
-			waitfanfare
-			pokevialincreasesize
-			pokevialincreasesize
-			pokevialincreasesize
-			pokevialincreasesize
+			giveitem(ITEM_LOADED_DICE)
 		case 30:
 			msgbox(format("A {COLOR GREEN}Gold Bottle Cap{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
@@ -467,22 +460,25 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_ASSAULT_VEST)
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 32 - Victory Cavern{COLOR DARK_GRAY} is…"))
-			msgbox(format("An upgraded {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY}!"))
-			playfanfare(MUS_OBTAIN_ITEM)
-			setspeaker(SP_NAME_NONE)
-			message(format("{PLAYER}'s {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY} was upgraded to unlimited uses!"))
-			waitmessage
-			waitfanfare
-			setflag(FLAG_UNLIMITED_BOX_LINK)
-		case 33:
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} is…"))
 			msgbox(format("The {COLOR GREEN}Life Orb{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_LIFE_ORB)
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 34 - RR Castle{COLOR DARK_GRAY} is…"))
+		case 33:
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 33 - Virtual Space{COLOR DARK_GRAY} is…"))
 			msgbox(format("The {COLOR GREEN}Leftovers{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_LEFTOVERS)
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 34 - RR Castle{COLOR DARK_GRAY} is…"))
+			msgbox(format("A {COLOR GREEN}Pokévial{COLOR DARK_GRAY} upgrade!"))
+			playfanfare(MUS_OBTAIN_ITEM)
+			setspeaker(SP_NAME_NONE)
+			message(format("{PLAYER}'s {COLOR GREEN}Pokévial{COLOR DARK_GRAY} max doses increased by 4!"))
+			waitmessage
+			waitfanfare
+			pokevialincreasesize
+			pokevialincreasesize
+			pokevialincreasesize
+			pokevialincreasesize
 	}
 	switch(var(VAR_ZONE)) {
 		case 1:
