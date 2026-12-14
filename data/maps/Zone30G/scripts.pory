@@ -62,6 +62,7 @@ script Zone30G_EventScript_Serena {
 script Zone30G_EventScript_Jupiter {
     lock
     faceplayer
+	setspeaker("Jupiter")
     msgbox(format("Ugh! That idiot {COLOR BLUE}Mars{COLOR DARK_GRAY}! She's so annoying… annoyingly cute…\pUgh, what am I saying? Get out of my face, kid!"))
     release
     end
@@ -70,6 +71,7 @@ script Zone30G_EventScript_Jupiter {
 script Zone30G_EventScript_Mars {
     lock
     faceplayer
+	setspeaker("Mars")
     msgbox(format("Grr… {COLOR BLUE}Jupiter{COLOR DARK_GRAY} is so mean! It makes me just… want her approval and attention?\pWhat am I saying? You didn't hear anything!"))
     release
     end
@@ -134,7 +136,7 @@ script Zone30G_EventScript_TagBattle {
 	turnobject(LOCALID_JUPITER_30G, DIR_EAST)
     setspeaker("Jupiter")
     msgbox(format("…Mars. You really are weak. Pitifully so. You make me embarrassed to be a Commander like you."))
-	turnobject(LOCALID_JUPITER_30G, DIR_WEST)
+	turnobject(LOCALID_MARS_30G, DIR_WEST)
     setspeaker("Mars")
     msgbox(format("Don't blame me! You messed that battle up!"))
     setspeaker("Serena")
@@ -146,7 +148,7 @@ script Zone30G_EventScript_TagBattle {
     msgbox(format("Don't interrupt us! Just take it and leave us alone!"))
 	playfanfare(MUS_OBTAIN_ITEM)
 	setspeaker(SP_NAME_NONE)
-	message(format("{PLAYER}'s {COLOR GREEN}Card Key{COLOR DARK_GRAY} was upgraded! It can now access Team Magma's floors."))
+	message(format("{PLAYER}'s {COLOR GREEN}Card Key{COLOR DARK_GRAY} was upgraded! It can now access Team Galactic's floors."))
 	waitmessage
 	waitfanfare
     setspeaker("Jupiter")
@@ -160,10 +162,10 @@ script Zone30G_EventScript_TagBattle {
 	turnobject(LOCALID_MARS_30G, DIR_SOUTH)
 	facefollowernpc
 	if (var(VAR_TEMP_0) == 18) {
-		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkLeft)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkRight)
 		waitmovement(0)
 	} else {
-		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkRight)
+		applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkLeft)
 		waitmovement(0)
 	}
     setspeaker("Serena")

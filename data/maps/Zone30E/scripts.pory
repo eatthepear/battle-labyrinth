@@ -111,7 +111,8 @@ script Zone30E_EventScript_Door3 {
 script Zone30E_EventScript_Shelly {
     lock
     faceplayer
-    msgbox(format("DIALOGUE!"))
+	setspeaker("Shelly")
+    msgbox(format("The ocean is full of all sorts of life.\pBy expanding it and following in our boss's vision, we can foster the growth of new life!"))
     release
     end
 }
@@ -119,7 +120,8 @@ script Zone30E_EventScript_Shelly {
 script Zone30E_EventScript_Matt {
     lock
     faceplayer
-    msgbox(format("DIALOGUE!"))
+	setspeaker("Matt")
+    msgbox(format("Ye' be lookin' to be shark bait, if ye' wander too close!"))
     release
     end
 }
@@ -183,7 +185,7 @@ script Zone30E_EventScript_TagBattle {
     msgbox(format("Ahahaha! You are right, my pirate comrade.\pWhy don't we come to an agreement? We'll upgrade your Card Key, and you won't mention this to our boss {COLOR BLUE}Archie{COLOR DARK_GRAY}, yeah?"))
 	playfanfare(MUS_OBTAIN_ITEM)
 	setspeaker(SP_NAME_NONE)
-	message(format("{PLAYER}'s {COLOR GREEN}Card Key{COLOR DARK_GRAY} was upgraded! It can now access Team Magma's floors."))
+	message(format("{PLAYER}'s {COLOR GREEN}Card Key{COLOR DARK_GRAY} was upgraded! It can now access Team Aqua's floors."))
 	waitmessage
 	waitfanfare
     setspeaker("Blue")

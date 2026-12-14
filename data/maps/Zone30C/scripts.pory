@@ -28,6 +28,7 @@ mapscripts Zone30C_MapScripts {
 script Zone30C_EventScript_Tabitha {
     lock
     faceplayer
+	setspeaker("Tabitha")
     msgbox(format("Hehehe! You might have beaten me, but you don't stand a chance against our Boss!\pThat's right, the one and only Maxie!"))
     release
     end
@@ -36,6 +37,7 @@ script Zone30C_EventScript_Tabitha {
 script Zone30C_EventScript_Courtney {
     lock
     faceplayer
+	setspeaker("Courtney")
     msgbox(format("Say, are you interested in going out after all this is over?\pHaha, just kidding! Unless…"))
     release
     end
