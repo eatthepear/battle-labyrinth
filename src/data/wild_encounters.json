@@ -1684,7 +1684,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "rock_smash_mons": {
@@ -1706,7 +1706,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "water_mons": {
@@ -1750,7 +1750,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "water_mons": {
@@ -1794,7 +1794,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "water_mons": {
@@ -1838,7 +1838,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "rock_smash_mons": {
@@ -1860,7 +1860,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "water_mons": {
@@ -1904,7 +1904,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "rock_smash_mons": {
@@ -1926,7 +1926,7 @@
           "land_mons": {
             "encounter_rate": 2,
             "mons": [
-{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRATINI" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DREEPY" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FEEBAS" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_MAGIKARP" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_STARYU" }
+{ "min_level": 60, "max_level": 61, "species": "SPECIES_DEINO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BAGON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GIBLE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_JANGMO_O" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_GLIMMET" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_FRIGIBAX" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DRILBUR" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_TYNAMO" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_DURALUDON" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_AERODACTYL" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_SABLEYE" },{ "min_level": 60, "max_level": 61, "species": "SPECIES_BELDUM" }
             ]
           },
           "rock_smash_mons": {
