@@ -728,7 +728,7 @@ script EventScript_AccessPokemonBoxLink_PBL {
 	return
 }
 
-script EventScript_Notebook {
+script EventScript_Notes {
 	playbgm(MUS_HG_FOLLOW_ME_1, FALSE)
 	while {
 		special(BufferCurrentLevelCap)
@@ -752,15 +752,15 @@ script EventScript_Notebook {
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
-				call(EventScript_Notebook_ZoneInfo)
+				call(EventScript_Notes_ZoneInfo)
 			case 1:
-				call(EventScript_Notebook_ChangesFromVanilla)
+				call(EventScript_Notes_ChangesFromVanilla)
 			case 2:
 				call(EventScript_Difficulty_Info)
 				setspeaker(SP_NAME_NONE)
 				msgbox(format("You can change any difficulty settings in the Options menu."))
 			case 3:
-				call(EventScript_Notebook_Tips)
+				call(EventScript_Notes_Tips)
 			case 4:
 			case MULTI_B_PRESSED:
 				fadedefaultbgm
@@ -774,7 +774,7 @@ script EventScript_Notebook {
 	}
 }
 
-script EventScript_Notebook_ZoneInfo {
+script EventScript_Notes_ZoneInfo {
 	message(format("Choose which Zone you would like to read about."))
 	waitmessage
 	dynmultipush("Current Zone", 0)
@@ -898,13 +898,13 @@ script EventScript_Notebook_ZoneInfo {
 			}
 			clearflag(FLAG_TEMP_2)
 	}
-	call(EventScript_Notebook_ZoneInfoSelector)
+	call(EventScript_Notes_ZoneInfoSelector)
 	setvar(VAR_TEMP_2, 0)
 	clearflag(FLAG_TEMP_2)
 	return
 }
 
-script EventScript_Notebook_ZoneInfoSelector {
+script EventScript_Notes_ZoneInfoSelector {
 	while {
 		message(format("{COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}\nSelect which section to read."))
 		waitmessage
@@ -938,25 +938,25 @@ script EventScript_Notebook_ZoneInfoSelector {
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
-				call(EventScript_Notebook_ZoneDescription)
+				call(EventScript_Notes_ZoneDescription)
 			case 1:
-				call(EventScript_Notebook_LevelCap)
+				call(EventScript_Notes_LevelCap)
 			case 2:
-				call(EventScript_Notebook_NumFoesRemaining)
+				call(EventScript_Notes_NumFoesRemaining)
 			case 3:
-				call(EventScript_Notebook_Boss1)
+				call(EventScript_Notes_Boss1)
 			case 4:
-				call(EventScript_Notebook_Boss2)
+				call(EventScript_Notes_Boss2)
 			case 5:
-				call(EventScript_Notebook_Boss3)
+				call(EventScript_Notes_Boss3)
 			case 6:
-				call(EventScript_Notebook_Boss4)
+				call(EventScript_Notes_Boss4)
 			case 7:
-				call(EventScript_Notebook_Boss5)
+				call(EventScript_Notes_Boss5)
 			case 8:
-				call(EventScript_Notebook_Boss6)
+				call(EventScript_Notes_Boss6)
 			case 9:
-				call(EventScript_Notebook_Optional)
+				call(EventScript_Notes_Optional)
 			case 10:
 			case MULTI_B_PRESSED:
 				return
@@ -964,7 +964,7 @@ script EventScript_Notebook_ZoneInfoSelector {
 	}
 }
 
-script EventScript_Notebook_ZoneDescription {
+script EventScript_Notes_ZoneDescription {
 	switch (var(VAR_TEMP_0)) {
 		case 1:
 			msgbox(format("{COLOR GREEN}Zone 1{COLOR DARK_GRAY} is a simple route through a forested area."))
@@ -1032,12 +1032,12 @@ script EventScript_Notebook_ZoneDescription {
 	}
 }
 
-script EventScript_Notebook_LevelCap {
+script EventScript_Notes_LevelCap {
 	special(BufferLevelCap)
 	msgbox("{COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}\nLevel Cap: {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}")
 }
 
-script EventScript_Notebook_NumFoesRemaining {
+script EventScript_Notes_NumFoesRemaining {
 	specialvar(VAR_TEMP_1, GetNumTrainersRemaining)
 	buffernumberstring(1, VAR_TEMP_1)
 	switch(var(VAR_TEMP_1)) {
@@ -1050,7 +1050,7 @@ script EventScript_Notebook_NumFoesRemaining {
 	}
 }
 
-script EventScript_Notebook_Boss1 {
+script EventScript_Notes_Boss1 {
 	switch (var(VAR_TEMP_0)) {
 		case 1:
 			switch (var(VAR_STARTER_MON)) {
@@ -1241,7 +1241,7 @@ script EventScript_Notebook_Boss1 {
 	}
 }
 
-script EventScript_Notebook_Boss2 {
+script EventScript_Notes_Boss2 {
 	switch (var(VAR_TEMP_0)) {
 		case 7:
 		case 8:
@@ -1307,7 +1307,7 @@ script EventScript_Notebook_Boss2 {
 	}
 }
 
-script EventScript_Notebook_Boss3 {
+script EventScript_Notes_Boss3 {
 	switch (var(VAR_TEMP_0)) {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1338,7 +1338,7 @@ script EventScript_Notebook_Boss3 {
 	}
 }
 
-script EventScript_Notebook_Boss4 {
+script EventScript_Notes_Boss4 {
 	switch (var(VAR_TEMP_0)) {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1362,7 +1362,7 @@ script EventScript_Notebook_Boss4 {
 	}
 }
 
-script EventScript_Notebook_Boss5 {
+script EventScript_Notes_Boss5 {
 	switch (var(VAR_TEMP_0)) {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1386,14 +1386,14 @@ script EventScript_Notebook_Boss5 {
 	}
 }
 
-script EventScript_Notebook_Boss6 {
+script EventScript_Notes_Boss6 {
 	switch (var(VAR_TEMP_0)) {
 		case 35:
 			helpwindow(HELP_NOTEBOOK_BOSS_35_COLRESS)
 	}
 }
 
-script EventScript_Notebook_Optional {
+script EventScript_Notes_Optional {
 	switch (var(VAR_TEMP_0)) {
 		case 2:
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_2)
@@ -1424,7 +1424,7 @@ script EventScript_Notebook_Optional {
 	}
 }
 
-script EventScript_Notebook_ChangesFromVanilla {
+script EventScript_Notes_ChangesFromVanilla {
 	while {
 		message(format("Changes from Vanilla open.\nAnything not listed is vanilla."))
 		waitmessage
@@ -1436,13 +1436,13 @@ script EventScript_Notebook_ChangesFromVanilla {
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
-				call(EventScript_Notebook_Pokemon)
+				call(EventScript_Notes_Pokemon)
 			case 1:
-				call(EventScript_Notebook_Battle)
+				call(EventScript_Notes_Battle)
 			case 2:
-				call(EventScript_Notebook_Items)
+				call(EventScript_Notes_Items)
 			case 3:
-				call(EventScript_Notebook_Other)
+				call(EventScript_Notes_Other)
 			case 4:
 			case MULTI_B_PRESSED:
 				return
@@ -1450,7 +1450,7 @@ script EventScript_Notebook_ChangesFromVanilla {
 	}
 }
 
-script EventScript_Notebook_Pokemon {
+script EventScript_Notes_Pokemon {
 	while {
 		message(format("Pokémon Changes open.\nAnything not listed is vanilla."))
 		waitmessage
@@ -1464,7 +1464,7 @@ script EventScript_Notebook_Pokemon {
 				msgbox(format("Many Pokémon have evolution methods that are another option from their default or directly replace the default.\pThis includes Friendship evolutions, gender based evolutions, weak Pokémon evolutions, and hard to achieve evolutions.\pYou can see how to evolve a Pokémon in the Pokédex."))
 				msgbox(format("The next page notes Pokémon with major evolution changes. Would you like to read it?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
-					call(EventScript_Notebook_Evolutions)
+					call(EventScript_Notes_Evolutions)
 				}
 			case 3:
 				msgbox(format("All Pokémon have tailored level-up learnsets, though they still learn the same set of moves that they do in vanilla.\pYou can see what moves Pokémon learn in the Pokédex."))
@@ -1477,7 +1477,7 @@ script EventScript_Notebook_Pokemon {
 	}
 }
 
-script EventScript_Notebook_Evolutions {
+script EventScript_Notes_Evolutions {
 	while {
 		message(format("Which Pokémon's evolution change would you like to read?"))
 		waitmessage
@@ -1623,7 +1623,7 @@ script EventScript_Notebook_Evolutions {
 	}
 }
 
-script EventScript_Notebook_Battle {
+script EventScript_Notes_Battle {
 	while {
 		message(format("Battle Changes open.\nAnything not listed is vanilla."))
 		waitmessage
@@ -1653,7 +1653,7 @@ script EventScript_Notebook_Battle {
 	}
 }
 
-script EventScript_Notebook_Items {
+script EventScript_Notes_Items {
 	while {
 		message(format("Item Changes open.\nAnything not listed is vanilla."))
 		waitmessage
@@ -1702,7 +1702,7 @@ script EventScript_Notebook_Items {
 	}
 }
 
-script EventScript_Notebook_Other {
+script EventScript_Notes_Other {
 	while {
 		message(format("Other Changes open.\nAnything not listed is vanilla."))
 		waitmessage
@@ -1731,7 +1731,7 @@ script EventScript_Notebook_Other {
 	}
 }
 
-script EventScript_Notebook_Tips {
+script EventScript_Notes_Tips {
 	while {
 		message(format("Select which tip you'd like to read."))
 		setvar(VAR_TEMP_0, HELP_SIGNS_START)

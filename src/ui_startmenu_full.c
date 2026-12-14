@@ -1409,7 +1409,7 @@ void Task_OpenNotesFromStartMenu(u8 taskId)
     if (!gPaletteFade.active)
     {
         StartMenuFull_FreeResources();
-        ScriptContext_SetupScript(EventScript_Notebook);
+        ScriptContext_SetupScript(EventScript_Notes);
         ScriptContext_Stop();
         SetMainCallback2(CB2_ReturnToFieldContinueScript);
         DestroyTask(taskId);
