@@ -45,7 +45,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_DIFFICULTY_EASY] =
     {
         .header = COMPOUND_STRING("Difficulty: Easy"),
-        .desc = COMPOUND_STRING("Suited for casual players.\n"
+        .desc = COMPOUND_STRING("Suited for casual players.\n\n"
                                 "Similar to the hardest vanilla Pokémon games.\n"
                                 "You can grind experience and money.\n"
                                 "You gain double the amount of money from\n"
@@ -56,7 +56,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_DIFFICULTY_NORMAL] =
     {
         .header = COMPOUND_STRING("Difficulty: Normal"),
-        .desc = COMPOUND_STRING("Suited for the typical player.\n"
+        .desc = COMPOUND_STRING("Suited for the typical player.\n\n"
                                 "More challenging than the hardest vanilla\n"
                                 "Pokémon games.\n"
                                 "This is the developer intended experience.\n"
@@ -66,24 +66,23 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_DIFFICULTY_HARD] =
     {
         .header = COMPOUND_STRING("Difficulty: Hard"),
-        .desc = COMPOUND_STRING("Suited for players looking for a challenge.\n"
+        .desc = COMPOUND_STRING("Suited for players looking for a challenge.\n\n"
                                 "You can't use in-battle items during\n"
                                 "non-wild battles.\n"
                                 "You must play on SET mode.\n"
-                                "Pokémon can't gain EVs.\n"
-                                "Reward money is halved."),
+                                "Pokémon can't gain EVs."),
     },
 
     [HELP_DIFFICULTY_BRUTAL] =
     {
         .header = COMPOUND_STRING("Difficulty: Brutal"),
-        .desc = COMPOUND_STRING("Suited for hardcore players.\n"
+        .desc = COMPOUND_STRING("Suited for hardcore players.\n\n"
                                 "All changes from {COLOR GREEN}Hard{COLOR DARK_GRAY} are carried over.\n"
                                 "All bosses are harder.\n"
+                                "Reward money is halved.\n"
                                 "The Pokévial never refills.\n"
                                 "Some Pokémon, moves, abilities, NPCs, and\n"
-                                "services are more limited.\n"
-                                "Reward money is halved (1/4 vs Normal)."),
+                                "services are more limited."),
     },
 
     [HELP_NUZLOCKE] =
