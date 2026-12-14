@@ -395,6 +395,7 @@ script Zone34A_EventScript_Door {
 
 script Zone30_EventScript_RocketGrunt_Guard {
     lock
+	faceplayer
 	setspeaker("Grunt")
 	msgbox(format("I'm a guard for Team Rainbow Rocket!"))
 	release
