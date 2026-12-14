@@ -353,8 +353,8 @@
     {
       "id": "HEAL_LOCATION_PBL",
       "map": "MAP_ZONE_SANCTUARY",
-      "x": 48,
-      "y": 12,
+      "x": 0,
+      "y": 0,
       "respawn_map": "MAP_ZONE_SANCTUARY_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_JOY",
       "respawn_x": 9,
