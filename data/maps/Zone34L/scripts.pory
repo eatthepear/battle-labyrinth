@@ -8,7 +8,7 @@ script Zone34L_EventScript_GruntsBattle {
     waitmovement
     setspeaker("Grunts")
     msgbox(format("How long have we been here? Where are we? Oh, the intruder!\pWe're here to guard this door, and make sure no one makes their way through!"))
-    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_23, format("Argh! Fine, you can pass!"), TRAINER_PBL_ROCKET_GRUNT_34_24, format("My Pokémon can't battle anymore, you can pass!"))
+    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_31, format("Argh! Fine, you can pass!"), TRAINER_PBL_ROCKET_GRUNT_34_32, format("My Pokémon can't battle anymore, you can pass!"))
     setspeaker("Grunts")
     msgbox(format("We'll let you pass! Begrudgingly…"))
     applymovement(LOCALID_GRUNT_30L_1, Common_Movement_FaceDown)

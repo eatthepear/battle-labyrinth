@@ -8,7 +8,7 @@ script Zone34D_EventScript_GruntsBattle {
     waitmovement
     setspeaker("Grunts")
     msgbox(format("Wow, it's hot here on guard duty. Wait, hey you!\pYou're not to disturb Team Rainbow Rocket's special guests!"))
-    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_23, format("Yeah, yeah, you can talk to them, whatever!"), TRAINER_PBL_ROCKET_GRUNT_34_24, format("I can't stop you…"))
+    trainerbattle_two_trainers(TRAINER_PBL_ROCKET_GRUNT_34_15, format("Yeah, yeah, you can talk to them, whatever!"), TRAINER_PBL_ROCKET_GRUNT_34_16, format("I can't stop you…"))
     setspeaker("Grunts")
     msgbox(format("You can move forward!"))
     applymovement(LOCALID_GRUNT_30D_1, Common_Movement_FaceDown)
