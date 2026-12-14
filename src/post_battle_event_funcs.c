@@ -36,7 +36,7 @@ int GameClear(void)
 
     SetContinueGameWarpStatus();
 
-    SetContinueGameWarpToHealLocation(HEAL_LOCATION_PBL);
+    SetContinueGameWarpToHealLocation(HEAL_LOCATION_ZONE_SANCTUARY);
 
     ribbonGet = FALSE;
 

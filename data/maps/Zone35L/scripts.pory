@@ -76,7 +76,7 @@ script Zone35L_EventScript_EnterHallOfFame {
 	setvar(VAR_TEMP_1, 1)
 	special(SetChampionSaveWarp)
 	call(EventScript_ResetEliteFour_PBL)
-	setrespawn(HEAL_LOCATION_PBL)
+	setrespawn(HEAL_LOCATION_ZONE_SANCTUARY)
 	clearflag(FLAG_IN_NEW_ZONE)
 	clearflag(FLAG_ZONE_PC_USED)
 	setvar(VAR_GENERIC, 1)
