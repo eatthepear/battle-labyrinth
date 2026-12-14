@@ -132,6 +132,10 @@ script Zone30G_EventScript_TagBattle {
 	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
     multi_2_vs_2_pbl(TRAINER_PBL_JUPITER_BOSS_30, format("Humph! You've toughened up. But you're no match for the Executives."), TRAINER_PBL_MARS_BOSS_30, format("Sheesh… I should have done the fighting myself."), PARTNER_PBL_SERENA_30)
+	if (var(VAR_RESULT) != B_OUTCOME_WON) {
+		fadescreen(FADE_TO_BLACK)
+		special(SetCB2WhiteOut)
+	}
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	turnobject(LOCALID_JUPITER_30G, DIR_EAST)
     setspeaker("Jupiter")

@@ -176,6 +176,10 @@ script Zone30E_EventScript_TagBattle {
 	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
     multi_2_vs_2_pbl(TRAINER_PBL_SHELLY_BOSS_30, format("Ahahahaha! Ouch!"), TRAINER_PBL_MATT_BOSS_30, format("Arr!"), PARTNER_PBL_BLUE_30)
+	if (var(VAR_RESULT) != B_OUTCOME_WON) {
+		fadescreen(FADE_TO_BLACK)
+		special(SetCB2WhiteOut)
+	}
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Shelly")
     msgbox(format("So, you've bested us…"))

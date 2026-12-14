@@ -153,6 +153,10 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
             special(RemoveCameraObject)
 	        multi_2_vs_2_pbl(TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_BLUE_27)
+            if (var(VAR_RESULT) != B_OUTCOME_WON) {
+                fadescreen(FADE_TO_BLACK)
+                special(SetCB2WhiteOut)
+            }
             setspeaker("Blue")
             msgbox(format("There was never a doubt!"))
         case 2:
@@ -163,6 +167,10 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
             special(RemoveCameraObject)
 	        multi_2_vs_2_pbl(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_SERENA_BOSS_27, Zone27A_Text_Serena_Defeated, PARTNER_PBL_WALLY_27)
+            if (var(VAR_RESULT) != B_OUTCOME_WON) {
+                fadescreen(FADE_TO_BLACK)
+                special(SetCB2WhiteOut)
+            }
             setspeaker("Wally")
             msgbox(format("We… we won!"))
         case 3:
@@ -173,6 +181,10 @@ script Zone27A_EventScript_TriggerTagBattle {
             waitmovement(0)
             special(RemoveCameraObject)
 	        multi_2_vs_2_pbl(TRAINER_PBL_BLUE_BOSS_27, Zone27A_Text_Blue_Defeated, TRAINER_PBL_WALLY_BOSS_27, Zone27A_Text_Wally_Defeated, PARTNER_PBL_SERENA_27)
+            if (var(VAR_RESULT) != B_OUTCOME_WON) {
+                fadescreen(FADE_TO_BLACK)
+                special(SetCB2WhiteOut)
+            }
             setspeaker("Serena")
             msgbox(format("Yes! We did it!"))
     }
