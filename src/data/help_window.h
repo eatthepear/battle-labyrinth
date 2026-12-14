@@ -166,7 +166,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_NOTEBOOK_OPTIONAL_2] =
     {
         .header = COMPOUND_STRING("Zone 2 Optional"),
-        .desc = COMPOUND_STRING("Youngster {COLOR BLUE}Shaun{COLOR DARK_GRAY}\n"
+        .desc = COMPOUND_STRING("Rising Star {COLOR BLUE}Shaun{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Bunnelby{COLOR DARK_GRAY}, {COLOR GREEN}Skwovet{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Oran Berry{COLOR DARK_GRAY}"),
     },
@@ -190,7 +190,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_NOTEBOOK_OPTIONAL_3] =
     {
         .header = COMPOUND_STRING("Zone 3 Optional"),
-        .desc = COMPOUND_STRING("Lass {COLOR BLUE}Fern{COLOR DARK_GRAY}\n"
+        .desc = COMPOUND_STRING("Rising Star {COLOR BLUE}Fern{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Sandshrew{COLOR DARK_GRAY}, {COLOR GREEN}Bidoof{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Rollout{COLOR DARK_GRAY}"),
     },
