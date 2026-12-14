@@ -25,7 +25,7 @@ script Zone35I_EventScript_Shauntal {
     if (flag(FLAG_BEAT_BOSS_35_SHAUNTAL) == FALSE) {
 	    playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
         setspeaker("Shauntal")
-        msgbox(format("'Eyes alight with the thrill of discovery, this man rejected everything other than his research in order to discover the ultimate truth…'\pThat's part of a novel I'm writing.\pI was inspired by a man I once met with a curious mind, and somehow I got a little sad…\pExcuse me. You're a challenger, right?\pI'm the Elite Four's Ghost-type Pokémon user, {COLOR BLUE}Shauntal{COLOR DARK_GRAY}, and I shall be your opponent.'"))
+        msgbox(format("'Eyes alight with the thrill of discovery, this man rejected everything other than his research in order to discover the ultimate truth…'\pThat's part of a novel I'm writing.\pI was inspired by a man I once met with a curious mind, and somehow I got a little sad…\pExcuse me. You're a challenger, right?\pI'm the Elite Four's Ghost-type Pokémon user, {COLOR BLUE}Shauntal{COLOR DARK_GRAY}, and I shall be your opponent."))
         call(EventScript_HealPreBoss)
 	    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	    trainerbattle_no_intro(TRAINER_PBL_SHAUNTAL_BOSS_35, format("Do you ever feel at a loss for words when something greatly moves you?\pTo tell the truth… I'm a writer, but right now I'm having trouble putting my feelings into words.\pYou were just that impressive!"))

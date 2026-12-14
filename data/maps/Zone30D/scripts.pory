@@ -109,7 +109,7 @@ script Zone30D_EventScript_Blue_Intro {
 		waitmovement(0)
 		turnobject(LOCALID_PLAYER, DIR_WEST)
 	}
-	playbgm(MUS_DP_DAWN, 0)
+	playbgm(MUS_RG_ENCOUNTER_RIVAL, 0)
 	turnobject(LOCALID_BLUE_ZONE30D, DIR_EAST)
 	applymovement(LOCALID_BLUE_ZONE30D, Common_Movement_ExclamationMark)
 	playse(SE_PIN)

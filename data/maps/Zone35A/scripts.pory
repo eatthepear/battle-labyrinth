@@ -4,7 +4,7 @@ script Zone35A_EventScript_Colress {
     lock
     faceplayer
     setspeaker(SP_NAME_COLRESS)
-    msgbox(format("HELLO!"))
+    msgbox(format("Hello, {PLAYER}. Ahead is the Elite Four, the final challenge of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pI wish you the best of luck in facing the toughest foes yet."))
     release
     end
 }

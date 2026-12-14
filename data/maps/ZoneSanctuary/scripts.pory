@@ -317,7 +317,7 @@ script Sanctuary_EventScript_EnterSanctuary {
 			waitfanfare
 		case 35:
 			setspeaker(SP_NAME_COLRESS)
-			msgbox(format("Congratulations! Congratulations! You've completed {COLOR GREEN}Pokémon Battle Labyrinth!{COLOR DARK_GRAY}\pI hope you've had fun playing!"))
+			msgbox(format("Congratulations! You've completed {COLOR GREEN}Pokémon Battle Labyrinth!{COLOR DARK_GRAY}"))
 			waitfanfare
 	}
 	switch (var(VAR_ZONE)) {
@@ -598,7 +598,8 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setvar(VAR_ZONE, 36)
 			setvar(VAR_FARM_STOCK, 10)
 			setspeaker(SP_NAME_COLRESS)
-			msgbox(format("There's no post game content in this version, but feel free to explore as you see fit!\pOpen beta saves are NOT compatible with the full release."))
+			msgbox(format("I hope you've had fun playing!\pThere's no post game content in this version, but feel free to explore as you see fit!\pOpen beta saves are NOT compatible with the full release."))
+			closemessage
 			applymovement(LOCALID_COLRESS, Sanctuary_Movement_Colress_WalkUp)
 			waitmovement(0)
 			releaseall
@@ -1090,6 +1091,10 @@ script Sanctuary_EventScript_HandleStarterSelectionDefault {
 }
 
 script EventScript_WhenUReadyDialogue {
+	if (var(VAR_ZONE) == 36) {
+		setspeaker("Colress")
+		msgbox(format("Congratulations again!"))
+	}
 	call(EventScript_BufferCurrentZoneName)
 	setspeaker("Colress")
 	msgbox(format("When you are prepared to enter {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, speak to me."))
