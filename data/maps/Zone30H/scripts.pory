@@ -235,10 +235,10 @@ script Zone30H_EventScript_TagBattle {
 	setobjectxy(LOCALID_BLUE_ZONE30H, 3, 8)
 	setobjectxy(LOCALID_WALLY_ZONE30H, 4, 8)
 	setobjectxy(LOCALID_SERENA_ZONE30H, 5, 8)
+	fadescreenswapbuffers(FADE_FROM_BLACK)
 	turnobject(LOCALID_BLUE_ZONE30H, DIR_SOUTH)
 	turnobject(LOCALID_WALLY_ZONE30H, DIR_SOUTH)
 	turnobject(LOCALID_SERENA_ZONE30H, DIR_SOUTH)
-	fadescreenswapbuffers(FADE_FROM_BLACK)
 	setspeaker("Blue")
 	msgbox(format("Looks like they fled! Haha, yeah, run!"))
 	setspeaker("Wally")
@@ -269,9 +269,6 @@ script Zone30H_EventScript_TagBattle {
 	setflag(FLAG_HIDE_ZONE30H_BLUE)
 	setflag(FLAG_HIDE_ZONE30H_WALLY)
 	fadescreenswapbuffers(FADE_FROM_BLACK)
-	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
-	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Zone30H_Movement_Partner_Leave)
-	waitmovement(0)
     setvar(VAR_ZONE_30_STATE, 9)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
@@ -303,12 +300,6 @@ movement Zone30H_Movement_Ariana_WalkDown {
 	walk_down * 4
 	walk_left * 3
 	face_down
-}
-
-movement Zone30H_Movement_Partner_Leave {
-	walk_down * 4
-	walk_left * 2
-	walk_down * 2
 }
 
 script Zone30H_EventScript_SetupPartners {
