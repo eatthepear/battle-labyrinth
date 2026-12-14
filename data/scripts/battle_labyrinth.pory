@@ -3108,6 +3108,12 @@ script Debug_CheatStart_PBL_GiveMons {
 	callnative(DebugCheatStartGenerateMon)
 	givemon(VAR_TEMP_0, VAR_TEMP_1, ITEM_NONE)
 
+	if (var(VAR_ZONE) == 29) {
+		return
+	}
+	if (var(VAR_ZONE) == 30) {
+		return
+	}
 	if (var(VAR_ZONE) == 31) {
 		return
 	}
