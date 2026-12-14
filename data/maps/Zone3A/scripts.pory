@@ -32,10 +32,12 @@ script Zone3A_EventScript_Grant {
 		release
 		end
 	}
+	playbgm(MUS_HG_GYM, FALSE)
 	setspeaker("Grant")
 	msgbox(format("I've been waiting in eager anticipation!\pWhat have I been waiting for?\pFor a worthy challenger to appear!\pAre you that worthy challenger?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		msgbox(format("Don't keep me waiting any longer than needed!\pTake a deep breath, and prepare yourself for the climb!"), MSGBOX_AUTOCLOSE)
+		fadedefaultbgm
 		releaseall
 		end
 	}
@@ -62,6 +64,7 @@ script Zone3A_EventScript_Grant {
 	msgbox(format("The {COLOR GREEN}Hard Stone{COLOR DARK_GRAY} increases the damage of your Pokémon's Rock-type moves when held. Forms a nifty combo, huh?\pYou're just starting on your journey, so enjoy the ride and feel the breeze in your face!"))
 	setflag(FLAG_BEAT_BOSS_3)
 	setflag(FLAG_BADGE01_GET)
+	fadedefaultbgm
 	release
 	end
 }

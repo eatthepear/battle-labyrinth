@@ -9,10 +9,12 @@ script Zone28F_EventScript_Raihan {
 		release
 		end
 	}
+	playbgm(MUS_RG_GYM, FALSE)
 	setspeaker("Raihan")
 	msgbox(format("Finally, a challenger made it! I've been waiting for someone to battle…\pI am {COLOR BLUE}Raihan{COLOR DARK_GRAY}, the holder of the eighth and final Gym Badge.\pTo win that Gym Badge, you'll have to face me in a Double Battle.\pAre you ready to show me you can weather the storm?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		msgbox(format("Fair enough. But you're not the type to simply give up, right?\pI'll be waiting for you to come back soon."), MSGBOX_AUTOCLOSE)
+		fadedefaultbgm
 		releaseall
 		end
 	}
@@ -40,6 +42,7 @@ script Zone28F_EventScript_Raihan {
 	removeobject(LOCALID_TORKOAL_1)
 	removeobject(LOCALID_TORKOAL_2)
 	setflag(FLAG_BADGE08_GET)
+	fadedefaultbgm
 	release
 	end
 }
