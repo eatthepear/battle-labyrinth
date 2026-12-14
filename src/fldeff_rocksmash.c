@@ -67,36 +67,30 @@ u8 CreateFieldMoveTask(void)
 
 static void Task_DoFieldMove_Init(u8 taskId)
 {
-    if (FieldEffectActiveListContains(FLDEFF_USE_DIG) || FieldEffectActiveListContains(FLDEFF_USE_TELEPORT)
-		|| FieldEffectActiveListContains(FLDEFF_SWEET_SCENT))
-	{
-		u8 objEventId;
+    u8 objEventId;
 
-		LockPlayerFieldControls();
-		gPlayerAvatar.preventStep = TRUE;
-		objEventId = gPlayerAvatar.objectEventId;
-		if (!ObjectEventIsMovementOverridden(&gObjectEvents[objEventId])
-		 || ObjectEventClearHeldMovementIfFinished(&gObjectEvents[objEventId]))
-		{
-			if (gMapHeader.mapType == MAP_TYPE_UNDERWATER)
-			{
-				// Skip field move pose underwater
-				FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
-				gTasks[taskId].func = Task_DoFieldMove_WaitForMon;
-			}
-			else
-			{
-				// Do field move pose
-				SetPlayerAvatarFieldMove();
-				ObjectEventSetHeldMovement(&gObjectEvents[objEventId], MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
-				gTasks[taskId].func = Task_DoFieldMove_ShowMonAfterPose;
-			}
-		}
-	}
-	else
-	{
-		gTasks[taskId].func = Task_DoFieldMove_RunFunc;
-	}
+    LockPlayerFieldControls();
+    gPlayerAvatar.preventStep = TRUE;
+    objEventId = gPlayerAvatar.objectEventId;
+    if (!ObjectEventIsMovementOverridden(&gObjectEvents[objEventId])
+     || ObjectEventClearHeldMovementIfFinished(&gObjectEvents[objEventId]))
+    {
+        if (gMapHeader.mapType == MAP_TYPE_UNDERWATER || gFieldEffectArguments[3])
+        {
+            // Skip field move pose underwater, or if arg3 is nonzero
+            if (gFieldEffectArguments[3])
+                gFieldEffectArguments[3] = 0;
+            FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+            gTasks[taskId].func = Task_DoFieldMove_WaitForMon;
+        }
+        else
+        {
+            // Do field move pose
+            SetPlayerAvatarFieldMove();
+            ObjectEventSetHeldMovement(&gObjectEvents[objEventId], MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+            gTasks[taskId].func = Task_DoFieldMove_ShowMonAfterPose;
+        }
+    }
 }
 
 static void Task_DoFieldMove_ShowMonAfterPose(u8 taskId)
