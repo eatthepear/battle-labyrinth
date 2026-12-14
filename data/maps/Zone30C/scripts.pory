@@ -87,7 +87,7 @@ script Zone30C_EventScript_TagBattle {
 	applymovement(OBJ_EVENT_ID_NPC_FOLLOWER, Common_Movement_WalkUp)
 	waitmovement(0)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-    multi_2_vs_2(TRAINER_PBL_TABITHA_BOSS_30, format("Hehehe… So, I lost, too…"), TRAINER_PBL_COURTNEY_BOSS_30, format("Aww… lost again to some cutie pies…"), PARTNER_PBL_WALLY_30)
+    multi_2_vs_2_pbl(TRAINER_PBL_TABITHA_BOSS_30, format("Hehehe… So, I lost, too…"), TRAINER_PBL_COURTNEY_BOSS_30, format("Aww… lost again to some cutie pies…"), PARTNER_PBL_WALLY_30)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     setspeaker("Tabitha")
     msgbox(format("{COLOR BLUE}Courtney{COLOR DARK_GRAY}! We would have won if you had not lost focus!"))
