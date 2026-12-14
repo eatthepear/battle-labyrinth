@@ -119,6 +119,10 @@ script Zone30Z_EventScript_Attendant {
 			} else {
 				msgbox(Zone30Z_Text_SameFloor)
 			}
+		case 0:
+		case MULTI_B_PRESSED:
+			release
+			end
 		default:
 			msgbox(format("I'm sorry, based on your {COLOR GREEN}Card Key{COLOR DARK_GRAY}, you don't have access to that floor."))
 	}
