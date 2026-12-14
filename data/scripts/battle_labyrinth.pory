@@ -745,9 +745,9 @@ script EventScript_Notebook {
 			}
 		}
 		setvar(VAR_TEMP_1, 0)
-		dynmultipush("Changes from Vanilla", 1)
-		dynmultipush("Difficulty Info", 2)
+		dynmultipush("Difficulty", 2)
 		dynmultipush("Tips", 3)
+		dynmultipush("Changes", 1)
 		dynmultipush("Exit", 4)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
