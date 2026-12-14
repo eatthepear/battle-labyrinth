@@ -864,7 +864,7 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_NOTEBOOK_BOSS_30_GALACTIC] =
     {
-        .header = COMPOUND_STRING("Zone 30 Boss: Magma Admins"),
+        .header = COMPOUND_STRING("Zone 30 Boss: Galactic Commanders"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
@@ -890,13 +890,14 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_NOTEBOOK_BOSS_30_ROCKET] =
     {
-        .header = COMPOUND_STRING("Zone 30 Boss: Rainbow Rocket Executives"),
+        .header = COMPOUND_STRING("Zone 30 Boss: RR Executives"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Archer{COLOR DARK_GRAY}: {COLOR GREEN}Scrafty{COLOR DARK_GRAY}, {COLOR GREEN}Corviknight{COLOR DARK_GRAY}, {COLOR GREEN}Inteleon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Decidueye{COLOR DARK_GRAY}, {COLOR GREEN}Toxicroak{COLOR DARK_GRAY}, {COLOR GREEN}Mega Houndoom{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Ariana{COLOR DARK_GRAY}: {COLOR GREEN}Gliscor{COLOR DARK_GRAY}, {COLOR GREEN}Gothitelle{COLOR DARK_GRAY}, {COLOR GREEN}Vileplume{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Honchkrow{COLOR DARK_GRAY}, {COLOR GREEN}Arbok{COLOR DARK_GRAY}, {COLOR GREEN}Mega Mawile{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}Rainbow Tailwind{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your\n"
+                                "choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})"),
     },
 
     [HELP_NOTEBOOK_BOSS_30_ROCKET_BRUTAL] =

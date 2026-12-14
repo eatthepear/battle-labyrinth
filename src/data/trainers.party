@@ -6326,7 +6326,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Thunderbolt
 
-Swoobat @ Covert Cloak
+Swoobat (F) @ Covert Cloak
 Timid Nature
 Ability: Simple
 Level: 56
@@ -6346,7 +6346,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Triple Axel
 - U-Turn
 
-Pyroar @ Pyroarite
+Pyroar (M) @ Pyroarite
 Timid Nature
 Ability: Moxie
 Level: 57
@@ -6385,7 +6385,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Thunderbolt
 
-Swoobat @ Covert Cloak
+Swoobat (F) @ Covert Cloak
 Timid Nature
 Ability: Simple
 Level: 56
@@ -6415,7 +6415,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Nasty Plot
 
-Pyroar @ Pyroarite
+Pyroar (M) @ Pyroarite
 Timid Nature
 Ability: Moxie
 Level: 57
@@ -6432,6 +6432,65 @@ Pic: Magma Admin
 Music: Magma
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+
+Torkoal @ Heat Rock
+Quiet Nature
+Ability: Drought
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Solar Beam
+- Earth Power
+- Sunny Day
+
+Victreebel @ Focus Sash
+Hasty Nature
+Ability: Chlorophyll
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Power Whip
+- Sludge Bomb
+- Weather Ball
+- Sunny Day
+
+Crustle @ Charti Berry
+Adamant Nature
+Ability: Sturdy
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- X-Scissor
+- Solar Blade
+- Wide Guard
+
+Donphan @ Clear Amulet
+Adamant Nature
+Ability: Sturdy
+Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- High Horsepower
+- Rock Slide
+- Fire Fang
+- Sunny Day
+
+Scovillain @ Scovillainite
+Bold Nature
+Ability: Chlorophyll
+Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Flamethrower
+- Leech Seed
+- Rage Powder
+
+=== TRAINER_PBL_TABITHA_BOSS_30 ===
+Name: Tabitha
+Class: Magma Admin
+Pic: Magma Admin
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Brutal
 
 Torkoal @ Heat Rock
 Quiet Nature
