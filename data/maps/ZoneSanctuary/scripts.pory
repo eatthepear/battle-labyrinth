@@ -31,7 +31,7 @@ script EventScript_Colress_Menu {
 			case 0:
 				call(EventScript_NextZone)
 			case 1:
-				call(EventScript_Version)
+				msgbox(format("This is v0.3.0 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pPlease save your game so that you can transfer your save to the next beta version.\pIf you're playing this version in 2027 or later, please instead find the full release on HackDex!"))
 			case 4:
 			case MULTI_B_PRESSED:
 				return
@@ -40,11 +40,6 @@ script EventScript_Colress_Menu {
 		message(format("Anything else I can help with?"))
 		waitmessage
 	}
-}
-
-script EventScript_Version {
-	msgbox(format("This is v0.2.0 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pPlease save your game so that you can transfer your save to the next beta version.\pIf you're playing this version in 2027 or later, please instead find the full release on HackDex!"))
-	return
 }
 
 script EventScript_NextZone {
