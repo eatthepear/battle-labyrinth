@@ -3813,6 +3813,15 @@ script EventScript_Pidgeotite {
 	end
 }
 
+script EventScript_Banettite {
+	lock
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	finditem(ITEM_BANETTITE)
+	release
+	end
+}
+
 script EventScript_Ampharosite {
 	lock
 	waitse
@@ -3822,11 +3831,11 @@ script EventScript_Ampharosite {
 	end
 }
 
-script EventScript_Banettite {
+script EventScript_Chimechite {
 	lock
 	waitse
 	removeobject(VAR_LAST_TALKED)
-	finditem(ITEM_BANETTITE)
+	finditem(ITEM_CHIMECHITE)
 	release
 	end
 }
