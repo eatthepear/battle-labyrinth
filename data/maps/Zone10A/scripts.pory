@@ -357,8 +357,8 @@ script Zone10A_EventScript_Elias {
 }
 
 script Zone10A_EventScript_Pearlie {
-	trainerbattle_single(TRAINER_PBL_PEARLIE, format("Backpacking together is safer!"), format("At least I have my Pokémon!"))
-	msgbox(format("We really like backpacking together."), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_PEARLIE, format("I'm looking for a Rockruff with Own Tempo.\pHave you seen one?"), format("Rockruff, oh Rockruff, where are you?"))
+	msgbox(format("Rockruff with Own Tempo evolve into a special form of Lycanroc when it's evening."), MSGBOX_AUTOCLOSE)
 	end
 }
 

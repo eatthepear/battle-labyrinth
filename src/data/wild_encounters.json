@@ -686,7 +686,7 @@
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
-{ "min_level": 21, "max_level": 22, "species": "SPECIES_SANDILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_CAPSAKID" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_ROCKRUFF" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_HELIOPTILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SCRAGGY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SILICOBRA" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_BALTOY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_CACNEA" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TRAPINCH" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MARACTUS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MINIOR" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_FALINKS" }
+{ "min_level": 21, "max_level": 22, "species": "SPECIES_SANDILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_CAPSAKID" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_ROCKRUFF_OWN_TEMPO" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_HELIOPTILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SCRAGGY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SILICOBRA" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_BALTOY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_CACNEA" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TRAPINCH" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MARACTUS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MINIOR" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_FALINKS" }
             ]
           },
           "rock_smash_mons": {
@@ -708,7 +708,7 @@
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
-{ "min_level": 21, "max_level": 22, "species": "SPECIES_SANDILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_CAPSAKID" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_ROCKRUFF" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_HELIOPTILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SCRAGGY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_HIPPOPOTAS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_ELGYEM" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_BRAMBLIN" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TRAPINCH" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MARACTUS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MINIOR" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_FALINKS" }
+{ "min_level": 21, "max_level": 22, "species": "SPECIES_SANDILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_CAPSAKID" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_ROCKRUFF_OWN_TEMPO" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_HELIOPTILE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SCRAGGY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_HIPPOPOTAS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_ELGYEM" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_BRAMBLIN" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TRAPINCH" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MARACTUS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_MINIOR" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_FALINKS" }
             ]
           }
         },
