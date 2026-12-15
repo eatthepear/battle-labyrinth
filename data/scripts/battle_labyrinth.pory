@@ -1940,13 +1940,16 @@ script EventScript_TimeCrystal {
 	message(format("What time of day would you like to change to?"))
 	waitmessage
 	dynmultipush("Day", 0)
-	dynmultipush("Night", 1)
-	dynmultipush("Exit", 2)
+	dynmultipush("Evening", 1)
+	dynmultipush("Night", 2)
+	dynmultipush("Exit", 3)
 	dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 	switch (var(VAR_RESULT)) {
 		case 0:
 			special(SetTimeToDay)
 		case 1:
+			special(SetTimeToEvening)
+		case 2:
 			special(SetTimeToNight)
 	}
 	releaseall

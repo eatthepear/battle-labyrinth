@@ -657,6 +657,7 @@ gSpecials::
 	def_special GetGameStatFoundHiddenItem
 	def_special EncounterObtainedInCurrentArea
 	def_special SetTimeToDay
+	def_special SetTimeToEvening
 	def_special SetTimeToNight
 	def_special CheckWhichPuzzle
 	def_special GetLegendCaveSpecies
