@@ -1127,22 +1127,11 @@ script EventScript_Shop_FarmersStand {
 		dynmultipush("Shop Info", 0)
 		dynmultipush("Ability Snack", ITEM_ABILITY_SNACK)
 		dynmultipush("Honey", ITEM_HONEY)
-		if (var(VAR_ZONE) > 5) {
-			dynmultipush("Serious Mint", ITEM_SERIOUS_MINT)
-			dynmultipush("Gentle Mint", ITEM_GENTLE_MINT)
-			dynmultipush("Lax Mint", ITEM_LAX_MINT)
-		}
-		if (var(VAR_ZONE) > 10) {
-			dynmultipush("Relaxed Mint", ITEM_RELAXED_MINT)
-			dynmultipush("Sassy Mint", ITEM_SASSY_MINT)
-		}
-		if (var(VAR_ZONE) > 15) {
-			dynmultipush("Bold Mint", ITEM_BOLD_MINT)
-			dynmultipush("Impish Mint", ITEM_IMPISH_MINT)
-			dynmultipush("Calm Mint", ITEM_CALM_MINT)
-			dynmultipush("Careful Mint", ITEM_CAREFUL_MINT)
-			dynmultipush("Quiet Mint", ITEM_QUIET_MINT)
-			dynmultipush("Brave Mint", ITEM_BRAVE_MINT)
+		if (var(VAR_ZONE) > 25) {
+			dynmultipush("Adamant Mint", ITEM_ADAMANT_MINT)
+			dynmultipush("Modest Mint", ITEM_MODEST_MINT)
+			dynmultipush("Timid Mint", ITEM_TIMID_MINT)
+			dynmultipush("Jolly Mint", ITEM_JOLLY_MINT)
 		}
 		if (var(VAR_ZONE) > 20) {
 			dynmultipush("Lonely Mint", ITEM_LONELY_MINT)
@@ -1152,11 +1141,28 @@ script EventScript_Shop_FarmersStand {
 			dynmultipush("Hasty Mint", ITEM_HASTY_MINT)
 			dynmultipush("Naive Mint", ITEM_NAIVE_MINT)
 		}
-		if (var(VAR_ZONE) > 25) {
-			dynmultipush("Adamant Mint", ITEM_ADAMANT_MINT)
-			dynmultipush("Modest Mint", ITEM_MODEST_MINT)
-			dynmultipush("Timid Mint", ITEM_TIMID_MINT)
-			dynmultipush("Jolly Mint", ITEM_JOLLY_MINT)
+		if (var(VAR_ZONE) > 15) {
+			dynmultipush("Bold Mint", ITEM_BOLD_MINT)
+			dynmultipush("Impish Mint", ITEM_IMPISH_MINT)
+			dynmultipush("Calm Mint", ITEM_CALM_MINT)
+			dynmultipush("Careful Mint", ITEM_CAREFUL_MINT)
+			dynmultipush("Quiet Mint", ITEM_QUIET_MINT)
+			dynmultipush("Brave Mint", ITEM_BRAVE_MINT)
+		}
+		if (var(VAR_ZONE) > 10) {
+			dynmultipush("Relaxed Mint", ITEM_RELAXED_MINT)
+			dynmultipush("Sassy Mint", ITEM_SASSY_MINT)
+		}
+		if (var(VAR_ZONE) > 5) {
+			dynmultipush("Serious Mint", ITEM_SERIOUS_MINT)
+			dynmultipush("Gentle Mint", ITEM_GENTLE_MINT)
+			dynmultipush("Lax Mint", ITEM_LAX_MINT)
+		}
+		if (var(VAR_ZONE) > 5) {
+			dynmultipush("Heal Powder", ITEM_HEAL_POWDER)
+			dynmultipush("Energy Powder", ITEM_ENERGY_POWDER)
+			dynmultipush("Energy Root", ITEM_ENERGY_ROOT)
+			dynmultipush("Revival Herb", ITEM_REVIVAL_HERB)
 		}
 		dynmultipush("Oran Berry", ITEM_ORAN_BERRY)
 		dynmultipush("Cheri Berry", ITEM_CHERI_BERRY)

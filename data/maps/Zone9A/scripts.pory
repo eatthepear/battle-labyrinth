@@ -218,3 +218,11 @@ script Zone9A_EventScript_Calvin {
 	msgbox(format("I'm trying to find the Legendary Pokémon Mew!"), MSGBOX_AUTOCLOSE)
 	end
 }
+
+script Zone9A_EventScript_RangerM {
+	lock
+	faceplayer
+	msgbox(format("This house is undergoing renovations after a Passimian troop got into the supply store.\pCome back another time!"))
+	release
+	end
+}

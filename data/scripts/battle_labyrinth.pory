@@ -1882,10 +1882,6 @@ script Zone7A_EventScript_HealSign {
 	msgbox(format("A stop for weary travelers."), MSGBOX_SIGN)
 }
 
-script Zone9A_EventScript_HerbalSign {
-	msgbox(format("Herbal and Incense Shop"), MSGBOX_SIGN)
-}
-
 script EventScript_Difficulty_Info {
 	while {
 		setspeaker(SP_NAME_NONE)
