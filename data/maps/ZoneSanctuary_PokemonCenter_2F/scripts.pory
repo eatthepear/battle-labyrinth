@@ -1,5 +1,40 @@
 mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {}
 
+script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
+	lock
+	faceplayer
+	msgbox(format("Hello, would you like to enter the Casino?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("Oke."))
+		release
+		end
+	}
+	msgbox(format("Gamble responsibly."))
+	closemessage
+	hidefollower
+	copyvar(VAR_0x8007, VAR_LAST_TALKED)
+	call(CableClub_EventScript_OpenDirectCornerBarrier)
+	special(DrawWholeMapView)
+	playse(SE_CLICK)
+	delay(60)
+	applymovement(VAR_LAST_TALKED, Movement_AttendantFaceLeft)
+	waitmovement(0)
+	closemessage
+	applymovement(LOCALID_PLAYER, Movement_PlayerApproachLinkRoomLeft)
+	waitmovement(0)
+	opendoor(9, 1)
+	waitdooranim
+	applymovement(LOCALID_PLAYER, Movement_PlayerEnterLinkRoom)
+	waitmovement(0)
+	hideplayer
+	closedoor(9, 1)
+	waitdooranim
+	warp(MAP_HIDDEN_GROTTO_RAINY_BOG, 0)
+	waitstate
+	release
+	end
+}
+
 script ZoneSanctuary_PokemonCenter_2F_EventScript_NameRater {
 	lock
 	faceplayer
