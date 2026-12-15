@@ -132,6 +132,23 @@
 #define VAR_ZONE_34_STATE_CYRUS                    0x4076
 #define VAR_ZONE_35_STATE                    0x4077
 
+// Gacha expansion vars
+#define VAR_DERBY_VAR_RACER_NAME_1 0x40A1
+#define VAR_DERBY_VAR_RACER_NAME_2 0x40A2
+#define VAR_DERBY_VAR_RACER_NAME_3 0x40A3
+#define VAR_DERBY_VAR_RACER_NAME_4 0x40A4
+#define VAR_DERBY_VAR_RACER_NAME_5 0x40A5
+#define VAR_DERBY_VAR_RACER_NAME_6 0x40A6
+#define VAR_DERBY_VAR_RACER_1 0x40A7
+#define VAR_DERBY_VAR_RACER_2 0x40A8
+#define VAR_DERBY_VAR_RACER_3 0x40A9
+#define VAR_DERBY_VAR_RACER_4 0x40AA
+#define VAR_DERBY_VAR_RACER_5 0x40AB
+#define VAR_DERBY_VAR_RACER_6 0x40AC
+#define VAR_FLIP_VAR_LEVEL 0x40AD
+#define VAR_FLAPPY_VAR_HIGH_SCORE 0x40AE
+#define VAR_GAME_CORNER_VAR_WINNINGS 0x40AF
+
 // general purpose vars
 #define VAR_RECYCLE_GOODS                                VARS_END
 // #define VAR_REPEL_STEP_COUNT                             VARS_END

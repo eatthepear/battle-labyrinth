@@ -490,7 +490,6 @@
 #define MUS_RG_TRAINER_TOWER        556 // MUS_RG_T_TOWER
 #define MUS_RG_SLOW_PALLET          557 // MUS_RG_SLOWMASARA
 #define MUS_RG_TEACHY_TV_MENU       558 // MUS_RG_TVNOIZE
-
 // These PH_* constants are phoneme sounds used by the "bard" NPC (see src/bard_music.c and src/mauville_old_man.c).
 // Each comes in a triplet of PH_*_BLEND, PH_*_HELD, and PH_*_SOLO, and the name of each triplet incorporates the English phonetic sound it represents.
 #define PH_TRAP_BLEND               559
@@ -1110,7 +1109,19 @@
 #define MUS_VS_COLRESS 1167
 #define MUS_ENCOUNTER_COLRESS 1168
 
-#define END_MUS                     MUS_ENCOUNTER_COLRESS
+// gacha expansion
+#define MUS_HGSS_CASINO             1169
+#define MUS_CASINO_PLUS_1           1170
+#define MUS_CASINO_PLUS_2           1171
+#define MUS_CASINO_PLUS_3           1172
+#define MUS_CASINO_PLUS_4           1173
+#define MUS_CASINO_PLUS_5           1174
+#define MUS_CASINO_PLUS_6           1175
+#define MUS_CASINO_PLUS_7           1176
+#define MUS_CASINO_PLUS_8           1177
+#define MUS_CASINO_PLUS_9           1178
+#define MUS_CASINO_PLUS_GACHA       1179
+#define END_MUS                     MUS_CASINO_PLUS_GACHA
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

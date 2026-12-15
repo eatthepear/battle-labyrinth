@@ -138,6 +138,10 @@ enum BeatBossFlags {
 #define FLAG_SKIP_POKEVIAL_PROMPT                       0xEB // If on, player is asked if they want to be healed before boss fights. off by default, settable by options.
 #define FLAG_SAVE_PROMPT_OFF                        0xEC // By default, player is asked if they want to save their game reguarly. If flag is flipped on, this turns that off.
 
+// Gacha expansion flags
+#define FLAG_DERBY_FLAG_NICKNAME 0xF0
+#define FLAG_DERBY_FLAG_RESET 0xF1
+
 enum CustomScriptsFlags {
     FLAG_TRUE_BRUTAL = 256,
     FLAG_TIM_INTRO,

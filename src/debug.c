@@ -4823,7 +4823,18 @@ static void DebugAction_DestroyFollowerNPC(u8 taskId)
     X(MUS_BW_VS_WCS_CHAMPION) \
     X(MUS_BW_OBTAIN_BERRY) \
     X(MUS_VS_COLRESS) \
-    X(MUS_ENCOUNTER_COLRESS)
+    X(MUS_ENCOUNTER_COLRESS) \
+    X(MUS_HGSS_CASINO)              \
+    X(MUS_CASINO_PLUS_1)            \
+    X(MUS_CASINO_PLUS_2)            \
+    X(MUS_CASINO_PLUS_3)            \
+    X(MUS_CASINO_PLUS_4)            \
+    X(MUS_CASINO_PLUS_5)            \
+    X(MUS_CASINO_PLUS_6)            \
+    X(MUS_CASINO_PLUS_7)            \
+    X(MUS_CASINO_PLUS_8)            \
+    X(MUS_CASINO_PLUS_9)            \
+    X(MUS_CASINO_PLUS_GACHA)        \
 
 #define SOUND_LIST_SE               \
     X(SE_USE_ITEM)                  \
