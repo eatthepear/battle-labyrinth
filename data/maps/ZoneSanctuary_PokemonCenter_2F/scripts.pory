@@ -1,4 +1,13 @@
-mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {}
+mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {
+	MAP_SCRIPT_ON_FRAME_TABLE [
+		VAR_CASINO_STATE, 1: CableClub_EventScript_ExitLinkRoom
+	]
+	MAP_SCRIPT_ON_LOAD {
+		if (var(VAR_CASINO_STATE) == 1) {
+			call(CableClub_EventScript_OpenDirectCornerBarrier)
+		}
+	}
+}
 
 script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
 	lock

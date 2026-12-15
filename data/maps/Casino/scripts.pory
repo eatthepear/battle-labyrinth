@@ -1,1 +1,33 @@
-mapscripts Casino_MapScripts {}
+mapscripts Casino_MapScripts {
+	MAP_SCRIPT_ON_FRAME_TABLE [
+		VAR_CASINO_STATE, 0: BouncerCheck
+    ]
+}
+
+script BouncerCheck {
+	lockall
+	applymovement(LOCALID_BOUNCER, Common_Movement_WalkInPlaceFasterLeft)
+	waitmovement(0)
+	playse(SE_PIN)
+	applymovement(LOCALID_BOUNCER, Common_Movement_ExclamationMark)
+	waitmovement(0)
+	applymovement(LOCALID_BOUNCER, Common_Movement_Delay48)
+	waitmovement(0)
+	applymovement(LOCALID_BOUNCER, Movement_Bouncer_Approach)
+	waitmovement(0)
+	msgbox(MauvilleCity_GameCorner_Text_Bouncer1, MSGBOX_DEFAULT)
+    if (checkitem(ITEM_COIN_CASE) == FALSE) {
+        playse(SE_PIN)
+        applymovement(LOCALID_BOUNCER, Common_Movement_ExclamationMark)
+        waitmovement(0)
+        msgbox(format("Hey, wait a moment! You don't have a Coin Case!\pHere, take this one!"))
+        giveitem(ITEM_COIN_CASE)
+        msgbox(format("Enjoy the Casino!"))
+    }
+	closemessage
+	setvar(GAME_CORNER_VAR_ID_CHECK, 1)
+	applymovement(LOCALID_BOUNCER, Movement_Bouncer_Leave)
+	waitmovement(0)
+	releaseall
+	end	
+}

@@ -134,7 +134,7 @@ CableClub_EventScript_ExitMinigameRoom::
 
 CableClub_EventScript_CloseLinkAndExitLinkRoom::
 	special CloseLink
-	setvar VAR_CABLE_CLUB_STATE, 0
+	setvar VAR_CASINO_STATE, 0
 	goto_if_eq VAR_0x8007, 0, CableClub_EventScript_PlayerExitLinkRoom
 	applymovement VAR_0x8007, Movement_AttendantFaceLeft
 	waitmovement 0

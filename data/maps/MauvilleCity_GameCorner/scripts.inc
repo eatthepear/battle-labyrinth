@@ -30,25 +30,6 @@ TrainerId_Onframe:
 .endif
 	.2byte 0
 	
-BouncerCheck::
-	lockall
-	applymovement LOCALID_BOUNCER, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	playse SE_PIN
-	applymovement LOCALID_BOUNCER, Common_Movement_ExclamationMark
-	waitmovement 0
-	applymovement LOCALID_BOUNCER, Common_Movement_Delay48
-	waitmovement 0
-	applymovement LOCALID_BOUNCER, Movement_Bouncer_Approach
-	waitmovement 0
-	msgbox MauvilleCity_GameCorner_Text_Bouncer1, MSGBOX_DEFAULT
-	closemessage
-	setvar GAME_CORNER_VAR_ID_CHECK, 1
-	applymovement LOCALID_BOUNCER, Movement_Bouncer_Leave
-	waitmovement 0
-	releaseall
-	end	
-	
 Movement_Bouncer_Approach:
 	walk_left
 	walk_left
