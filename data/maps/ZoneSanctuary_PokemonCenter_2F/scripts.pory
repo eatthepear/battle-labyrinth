@@ -29,7 +29,7 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
 	hideplayer
 	closedoor(9, 1)
 	waitdooranim
-	warp(MAP_HIDDEN_GROTTO_RAINY_BOG, 0)
+	warp(MAP_CASINO, 0)
 	waitstate
 	release
 	end
