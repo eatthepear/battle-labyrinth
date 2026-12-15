@@ -1124,12 +1124,8 @@
       "height": 1
     },
     {
-      "id": "MAPSEC_POWER_PLANT",
-      "name": "POWER PLANT",
-      "x": 18,
-      "y": 4,
-      "width": 1,
-      "height": 1
+      "id": "MAPSEC_CASINO",
+      "name": "Casino"
     },
     {
       "id": "MAPSEC_SANCTUARY",

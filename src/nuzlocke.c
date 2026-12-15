@@ -55,6 +55,7 @@ const u8 NuzlockeLUT[] =
     [MAPSEC_UNDERWATER_CAVE] = 0x2E,
     [MAPSEC_LEGEND_CAVE] = 0x2F,
     [MAPSEC_RAINY_BOG] = 0x30,
+    [MAPSEC_CASINO] = 0x31
 };
 
 u8 NuzlockeFlagSet(u16 mapsec)
