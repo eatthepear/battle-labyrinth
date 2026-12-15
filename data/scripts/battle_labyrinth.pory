@@ -3795,11 +3795,47 @@ script EventScript_Torkoal {
 	release
 }
 
+script EventScript_Audinite {
+	lock
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	finditem(ITEM_AUDINITE)
+	release
+	end
+}
+
+script EventScript_Pidgeotite {
+	lock
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	finditem(ITEM_PIDGEOTITE)
+	release
+	end
+}
+
 script EventScript_Ampharosite {
 	lock
 	waitse
 	removeobject(VAR_LAST_TALKED)
 	finditem(ITEM_AMPHAROSITE)
+	release
+	end
+}
+
+script EventScript_Banettite {
+	lock
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	finditem(ITEM_BANETTITE)
+	release
+	end
+}
+
+script EventScript_Glalitite {
+	lock
+	waitse
+	removeobject(VAR_LAST_TALKED)
+	finditem(ITEM_GLALITITE)
 	release
 	end
 }
