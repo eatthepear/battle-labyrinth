@@ -603,6 +603,7 @@ enum CustomItemFlags {
     FLAG_ITEM_ZONE34K_RANDOM_1,
     FLAG_ITEM_ZONE34M_TM_EXPLOSION,
     FLAG_ITEM_ZONE34N_TM_TOXIC,
+    FLAG_ITEM_ZONE15A_AMPHAROSITE, // move on full release
 };
 
 // Scripts
