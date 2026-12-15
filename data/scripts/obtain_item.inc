@@ -78,7 +78,18 @@ EventScript_NoRoomForItem::
 	return
 
 EventScript_PlayFanfareObtainedItem::
+	specialvar VAR_RESULT, IsMegaStone
+	copyvar VAR_0x8008, VAR_RESULT
+	call_if_eq VAR_0x8008, TRUE, EventScript_PlayFanFareObtainedMegaStone
+	call_if_eq VAR_0x8008, FALSE, EventScript_PlayFanFareObtainedItemNormal
+	return
+
+EventScript_PlayFanFareObtainedItemNormal::
 	playfanfare MUS_OBTAIN_ITEM
+	return
+
+EventScript_PlayFanFareObtainedMegaStone::
+	playfanfare MUS_BW_OBTAIN_STONE
 	return
 
 EventScript_PlayFanfareObtainedTMHM::

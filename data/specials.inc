@@ -662,3 +662,4 @@ gSpecials::
 	def_special CheckWhichPuzzle
 	def_special GetLegendCaveSpecies
 	def_special BufferHelpWindowName
+	def_special IsMegaStone

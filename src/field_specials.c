@@ -5290,6 +5290,14 @@ void BufferHelpWindowName(void)
     StringCopy(gStringVar1, gHelpWindowInfo[VarGet(VAR_TEMP_0)].header);
 }
 
+bool8 IsMegaStone(void)
+{
+    if (gItemsInfo[gSpecialVar_0x8004].holdEffect == HOLD_EFFECT_MEGA_STONE)
+        return TRUE;
+
+    return FALSE;
+}
+
 void SetAbility(void)
 {
     enum Ability ability = gSpecialVar_Result;
