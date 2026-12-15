@@ -2923,7 +2923,7 @@ static void TeleportWarpInFieldEffect_SpinGround(struct Task *task)
 bool8 FldEff_FieldMoveShowMon(void)
 {
     u8 taskId;
-    if (IsMapTypeOutdoors(GetCurrentMapType()) == TRUE)
+    if ((IsMapTypeOutdoors(GetCurrentMapType()) == TRUE) && !(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RAINY_BOG) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_RAINY_BOG)))
         taskId = CreateTask(Task_FieldMoveShowMonOutdoors, 0xff);
     else
         taskId = CreateTask(Task_FieldMoveShowMonIndoors, 0xff);
