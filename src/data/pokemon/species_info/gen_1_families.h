@@ -19791,7 +19791,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .levelUpLearnset = sMunchlaxLevelUpLearnset,
         .teachableLearnset = sMunchlaxTeachableLearnset,
         .eggMoveLearnset = sMunchlaxEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_SNORLAX}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_SNORLAX}),
     },
 #endif //P_GEN_4_CROSS_EVOS
 
