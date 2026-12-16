@@ -118,7 +118,8 @@ script EventScript_NextZone {
 		case 36:
 			msgbox(format("Congratulations! You've completed Pokémon Battle Labyrinth!\pI hope you've had fun playing!"))
 			closemessage
-			return
+			release
+			end
 	}
 	call(EventScript_AskSaveGame)
 	special(HealPlayerParty)
