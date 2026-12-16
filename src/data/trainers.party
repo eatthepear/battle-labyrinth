@@ -8936,145 +8936,6 @@ Jolly Nature
 - Rock Slide
 - Swords Dance
 
-=== TRAINER_PBL_GLACIA_BOSS_35 ===
-Name: Glacia
-Class: Elite Four
-Pic: Elite Four Glacia
-Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
-Mugshot: Blue
-
-Darmanitan-Galar @ Choice Scarf
-Ability: Gorilla Tactics
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Icicle Crash
-- Flare Blitz
-- Earthquake
-- U-Turn
-
-Baxcalibur @ Assault Vest
-Ability: Ice Body
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Adamant Nature
-- Glaive Rush
-- Icicle Crash
-- Earthquake
-- Ice Shard
-
-Arctozolt @ Lum Berry
-Ability: Slush Rush
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Naive Nature
-- Bolt Beak
-- Blizzard
-- Freeze-Dry
-- Low Kick
-
-Slowking-Galar @ Leftovers
-Ability: Regenerator
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Bold Nature
-- Chilly Reception
-- Sludge Bomb
-- Future Sight
-- Flamethrower
-
-Walrein @ Leftovers
-Ability: Ice Body
-Level: 72
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Calm Nature
-- Scald
-- Blizzard
-- Super Fang
-- Protect
-
-Froslass @ Froslassite
-Ability: Snow Cloak
-Level: 72
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Timid Nature
-- Blizzard
-- Shadow Ball
-- Thunderbolt
-- Will-O-Wisp
-
-=== TRAINER_PBL_GLACIA_BOSS_35 ===
-Name: Glacia
-Class: Elite Four
-Pic: Elite Four Glacia
-Music: Elite Four
-AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
-Mugshot: Blue
-Difficulty: Brutal
-
-Darmanitan-Galar @ Choice Scarf
-Ability: Gorilla Tactics
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Icicle Crash
-- Flare Blitz
-- Earthquake
-- U-Turn
-
-Baxcalibur @ Assault Vest
-Ability: Ice Body
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Adamant Nature
-- Glaive Rush
-- Icicle Crash
-- Earthquake
-- Ice Shard
-
-Arctozolt @ Lum Berry
-Ability: Slush Rush
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Naive Nature
-- Bolt Beak
-- Blizzard
-- Freeze-Dry
-- Low Kick
-
-Slowking-Galar @ Leftovers
-Ability: Regenerator
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Bold Nature
-- Chilly Reception
-- Sludge Bomb
-- Future Sight
-- Flamethrower
-
-Iron Bundle @ Booster Energy
-Ability: Quark Drive
-Level: 72
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Timid Nature
-- Freeze-Dry
-- Hydro Pump
-- Blizzard
-- Flip Turn
-
-Froslass @ Froslassite
-Ability: Snow Cloak
-Level: 72
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Timid Nature
-- Blizzard
-- Shadow Ball
-- Thunderbolt
-- Will-O-Wisp
-
 === TRAINER_PBL_KOGA_BOSS_35 ===
 Name: Koga
 Class: Elite Four
@@ -9213,6 +9074,145 @@ Timid Nature
 - Dark Pulse
 - Sludge Wave
 - U-Turn
+
+=== TRAINER_PBL_GLACIA_BOSS_35 ===
+Name: Glacia
+Class: Elite Four
+Pic: Elite Four Glacia
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+
+Darmanitan-Galar @ Choice Scarf
+Ability: Gorilla Tactics
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Icicle Crash
+- Flare Blitz
+- Earthquake
+- U-Turn
+
+Baxcalibur @ Assault Vest
+Ability: Ice Body
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Glaive Rush
+- Icicle Crash
+- Earthquake
+- Ice Shard
+
+Arctozolt @ Lum Berry
+Ability: Slush Rush
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Bolt Beak
+- Blizzard
+- Freeze-Dry
+- Low Kick
+
+Slowking-Galar @ Leftovers
+Ability: Regenerator
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Chilly Reception
+- Sludge Bomb
+- Future Sight
+- Flamethrower
+
+Walrein @ Leftovers
+Ability: Ice Body
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Calm Nature
+- Scald
+- Blizzard
+- Super Fang
+- Protect
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Blizzard
+- Shadow Ball
+- Thunderbolt
+- Will-O-Wisp
+
+=== TRAINER_PBL_GLACIA_BOSS_35 ===
+Name: Glacia
+Class: Elite Four
+Pic: Elite Four Glacia
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Brutal
+
+Darmanitan-Galar @ Choice Scarf
+Ability: Gorilla Tactics
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Icicle Crash
+- Flare Blitz
+- Earthquake
+- U-Turn
+
+Baxcalibur @ Assault Vest
+Ability: Ice Body
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Glaive Rush
+- Icicle Crash
+- Earthquake
+- Ice Shard
+
+Arctozolt @ Lum Berry
+Ability: Slush Rush
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Bolt Beak
+- Blizzard
+- Freeze-Dry
+- Low Kick
+
+Slowking-Galar @ Leftovers
+Ability: Regenerator
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Chilly Reception
+- Sludge Bomb
+- Future Sight
+- Flamethrower
+
+Iron Bundle @ Booster Energy
+Ability: Quark Drive
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Freeze-Dry
+- Hydro Pump
+- Blizzard
+- Flip Turn
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Blizzard
+- Shadow Ball
+- Thunderbolt
+- Will-O-Wisp
 
 === TRAINER_PBL_SHAUNTAL_BOSS_35 ===
 Name: Shauntal

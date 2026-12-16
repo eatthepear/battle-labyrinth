@@ -1300,9 +1300,9 @@ script EventScript_Notes_Boss2 {
 			}
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_BRUTAL)
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL)
 			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
 			}
 	}
 }
@@ -1331,9 +1331,9 @@ script EventScript_Notes_Boss3 {
 			}
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL)
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_BRUTAL)
 			} else {
-				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
 			}
 	}
 }
@@ -3851,8 +3851,8 @@ script EventScript_Glalitite {
 
 script EventScript_ResetEliteFour_PBL {
 	clearflag(FLAG_BEAT_BOSS_35_LACEY)
-	clearflag(FLAG_BEAT_BOSS_35_GLACIA)
 	clearflag(FLAG_BEAT_BOSS_35_KOGA)
+	clearflag(FLAG_BEAT_BOSS_35_GLACIA)
 	clearflag(FLAG_BEAT_BOSS_35_SHAUNTAL)
 	setvar(VAR_ZONE_35_STATE, 0)
 	clearflag(FLAG_CHALLENGING_ELITE_FOUR)

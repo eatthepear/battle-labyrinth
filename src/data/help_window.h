@@ -1082,6 +1082,24 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR GREEN}Fairy{COLOR DARK_GRAY}-type specialist"),
     },
 
+    [HELP_NOTEBOOK_BOSS_35_KOGA] =
+    {
+        .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
+        .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Salazzle{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
+    },
+
+    [HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
+        .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Iron Moth{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
+    },
+
     [HELP_NOTEBOOK_BOSS_35_GLACIA] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Glacia"),
@@ -1100,24 +1118,6 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Slowking-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Iron Bundle{COLOR DARK_GRAY}, {COLOR GREEN}Mega Froslass{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ice{COLOR DARK_GRAY}-type specialist"),
-    },
-
-    [HELP_NOTEBOOK_BOSS_35_KOGA] =
-    {
-        .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
-        .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Salazzle{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
-    },
-
-    [HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL] =
-    {
-        .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
-        .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Iron Moth{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
     },
 
     [HELP_NOTEBOOK_BOSS_35_SHAUNTAL] =

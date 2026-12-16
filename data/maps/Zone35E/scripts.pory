@@ -19,25 +19,25 @@ mapscripts Zone35E_MapScripts {
     ]
 }
 
-script Zone35E_EventScript_Glacia {
+script Zone35E_EventScript_Koga {
 	lock
 	faceplayer
-    if (flag(FLAG_BEAT_BOSS_35_GLACIA) == FALSE) {
+    if (flag(FLAG_BEAT_BOSS_35_KOGA) == FALSE) {
 	    playbgm(MUS_DP_ENCOUNTER_ELITE_FOUR, FALSE)
-        setspeaker("Glacia")
-        msgbox(format("Welcome. My name is {COLOR BLUE}Glacia{COLOR DARK_GRAY} of the Elite Four.\pI've traveled from afar so that I may hone my Ice-type moves.\pBut all I have seen are challenges by weak Trainers and their Pokémon.\pI wonder what you will show me.\pWhat a relief it would be if I could, for once, have a serious battle against an opponent!"))
+        setspeaker("Koga")
+        msgbox(format("Fwahahahaha! I am {COLOR BLUE}Koga{COLOR DARK_GRAY} of the Elite Four.\pI live in shadows--a ninja!\pMy intricate style will confound and destroy you!\pHazards, trapping, poison… Prepare to be the victim of my sinister techniques! Fwahahahaha!\pPokémon are not merely about brute force--you shall see soon enough!"))
         call(EventScript_HealPreBoss)
 	    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	    trainerbattle_no_intro(TRAINER_PBL_GLACIA_BOSS_35, format("You and your Pokémon… How hot your spirits burn!"))
+	    trainerbattle_no_intro(TRAINER_PBL_KOGA_BOSS_35, format("Ah! You've proven your worth!"))
 	    clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
-        setflag(FLAG_BEAT_BOSS_35_GLACIA)
-        setspeaker("Glacia")
-        msgbox(format("You and your Pokémon… How fiercely your spirits burn!\pMy icy moves pale in the face of such all-consuming flames."))
+        setflag(FLAG_BEAT_BOSS_35_KOGA)
+        setspeaker("Koga")
+        msgbox(format("I subjected you to everything I could muster.\pBut my efforts failed. I must hone my skills."))
         closemessage
         call(PokemonLeague_EliteFour_SetAdvanceToNextRoomMetatiles)
     }
-    setspeaker("Glacia")
-	msgbox(format("Advance to the next room. There you will learn how fearsome the Pokémon League can truly be!"))
+    setspeaker("Koga")
+	msgbox(format("Go on to the next room, and put your abilities to the test!"))
 	release
 	end
 }
