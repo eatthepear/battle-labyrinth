@@ -13,6 +13,15 @@ script ZoneSanctuary_EventScript_Colress {
 		msgbox(format("Added Pokévial to your inventory after an update."))
 		helpwindow(HELP_POKEVIAL)
 	}
+	if (var(VAR_ZONE) >= 11 && checkitem(ITEM_COIN_CASE) == FALSE) { // remove during full release
+		additem(ITEM_COIN_CASE)
+		msgbox(format("Added Coin Case to your inventory after an update."))
+	}
+	if (var(VAR_ZONE) >= 9 && checkitem(ITEM_ESCAPE_ROPE) == FALSE) { // remove during full release
+		additem(ITEM_ESCAPE_ROPE)
+		msgbox(format("Added Escape Rope to your inventory after an update."))
+		helpwindow(HELP_SIGN_ESCAPE_ROPE)
+	}
 	setspeaker(SP_NAME_COLRESS)
 	message(format("Greetings, {PLAYER}.\pWhat can I help you with?"))
 	waitmessage
@@ -347,23 +356,22 @@ script Sanctuary_EventScript_EnterSanctuary {
 			giveitem(ITEM_HM_FLASH)
 		case 7:
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 7 - Mt. Virtus{COLOR DARK_GRAY} is…"))
-			msgbox(format("The {COLOR GREEN}Focus Band{COLOR DARK_GRAY}!"))
-			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_FOCUS_BAND)
-			setspeaker(SP_NAME_COLRESS)
-			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 8 - Virtus Cave{COLOR DARK_GRAY} is…"))
 			msgbox(format("{COLOR GREEN}TM78 - Bulldoze!{COLOR DARK_GRAY}"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_TM_BULLDOZE)
+			setspeaker(SP_NAME_COLRESS)
+			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 8 - Virtus Cave{COLOR DARK_GRAY} is…"))
+			setspeaker(SP_NAME_NONE)
+			giveitem(ITEM_ESCAPE_ROPE)
+			helpwindow(HELP_SIGN_ESCAPE_ROPE)
 		case 9:
 			msgbox(format("{COLOR GREEN}5 Green Shards{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_GREEN_SHARD, 5)
 		case 10:
-			msgbox(format("The {COLOR GREEN}Escape Rope{COLOR DARK_GRAY}!"))
+			msgbox(format("The {COLOR GREEN}Coin Case{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_ESCAPE_ROPE)
-			helpwindow(HELP_SIGN_ESCAPE_ROPE)
+			giveitem(ITEM_COIN_CASE)
 		case 11:
 			msgbox(format("The {COLOR GREEN}Bright Powder{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)

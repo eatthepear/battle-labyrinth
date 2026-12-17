@@ -1,6 +1,6 @@
 mapscripts Zone8B_MapScripts {
 	MAP_SCRIPT_ON_RESUME {
-		if (flag(FLAG_ITEM_ZONE8B_SMOKE_BALL)) {
+		if (flag(FLAG_ITEM_ZONE8B_FOCUS_BAND)) {
 			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
 		} else {
 			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
@@ -36,9 +36,9 @@ text Zone8B_Text_GalacticGrunt {
 	format("Now, I'm free! I can finally get rid of this silly uniform.\pIt's so uncomfortable!")
 }
 
-script Zone8B_EventScript_SmokeBall {
+script Zone8B_EventScript_FocusBand {
 	lock
-	if (flag(FLAG_ITEM_ZONE8B_SMOKE_BALL)) {
+	if (flag(FLAG_ITEM_ZONE8B_FOCUS_BAND)) {
 		msgbox(gText_ItemChestIsEmpty)
 		release
 		end
@@ -46,9 +46,9 @@ script Zone8B_EventScript_SmokeBall {
 	waitse
 	removeobject(VAR_LAST_TALKED)
 	setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
-	setflag(FLAG_ITEM_ZONE8B_SMOKE_BALL)
+	setflag(FLAG_ITEM_ZONE8B_FOCUS_BAND)
 	addobject(VAR_LAST_TALKED)
-	finditem(ITEM_SMOKE_BALL, 1)
+	finditem(ITEM_FOCUS_BAND, 1)
 	release
 	end
 }
