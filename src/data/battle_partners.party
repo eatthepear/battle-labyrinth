@@ -49,6 +49,7 @@ Class: Leader
 Pic: Cilan
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Simisage @ Occa Berry
 Ability: Overgrow
@@ -148,12 +149,45 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Focus Blast
 
+=== PARTNER_PBL_CILAN_20 ===
+Name: Cilan
+Class: Leader
+Pic: Cilan
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Simisage @ Occa Berry
+Ability: Overgrow
+Level: 39
+- Grass Pledge
+- Giga Drain
+- Low Kick
+- Rock Slide
+
+Serperior
+Ability: Contrary
+Level: 38
+- Grass Pledge
+- Giga Drain
+- Light Screen
+- Reflect
+
+Torterra
+Ability: Overgrow
+Level: 38
+- Grass Pledge
+- Wood Hammer
+- High Horsepower
+- Rock Slide
+
 === PARTNER_PBL_CHILI_20 ===
 Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Simisear @ Passho Berry
 Ability: Blaze
@@ -253,12 +287,45 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Thunder Punch
 
+=== PARTNER_PBL_CHILI_20 ===
+Name: Chili
+Class: Leader
+Pic: Chili
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Simisear @ Passho Berry
+Ability: Blaze
+Level: 39
+- Fire Pledge
+- Flamethrower
+- Rock Slide
+- Grass Knot
+
+Skeledirge
+Ability: Unaware
+Level: 38
+- Fire Pledge
+- Flamethrower
+- Shadow Ball
+- Will-O-Wisp
+
+Emboar
+Ability: Reckless
+Level: 38
+- Fire Pledge
+- Flare Blitz
+- Close Combat
+- Wild Charge
+
 === PARTNER_PBL_CRESS_20 ===
 Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Simipour @ Rindo Berry
 Ability: Torrent
@@ -358,12 +425,45 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Aqua Jet
 
+=== PARTNER_PBL_CRESS_20 ===
+Name: Cress
+Class: Leader
+Pic: Cress
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Simipour @ Rindo Berry
+Ability: Torrent
+Level: 39
+- Water Pledge
+- Scald
+- Ice Beam
+- Icy Wind
+
+Samurott
+Ability: Torrent
+Level: 38
+- Water Pledge
+- Scald
+- Ice Beam
+- Grass Knot
+
+Swampert
+Ability: Torrent
+Level: 38
+- Water Pledge
+- Liquidation
+- High Horsepower
+- Ice Punch
+
 === PARTNER_PBL_BLUE_27 ===
 Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Pidgeot @ Clear Amulet
 Ability: Tangled Feet
@@ -483,12 +583,53 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 - Fake Out
 
+=== PARTNER_PBL_BLUE_27 ===
+Name: Blue
+Class: Rival
+Pic: Rival Late Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Pidgeot
+Ability: Tangled Feet
+Level: 49
+- Brave Bird
+- Return
+- Tailwind
+- U-Turn
+
+Arcanine
+Ability: Intimidate
+Level: 49
+- Flamethrower
+- Extreme Speed
+- Play Rough
+- Snarl
+
+Exeggutor
+Ability: Chlorophyll
+Level: 49
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Low Kick
+
+Blastoise @ Mystic Water
+Ability: Torrent
+Level: 51
+- Muddy Water
+- Icy Wind
+- Flash Cannon
+- Fake Out
+
 === PARTNER_PBL_WALLY_27 ===
 Name: Wally
 Class: Rival
 Pic: Wally
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Talonflame @ Muscle Band
 Ability: Flame Body
@@ -608,12 +749,53 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 - Aqua Cutter
 
+=== PARTNER_PBL_WALLY_27 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Talonflame
+Ability: Flame Body
+Level: 49
+- Blaze Kick
+- Dual Wingbeat
+- Will-O-Wisp
+- Tailwind
+
+Roserade
+Ability: Poison Point
+Level: 49
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Shadow Ball
+
+Azumarill
+Ability: Huge Power
+Level: 49
+- Liquidation
+- Play Rough
+- Ice Punch
+- Aqua Jet
+
+Gallade @ Clear Amulet
+Ability: Sharpness
+Level: 51
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Aqua Cutter
+
 === PARTNER_PBL_SERENA_27 ===
 Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Vivillon @ Charti Berry
 Ability: Compound Eyes
@@ -733,12 +915,53 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Grass Knot
 
+=== PARTNER_PBL_SERENA_27 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Vivillon
+Ability: Compound Eyes
+Level: 49
+- Sleep Powder
+- Rage Powder
+- Hurricane
+- Tailwind
+
+Clawitzer
+Ability: Mega Launcher
+Level: 49
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Heal Pulse
+
+Gogoat
+Ability: Sap Sipper
+Level: 49
+- Horn Leech
+- High Horsepower
+- Rock Slide
+- Bulk Up
+
+Delphox @ Focus Sash
+Ability: Blaze
+Level: 51
+- Heat Wave
+- Psyshock
+- Shadow Ball
+- Grass Knot
+
 === PARTNER_PBL_BLUE_30 ===
 Name: Blue
 Class: Rival
 Pic: Rival Late Frlg
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Pidgeot @ Clear Amulet
 Jolly Nature
@@ -800,12 +1023,61 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Dark Pulse
 
+=== PARTNER_PBL_BLUE_30 ===
+Name: Blue
+Class: Rival
+Pic: Rival Late Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Pidgeot
+Ability: Keen Eye
+Level: 55
+- Brave Bird
+- Return
+- Tailwind
+- U-Turn
+
+Arcanine
+Ability: Intimidate
+Level: 55
+- Flamethrower
+- Extreme Speed
+- Wild Charge
+- Snarl
+
+Exeggutor
+Ability: Chlorophyll
+Level: 55
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Low Kick
+
+Machamp
+Ability: No Guard
+Level: 55
+- Dynamic Punch
+- Knock Off
+- Poison Jab
+- Stone Edge
+
+Blastoise @ Blastoisinite
+Ability: Torrent
+Level: 57
+- Water Spout
+- Water Pulse
+- Ice Beam
+- Dark Pulse
+
 === PARTNER_PBL_WALLY_30 ===
 Name: Wally
 Class: Rival
 Pic: Wally
 Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Talonflame @ Charti Berry
 Adamant Nature
@@ -867,12 +1139,61 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Knock Off
 - Poison Jab
 
+=== PARTNER_PBL_WALLY_30 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Talonflame
+Ability: Flame Body
+Level: 55
+- Flare Blitz
+- Brave Bird
+- Will-O-Wisp
+- Tailwind
+
+Roserade
+Ability: Poison Point
+Level: 55
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Shadow Ball
+
+Azumarill
+Ability: Huge Power
+Level: 55
+- Liquidation
+- Play Rough
+- Ice Punch
+- Aqua Jet
+
+Magnezone
+Ability: Sturdy
+Level: 55
+- Volt Switch
+- Flash Cannon
+- Thunderbolt
+- Thunder Wave
+
+Gallade @ Galladite
+Ability: Sharpness
+Level: 57
+- Close Combat
+- Zen Headbutt
+- Knock Off
+- Poison Jab
+
 === PARTNER_PBL_SERENA_30 ===
 Name: Serena
 Class: Rival
 Pic: Serena
 Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Vivillon @ Focus Sash
 Timid Nature
@@ -929,6 +1250,55 @@ Timid Nature
 Ability: Blaze
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Psyshock
+- Shadow Ball
+- Grass Knot
+
+=== PARTNER_PBL_SERENA_30 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Vivillon
+Ability: Compound Eyes
+Level: 55
+- Sleep Powder
+- Rage Powder
+- Hurricane
+- Tailwind
+
+Clawitzer
+Ability: Mega Launcher
+Level: 55
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Heal Pulse
+
+Gogoat
+Ability: Sap Sipper
+Level: 55
+- Horn Leech
+- High Horsepower
+- Rock Slide
+- Bulk Up
+
+Mamoswine
+Ability: Thick Fat
+Level: 55
+- High Horsepower
+- Ice Shard
+- Icicle Crash
+- Rock Slide
+
+Delphox @ Delphoxite
+Timid Nature
+Ability: Blaze
+Level: 57
 - Heat Wave
 - Psyshock
 - Shadow Ball

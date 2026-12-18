@@ -1126,14 +1126,6 @@ Level: 14
 - Light Screen
 - Reflect
 
-Baltoy
-Ability: Levitate
-Level: 14
-- Confusion
-- Bulldoze
-- Light Screen
-- Reflect
-
 Lunatone @ Sitrus Berry
 Ability: Levitate
 Level: 15
@@ -1620,15 +1612,7 @@ Level: 17
 - Swift
 - Synthesis
 
-Fletchinder
-Ability: Flame Body
-Level: 17
-- Aerial Ace
-- Ember
-- Steel Wing
-- Natural Gift
-
-Ralts @ Sitrus Berry
+Kirlia @ Sitrus Berry
 Ability: Trace
 Level: 19
 - Psybeam
@@ -1783,14 +1767,6 @@ Level: 18
 - Bulldoze
 - Sleep Talk
 - Stealth Rock
-
-Bronzor
-Ability: Levitate
-Level: 18
-- Psywave
-- Rest
-- Sleep Talk
-- Hypnosis
 
 Purugly @ Sitrus Berry
 Ability: Thick Fat
@@ -2482,14 +2458,6 @@ Level: 23
 - Drain Punch
 - Feint Attack
 - Fake Out
-- Swagger
-
-Dartrix
-Ability: Long Reach
-Level: 23
-- Razor Leaf
-- Pluck
-- Shadow Sneak
 - Swagger
 
 Houndoom @ Sitrus Berry
@@ -4374,14 +4342,6 @@ Level: 38
 - High Horsepower
 - Rock Slide
 
-Chesnaught
-Ability: Bulletproof
-Level: 38
-- Grass Pledge
-- Wood Hammer
-- Hammer Arm
-- Rock Slide
-
 === TRAINER_PBL_CHILI_BOSS_20 ===
 Name: Chili
 Class: Leader
@@ -4506,14 +4466,6 @@ Level: 39
 - Flamethrower
 - Rock Slide
 - Grass Knot
-
-Typhlosion
-Ability: Blaze
-Level: 38
-- Fire Pledge
-- Flamethrower
-- Scorching Sands
-- Extrasensory
 
 Skeledirge
 Ability: Unaware
@@ -4672,14 +4624,6 @@ Level: 38
 - Liquidation
 - High Horsepower
 - Ice Punch
-
-Quaquaval
-Ability: Moxie
-Level: 38
-- Water Pledge
-- Aqua Step
-- Close Combat
-- Acrobatics
 
 === TRAINER_PBL_BERNARD ===
 Name: Bernard
@@ -4888,14 +4832,6 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Pink
 Difficulty: Easy
-
-Talonflame
-Ability: Flame Body
-Level: 39
-- Blaze Kick
-- Dual Wingbeat
-- Will-O-Wisp
-- Tailwind
 
 Roserade
 Ability: Poison Point
@@ -5213,14 +5149,6 @@ Level: 42
 - Ice Punch
 - Mach Punch
 
-Lilligant-Hisui
-Ability: Chlorophyll
-Level: 42
-- Petal Blizzard
-- Brick Break
-- Poison Jab
-- Victory Dance
-
 Infernape
 Ability: Iron Fist
 Level: 42
@@ -5229,7 +5157,7 @@ Level: 42
 - Grass Knot
 - Thunder Punch
 
-Medicham
+Medicham @ Muscle Band
 Ability: Pure Power
 Level: 43
 - Drain Punch
@@ -5427,7 +5355,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bulk Up
 
 Mamoswine @ Passho Berry
-Ability: Thick Fat
+Ability: Oblivious
 Level: 44
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5736,14 +5664,6 @@ Level: 45
 - Sleep Powder
 - Low Kick
 
-Machamp
-Ability: No Guard
-Level: 45
-- Dynamic Punch
-- Throat Chop
-- Poison Jab
-- Dual Chop
-
 Blastoise @ Sitrus Berry
 Ability: Torrent
 Level: 47
@@ -6026,14 +5946,6 @@ Level: 47
 - Night Slash
 - Drill Peck
 - Heat Wave
-- Taunt
-
-Gliscor
-Ability: Poison Heal
-Level: 47
-- Earthquake
-- Acrobatics
-- Fling
 - Taunt
 
 Vileplume
@@ -6447,14 +6359,6 @@ Level: 49
 - Sleep Powder
 - Low Kick
 
-Machamp
-Ability: No Guard
-Level: 49
-- Dynamic Punch
-- Throat Chop
-- Poison Jab
-- Wide Guard
-
 Blastoise @ Mystic Water
 Ability: Torrent
 Level: 51
@@ -6624,14 +6528,6 @@ Level: 49
 - Ice Punch
 - Aqua Jet
 
-Magnezone
-Ability: Sturdy
-Level: 49
-- Volt Switch
-- Flash Cannon
-- Thunderbolt
-- Thunder Wave
-
 Gallade @ Clear Amulet
 Ability: Sharpness
 Level: 51
@@ -6800,14 +6696,6 @@ Level: 49
 - High Horsepower
 - Rock Slide
 - Bulk Up
-
-Mamoswine
-Ability: Oblivious
-Level: 49
-- High Horsepower
-- Icicle Crash
-- Ice Shard
-- Rock Slide
 
 Delphox @ Focus Sash
 Ability: Blaze
@@ -6981,21 +6869,13 @@ Level: 53
 - Grass Knot
 - Rain Dance
 
-Archaludon
+Archaludon @ Assault Vest
 Ability: Stamina
 Level: 54
 - Electro Shot
 - Dragon Pulse
 - Flash Cannon
 - Body Press
-
-Dragonite @ Wise Glasses
-Ability: Multiscale
-Level: 54
-- Hurricane
-- Dragon Pulse
-- Surf
-- Thunder
 
 === TRAINER_PBL_THADDEUS_OPTIONAL_21 ===
 Name: Thaddeus
@@ -7816,14 +7696,6 @@ Level: 53
 - Future Sight
 - Dazzling Gleam
 
-Typhlosion-Hisui
-Ability: Blaze
-Level: 53
-- Infernal Parade
-- Lava Plume
-- Focus Blast
-- Fire Spin
-
 Jellicent
 Ability: Cursed Body
 Level: 53
@@ -8001,14 +7873,6 @@ Level: 55
 - Heat Wave
 - Calm Mind
 
-Tsareena
-Ability: Queenly Majesty
-Level: 55
-- Power Whip
-- Knock Off
-- Triple Axel
-- U-Turn
-
 Pyroar (M) @ Pyroarite
 Ability: Moxie
 Level: 56
@@ -8178,14 +8042,6 @@ Level: 55
 - Solar Blade
 - Wide Guard
 
-Donphan
-Ability: Sturdy
-Level: 55
-- High Horsepower
-- Rock Slide
-- Fire Fang
-- Sunny Day
-
 Scovillain @ Scovillainite
 Ability: Chlorophyll
 Level: 56
@@ -8346,14 +8202,6 @@ Level: 56
 - Iron Head
 - Close Combat
 - Play Rough
-
-Floatzel
-Ability: Swift Swim
-Level: 56
-- Wave Crash
-- Ice Spinner
-- Flip Turn
-- Rain Dance
 
 Dragalge
 Ability: Adaptability
@@ -8532,14 +8380,6 @@ Level: 56
 - Drill Run
 - Close Combat
 
-Cloyster
-Ability: Skill Link
-Level: 56
-- Icicle Spear
-- Rock Blast
-- Liquidation
-- Shell Smash
-
 Golisopod @ Golisopite
 Ability: Emergency Exit
 Level: 57
@@ -8709,14 +8549,6 @@ Level: 57
 - Heavy Slam
 - Wide Guard
 
-Beheeyem
-Ability: Analytic
-Level: 57
-- Psychic
-- Shadow Ball
-- Gravity
-- Trick Room
-
 Sableye @ Sablenite
 Ability: Stall
 Level: 58
@@ -8885,14 +8717,6 @@ Level: 57
 - Earth Power
 - Ice Beam
 - Sleep Talk
-
-Tangrowth
-Ability: Regenerator
-Level: 57
-- Power Whip
-- Knock Off
-- Sludge Bomb
-- Focus Blast
 
 Slowbro @ Slowbronite
 Ability: Own Tempo

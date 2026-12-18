@@ -1096,6 +1096,8 @@ script EventScript_Notes_Boss1 {
 		case 5:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_5_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_5_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_5)
 			}
@@ -1111,6 +1113,8 @@ script EventScript_Notes_Boss1 {
 		case 8:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_7_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_7_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_7)
 			}
@@ -1131,6 +1135,8 @@ script EventScript_Notes_Boss1 {
 		case 11:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_11_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_11_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_11)
 			}
@@ -1181,24 +1187,32 @@ script EventScript_Notes_Boss1 {
 		case 20:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_20_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_20_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_20)
 			}
 		case 21:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_21_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_21_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_21)
 			}
 		case 22:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_22_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_22_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_22)
 			}
 		case 23:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_23_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_23_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_23)
 			}
@@ -1206,6 +1220,8 @@ script EventScript_Notes_Boss1 {
 		case 25:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_24_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_24_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_24)
 			}
@@ -1219,6 +1235,8 @@ script EventScript_Notes_Boss1 {
 		case 28:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_27_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_27_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_27)
 			}
@@ -1288,6 +1306,8 @@ script EventScript_Notes_Boss2 {
 		case 25:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_25_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_25_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_25)
 			}
@@ -1295,6 +1315,8 @@ script EventScript_Notes_Boss2 {
 		case 28:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_28_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_28_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_28)
 			}
