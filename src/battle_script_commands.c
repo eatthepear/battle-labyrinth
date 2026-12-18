@@ -43,6 +43,7 @@
 #include "task.h"
 #include "naming_screen.h"
 #include "battle_setup.h"
+#include "trainer_util.h"
 #include "overworld.h"
 #include "wild_encounter.h"
 #include "rtc.h"
@@ -3606,15 +3607,11 @@ static u32 GetTrainerMoneyToGive(u16 trainerId)
         const struct TrainerMon *party = GetTrainerPartyFromId(trainerId);
         if (party == NULL)
         {
-            lastMonLevel = GetEndlessCandyLevelCap() - 2;
+            lastMonLevel = GetRegularTrainerMonLevel();
         }
         else
         {
-            lastMonLevel = party[GetTrainerPartySizeFromId(trainerId) - 1].lvl;
-            if (lastMonLevel < 5) // i.e. ace of optional scaling trainer
-            {
-                lastMonLevel = GetCurrentLevelCap() - lastMonLevel;
-            }
+            lastMonLevel = GetBossTrainerMonLevel(party[GetTrainerPartySizeFromId(trainerId) - 1].lvl);
         }
         trainerMoney = gTrainerClasses[GetTrainerClassFromId(trainerId)].money ?: 5;
 

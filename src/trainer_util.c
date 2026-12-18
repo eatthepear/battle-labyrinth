@@ -123,6 +123,29 @@ void MakePartnerGenerator(struct TrainerGenerator *trainerGen, const struct Trai
     trainerGen->localRngState = LocalRandomSeed(otID);
 }
 
+u8 GetRegularTrainerMonLevel(void)
+{
+    u8 level;
+    level = GetEndlessCandyLevelCap() - 2;
+    if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
+        level -= 1;
+    return level;
+}
+
+u8 GetBossTrainerMonLevel(u8 trainerMonlvl)
+{
+    u8 level;
+    if (trainerMonlvl >= 5)
+        level = trainerMonlvl; // normal case
+    else
+    {
+        level = GetCurrentLevelCap() - trainerMonlvl; // if trainerMonlvl < 5 but nonzero, then it's used as a modifier of the level cap, for level scaling
+        if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
+            level -= 1;
+    }
+    return level;
+}
+
 void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *trainerMon, struct TrainerGenerator *trainer)
 {
     u32 data;
@@ -130,22 +153,9 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
     u32 genderValue = LocalRandom32(&trainer->localRngState);
     u8 level;
     if (trainerMon->lvl || (FlagGet(FLAG_FORCE_BATTLE_ANIM_ON))) // checking if it's a boss battle
-    {
-        if (trainerMon->lvl >= 5)
-            level = trainerMon->lvl; // normal case
-        else
-        {
-            level = GetCurrentLevelCap() - trainerMon->lvl; // if trainerMon->lvl < 5 but nonzero, then it's used as a modifier of the level cap, for level scaling
-            if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
-                level -= 1;
-        }
-    }
+        level = GetBossTrainerMonLevel(trainerMon->lvl);
     else
-    {
-        level = GetEndlessCandyLevelCap() - 2;
-        if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
-            level -= 1;
-    }
+        level = GetRegularTrainerMonLevel();
 
     u8 nature = trainerMon->nature ? trainerMon->nature : (LocalRandom32(&trainer->localRngState) % 5) * 6; // all the neutral natures are multiples of 6
     if (trainerMon->gender == TRAINER_MON_RANDOM_GENDER)
