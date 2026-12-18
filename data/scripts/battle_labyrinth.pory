@@ -2020,7 +2020,12 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 		waitmessage
 		dynmultipush("Default tracks", 0)
 		dynmultipush("RSE Tracks", 1)
-		// dynmultipush("FRLG Tracks", 1)
+		if (flag(FLAG_CASINO_UNLOCKED_FRLG_MUSIC)) {
+			dynmultipush("FRLG Tracks", 1)
+		}
+		if (flag(FLAG_CASINO_UNLOCKED_DPPT_MUSIC)) {
+			dynmultipush("DPPt Tracks", 1)
+		}
 		dynmultipush("Exit", 6)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
@@ -2036,10 +2041,10 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 				}
 			case 1:
 				call(EventScript_MusicPlayer_RSEMusic)
-			// case 1:
-			// 	call(EventScript_MusicPlayer_RSEMusic)
-			// case 2:
-			// 	call(EventScript_MusicPlayer_RSEMusic)
+			case 2:
+				call(EventScript_MusicPlayer_FRLGMusic)
+			case 3:
+				call(EventScript_MusicPlayer_DPPtMusic)
 			// case 3:
 			// 	call(EventScript_MusicPlayer_RSEMusic)
 			// case 4:
@@ -2096,6 +2101,46 @@ script EventScript_MusicPlayer_RSEMusic {
 		dynmultipush("Battle Factory", MUS_B_FACTORY)
 		dynmultipush("Battle Tower", MUS_B_TOWER)
 		dynmultipush("Battle Tower RS", MUS_B_TOWER_RS)
+		dynmultipush("Return", 1)
+		message(format("Select which track you'd like to listen to."))
+		waitmessage
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			default:
+				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
+			case 1:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
+}
+
+script EventScript_MusicPlayer_FRLGMusic {
+	while {
+		if (var(VAR_MUSIC_PLAYER) != 0) {
+			playbgm(VAR_MUSIC_PLAYER, TRUE)
+		}
+		dynmultipush("Route 1", MUS_RG_ROUTE1)
+		dynmultipush("Return", 1)
+		message(format("Select which track you'd like to listen to."))
+		waitmessage
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			default:
+				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
+			case 1:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
+}
+
+script EventScript_MusicPlayer_DPPtMusic {
+	while {
+		if (var(VAR_MUSIC_PLAYER) != 0) {
+			playbgm(VAR_MUSIC_PLAYER, TRUE)
+		}
+		dynmultipush("Route 201", MUS_DP_ROUTE201_DAY)
 		dynmultipush("Return", 1)
 		message(format("Select which track you'd like to listen to."))
 		waitmessage

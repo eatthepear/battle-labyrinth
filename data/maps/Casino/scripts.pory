@@ -4,6 +4,80 @@ mapscripts Casino_MapScripts {
     ]
 }
 
+script Casino_EventScript_PrizeCorner_Music {
+	lock
+	faceplayer
+	msgbox(format("Welcome.\pYou can exchange your Coins for tracks for your {COLOR GREEN}Music Player{COLOR DARK_GRAY} here."))
+	call(Casino_EventScript_PrizeCorner_Music_Menu)
+	release
+	end
+}
+
+script Casino_EventScript_PrizeCorner_Music_Menu {
+	while {
+		message(Casino_Text_WhichPrize)
+		waitmessage
+		setvar(VAR_TEMP_1, 0)
+		showcoinsbox(0, 0)
+		// dynmultipush("RSE Music - {CLEAR_TO 72}2,000 Coins", 0)
+		dynmultipush("FRLG Music - {CLEAR_TO 72}2,000 Coins", 1)
+		dynmultipush("DPPt Music - {CLEAR_TO 72}2,000 Coins", 2)
+		// dynmultipush("HGSS Music - {CLEAR_TO 72}2,000 Coins", 3)
+		// dynmultipush("BW Music - {CLEAR_TO 72}2,000 Coins", 4)
+		dynmultipush("Exit", 5)
+		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			case 1:
+				if (flag(FLAG_CASINO_UNLOCKED_FRLG_MUSIC) == TRUE) {
+					msgbox(format("It looks like you already have FRLG music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
+				} else {
+					setvar(VAR_TEMP_1, 1)
+					msgbox(format("So your choice is FRLG music?"), MSGBOX_YESNO)
+					if (var(VAR_RESULT) == YES) {
+						checkcoins(VAR_TEMP_2)
+						if (var(VAR_TEMP_2) < 2000) {
+							msgbox(Casino_Text_NotEnoughCoins)
+						}
+						removecoins(2000)
+						updatecoinsbox
+						playse(SE_SHOP)
+						msgbox(format("{PLAYER}'s {COLOR GREEN}Music Player{COLOR DARK_GRAY} was upgraded to be able to play FRLG music!"))
+						setflag(FLAG_CASINO_UNLOCKED_FRLG_MUSIC)
+					}
+				}
+			case 2:
+				if (flag(FLAG_CASINO_UNLOCKED_DPPT_MUSIC) == TRUE) {
+					msgbox(format("It looks like you already have DPPt music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
+				} else {
+					setvar(VAR_TEMP_1, 1)
+					msgbox(format("So your choice is DPPt Music?"), MSGBOX_YESNO)
+					if (var(VAR_RESULT) == YES) {
+						checkcoins(VAR_TEMP_2)
+						if (var(VAR_TEMP_2) < 2000) {
+							msgbox(Casino_Text_NotEnoughCoins)
+						}
+						removecoins(2000)
+						updatecoinsbox
+						playse(SE_SHOP)
+						msgbox(format("{PLAYER}'s {COLOR GREEN}Music Player{COLOR DARK_GRAY} was upgraded to be able to play DPPt music!"))
+						setflag(FLAG_CASINO_UNLOCKED_DPPT_MUSIC)
+					}
+				}
+			case MULTI_B_PRESSED:
+			case 5:
+				return
+		}
+	}
+}
+
+text Casino_Text_WhichPrize {
+	format("Which prize would you like?")
+}
+
+text Casino_Text_NotEnoughCoins {
+	format("Which prize would you like?")
+}
+
 script BouncerCheck {
 	lockall
 	applymovement(LOCALID_BOUNCER_CASINO, Common_Movement_WalkInPlaceFasterLeft)
@@ -1345,9 +1419,6 @@ Casino_Text_ExchangeCoinsForPrizes:
 	.string "You can exchange your Coins for\n"
 	.string "prizes here.$"
 
-Casino_Text_WhichPrize:
-	.string "Which prize would you like?$"
-
 Casino_Text_SoYourChoiceIsTheTMX:
 	.string "So your choice is\n"
 	.string "the {STR_VAR_1} {STR_VAR_2}?$"
@@ -1359,9 +1430,6 @@ Casino_Text_SoYourChoiceIsTheNewX:
 Casino_Text_SendToYourHomePC:
 	.string "Thank you!\n"
 	.string "We'll send it to your PC at home.$"
-
-Casino_Text_NotEnoughCoins:
-	.string "You don't have enough Coins.$"
 
 Casino_Text_OhIsThatSo:
 	.string "Oh, is that so? \n"
