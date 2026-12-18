@@ -17,6 +17,10 @@ script ZoneSanctuary_EventScript_Colress {
 		additem(ITEM_COIN_CASE)
 		msgbox(format("Added Coin Case to your inventory after an update."))
 	}
+	if (var(VAR_ZONE) >= 10 && checkitem(ITEM_MUSIC_PLAYER) == FALSE) { // remove during full release
+		additem(ITEM_MUSIC_PLAYER)
+		msgbox(format("Added Music Player to your inventory after an update."))
+	}
 	if (var(VAR_ZONE) >= 9 && checkitem(ITEM_ESCAPE_ROPE) == FALSE) { // remove during full release
 		additem(ITEM_ESCAPE_ROPE)
 		msgbox(format("Added Escape Rope to your inventory after an update."))
@@ -365,9 +369,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			giveitem(ITEM_ESCAPE_ROPE)
 			helpwindow(HELP_SIGN_ESCAPE_ROPE)
 		case 9:
-			msgbox(format("{COLOR GREEN}5 Green Shards{COLOR DARK_GRAY}!"))
+			msgbox(format("The {COLOR GREEN}Music Player{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_GREEN_SHARD, 5)
+			giveitem(ITEM_MUSIC_PLAYER)
 		case 10:
 			msgbox(format("The {COLOR GREEN}Coin Case{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
@@ -718,7 +722,6 @@ script Sanctuary_EventScript_GameIntro {
 			additem(ITEM_SUPER_ROD)
 			additem(ITEM_TIME_CRYSTAL)
 			additem(ITEM_OUTFIT_BOX)
-			additem(ITEM_MUSIC_PLAYER)
 		}
 	}
 	setvar(VAR_ZONE, 1)
@@ -1527,10 +1530,9 @@ script EventScript_Fisherman {
 script EventScript_Guitarist {
 	lock
 	faceplayer
-	if (checkitem(ITEM_MUSIC_PLAYER) == FALSE) {
-		msgbox(format("Yo! I have some sick tunes for you! Take this!"))
-		giveitem(ITEM_MUSIC_PLAYER)
-		msgbox(format("That music player can change the background music in the overworld!\pPretty sick, huh?\pI can change commonly heard tracks as well!"))
+	if (flag(FLAG_GUITARIST_INTRO) == FALSE) {
+		msgbox(format("Yo! I have some sick tunes for you!\pI can change commonly heard music to other tracks if you want!"))
+		setflag(FLAG_GUITARIST_INTRO)
 	}
 	call(EventScript_MusicMenu)
 	msgbox(format("You can also change the music from the Options menu!\pRock on!"))

@@ -2427,7 +2427,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_CHARCOAL)
 	additem(ITEM_TM_PLUCK)
 	additem(ITEM_TM_RETURN)
-	additem(ITEM_GREEN_SHARD, 5)
+	additem(ITEM_MUSIC_PLAYER)
 
 	if (var(VAR_ZONE) == 10) {
 		return
