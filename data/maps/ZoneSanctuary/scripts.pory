@@ -372,6 +372,7 @@ script Sanctuary_EventScript_EnterSanctuary {
 			msgbox(format("The {COLOR GREEN}Coin Case{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_COIN_CASE)
+			helpwindow(HELP_SIGN_CASINO)
 		case 11:
 			msgbox(format("The {COLOR GREEN}Bright Powder{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)

@@ -1461,6 +1461,15 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "anywhere to get back to the Sanctuary."),
     },
 
+    [HELP_SIGN_CASINO] =
+    {
+        .header = COMPOUND_STRING("Casino"),
+        .desc = COMPOUND_STRING("The Coin Case allows you to enter the Casino\n"
+                                "from the second floor of the Pokémon Center.\n\n"
+                                "The Casino has minigames that earn you Coins,\n"
+                                "which can be exchanged for prizes."),
+    },
+
     [HELP_SIGN_PUZZLE_HINT_SKIP] =
     {
         .header = COMPOUND_STRING("Puzzles"),

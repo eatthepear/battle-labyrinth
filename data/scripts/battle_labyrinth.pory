@@ -1782,6 +1782,8 @@ script EventScript_Notes_Tips {
 				call(EventScript_Sign_RestoreHeldItems)
 			case HELP_SIGN_ESCAPE_ROPE:
 				call(EventScript_Sign_EscapeRope)
+			case HELP_SIGN_CASINO:
+				call(EventScript_Sign_Casino)
 			case HELP_SIGN_PUZZLE_HINT_SKIP:
 				call(EventScript_Sign_PuzzleHintSkip)
 			case HELP_SIGN_TAG_SURVEIL:
@@ -1868,6 +1870,10 @@ script EventScript_Sign_RestoreHeldItems {
 
 script EventScript_Sign_EscapeRope {
 	helpwindow(HELP_SIGN_ESCAPE_ROPE)
+}
+
+script EventScript_Sign_Casino {
+	helpwindow(HELP_SIGN_CASINO)
 }
 
 script EventScript_Sign_PuzzleHintSkip {

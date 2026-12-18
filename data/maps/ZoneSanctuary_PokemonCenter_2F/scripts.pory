@@ -19,11 +19,11 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
 		end
 	}
 	if (checkitem(ITEM_COIN_CASE) == FALSE) {
-		msgbox(format("Sorry, I cannot let you through, you do not have a Coin Case."))
+		msgbox(format("Sorry, you do not have a Coin Case, so you cannot enter the Casino."))
 		release
 		end
 	}
-	msgbox(format("Gamble responsibly."))
+	msgbox(format("Have fun!"))
 	closemessage
 	hidefollower
 	copyvar(VAR_0x8007, VAR_LAST_TALKED)
