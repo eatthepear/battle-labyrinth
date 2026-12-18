@@ -1285,6 +1285,9 @@ u16 GetCurrLocationDefaultMusic(void)
 {
     u16 music;
 
+    if (VarGet(VAR_MUSIC_PLAYER) != 0)
+        return VarGet(VAR_MUSIC_PLAYER);
+
     // Play the desert music only when the sandstorm is active on Route 111.
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE111)
      && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE111)

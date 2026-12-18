@@ -135,7 +135,7 @@ script Zone0A_EventScript_Scientist {
 	dynmultistack(21, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 	switch (var(VAR_RESULT)) {
 		case 1:
-			setvar(VAR_REVISITING_ZONE, 1)
+			setvar(VAR_GENERIC, 1)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -154,7 +154,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE1A, 255, 16, 28)
 			waitstate
 		case 2:
-			setvar(VAR_REVISITING_ZONE, 2)
+			setvar(VAR_GENERIC, 2)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -173,7 +173,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE2A, 255, 4, 3)
 			waitstate
 		case 3:
-			setvar(VAR_REVISITING_ZONE, 3)
+			setvar(VAR_GENERIC, 3)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -192,7 +192,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE3A, 255, 38, 25)
 			waitstate
 		case 4:
-			setvar(VAR_REVISITING_ZONE, 4)
+			setvar(VAR_GENERIC, 4)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -211,7 +211,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE4A, 255, 6, 4)
 			waitstate
 		case 5:
-			setvar(VAR_REVISITING_ZONE, 5)
+			setvar(VAR_GENERIC, 5)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -230,7 +230,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE5A_Old, 255, 3, 0)
 			waitstate
 		case 6:
-			setvar(VAR_REVISITING_ZONE, 6)
+			setvar(VAR_GENERIC, 6)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -249,7 +249,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE6A, 255, 51, 22)
 			waitstate
 		case 7:
-			setvar(VAR_REVISITING_ZONE, 7)
+			setvar(VAR_GENERIC, 7)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -268,7 +268,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE7A, 255, 10, 33)
 			waitstate
 		case 8:
-			setvar(VAR_REVISITING_ZONE, 8)
+			setvar(VAR_GENERIC, 8)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -287,7 +287,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE8A, 255, 21, 26)
 			waitstate
 		case 9:
-			setvar(VAR_REVISITING_ZONE, 9)
+			setvar(VAR_GENERIC, 9)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -306,7 +306,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE9A, 255, 41, 22)
 			waitstate
 		case 10:
-			setvar(VAR_REVISITING_ZONE, 10)
+			setvar(VAR_GENERIC, 10)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -325,7 +325,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE10A, 255, 42, 51)
 			waitstate
 		case 11:
-			setvar(VAR_REVISITING_ZONE, 11)
+			setvar(VAR_GENERIC, 11)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {
@@ -344,7 +344,7 @@ script Zone0A_EventScript_Scientist {
 			warpdoor(MAP_ZONE11A, 255, 46, 2)
 			waitstate
 		case 12:
-			setvar(VAR_REVISITING_ZONE, 12)
+			setvar(VAR_GENERIC, 12)
 			closemessage
 			getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 			if (var(VAR_TEMP_0) == 38) {

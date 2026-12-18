@@ -105,7 +105,7 @@ script Zone0C_EventScript_WarpZone1 {
 	}
 	buffernumberstring(0, 1)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 1)
+	setvar(VAR_GENERIC, 1)
 	warpteleport(MAP_ZONE1A, 255, 16, 28)
 	waitstate
 }
@@ -117,7 +117,7 @@ script Zone0C_EventScript_WarpZone2 {
 	}
 	buffernumberstring(0, 2)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 2)
+	setvar(VAR_GENERIC, 2)
 	warpteleport(MAP_ZONE2A, 255, 4, 3)
 	waitstate
 }
@@ -129,7 +129,7 @@ script Zone0C_EventScript_WarpZone3 {
 	}
 	buffernumberstring(0, 3)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 3)
+	setvar(VAR_GENERIC, 3)
 	warpteleport(MAP_ZONE3A, 255, 38, 25)
 	waitstate
 }
@@ -141,7 +141,7 @@ script Zone0C_EventScript_WarpZone4 {
 	}
 	buffernumberstring(0, 4)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 4)
+	setvar(VAR_GENERIC, 4)
 	warpteleport(MAP_ZONE4A, 255, 4, 3)
 	waitstate
 }
@@ -153,7 +153,7 @@ script Zone0C_EventScript_WarpZone5 {
 	}
 	buffernumberstring(0, 5)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 5)
+	setvar(VAR_GENERIC, 5)
 	warpteleport(MAP_ZONE5A_Old, 255, 43, 31)
 	waitstate
 }
@@ -165,7 +165,7 @@ script Zone0C_EventScript_WarpZone6 {
 	}
 	buffernumberstring(0, 6)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 6)
+	setvar(VAR_GENERIC, 6)
 	warpteleport(MAP_ZONE6A, 255, 51, 22)
 	waitstate
 }
@@ -177,7 +177,7 @@ script Zone0C_EventScript_WarpZone7 {
 	}
 	buffernumberstring(0, 7)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 7)
+	setvar(VAR_GENERIC, 7)
 	warpteleport(MAP_ZONE7A, 255, 10, 33)
 	waitstate
 }
@@ -189,7 +189,7 @@ script Zone0C_EventScript_WarpZone8 {
 	}
 	buffernumberstring(0, 8)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 8)
+	setvar(VAR_GENERIC, 8)
 	warpteleport(MAP_ZONE8A, 255, 19, 5)
 	waitstate
 }
@@ -201,7 +201,7 @@ script Zone0C_EventScript_WarpZone9 {
 	}
 	buffernumberstring(0, 9)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 9)
+	setvar(VAR_GENERIC, 9)
 	setvar(VAR_ZONE_9_STATE, 0)
 	warpteleport(MAP_ZONE9A, 255, 18, 11)
 	waitstate
@@ -214,7 +214,7 @@ script Zone0C_EventScript_WarpZone10 {
 	}
 	buffernumberstring(0, 10)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 10)
+	setvar(VAR_GENERIC, 10)
 	warpteleport(MAP_ZONE10A, 255, 42, 51)
 	waitstate
 }
@@ -226,7 +226,7 @@ script Zone0C_EventScript_WarpZone11 {
 	}
 	buffernumberstring(0, 11)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 11)
+	setvar(VAR_GENERIC, 11)
 	warpteleport(MAP_ZONE11A, 255, 48, 2)
 	waitstate
 }
@@ -238,7 +238,7 @@ script Zone0C_EventScript_WarpZone12 {
 	}
 	buffernumberstring(0, 12)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 12)
+	setvar(VAR_GENERIC, 12)
 	warpteleport(MAP_ZONE12A, 255, 10, 18)
 	waitstate
 }
@@ -250,7 +250,7 @@ script Zone0C_EventScript_WarpZone13 {
 	}
 	buffernumberstring(0, 13)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 13)
+	setvar(VAR_GENERIC, 13)
 	warpteleport(MAP_ZONE13A, 255, 18, 10)
 	waitstate
 }
@@ -262,7 +262,7 @@ script Zone0C_EventScript_WarpZone14 {
 	}
 	buffernumberstring(0, 14)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 14)
+	setvar(VAR_GENERIC, 14)
 	warpteleport(MAP_ZONE14A, 255, 19, 3)
 	waitstate
 }
@@ -274,7 +274,7 @@ script Zone0C_EventScript_WarpZone15 {
 	}
 	buffernumberstring(0, 15)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 15)
+	setvar(VAR_GENERIC, 15)
 	warpteleport(MAP_ZONE15A, 255, 4, 4)
 	waitstate
 }
@@ -286,7 +286,7 @@ script Zone0C_EventScript_WarpZone16 {
 	}
 	buffernumberstring(0, 16)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 16)
+	setvar(VAR_GENERIC, 16)
 	warpteleport(MAP_ZONE16A, 255, 6, 4)
 	waitstate
 }
@@ -298,7 +298,7 @@ script Zone0C_EventScript_WarpZone17 {
 	}
 	buffernumberstring(0, 17)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 17)
+	setvar(VAR_GENERIC, 17)
 	warpteleport(MAP_ZONE17A, 255, 13, 40)
 	waitstate
 }
@@ -310,7 +310,7 @@ script Zone0C_EventScript_WarpZone18 {
 	}
 	buffernumberstring(0, 18)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 18)
+	setvar(VAR_GENERIC, 18)
 	warpteleport(MAP_ZONE18A, 255, 28, 19)
 	waitstate
 }
@@ -322,7 +322,7 @@ script Zone0C_EventScript_WarpZone19 {
 	}
 	buffernumberstring(0, 19)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 19)
+	setvar(VAR_GENERIC, 19)
 	warpteleport(MAP_ZONE19D, 255, 9, 3)
 	waitstate
 }
@@ -334,7 +334,7 @@ script Zone0C_EventScript_WarpZone20 {
 	}
 	buffernumberstring(0, 20)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 20)
+	setvar(VAR_GENERIC, 20)
 	warpteleport(MAP_ZONE20A, 255, 32, 76)
 	waitstate
 }
@@ -346,7 +346,7 @@ script Zone0C_EventScript_WarpZone21 {
 	}
 	buffernumberstring(0, 21)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 21)
+	setvar(VAR_GENERIC, 21)
 	warpteleport(MAP_ZONE21A, 255, 38, 100)
 	waitstate
 }
@@ -358,7 +358,7 @@ script Zone0C_EventScript_WarpZone22 {
 	}
 	buffernumberstring(0, 22)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 22)
+	setvar(VAR_GENERIC, 22)
 	warpteleport(MAP_ZONE22A, 255, 9, 50)
 	waitstate
 }
@@ -370,7 +370,7 @@ script Zone0C_EventScript_WarpZone23 {
 	}
 	buffernumberstring(0, 23)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 23)
+	setvar(VAR_GENERIC, 23)
 	warpteleport(MAP_ZONE23A, 255, 9, 1)
 	waitstate
 }
@@ -382,7 +382,7 @@ script Zone0C_EventScript_WarpZone24 {
 	}
 	buffernumberstring(0, 24)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 24)
+	setvar(VAR_GENERIC, 24)
 	warpteleport(MAP_ZONE24A, 255, 31, 23)
 	waitstate
 }
@@ -394,7 +394,7 @@ script Zone0C_EventScript_WarpZone25 {
 	}
 	buffernumberstring(0, 25)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 25)
+	setvar(VAR_GENERIC, 25)
 	warpteleport(MAP_ZONE25A, 255, 10, 13)
 	waitstate
 }
@@ -406,7 +406,7 @@ script Zone0C_EventScript_WarpZone26 {
 	}
 	buffernumberstring(0, 26)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 26)
+	setvar(VAR_GENERIC, 26)
 	warpteleport(MAP_ZONE6A, 255, 13, 29)
 	waitstate
 }
@@ -418,7 +418,7 @@ script Zone0C_EventScript_WarpZone27 {
 	}
 	buffernumberstring(0, 27)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 27)
+	setvar(VAR_GENERIC, 27)
 	warpteleport(MAP_ZONE7A, 255, 5, 34)
 	waitstate
 }
@@ -430,7 +430,7 @@ script Zone0C_EventScript_WarpZone28 {
 	}
 	buffernumberstring(0, 28)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 28)
+	setvar(VAR_GENERIC, 28)
 	warpteleport(MAP_ZONE8A, 255, 33, 9)
 	waitstate
 }
@@ -442,7 +442,7 @@ script Zone0C_EventScript_WarpZone29 {
 	}
 	buffernumberstring(0, 29)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 29)
+	setvar(VAR_GENERIC, 29)
 	warpteleport(MAP_ZONE9A, 255, 23, 13)
 	waitstate
 }
@@ -454,7 +454,7 @@ script Zone0C_EventScript_WarpZone30 {
 	}
 	buffernumberstring(0, 30)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 30)
+	setvar(VAR_GENERIC, 30)
 	warpteleport(MAP_ZONE10A, 255, 42, 51)
 	waitstate
 }
@@ -466,7 +466,7 @@ script Zone0C_EventScript_WarpZone31 {
 	}
 	buffernumberstring(0, 31)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 31)
+	setvar(VAR_GENERIC, 31)
 	warpteleport(MAP_ZONE11A, 255, 48, 2)
 	waitstate
 }
@@ -478,7 +478,7 @@ script Zone0C_EventScript_WarpZone32 {
 	}
 	buffernumberstring(0, 32)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 32)
+	setvar(VAR_GENERIC, 32)
 	warpteleport(MAP_ZONE12A, 255, 10, 18)
 	waitstate
 }
@@ -490,7 +490,7 @@ script Zone0C_EventScript_WarpZone33 {
 	}
 	buffernumberstring(0, 33)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 33)
+	setvar(VAR_GENERIC, 33)
 	warpteleport(MAP_ZONE13A, 255, 18, 10)
 	waitstate
 }
@@ -502,7 +502,7 @@ script Zone0C_EventScript_WarpZone34 {
 	}
 	buffernumberstring(0, 34)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 34)
+	setvar(VAR_GENERIC, 34)
 	warpteleport(MAP_ZONE14A, 255, 19, 3)
 	waitstate
 }
@@ -514,7 +514,7 @@ script Zone0C_EventScript_WarpZone35 {
 	}
 	buffernumberstring(0, 35)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 35)
+	setvar(VAR_GENERIC, 35)
 	warpteleport(MAP_ZONE15A, 255, 4, 4)
 	waitstate
 }
@@ -526,7 +526,7 @@ script Zone0C_EventScript_WarpZone36 {
 	}
 	buffernumberstring(0, 36)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 36)
+	setvar(VAR_GENERIC, 36)
 	warpteleport(MAP_ZONE16A, 255, 6, 4)
 	waitstate
 }
@@ -538,7 +538,7 @@ script Zone0C_EventScript_WarpZone37 {
 	}
 	buffernumberstring(0, 37)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 37)
+	setvar(VAR_GENERIC, 37)
 	warpteleport(MAP_ZONE17A, 255, 13, 42)
 	waitstate
 }
@@ -550,7 +550,7 @@ script Zone0C_EventScript_WarpZone38 {
 	}
 	buffernumberstring(0, 38)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 38)
+	setvar(VAR_GENERIC, 38)
 	warpteleport(MAP_ZONE18A, 255, 28, 19)
 	waitstate
 }
@@ -562,7 +562,7 @@ script Zone0C_EventScript_WarpZone39 {
 	}
 	buffernumberstring(0, 39)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 39)
+	setvar(VAR_GENERIC, 39)
 	warpteleport(MAP_ZONE19D, 255, 9, 3)
 	waitstate
 }
@@ -574,7 +574,7 @@ script Zone0C_EventScript_WarpZone40 {
 	}
 	buffernumberstring(0, 40)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 40)
+	setvar(VAR_GENERIC, 40)
 	warpteleport(MAP_ZONE20A, 255, 7, 8)
 	waitstate
 }
@@ -586,7 +586,7 @@ script Zone0C_EventScript_WarpZone41 {
 	}
 	buffernumberstring(0, 41)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 41)
+	setvar(VAR_GENERIC, 41)
 	warpteleport(MAP_ZONE11A, 255, 48, 2)
 	waitstate
 }
@@ -598,7 +598,7 @@ script Zone0C_EventScript_WarpZone42 {
 	}
 	buffernumberstring(0, 42)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 42)
+	setvar(VAR_GENERIC, 42)
 	warpteleport(MAP_ZONE12A, 255, 10, 18)
 	waitstate
 }
@@ -610,7 +610,7 @@ script Zone0C_EventScript_WarpZone43 {
 	}
 	buffernumberstring(0, 43)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 43)
+	setvar(VAR_GENERIC, 43)
 	warpteleport(MAP_ZONE13A, 255, 18, 10)
 	waitstate
 }
@@ -622,7 +622,7 @@ script Zone0C_EventScript_WarpZone44 {
 	}
 	buffernumberstring(0, 44)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 44)
+	setvar(VAR_GENERIC, 44)
 	warpteleport(MAP_ZONE14A, 255, 19, 3)
 	waitstate
 }
@@ -634,7 +634,7 @@ script Zone0C_EventScript_WarpZone45 {
 	}
 	buffernumberstring(0, 45)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 45)
+	setvar(VAR_GENERIC, 45)
 	warpteleport(MAP_ZONE15A, 255, 4, 4)
 	waitstate
 }
@@ -646,7 +646,7 @@ script Zone0C_EventScript_WarpZone46 {
 	}
 	buffernumberstring(0, 46)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 46)
+	setvar(VAR_GENERIC, 46)
 	warpteleport(MAP_ZONE16A, 255, 6, 4)
 	waitstate
 }
@@ -658,7 +658,7 @@ script Zone0C_EventScript_WarpZone47 {
 	}
 	buffernumberstring(0, 47)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 47)
+	setvar(VAR_GENERIC, 47)
 	warpteleport(MAP_ZONE17A, 255, 13, 42)
 	waitstate
 }
@@ -670,7 +670,7 @@ script Zone0C_EventScript_WarpZone48 {
 	}
 	buffernumberstring(0, 48)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 48)
+	setvar(VAR_GENERIC, 48)
 	warpteleport(MAP_ZONE18A, 255, 28, 19)
 	waitstate
 }
@@ -682,7 +682,7 @@ script Zone0C_EventScript_WarpZone49 {
 	}
 	buffernumberstring(0, 49)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 49)
+	setvar(VAR_GENERIC, 49)
 	warpteleport(MAP_ZONE19D, 255, 9, 3)
 	waitstate
 }
@@ -694,7 +694,7 @@ script Zone0C_EventScript_WarpZone50 {
 	}
 	buffernumberstring(0, 50)
 	call(Zone0C_EventScript_VerifyDestination)
-	setvar(VAR_REVISITING_ZONE, 50)
+	setvar(VAR_GENERIC, 50)
 	warpteleport(MAP_ZONE20A, 255, 7, 8)
 	waitstate
 }
@@ -704,7 +704,7 @@ script Zone0C_EventScript_WarpZoneB1 {
 	if (var(VAR_ZONE) < 2) {
 		goto(Zone0C_EventScript_DenyWarp)
 	}
-	setvar(VAR_REVISITING_ZONE, 51)
+	setvar(VAR_GENERIC, 51)
 	warpteleport(MAP_ZONE_B1, 255, 11, 0)
 	end
 }

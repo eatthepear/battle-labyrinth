@@ -1933,9 +1933,7 @@ script EventScript_Difficulty_Info {
 }
 
 script EventScript_MusicPlayer {
-	setvar(VAR_TEMP_9, 0)
 	call(EventScript_MusicPlayer_SelectMusicMenu)
-	setvar(VAR_TEMP_9, 0)
 	releaseall
 	end
 }
@@ -1944,12 +1942,23 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 	while {
 		message(format("Music Player opened.\nWhat do you want to listen to?"))
 		waitmessage
-		dynmultipush("RSE Tracks", 0)
+		dynmultipush("Default tracks", 0)
+		dynmultipush("RSE Tracks", 1)
 		// dynmultipush("FRLG Tracks", 1)
 		dynmultipush("Exit", 6)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
+				if (var(VAR_MUSIC_PLAYER) == 0) {
+					msgbox(format("You're already listening to the default tracks."))
+					return
+				}
+				msgbox(format("Listen to the default tracks?"), MSGBOX_YESNO)
+				if (var(VAR_RESULT) == YES) {
+					setvar(VAR_MUSIC_PLAYER, 0)
+					fadedefaultbgm
+				}
+			case 1:
 				call(EventScript_MusicPlayer_RSEMusic)
 			// case 1:
 			// 	call(EventScript_MusicPlayer_RSEMusic)
@@ -1970,8 +1979,8 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 
 script EventScript_MusicPlayer_RSEMusic {
 	while {
-		if (var(VAR_TEMP_9) != 0) {
-			playbgm(VAR_TEMP_9, TRUE)
+		if (var(VAR_MUSIC_PLAYER) != 0) {
+			playbgm(VAR_MUSIC_PLAYER, TRUE)
 		}
 		dynmultipush("Route 101", MUS_ROUTE101)
 		dynmultipush("Route 104", MUS_ROUTE104)
@@ -2014,10 +2023,10 @@ script EventScript_MusicPlayer_RSEMusic {
 		dynmultipush("Return", 1)
 		message(format("Select which track you'd like to listen to."))
 		waitmessage
-		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_TEMP_9, DYN_MULTICHOICE_CB_NONE)
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			default:
-				copyvar(VAR_TEMP_9, VAR_RESULT)
+				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
 			case 1:
 			case MULTI_B_PRESSED:
 				return
