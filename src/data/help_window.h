@@ -152,7 +152,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 2 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Pidgey{COLOR DARK_GRAY}, {COLOR GREEN}Squirtle{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_2_BRUTAL] =
@@ -160,7 +160,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 2 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Pidgey{COLOR DARK_GRAY}, {COLOR GREEN}Exeggcute{COLOR DARK_GRAY}, {COLOR GREEN}Squirtle{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_2] =
@@ -168,7 +168,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 2 Optional"),
         .desc = COMPOUND_STRING("Rising Star {COLOR BLUE}Shaun{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Bunnelby{COLOR DARK_GRAY}, {COLOR GREEN}Skwovet{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Oran Berry{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR GREEN}Oran Berry{COLOR DARK_GRAY}\n"
+                                "Reward: 5x {COLOR GREEN}Oran Berry{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_3] =
@@ -192,7 +193,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 3 Optional"),
         .desc = COMPOUND_STRING("Rising Star {COLOR BLUE}Fern{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Sandshrew{COLOR DARK_GRAY}, {COLOR GREEN}Bidoof{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Rollout{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR GREEN}Rollout{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}Metronome{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_4] =
@@ -218,7 +220,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 4 Optional"),
         .desc = COMPOUND_STRING("Rich Boy {COLOR BLUE}Bill{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Pidove{COLOR DARK_GRAY}, {COLOR GREEN}Remoraid{COLOR DARK_GRAY}, {COLOR GREEN}Farfetch'd-Galar{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Critical Hit{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR GREEN}Critical Hit{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}Scope Lens{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_5] =
@@ -252,6 +255,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Fennekin{COLOR DARK_GRAY}, {COLOR GREEN}Skiddo{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}TM95 - Snarl{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Serena{COLOR DARK_GRAY} will be here until you complete Zone 6."),
     },
 
@@ -288,7 +292,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 6 Optional (requires Surf)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Declan{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Kricketune{COLOR DARK_GRAY}, {COLOR GREEN}Masquerain{COLOR DARK_GRAY}, {COLOR GREEN}Leavanny{COLOR DARK_GRAY}, {COLOR GREEN}Kleavor{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Bug{COLOR DARK_GRAY}-type specialist"),
+                                "Theme: {COLOR GREEN}Bug{COLOR DARK_GRAY}-type specialist\n"
+                                "Reward: {COLOR GREEN}TM81 - X-Scissor{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_7] =
@@ -320,7 +325,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 7 Optional"),
         .desc = COMPOUND_STRING("Lady {COLOR BLUE}Betty{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Dolliv{COLOR DARK_GRAY}, {COLOR GREEN}Gulpin{COLOR DARK_GRAY}, {COLOR GREEN}Dedenne{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Sitrus Berry{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR GREEN}Sitrus Berry{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}TM83 - Natural Gift{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_8] =
@@ -364,7 +370,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 9 Optional"),
         .desc = COMPOUND_STRING("Battle Girl {COLOR BLUE}Jackie{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Hitmonlee{COLOR DARK_GRAY}, {COLOR GREEN}Hitmonchan{COLOR DARK_GRAY}, {COLOR GREEN}Hitmontop{COLOR DARK_GRAY}\n\n"
-                                "Theme: Hitmons"),
+                                "Theme: Hitmons\n"
+                                "Reward: {COLOR GREEN}Tyrogue{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_10] =
@@ -402,7 +409,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Golem{COLOR DARK_GRAY}, {COLOR GREEN}Palossand{COLOR DARK_GRAY}, {COLOR GREEN}Sandaconda{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Hippowdon{COLOR DARK_GRAY}, {COLOR GREEN}Nidoking{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}, {COLOR GREEN}Permanent Sand{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Ground{COLOR DARK_GRAY}-type specialist"),
+                                "Theme: {COLOR GREEN}Ground{COLOR DARK_GRAY}-type specialist\n"
+                                "Reward: {COLOR GREEN}TM96 - High Horsepower{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_11] =
@@ -442,6 +450,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Pidgeotto{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Wartortle{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Misty Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}TM34 - Defog{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Blue{COLOR DARK_GRAY} will be here until you complete Zone 15."),
     },
 
@@ -478,7 +487,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Charles{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Fearow{COLOR DARK_GRAY}, {COLOR GREEN}Bombirdier{COLOR DARK_GRAY}, {COLOR GREEN}Swanna{COLOR DARK_GRAY}, {COLOR GREEN}Tropius{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Hawlucha{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Flying{COLOR DARK_GRAY}-type specialist"),
+                                "Theme: {COLOR GREEN}Flying{COLOR DARK_GRAY}-type specialist\n"
+                                "Reward: {COLOR GREEN}TM62 - Acrobatics{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_13] =
@@ -720,7 +730,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Thaddeus{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Malamar{COLOR DARK_GRAY},  {COLOR GREEN}Obstagoon{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Dark{COLOR DARK_GRAY}-type specialist"),
+                                "Theme: {COLOR GREEN}Dark{COLOR DARK_GRAY}-type specialist\n"
+                                "Reward: {COLOR GREEN}TM97 - Dark Pulse{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_22] =
@@ -760,7 +771,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Emolga{COLOR DARK_GRAY}, {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Cryogonal{COLOR DARK_GRAY}, {COLOR GREEN}Minior{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Sky Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Sky Battle{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Sky Battle{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}Air Balloon{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_23] =
