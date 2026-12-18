@@ -45,33 +45,34 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_DIFFICULTY_EASY] =
     {
         .header = COMPOUND_STRING("Difficulty: Easy"),
-        .desc = COMPOUND_STRING("Suited for casual players.\n\n"
-                                "Similar to the hardest vanilla Pokémon games.\n"
-                                "You can grind experience and money.\n"
+        .desc = COMPOUND_STRING("Suited for casual players.\n"
+                                "Similar difficulty as the most difficult\n"
+                                "vanilla Pokémon games.\n"
                                 "Battles reward double the amount of money.\n"
                                 "Enemy levels are 1 lower than {COLOR GREEN}Normal{COLOR DARK_GRAY}.\n"
-                                "Mandatory bosses are easier."),
+                                "Mandatory bosses are easier.\n"
+                                "You can grind experience and money."),
     },
 
     [HELP_DIFFICULTY_NORMAL] =
     {
         .header = COMPOUND_STRING("Difficulty: Normal"),
         .desc = COMPOUND_STRING("Suited for the typical player.\n\n"
-                                "More challenging than the hardest vanilla\n"
+                                "Much more challenging than vanilla\n"
                                 "Pokémon games.\n"
                                 "Recommended for first time playthroughs!\n"
                                 "If you don't have much experience playing\n"
-                                "Pokémon games, try {COLOR GREEN}Easy{COLOR DARK_GRAY} instead!"),
+                                "Pokémon, try {COLOR GREEN}Easy{COLOR DARK_GRAY} instead!"),
     },
 
     [HELP_DIFFICULTY_HARD] =
     {
         .header = COMPOUND_STRING("Difficulty: Hard"),
         .desc = COMPOUND_STRING("Suited for players looking for a challenge.\n\n"
-                                "You can't use in-battle items during\n"
-                                "non-wild battles.\n"
+                                "You can't use in-battle items except\n"
+                                "Poké Balls.\n"
                                 "You must play on SET mode.\n"
-                                "Pokémon can't gain EVs."),
+                                "Your Pokémon can't gain EVs."),
     },
 
     [HELP_DIFFICULTY_BRUTAL] =
@@ -82,8 +83,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Mandatory bosses are harder.\n"
                                 "Reward money is halved.\n"
                                 "The Pokévial never refills.\n"
-                                "Some Pokémon, moves, abilities, NPCs, and\n"
-                                "services are more limited."),
+                                "Some NPCs / moves / abilities are restricted."),
     },
 
     [HELP_NUZLOCKE] =
