@@ -48,9 +48,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Suited for casual players.\n\n"
                                 "Similar to the hardest vanilla Pokémon games.\n"
                                 "You can grind experience and money.\n"
-                                "You gain double the amount of money from\n"
-                                "battles, and all trainers are one level\n"
-                                "lower than {COLOR GREEN}Normal{COLOR DARK_GRAY}."),
+                                "Battles reward double the amount of money.\n"
+                                "Enemy levels are 1 lower than {COLOR GREEN}Normal{COLOR DARK_GRAY}.\n"
+                                "All bosses are easier."),
     },
 
     [HELP_DIFFICULTY_NORMAL] =
