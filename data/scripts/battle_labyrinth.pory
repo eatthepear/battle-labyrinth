@@ -1933,23 +1933,96 @@ script EventScript_Difficulty_Info {
 }
 
 script EventScript_MusicPlayer {
-	message(format("MUSICPLAYER!"))
-	waitmessage
-	// dynmultipush("Day", 0)
-	// dynmultipush("Evening", 1)
-	// dynmultipush("Night", 2)
-	// dynmultipush("Exit", 3)
-	// dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
-	// switch (var(VAR_RESULT)) {
-	// 	case 0:
-	// 		special(SetTimeToDay)
-	// 	case 1:
-	// 		special(SetTimeToEvening)
-	// 	case 2:
-	// 		special(SetTimeToNight)
-	// }
+	setvar(VAR_TEMP_9, 0)
+	call(EventScript_MusicPlayer_SelectMusicMenu)
+	setvar(VAR_TEMP_9, 0)
 	releaseall
 	end
+}
+
+script EventScript_MusicPlayer_SelectMusicMenu {
+	while {
+		message(format("Music Player opened.\nWhat do you want to listen to?"))
+		waitmessage
+		dynmultipush("RSE Tracks", 0)
+		// dynmultipush("FRLG Tracks", 1)
+		dynmultipush("Exit", 6)
+		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			case 0:
+				call(EventScript_MusicPlayer_RSEMusic)
+			// case 1:
+			// 	call(EventScript_MusicPlayer_RSEMusic)
+			// case 2:
+			// 	call(EventScript_MusicPlayer_RSEMusic)
+			// case 3:
+			// 	call(EventScript_MusicPlayer_RSEMusic)
+			// case 4:
+			// 	call(EventScript_MusicPlayer_RSEMusic)
+			// case 5:
+			// 	call(EventScript_MusicPlayer_RSEMusic)
+			case 6:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
+}
+
+script EventScript_MusicPlayer_RSEMusic {
+	while {
+		if (var(VAR_TEMP_9) != 0) {
+			playbgm(VAR_TEMP_9, TRUE)
+		}
+		dynmultipush("Route 101", MUS_ROUTE101)
+		dynmultipush("Route 104", MUS_ROUTE104)
+		dynmultipush("Route 110", MUS_ROUTE110)
+		dynmultipush("Route 113", MUS_ROUTE113)
+		dynmultipush("Route 119", MUS_ROUTE119)
+		dynmultipush("Route 120", MUS_ROUTE120)
+		dynmultipush("Route 122", MUS_ROUTE122)
+		dynmultipush("Mt. Chimney", MUS_MT_CHIMNEY)
+		dynmultipush("Mt. Pyre", MUS_MT_PYRE)
+		dynmultipush("Desert", MUS_DESERT)
+		dynmultipush("Sealed Chamber", MUS_SEALED_CHAMBER)
+		dynmultipush("Cave of Origin", MUS_CAVE_OF_ORIGIN)
+		dynmultipush("Petalburg Woods", MUS_PETALBURG_WOODS)
+		dynmultipush("Petalburg City", MUS_PETALBURG)
+		dynmultipush("Oldale Town", MUS_OLDALE)
+		dynmultipush("Littleroot Town", MUS_LITTLEROOT)
+		dynmultipush("Dewford Town", MUS_DEWFORD)
+		dynmultipush("Verdanturf Town", MUS_VERDANTURF)
+		dynmultipush("Rustboro City", MUS_RUSTBORO)
+		dynmultipush("Fallarbor Town", MUS_FALLARBOR)
+		dynmultipush("Fortree City", MUS_FORTREE)
+		dynmultipush("Slateport City", MUS_SLATEPORT)
+		dynmultipush("Lilycove City", MUS_LILYCOVE)
+		dynmultipush("Sootopolis City", MUS_SOOTOPOLIS)
+		dynmultipush("Ever Grande City", MUS_EVER_GRANDE)
+		dynmultipush("Lilycove Museum", MUS_LILYCOVE_MUSEUM)
+		dynmultipush("Oceanic Museum", MUS_OCEANIC_MUSEUM)
+		dynmultipush("Birch Lab", MUS_BIRCH_LAB)
+		dynmultipush("Trick House", MUS_TRICK_HOUSE)
+		dynmultipush("Battle Frontier", MUS_B_FRONTIER)
+		dynmultipush("Battle Arena", MUS_B_ARENA)
+		dynmultipush("Battle Pyramid", MUS_B_PYRAMID)
+		dynmultipush("Battle Palace", MUS_B_PALACE)
+		dynmultipush("Battle Dome", MUS_B_DOME)
+		dynmultipush("Battle Pike", MUS_B_PIKE)
+		dynmultipush("Battle Factory", MUS_B_FACTORY)
+		dynmultipush("Battle Tower", MUS_B_TOWER)
+		dynmultipush("Battle Tower RS", MUS_B_TOWER_RS)
+		dynmultipush("Return", 1)
+		message(format("Select which track you'd like to listen to."))
+		waitmessage
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_TEMP_9, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			default:
+				copyvar(VAR_TEMP_9, VAR_RESULT)
+			case 1:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
 }
 
 script EventScript_TimeCrystal {

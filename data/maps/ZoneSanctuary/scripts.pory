@@ -717,6 +717,7 @@ script Sanctuary_EventScript_GameIntro {
 			additem(ITEM_SUPER_ROD)
 			additem(ITEM_TIME_CRYSTAL)
 			additem(ITEM_OUTFIT_BOX)
+			additem(ITEM_MUSIC_PLAYER)
 		}
 	}
 	setvar(VAR_ZONE, 1)
@@ -1521,9 +1522,10 @@ script EventScript_Fisherman {
 script EventScript_Guitarist {
 	lock
 	faceplayer
-	if (flag(FLAG_GUITARIST_INTRO) == FALSE) {
-		msgbox(format("Yo! I have some sick tunes for you!\pI can change commonly heard music to other tracks if you want!"))
-		setflag(FLAG_GUITARIST_INTRO)
+	if (checkitem(ITEM_MUSIC_PLAYER) == FALSE) {
+		msgbox(format("Yo! I have some sick tunes for you! Take this!"))
+		giveitem(ITEM_MUSIC_PLAYER)
+		msgbox(format("That music player can change the background music in the overworld!\pPretty sick, huh?\pI can change commonly heard tracks as well!"))
 	}
 	call(EventScript_MusicMenu)
 	msgbox(format("You can also change the music from the Options menu!\pRock on!"))
