@@ -2,7 +2,7 @@
   "id": "MAP_CASINO",
   "name": "Casino",
   "layout": "LAYOUT_CASINO",
-  "music": "MUS_RG_FUCHSIA",
+  "music": "MUS_RG_GAME_CORNER",
   "region_map_section": "MAPSEC_CASINO",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

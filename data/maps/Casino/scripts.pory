@@ -171,7 +171,7 @@ script Casino_EventScript_VoltorbFlip {
 		releaseall
 		end
 	}
-	playbgm(MUS_RG_OAK, FALSE)
+	playbgm(MUS_HG_GAME_CORNER, FALSE)
 	setvar(GAME_CORNER_VAR_WINNINGS, 0)
 	while {
 		special(Special_ViewVoltorbFlip)
