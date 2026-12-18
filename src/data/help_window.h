@@ -59,8 +59,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Suited for the typical player.\n\n"
                                 "More challenging than the hardest vanilla\n"
                                 "Pokémon games.\n"
-                                "This is the developer intended experience.\n"
-                                "Recommended for first time playthroughs!"),
+                                "Recommended for first time playthroughs!\n"
+                                "If you don't have much experience playing\n"
+                                "Pokémon games, try {COLOR GREEN}Easy{COLOR DARK_GRAY} instead!"),
     },
 
     [HELP_DIFFICULTY_HARD] =
