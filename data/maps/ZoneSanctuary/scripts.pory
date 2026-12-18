@@ -1100,6 +1100,7 @@ script EventScript_WhenUReadyDialogue {
 	if (var(VAR_ZONE) == 36) {
 		setspeaker("Colress")
 		msgbox(format("Congratulations again!"))
+		return
 	}
 	call(EventScript_BufferCurrentZoneName)
 	setspeaker("Colress")
