@@ -2409,7 +2409,7 @@ static inline bool32 CheckIfOwned(u16 species)
 {
     u16 nationalDexNo;
     nationalDexNo = SpeciesToNationalPokedexNum(species);
-    return GetSetPokedexFlag(nationalDexNo, FLAG_GET_CAUGHT);
+    return FlagGet(FLAG_SETTINGS_NUZLOCKE) ? IsCaptureBlockedBySpeciesClause(species) : GetSetPokedexFlag(nationalDexNo, FLAG_GET_CAUGHT); // if nuzlocke is on, we want to gate this by species clause, not just ownership
 }
 
 static inline bool32 IsNotValidOwnedSpecies(u16 species)
@@ -2742,6 +2742,9 @@ static void CalculatePullOdds(void)
         sGacha->newMonOdds = totalChance;
     else
         sGacha->newMonOdds = 100;
+
+    if (FlagGet(FLAG_SETTINGS_NUZLOCKE))
+        sGacha->newMonOdds = 100; // for species clause, we MUST get a new mon
 }
 
 static void AButton(void)

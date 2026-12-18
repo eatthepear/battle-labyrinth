@@ -230,6 +230,7 @@ enum CustomScriptsFlags {
     FLAG_ZONE24A_DOCTOR_USED, // move on full release
     FLAG_ZONE28B_DOCTOR_USED, // move on full release
     FLAG_ZONE30D_GIVEN_PORYGON, // move on full release
+    FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER,
 };
 
 // Hidden Items

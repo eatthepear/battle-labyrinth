@@ -256,8 +256,18 @@ script Casino_EventScript_CheckWinnings {
 	hidecoinsbox
 }
 
+script Casino_EventScript_CheckNuzlockeEncounter {	
+	if (flag(FLAG_SETTINGS_NUZLOCKE) && flag(FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER)) {
+		msgbox(format("You've already received an encounter in the Casino."))
+		releaseall
+		end
+	}
+	return
+}
+
 script Casino_EventScript_Gacha_Basic {
 	lockall
+	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 1)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
@@ -266,6 +276,7 @@ script Casino_EventScript_Gacha_Basic {
 
 script Casino_EventScript_Gacha_Great {
 	lockall
+	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 2)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
@@ -274,6 +285,7 @@ script Casino_EventScript_Gacha_Great {
 
 script Casino_EventScript_Gacha_Ultra {
 	lockall
+	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 3)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
@@ -282,6 +294,7 @@ script Casino_EventScript_Gacha_Ultra {
 
 script Casino_EventScript_Gacha_Master {
 	lockall
+	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 4)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
@@ -294,18 +307,21 @@ script Casino_EventScript_GachaCommon {
 	waitstate
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
-	if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
-		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
-		if (var(VAR_RESULT) == YES) {
-			call(Common_EventScript_GetGiftMonPartySlot)
-			call(Common_EventScript_NameReceivedPartyMon)
-		}
-	} else {
-		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
-		if (var(VAR_RESULT) == YES) {
-			call(Common_EventScript_NameReceivedBoxMon)
-		}
-		call(Common_EventScript_TransferredToPC)
+	switch (var(VAR_RESULT)) {
+		case MON_GIVEN_TO_PARTY:
+			msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				call(Common_EventScript_GetGiftMonPartySlot)
+				call(Common_EventScript_NameReceivedPartyMon)
+			}
+			setflag(FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER)
+		case MON_GIVEN_TO_PC:
+			msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				call(Common_EventScript_NameReceivedBoxMon)
+			}
+			call(Common_EventScript_TransferredToPC)
+			setflag(FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER)
 	}
 	return
 }
