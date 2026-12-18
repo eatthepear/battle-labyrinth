@@ -729,7 +729,9 @@ script EventScript_AccessPokemonBoxLink_PBL {
 }
 
 script EventScript_Notes {
-	playbgm(MUS_HG_FOLLOW_ME_1, FALSE)
+	if (var(VAR_ZONE) != 35) {
+		playbgm(MUS_HG_FOLLOW_ME_1, FALSE)
+	}
 	while {
 		special(BufferCurrentLevelCap)
 		message("Notes open. Current Level Cap: {STR_VAR_1}\nWhat would you like to read?")
