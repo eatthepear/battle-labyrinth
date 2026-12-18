@@ -277,6 +277,11 @@ script Casino_EventScript_Gacha_Basic {
 script Casino_EventScript_Gacha_Great {
 	lockall
 	call(Casino_EventScript_CheckNuzlockeEncounter)
+	if (flag(FLAG_BADGE04_GET) == FALSE) {
+		msgbox(format("There's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+		release
+		end
+	}
 	setvar(VAR_0x8004, 2)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
@@ -286,6 +291,11 @@ script Casino_EventScript_Gacha_Great {
 script Casino_EventScript_Gacha_Ultra {
 	lockall
 	call(Casino_EventScript_CheckNuzlockeEncounter)
+	if (flag(FLAG_BADGE06_GET) == FALSE) {
+		msgbox(format("There's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+		release
+		end
+	}
 	setvar(VAR_0x8004, 3)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
@@ -295,6 +305,11 @@ script Casino_EventScript_Gacha_Ultra {
 script Casino_EventScript_Gacha_Master {
 	lockall
 	call(Casino_EventScript_CheckNuzlockeEncounter)
+	if (flag(FLAG_BADGE08_GET) == FALSE) {
+		msgbox(format("There's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+		release
+		end
+	}
 	setvar(VAR_0x8004, 4)
 	call(Casino_EventScript_GachaCommon)
 	releaseall
