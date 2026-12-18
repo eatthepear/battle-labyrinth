@@ -387,6 +387,19 @@ void StartWildBattleWithOWE(struct ScriptContext *ctx)
     u32 gender = OW_FEMALE(owe) ? MON_FEMALE : MON_MALE;
     u32 level = owe->sOverworldEncounterLevel & ~OWE_NO_DESPAWN_FLAG;
     u32 personality;
+    u8 fixedIV = USE_RANDOM_IVS;
+    if (isZone33PorygonZ)
+    {
+        if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
+        {
+            level -= 1;
+            fixedIV = 0;
+        }
+        else
+        {
+            fixedIV = MAX_PER_STAT_IVS;
+        }
+    }
 
     assertf(level >= MIN_LEVEL && level <= MAX_LEVEL, "overworld wild encounter does not have valid level.\nlocalId: %d", localId)
     {
@@ -395,7 +408,7 @@ void StartWildBattleWithOWE(struct ScriptContext *ctx)
 
     ZeroEnemyPartyMons();
     personality = GetMonPersonality(speciesId, gender, isZone33PorygonZ ? NATURE_SERIOUS : NATURE_RANDOM, RANDOM_UNOWN_LETTER);
-    CreateMonWithIVs(&gParties[B_TRAINER_OPPONENT_A][0], speciesId, level, personality, OTID_STRUCT_PLAYER_ID, isZone33PorygonZ ? MAX_PER_STAT_IVS : USE_RANDOM_IVS);
+    CreateMonWithIVs(&gParties[B_TRAINER_OPPONENT_A][0], speciesId, level, personality, OTID_STRUCT_PLAYER_ID, fixedIV);
     GiveMonInitialMoveset(&gParties[B_TRAINER_OPPONENT_A][0]);
     if (isZone33PorygonZ)
     {
@@ -443,6 +456,9 @@ void StartWildBattleWithOWE(struct ScriptContext *ctx)
         if (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL)
         {
             switch (Random32() % 4) {
+                case 0:
+                    item = ITEM_CHOPLE_BERRY;
+                    break;
                 case 1:
                     item = ITEM_CHOICE_SCARF;
                     break;
@@ -451,9 +467,6 @@ void StartWildBattleWithOWE(struct ScriptContext *ctx)
                     break;
                 case 3:
                     item = ITEM_LIFE_ORB;
-                    break;
-                case 4:
-                    item = ITEM_CHOPLE_BERRY;
                     break;
             }
             SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_HELD_ITEM, &item);
