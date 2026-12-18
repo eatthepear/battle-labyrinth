@@ -206,7 +206,7 @@ Level: 4
 
 Pansear
 Ability: Gluttony
-Level: 
+Level: 6
 - Ember
 - Scratch
 
@@ -525,13 +525,19 @@ Difficulty: Easy
 Pidgey
 Ability: Keen Eye
 Level: 6
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gust
+- Quick Attack
 - Tackle
+- Sand Attack
 
-Squirtle
+Squirtle @ Oran Berry
 Ability: Torrent
 Level: 8
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Gun
+- Rock Smash
+- Withdraw
 - Tackle
 
 === TRAINER_PBL_JEMMA ===
@@ -696,6 +702,7 @@ Difficulty: Easy
 Tyrunt
 Ability: Strong Jaw
 Level: 9
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Throw
 - Tackle
 - Tail Whip
@@ -704,6 +711,7 @@ Level: 9
 Amaura @ Oran Berry
 Ability: Refrigerate
 Level: 10
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Throw
 - Powder Snow
 - Growl
@@ -900,6 +908,7 @@ Difficulty: Easy
 Koffing
 Ability: Levitate
 Level: 12
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Poison Gas
 - Venom Drench
 - Venoshock
@@ -908,6 +917,7 @@ Level: 12
 Drowzee
 Ability: Insomnia
 Level: 10
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Poison Gas
 - Confusion
 - Headbutt
@@ -1121,6 +1131,7 @@ Difficulty: Easy
 Spoink
 Ability: Thick Fat
 Level: 14
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
 - Night Shade
 - Light Screen
@@ -1129,6 +1140,7 @@ Level: 14
 Lunatone @ Sitrus Berry
 Ability: Levitate
 Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Tomb
 - Confusion
 - Hypnosis
@@ -1607,6 +1619,7 @@ Difficulty: Easy
 Roselia
 Ability: Poison Point
 Level: 17
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Magical Leaf
 - Venoshock
 - Swift
@@ -1615,6 +1628,7 @@ Level: 17
 Kirlia @ Sitrus Berry
 Ability: Trace
 Level: 19
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psybeam
 - Draining Kiss
 - Shock Wave
@@ -1763,14 +1777,25 @@ Difficulty: Easy
 Roggenrola
 Ability: Sturdy
 Level: 18
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Blast
 - Bulldoze
 - Sleep Talk
 - Stealth Rock
 
+Bronzor
+Ability: Levitate
+Level: 18
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psywave
+- Rest
+- Sleep Talk
+- Hypnosis
+
 Purugly @ Sitrus Berry
 Ability: Thick Fat
 Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Facade
 - Thief
@@ -2218,6 +2243,7 @@ Difficulty: Easy
 Cufant
 Ability: Sheer Force
 Level: 23
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stealth Rock
 - Iron Head
 - Rock Tomb
@@ -2226,6 +2252,7 @@ Level: 23
 Togedemaru
 Ability: Iron Barbs
 Level: 23
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - U-Turn
 - Spark
@@ -2234,6 +2261,7 @@ Level: 23
 Steelix @ Sitrus Berry
 Ability: Sturdy
 Level: 24
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
 - Bulldoze
 - Rock Tomb
@@ -2455,6 +2483,7 @@ Difficulty: Easy
 Scraggy
 Ability: Intimidate
 Level: 23
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Drain Punch
 - Feint Attack
 - Fake Out
@@ -2463,6 +2492,7 @@ Level: 23
 Houndoom @ Sitrus Berry
 Ability: Unnerve
 Level: 25
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Burning Jealousy
 - Thunder Fang
@@ -2781,6 +2811,7 @@ Difficulty: Easy
 Braixen
 Ability: Blaze
 Level: 29
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Burning Jealousy
 - Psyshock
 - Scorching Sands
@@ -2789,6 +2820,7 @@ Level: 29
 Vivillon
 Ability: Compound Eyes
 Level: 29
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 - Bug Buzz
 - Draining Kiss
@@ -2797,6 +2829,7 @@ Level: 29
 Gogoat @ Lum Berry
 Ability: Sap Sipper
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Horn Leech
 - Rock Slide
 - Stomping Tantrum
@@ -3034,6 +3067,7 @@ Difficulty: Easy
 Thievul (F)
 Ability: Stakeout
 Level: 29
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dark Pulse
 - Burning Jealousy
 - U-Turn
@@ -3042,6 +3076,7 @@ Level: 29
 Swoobat (F)
 Ability: Unaware
 Level: 29
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Air Slash
 - Giga Drain
@@ -3050,6 +3085,7 @@ Level: 29
 Pyroar (M) @ Sitrus Berry
 Ability: Unnerve
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Hyper Voice
 - Thunder Fang
@@ -3312,6 +3348,7 @@ Difficulty: Easy
 Tangela
 Ability: Regenerator
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Knock Off
 - Sludge Bomb
@@ -3320,6 +3357,7 @@ Level: 31
 Gastrodon
 Ability: Storm Drain
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Mud Shot
 - Icy Wind
@@ -3328,6 +3366,7 @@ Level: 31
 Skuntank @ Sitrus Berry
 Ability: Aftermath
 Level: 33
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 - Poison Jab
 - Flamethrower
@@ -3514,6 +3553,7 @@ Difficulty: Easy
 Slurpuff
 Ability: Unburden
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 - Endeavor
 - Dazzling Gleam
@@ -3522,6 +3562,7 @@ Level: 31
 Whimsicott
 Ability: Infiltrator
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 - U-Turn
 - Moonblast
@@ -3530,6 +3571,7 @@ Level: 31
 Wigglytuff
 Ability: Competitive
 Level: 31
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dazzling Gleam
 - Hyper Voice
 - Protect
@@ -3538,6 +3580,7 @@ Level: 31
 Mimikyu @ Red Card
 Ability: Disguise
 Level: 33
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Claw
 - Shadow Sneak
 - Play Rough
@@ -3875,6 +3918,7 @@ Difficulty: Easy
 Komala
 Ability: Comatose
 Level: 36
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Return
 - Knock Off
 - Play Rough
@@ -3883,6 +3927,7 @@ Level: 36
 Dudunsparce
 Ability: Serene Grace
 Level: 36
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Throat Chop
 - Coil
@@ -3891,6 +3936,7 @@ Level: 36
 Noctowl
 Ability: Tinted Lens
 Level: 36
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 - Hyper Voice
 - Hypnosis
@@ -3899,6 +3945,7 @@ Level: 36
 Staraptor @ Sitrus Berry
 Ability: Intimidate
 Level: 37
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Facade
 - Dual Wingbeat
 - Close Combat
@@ -3943,6 +3990,7 @@ Difficulty: Easy
 Qwilfish
 Ability: Poison Point
 Level: 33
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aqua Tail
 - Barb Barrage
 - Toxic Spikes
@@ -3987,6 +4035,7 @@ Difficulty: Easy
 Chatot
 Ability: Big Pecks
 Level: 33
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Chatter
 - Uproar
 - Roost
@@ -4092,6 +4141,7 @@ Difficulty: Easy
 Pelipper
 Ability: Drizzle
 Level: 35
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Air Slash
 - U-Turn
@@ -4100,6 +4150,7 @@ Level: 35
 Perrserker
 Ability: Steely Spirit
 Level: 35
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Iron Head
 - Brick Break
@@ -4108,6 +4159,7 @@ Level: 35
 Eelektross
 Ability: Levitate
 Level: 37
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder
 - Grass Knot
 - Liquidation
@@ -4321,6 +4373,7 @@ Difficulty: Easy
 Simisage @ Occa Berry
 Ability: Overgrow
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Pledge
 - Giga Drain
 - Low Kick
@@ -4329,6 +4382,7 @@ Level: 39
 Serperior
 Ability: Contrary
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Pledge
 - Giga Drain
 - Light Screen
@@ -4337,6 +4391,7 @@ Level: 38
 Torterra
 Ability: Overgrow
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Pledge
 - Wood Hammer
 - High Horsepower
@@ -4462,6 +4517,7 @@ Difficulty: Easy
 Simisear @ Passho Berry
 Ability: Blaze
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
 - Flamethrower
 - Rock Slide
@@ -4470,6 +4526,7 @@ Level: 39
 Skeledirge
 Ability: Unaware
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
 - Flamethrower
 - Shadow Ball
@@ -4478,6 +4535,7 @@ Level: 38
 Emboar
 Ability: Reckless
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
 - Flare Blitz
 - Close Combat
@@ -4604,6 +4662,7 @@ Difficulty: Easy
 Simipour @ Rindo Berry
 Ability: Torrent
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pledge
 - Scald
 - Ice Beam
@@ -4612,6 +4671,7 @@ Level: 39
 Samurott
 Ability: Torrent
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pledge
 - Scald
 - Ice Beam
@@ -4620,6 +4680,7 @@ Level: 38
 Swampert
 Ability: Torrent
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pledge
 - Liquidation
 - High Horsepower
@@ -4836,6 +4897,7 @@ Difficulty: Easy
 Roserade
 Ability: Poison Point
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Dazzling Gleam
@@ -4844,6 +4906,7 @@ Level: 39
 Azumarill
 Ability: Huge Power
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - Play Rough
 - Drain Punch
@@ -4852,6 +4915,7 @@ Level: 39
 Gallade @ Lum Berry
 Ability: Sharpness
 Level: 41
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sacred Sword
 - Psycho Cut
 - Leaf Blade
@@ -5136,6 +5200,7 @@ Difficulty: Easy
 Mienshao
 Ability: Regenerator
 Level: 42
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Drain Punch
 - Knock Off
 - Ice Spinner
@@ -5144,6 +5209,7 @@ Level: 42
 Pawmot
 Ability: Iron Fist
 Level: 42
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Shock
 - Drain Punch
 - Ice Punch
@@ -5152,6 +5218,7 @@ Level: 42
 Infernape
 Ability: Iron Fist
 Level: 42
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Overheat
 - Brick Break
 - Grass Knot
@@ -5160,6 +5227,7 @@ Level: 42
 Medicham @ Muscle Band
 Ability: Pure Power
 Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Drain Punch
 - Psycho Cut
 - Ice Punch
@@ -5397,6 +5465,7 @@ Difficulty: Easy
 Vivillon
 Ability: Compound Eyes
 Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Bug Buzz
 - Hurricane
@@ -5405,6 +5474,7 @@ Level: 43
 Clawitzer
 Ability: Mega Launcher
 Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Aura Sphere
 - Dark Pulse
@@ -5413,22 +5483,16 @@ Level: 43
 Gogoat
 Ability: Grass Pelt
 Level: 43
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Horn Leech
 - High Horsepower
 - Rock Slide
 - Bulk Up
 
-Mamoswine
-Ability: Oblivious
-Level: 43
-- Earthquake
-- Ice Shard
-- Icicle Crash
-- Rock Slide
-
 Delphox @ Focus Sash
 Ability: Blaze
 Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Psyshock
 - Shadow Ball
@@ -5643,6 +5707,7 @@ Difficulty: Easy
 Pidgeot
 Ability: Big Pecks
 Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Return
 - U-Turn
@@ -5651,6 +5716,7 @@ Level: 45
 Arcanine
 Ability: Intimidate
 Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Extreme Speed
 - Play Rough
@@ -5659,6 +5725,7 @@ Level: 45
 Exeggutor
 Ability: Chlorophyll
 Level: 45
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Psychic
 - Sleep Powder
@@ -5667,6 +5734,7 @@ Level: 45
 Blastoise @ Sitrus Berry
 Ability: Torrent
 Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Blizzard
 - Flash Cannon
@@ -5935,6 +6003,7 @@ Difficulty: Easy
 Arbok
 Ability: Intimidate
 Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gunk Shot
 - Crunch
 - Earthquake
@@ -5943,6 +6012,7 @@ Level: 47
 Honchkrow
 Ability: Super Luck
 Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 - Drill Peck
 - Heat Wave
@@ -5951,6 +6021,7 @@ Level: 47
 Vileplume
 Ability: Effect Spore
 Level: 47
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Synthesis
@@ -5959,6 +6030,7 @@ Level: 47
 Mawile @ Mawilite
 Ability: Intimidate
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 - Iron Head
 - Fire Punch
@@ -6338,6 +6410,7 @@ Difficulty: Easy
 Pidgeot
 Ability: Tangled Feet
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Return
 - Tailwind
@@ -6346,6 +6419,7 @@ Level: 49
 Arcanine
 Ability: Intimidate
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Extreme Speed
 - Play Rough
@@ -6354,6 +6428,7 @@ Level: 49
 Exeggutor
 Ability: Chlorophyll
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Psychic
 - Sleep Powder
@@ -6362,6 +6437,7 @@ Level: 49
 Blastoise @ Mystic Water
 Ability: Torrent
 Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Muddy Water
 - Icy Wind
 - Flash Cannon
@@ -6507,6 +6583,7 @@ Difficulty: Easy
 Talonflame
 Ability: Flame Body
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
 - Dual Wingbeat
 - Will-O-Wisp
@@ -6515,6 +6592,7 @@ Level: 49
 Roserade
 Ability: Poison Point
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Dazzling Gleam
@@ -6523,6 +6601,7 @@ Level: 49
 Azumarill
 Ability: Huge Power
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - Play Rough
 - Ice Punch
@@ -6531,6 +6610,7 @@ Level: 49
 Gallade @ Clear Amulet
 Ability: Sharpness
 Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sacred Sword
 - Psycho Cut
 - Night Slash
@@ -6676,6 +6756,7 @@ Difficulty: Easy
 Vivillon
 Ability: Compound Eyes
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Rage Powder
 - Hurricane
@@ -6684,6 +6765,7 @@ Level: 49
 Clawitzer
 Ability: Mega Launcher
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Aura Sphere
 - Dark Pulse
@@ -6692,6 +6774,7 @@ Level: 49
 Gogoat
 Ability: Sap Sipper
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Horn Leech
 - High Horsepower
 - Rock Slide
@@ -6700,6 +6783,7 @@ Level: 49
 Delphox @ Focus Sash
 Ability: Blaze
 Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Psyshock
 - Shadow Ball
@@ -6848,6 +6932,7 @@ Difficulty: Easy
 Politoed
 Ability: Drizzle
 Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Weather Ball
 - Ice Beam
 - Earth Power
@@ -6856,6 +6941,7 @@ Level: 53
 Goodra
 Ability: Hydration
 Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Thunder
 - Sludge Bomb
@@ -6864,6 +6950,7 @@ Level: 53
 Heliolisk
 Ability: Dry Skin
 Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder
 - Hyper Voice
 - Grass Knot
@@ -6872,6 +6959,7 @@ Level: 53
 Archaludon @ Assault Vest
 Ability: Stamina
 Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Electro Shot
 - Dragon Pulse
 - Flash Cannon
@@ -7683,6 +7771,7 @@ Difficulty: Easy
 Weezing
 Ability: Levitate
 Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 - Will-O-Wisp
 - Pain Split
@@ -7691,6 +7780,7 @@ Level: 53
 Hypno
 Ability: Insomnia
 Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 - Psychic
 - Future Sight
@@ -7699,6 +7789,7 @@ Level: 53
 Jellicent
 Ability: Cursed Body
 Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Hex
 - Toxic
@@ -7707,6 +7798,7 @@ Level: 53
 Beedrill @ Beedrillite
 Ability: Sniper
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - U-Turn
 - Poison Jab
 - Drill Run
@@ -7852,6 +7944,7 @@ Difficulty: Easy
 Thievul (F)
 Ability: Unburden
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snarl
 - Dark Pulse
 - Grass Knot
@@ -7860,6 +7953,7 @@ Level: 55
 Nidoqueen
 Ability: Sheer Force
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 - Earth Power
 - Ice Beam
@@ -7868,6 +7962,7 @@ Level: 55
 Swoobat (F)
 Ability: Simple
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 - Psychic
 - Heat Wave
@@ -7876,6 +7971,7 @@ Level: 55
 Pyroar (M) @ Pyroarite
 Ability: Moxie
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Solar Beam
 - Flamethrower
@@ -8021,6 +8117,7 @@ Difficulty: Easy
 Torkoal
 Ability: Drought
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Solar Beam
 - Earth Power
@@ -8029,6 +8126,7 @@ Level: 55
 Victreebel
 Ability: Chlorophyll
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Power Whip
 - Sludge Bomb
 - Weather Ball
@@ -8037,6 +8135,7 @@ Level: 55
 Crustle
 Ability: Sturdy
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 - X-Scissor
 - Solar Blade
@@ -8045,6 +8144,7 @@ Level: 55
 Scovillain @ Scovillainite
 Ability: Chlorophyll
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Flamethrower
 - Leech Seed
@@ -8190,6 +8290,7 @@ Difficulty: Easy
 Pelipper
 Ability: Drizzle
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Hurricane
 - Wide Guard
@@ -8198,6 +8299,7 @@ Level: 56
 Perrserker
 Ability: Steely Spirit
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Iron Head
 - Close Combat
@@ -8206,6 +8308,7 @@ Level: 56
 Dragalge
 Ability: Adaptability
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 - Dragon Pulse
 - Scald
@@ -8214,6 +8317,7 @@ Level: 56
 Eelektross @ Eelektrossite
 Ability: Levitate
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder
 - Muddy Water
 - Giga Drain
@@ -8359,6 +8463,7 @@ Difficulty: Easy
 Crawdaunt
 Ability: Adaptability
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Knock Off
 - Crabhammer
 - Close Combat
@@ -8367,6 +8472,7 @@ Level: 56
 Armaldo
 Ability: Swift Swim
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 - X-Scissor
 - Aqua Tail
@@ -8375,6 +8481,7 @@ Level: 56
 Escavalier
 Ability: Overcoat
 Level: 56
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Megahorn
 - Iron Head
 - Drill Run
@@ -8383,6 +8490,7 @@ Level: 56
 Golisopod @ Golisopite
 Ability: Emergency Exit
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leech Life
 - Iron Head
 - Liquidation
@@ -8528,6 +8636,7 @@ Difficulty: Easy
 Purugly
 Ability: Defiant
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Fake Out
 - Double-Edge
 - Knock Off
@@ -8536,6 +8645,7 @@ Level: 57
 Bronzong
 Ability: Levitate
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Heavy Slam
 - Hypnosis
 - Gravity
@@ -8544,6 +8654,7 @@ Level: 57
 Gigalith
 Ability: Sand Stream
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Rock Slide
 - Stone Edge
 - Heavy Slam
@@ -8552,6 +8663,7 @@ Level: 57
 Sableye @ Sablenite
 Ability: Stall
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Dark Pulse
 - Recover
 - Calm Mind
@@ -8697,6 +8809,7 @@ Difficulty: Easy
 Aromatisse
 Ability: Aroma Veil
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Moonblast
 - Heal Pulse
 - Helping Hand
@@ -8705,22 +8818,25 @@ Level: 57
 Skuntank
 Ability: Aftermath
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Sucker Punch
 - Gunk Shot
 - Fire Blast
 - Play Rough
 
-Gastrodon
-Ability: Storm Drain
+Tangrowth
+Ability: Regenerator
 Level: 57
-- Muddy Water
-- Earth Power
-- Ice Beam
-- Sleep Talk
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+- Power Whip
+- Knock Off
+- Sludge Bomb
+- Focus Blast
 
 Slowbro @ Slowbronite
 Ability: Own Tempo
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Scald
 - Psyshock
 - Recover
@@ -8876,6 +8992,7 @@ Difficulty: Easy
 Scrafty
 Ability: Intimidate
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Knock Off
 - Drain Punch
 - Ice Punch
@@ -8884,6 +9001,7 @@ Level: 58
 Corviknight
 Ability: Mirror Armor
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Body Press
 - Iron Defense
@@ -8892,6 +9010,7 @@ Level: 58
 Inteleon
 Ability: Sniper
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snipe Shot
 - Ice Beam
 - Dark Pulse
@@ -8900,6 +9019,7 @@ Level: 58
 Decidueye
 Ability: Long Reach
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Spirit Shackle
 - Leaf Blade
 - Shadow Sneak
@@ -8908,6 +9028,7 @@ Level: 58
 Houndoom @ Houndoominite
 Ability: Flash Fire
 Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Dark Pulse
 - Heat Wave
@@ -9063,6 +9184,7 @@ Difficulty: Easy
 Gliscor
 Ability: Hyper Cutter
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - High Horsepower
 - Dual Wingbeat
 - Crabhammer
@@ -9071,6 +9193,7 @@ Level: 58
 Vileplume
 Ability: Effect Spore
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Dazzling Gleam
@@ -9079,15 +9202,16 @@ Level: 58
 Honchkrow
 Ability: Moxie
 Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Dark Pulse
 - Superpower
 - Tailwind
 
 Arbok
-Jolly Nature
 Ability: Intimidate
 Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gunk Shot
 - Knock Off
 - Stomping Tantrum
@@ -9096,6 +9220,7 @@ Level: 59
 Mawile @ Mawilite
 Ability: Intimidate
 Level: 59
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Play Rough
 - Iron Head
 - Rock Slide
@@ -9452,6 +9577,7 @@ Difficulty: Easy
 Talonflame
 Ability: Gale Wings
 Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Flare Blitz
 - Will-O-Wisp
@@ -9460,6 +9586,7 @@ Level: 64
 Roserade
 Ability: Technician
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Knot
 - Sludge Bomb
 - Sleep Powder
@@ -9468,6 +9595,7 @@ Level: 63
 Magnezone
 Ability: Analytic
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunderbolt
 - Flash Cannon
 - Volt Switch
@@ -9476,6 +9604,7 @@ Level: 63
 Azumarill
 Ability: Huge Power
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - Play Rough
 - Aqua Jet
@@ -9484,6 +9613,7 @@ Level: 63
 Gallade @ Galladite
 Ability: Sharpness
 Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Zen Headbutt
 - Knock Off
@@ -9642,6 +9772,7 @@ Difficulty: Easy
 Pidgeot
 Ability: Keen Eye
 Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Return
 - U-Turn
@@ -9650,6 +9781,7 @@ Level: 64
 Arcanine
 Ability: Intimidate
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Wild Charge
 - Close Combat
@@ -9658,6 +9790,7 @@ Level: 63
 Exeggutor
 Ability: Chlorophyll
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leaf Storm
 - Psyshock
 - Giga Drain
@@ -9666,6 +9799,7 @@ Level: 63
 Machamp
 Ability: No Guard
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dynamic Punch
 - Stone Edge
 - Knock Off
@@ -9674,6 +9808,7 @@ Level: 63
 Blastoise @ Blastoisinite
 Ability: Torrent
 Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shell Smash
 - Water Pulse
 - Dark Pulse
@@ -9832,6 +9967,7 @@ Difficulty: Easy
 Vivillon
 Ability: Compound Eyes
 Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Hurricane
 - Energy Ball
@@ -9840,6 +9976,7 @@ Level: 64
 Clawitzer
 Ability: Mega Launcher
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Dark Pulse
 - Aura Sphere
@@ -9848,6 +9985,7 @@ Level: 63
 Gogoat
 Ability: Sap Sipper
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Horn Leech
 - Earthquake
 - Rock Slide
@@ -9856,6 +9994,7 @@ Level: 63
 Mamoswine
 Ability: Thick Fat
 Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Icicle Crash
 - Ice Shard
@@ -9864,6 +10003,7 @@ Level: 63
 Delphox @ Delphoxite
 Ability: Blaze
 Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Psyshock
 - Dazzling Gleam
@@ -10342,6 +10482,7 @@ Difficulty: Easy
 Camerupt @ Cameruptite
 Ability: Solid Rock
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Earth Power
 - Solar Beam
@@ -10350,6 +10491,7 @@ Level: 69
 Venusaur
 Ability: Chlorophyll
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Weather Ball
@@ -10358,6 +10500,7 @@ Level: 67
 Hydreigon
 Ability: Levitate
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Draco Meteor
 - Dark Pulse
 - Fire Blast
@@ -10366,6 +10509,7 @@ Level: 67
 Conkeldurr
 Ability: Guts
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Drain Punch
 - Facade
 - Knock Off
@@ -10374,6 +10518,7 @@ Level: 67
 Groudon
 Ability: Drought
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Precipice Blades
 - Stone Edge
 - Heat Crash
@@ -10532,6 +10677,7 @@ Difficulty: Easy
 Sharpedo @ Sharpedonite
 Ability: Speed Boost
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Liquidation
 - Ice Fang
@@ -10540,6 +10686,7 @@ Level: 69
 Overqwil
 Ability: Swift Swim
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gunk Shot
 - Crunch
 - Liquidation
@@ -10548,6 +10695,7 @@ Level: 67
 Kilowattrel
 Ability: Volt Absorb
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder
 - Hurricane
 - Weather Ball
@@ -10556,6 +10704,7 @@ Level: 67
 Dhelmise
 Ability: Steelworker
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Power Whip
 - Poltergeist
 - Liquidation
@@ -10564,6 +10713,7 @@ Level: 67
 Kyogre
 Ability: Drizzle
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Origin Pulse
 - Thunder
 - Ice Beam
@@ -10725,6 +10875,7 @@ Difficulty: Easy
 Musharna
 Ability: Telepathy
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Hypnosis
 - Psychic
 - Gravity
@@ -10733,6 +10884,7 @@ Level: 67
 Golem-Alola
 Ability: Galvanize
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Explosion
 - Facade
 - Stone Edge
@@ -10741,6 +10893,7 @@ Level: 67
 Flapple
 Ability: Hustle
 Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Grav Apple
 - Dragon Rush
 - Facade
@@ -10749,6 +10902,7 @@ Level: 67
 Dialga
 Ability: Telepathy
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roar of Time
 - Flash Cannon
 - Focus Blast
@@ -10757,6 +10911,7 @@ Level: 69
 Palkia
 Ability: Telepathy
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Spacial Rend
 - Surf
 - Focus Blast
@@ -10845,6 +11000,7 @@ Difficulty: Easy
 Tyranitar
 Ability: Sand Stream
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stealth Rock
 - Stone Edge
 - Knock Off
@@ -10853,6 +11009,7 @@ Level: 69
 Rhyperior
 Ability: Solid Rock
 Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 - Earthquake
 - Temper Flare
@@ -10861,6 +11018,7 @@ Level: 68
 Gholdengo
 Ability: Good as Gold
 Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Make It Rain
 - Shadow Ball
 - Dazzling Gleam
@@ -10869,6 +11027,7 @@ Level: 68
 Kingambit
 Ability: Supreme Overlord
 Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Kowtow Cleave
 - Iron Head
 - Sucker Punch
@@ -10877,6 +11036,7 @@ Level: 68
 Kangaskhan @ Kangaskhanite
 Ability: Inner Focus
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Body Slam
 - Power-Up Punch
@@ -11096,6 +11256,7 @@ Difficulty: Easy
 Whimsicott
 Ability: Prankster
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tailwind
 - Encore
 - Giga Drain
@@ -11104,6 +11265,7 @@ Level: 69
 Mimikyu
 Ability: Disguise
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 - Shadow Claw
 - Play Rough
@@ -11112,6 +11274,7 @@ Level: 69
 Slurpuff
 Ability: Unburden
 Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Belly Drum
 - Play Rough
 - Drain Punch
@@ -11120,6 +11283,7 @@ Level: 69
 Wigglytuff
 Ability: Competitive
 Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Voice
 - Dazzling Gleam
 - Light Screen
@@ -11128,6 +11292,7 @@ Level: 70
 Excadrill @ Excadrite
 Ability: Sand Force
 Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Iron Head
 - Rock Slide
@@ -11286,6 +11451,7 @@ Difficulty: Easy
 Glimmora
 Ability: Toxic Debris
 Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stealth Rock
 - Mortal Spin
 - Power Gem
@@ -11294,6 +11460,7 @@ Level: 70
 Crobat
 Ability: Inner Focus
 Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Heat Wave
 - Giga Drain
@@ -11302,6 +11469,7 @@ Level: 70
 Muk-Alola
 Ability: Poison Touch
 Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Gunk Shot
 - Knock Off
 - Pursuit
@@ -11310,6 +11478,7 @@ Level: 70
 Salazzle
 Ability: Corrosion
 Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Sludge Bomb
 - Toxic
@@ -11318,6 +11487,7 @@ Level: 71
 Greninja @ Greninjite
 Ability: Protean
 Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Dark Pulse
 - Sludge Wave
@@ -11476,6 +11646,7 @@ Difficulty: Easy
 Darmanitan-Galar
 Ability: Gorilla Tactics
 Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Icicle Crash
 - Flare Blitz
 - Earthquake
@@ -11484,6 +11655,7 @@ Level: 71
 Baxcalibur
 Ability: Ice Body
 Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Glaive Rush
 - Icicle Crash
 - Earthquake
@@ -11492,6 +11664,7 @@ Level: 71
 Slowking-Galar
 Ability: Regenerator
 Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Chilly Reception
 - Sludge Bomb
 - Future Sight
@@ -11500,6 +11673,7 @@ Level: 71
 Walrein
 Ability: Ice Body
 Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Blizzard
 - Super Fang
@@ -11508,6 +11682,7 @@ Level: 72
 Froslass @ Froslassite
 Ability: Snow Cloak
 Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blizzard
 - Shadow Ball
 - Thunderbolt
@@ -11666,6 +11841,7 @@ Difficulty: Easy
 Meowscarada
 Ability: Protean
 Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Knock Off
 - Flower Trick
 - Triple Axel
@@ -11674,6 +11850,7 @@ Level: 72
 Aegislash
 Ability: Stance Change
 Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - King's Shield
 - Shadow Ball
 - Shadow Sneak
@@ -11682,6 +11859,7 @@ Level: 72
 Basculegion
 Ability: Adaptability
 Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Last Respects
 - Wave Crash
 - Flip Turn
@@ -11690,6 +11868,7 @@ Level: 72
 Mismagius
 Ability: Levitate
 Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Dazzling Gleam
 - Psychic Noise
@@ -11698,6 +11877,7 @@ Level: 73
 Chandelure @ Chandelurite
 Ability: Infiltrator
 Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Flamethrower
 - Energy Ball
@@ -11856,6 +12036,7 @@ Difficulty: Easy
 Spiritomb
 Ability: Pressure
 Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Foul Play
 - Hex
 - Pain Split
@@ -11864,6 +12045,7 @@ Level: 75
 Milotic
 Ability: Marvel Scale
 Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Scald
 - Ice Beam
 - Recover
@@ -11872,6 +12054,7 @@ Level: 75
 Togekiss
 Ability: Serene Grace
 Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
 - Dazzling Gleam
 - Aura Sphere
@@ -11880,6 +12063,7 @@ Level: 75
 Volcarona
 Ability: Flame Body
 Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fiery Dance
 - Bug Buzz
 - Giga Drain
@@ -11888,6 +12072,7 @@ Level: 75
 Lucario
 Ability: Inner Focus
 Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Meteor Mash
 - Extreme Speed
@@ -11896,6 +12081,7 @@ Level: 76
 Garchomp @ Garchompite
 Ability: Rough Skin
 Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Earthquake
 - Poison Jab

@@ -160,6 +160,7 @@ Difficulty: Easy
 Simisage @ Occa Berry
 Ability: Overgrow
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Pledge
 - Giga Drain
 - Low Kick
@@ -168,6 +169,7 @@ Level: 39
 Serperior
 Ability: Contrary
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Pledge
 - Giga Drain
 - Light Screen
@@ -176,6 +178,7 @@ Level: 38
 Torterra
 Ability: Overgrow
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Grass Pledge
 - Wood Hammer
 - High Horsepower
@@ -298,6 +301,7 @@ Difficulty: Easy
 Simisear @ Passho Berry
 Ability: Blaze
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
 - Flamethrower
 - Rock Slide
@@ -306,6 +310,7 @@ Level: 39
 Skeledirge
 Ability: Unaware
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
 - Flamethrower
 - Shadow Ball
@@ -314,6 +319,7 @@ Level: 38
 Emboar
 Ability: Reckless
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
 - Flare Blitz
 - Close Combat
@@ -436,6 +442,7 @@ Difficulty: Easy
 Simipour @ Rindo Berry
 Ability: Torrent
 Level: 39
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pledge
 - Scald
 - Ice Beam
@@ -444,6 +451,7 @@ Level: 39
 Samurott
 Ability: Torrent
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pledge
 - Scald
 - Ice Beam
@@ -452,6 +460,7 @@ Level: 38
 Swampert
 Ability: Torrent
 Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pledge
 - Liquidation
 - High Horsepower
@@ -594,6 +603,7 @@ Difficulty: Easy
 Pidgeot
 Ability: Tangled Feet
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Return
 - Tailwind
@@ -602,6 +612,7 @@ Level: 49
 Arcanine
 Ability: Intimidate
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Extreme Speed
 - Play Rough
@@ -610,6 +621,7 @@ Level: 49
 Exeggutor
 Ability: Chlorophyll
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Psychic
 - Sleep Powder
@@ -618,6 +630,7 @@ Level: 49
 Blastoise @ Mystic Water
 Ability: Torrent
 Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Muddy Water
 - Icy Wind
 - Flash Cannon
@@ -760,6 +773,7 @@ Difficulty: Easy
 Talonflame
 Ability: Flame Body
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
 - Dual Wingbeat
 - Will-O-Wisp
@@ -768,6 +782,7 @@ Level: 49
 Roserade
 Ability: Poison Point
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Dazzling Gleam
@@ -776,6 +791,7 @@ Level: 49
 Azumarill
 Ability: Huge Power
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - Play Rough
 - Ice Punch
@@ -784,6 +800,7 @@ Level: 49
 Gallade @ Clear Amulet
 Ability: Sharpness
 Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sacred Sword
 - Psycho Cut
 - Night Slash
@@ -926,6 +943,7 @@ Difficulty: Easy
 Vivillon
 Ability: Compound Eyes
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Rage Powder
 - Hurricane
@@ -934,6 +952,7 @@ Level: 49
 Clawitzer
 Ability: Mega Launcher
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Aura Sphere
 - Dark Pulse
@@ -942,6 +961,7 @@ Level: 49
 Gogoat
 Ability: Sap Sipper
 Level: 49
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Horn Leech
 - High Horsepower
 - Rock Slide
@@ -950,6 +970,7 @@ Level: 49
 Delphox @ Focus Sash
 Ability: Blaze
 Level: 51
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Psyshock
 - Shadow Ball
@@ -1034,6 +1055,7 @@ Difficulty: Easy
 Pidgeot
 Ability: Keen Eye
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brave Bird
 - Return
 - Tailwind
@@ -1042,6 +1064,7 @@ Level: 55
 Arcanine
 Ability: Intimidate
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Extreme Speed
 - Wild Charge
@@ -1050,6 +1073,7 @@ Level: 55
 Exeggutor
 Ability: Chlorophyll
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Psychic
 - Sleep Powder
@@ -1058,6 +1082,7 @@ Level: 55
 Machamp
 Ability: No Guard
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dynamic Punch
 - Knock Off
 - Poison Jab
@@ -1066,6 +1091,7 @@ Level: 55
 Blastoise @ Blastoisinite
 Ability: Torrent
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Spout
 - Water Pulse
 - Ice Beam
@@ -1150,6 +1176,7 @@ Difficulty: Easy
 Talonflame
 Ability: Flame Body
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Brave Bird
 - Will-O-Wisp
@@ -1158,6 +1185,7 @@ Level: 55
 Roserade
 Ability: Poison Point
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Sludge Bomb
 - Dazzling Gleam
@@ -1166,6 +1194,7 @@ Level: 55
 Azumarill
 Ability: Huge Power
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - Play Rough
 - Ice Punch
@@ -1174,6 +1203,7 @@ Level: 55
 Magnezone
 Ability: Sturdy
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Volt Switch
 - Flash Cannon
 - Thunderbolt
@@ -1182,6 +1212,7 @@ Level: 55
 Gallade @ Galladite
 Ability: Sharpness
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Zen Headbutt
 - Knock Off
@@ -1266,6 +1297,7 @@ Difficulty: Easy
 Vivillon
 Ability: Compound Eyes
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Rage Powder
 - Hurricane
@@ -1274,6 +1306,7 @@ Level: 55
 Clawitzer
 Ability: Mega Launcher
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
 - Aura Sphere
 - Dark Pulse
@@ -1282,6 +1315,7 @@ Level: 55
 Gogoat
 Ability: Sap Sipper
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Horn Leech
 - High Horsepower
 - Rock Slide
@@ -1290,6 +1324,7 @@ Level: 55
 Mamoswine
 Ability: Thick Fat
 Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - High Horsepower
 - Ice Shard
 - Icicle Crash
@@ -1299,6 +1334,7 @@ Delphox @ Delphoxite
 Timid Nature
 Ability: Blaze
 Level: 57
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Psyshock
 - Shadow Ball

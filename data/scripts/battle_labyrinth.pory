@@ -1249,6 +1249,8 @@ script EventScript_Notes_Boss1 {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_PROTON_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_PROTON_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_PROTON)
 			}
@@ -1323,6 +1325,8 @@ script EventScript_Notes_Boss2 {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_MAGMA)
 			}
@@ -1360,6 +1364,8 @@ script EventScript_Notes_Boss3 {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_AQUA)
 			}
@@ -1397,6 +1403,8 @@ script EventScript_Notes_Boss4 {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_GALACTIC)
 			}

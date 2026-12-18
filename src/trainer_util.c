@@ -135,7 +135,7 @@ u8 GetRegularTrainerMonLevel(void)
 u8 GetBossTrainerMonLevel(u8 trainerMonlvl)
 {
     u8 level;
-    if (trainerMonlvl >= 5)
+    if (trainerMonlvl > 3)
         level = trainerMonlvl; // normal case
     else
     {
