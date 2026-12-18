@@ -1102,6 +1102,8 @@ script EventScript_Notes_Boss1 {
 		case 6:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_6_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_6_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_6)
 			}
@@ -1121,6 +1123,8 @@ script EventScript_Notes_Boss1 {
 		case 10:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_10_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_10_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_10)
 			}
@@ -1133,6 +1137,8 @@ script EventScript_Notes_Boss1 {
 		case 12:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_12_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_12_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_12)
 			}
@@ -1140,6 +1146,8 @@ script EventScript_Notes_Boss1 {
 		case 14:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_13_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_13_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_13)
 			}
@@ -1152,6 +1160,8 @@ script EventScript_Notes_Boss1 {
 		case 16:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_16_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_16_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_16)
 			}
@@ -1228,6 +1238,8 @@ script EventScript_Notes_Boss1 {
 		case 32:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_WALLY_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_32_WALLY_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_WALLY)
 			}
@@ -1237,6 +1249,8 @@ script EventScript_Notes_Boss1 {
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY)
 			}
@@ -1256,6 +1270,8 @@ script EventScript_Notes_Boss2 {
 		case 14:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_14_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_14_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_14)
 			}
@@ -1263,6 +1279,8 @@ script EventScript_Notes_Boss2 {
 		case 19:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_19_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_19_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_19)
 			}
@@ -1290,6 +1308,8 @@ script EventScript_Notes_Boss2 {
 		case 32:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_32_BLUE)
 			}
@@ -1297,12 +1317,16 @@ script EventScript_Notes_Boss2 {
 		case 34:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_MAXIE)
 			}
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
 			}
@@ -1321,6 +1345,8 @@ script EventScript_Notes_Boss3 {
 		case 32:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_31_SERENA_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_31_SERENA_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_31_SERENA)
 			}
@@ -1328,12 +1354,16 @@ script EventScript_Notes_Boss3 {
 		case 34:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_ARCHIE_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_34_ARCHIE_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_ARCHIE)
 			}
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
 			}
@@ -1352,12 +1382,16 @@ script EventScript_Notes_Boss4 {
 		case 34:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_CYRUS_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_34_CYRUS_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_CYRUS)
 			}
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL)
 			}
@@ -1369,6 +1403,8 @@ script EventScript_Notes_Boss5 {
 		case 30:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_30_ROCKET)
 			}
@@ -1376,6 +1412,8 @@ script EventScript_Notes_Boss5 {
 		case 34:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_GIOVANNI_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BOSS_34_GIOVANNI_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BOSS_34_GIOVANNI)
 			}

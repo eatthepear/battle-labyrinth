@@ -134,14 +134,18 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
         if (trainerMon->lvl >= 5)
             level = trainerMon->lvl; // normal case
         else
+        {
             level = GetCurrentLevelCap() - trainerMon->lvl; // if trainerMon->lvl < 5 but nonzero, then it's used as a modifier of the level cap, for level scaling
+            if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
+                level -= 1;
+        }
     }
     else
     {
         level = GetEndlessCandyLevelCap() - 2;
+        if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
+            level -= 1;
     }
-    if (GetCurrentDifficultyLevel() == DIFFICULTY_EASY)
-        level -= 1;
 
     u8 nature = trainerMon->nature ? trainerMon->nature : (LocalRandom32(&trainer->localRngState) % 5) * 6; // all the neutral natures are multiples of 6
     if (trainerMon->gender == TRAINER_MON_RANDOM_GENDER)

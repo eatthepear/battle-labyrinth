@@ -188,6 +188,28 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ember
 - Scratch
 
+=== TRAINER_PBL_CORI_BOSS_1_GRASS_STARTER ===
+Name: Cori
+Class: Rising Star
+Pic: School Kid F
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Panpour
+Ability: Gluttony
+Level: 4
+- Water Gun
+- Scratch
+
+Pansear
+Ability: Gluttony
+Level: 
+- Ember
+- Scratch
+
 === TRAINER_PBL_CORI_BOSS_1_FIRE_STARTER ===
 Name: Cori
 Class: Rising Star
@@ -248,6 +270,28 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Gun
 - Scratch
 
+=== TRAINER_PBL_CORI_BOSS_1_FIRE_STARTER ===
+Name: Cori
+Class: Rising Star
+Pic: School Kid F
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Pansage
+Ability: Gluttony
+Level: 4
+- Leafage
+- Scratch
+
+Panpour
+Ability: Gluttony
+Level: 6
+- Water Gun
+- Scratch
+
 === TRAINER_PBL_CORI_BOSS_1_WATER_STARTER ===
 Name: Cori
 Class: Rising Star
@@ -305,6 +349,28 @@ Jolly Nature
 Ability: Gluttony
 Level: 7
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leafage
+- Scratch
+
+=== TRAINER_PBL_CORI_BOSS_1_WATER_STARTER ===
+Name: Cori
+Class: Rising Star
+Pic: School Kid F
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Pansear
+Ability: Gluttony
+Level: 4
+- Ember
+- Scratch
+
+Pansage
+Ability: Gluttony
+Level: 6
 - Leafage
 - Scratch
 
@@ -384,6 +450,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Pidgey @ Oran Berry
 Naive Nature
@@ -443,6 +510,28 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Gun
 - Rock Smash
 - Withdraw
+- Tackle
+
+=== TRAINER_PBL_BLUE_BOSS_2 ===
+Name: Blue
+Class: Rival
+Pic: Rival Early Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Pidgey
+Ability: Keen Eye
+Level: 6
+- Gust
+- Tackle
+
+Squirtle
+Ability: Torrent
+Level: 8
+- Water Gun
 - Tackle
 
 === TRAINER_PBL_JEMMA ===
@@ -594,6 +683,32 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Talk
 - Thunder Wave
 
+=== TRAINER_PBL_GRANT_BOSS_3 ===
+Name: Grant
+Class: Leader
+Pic: Grant
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Tyrunt
+Ability: Strong Jaw
+Level: 9
+- Rock Throw
+- Tackle
+- Tail Whip
+- Scary Face
+
+Amaura @ Oran Berry
+Ability: Refrigerate
+Level: 10
+- Rock Throw
+- Powder Snow
+- Growl
+- Thunder Wave
+
 === TRAINER_PBL_RALPH ===
 Name: Ralph
 Class: Youngster
@@ -710,6 +825,7 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
+Difficulty: Normal
 
 Koffing @ Oran Berry
 Sassy Nature
@@ -769,6 +885,32 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Twineedle
 - Venoshock
 - Fury Attack
+- Thief
+
+=== TRAINER_PBL_PROTON_BOSS_4 ===
+Name: Proton
+Class: Rainbow Rocket Executive
+Pic: Proton
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Blue
+Difficulty: Easy
+
+Koffing
+Ability: Levitate
+Level: 12
+- Poison Gas
+- Venom Drench
+- Venoshock
+- Thief
+
+Drowzee
+Ability: Insomnia
+Level: 10
+- Poison Gas
+- Confusion
+- Headbutt
 - Thief
 
 === TRAINER_PBL_REBECCA ===
@@ -884,6 +1026,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
+Difficulty: Normal
 
 Spoink @ Wise Glasses
 Timid Nature
@@ -965,6 +1108,40 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 - Moonlight
 
+=== TRAINER_PBL_LIZA_BOSS_5 ===
+Name: Liza
+Class: Leader
+Pic: Liza
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Spoink
+Ability: Thick Fat
+Level: 14
+- Confusion
+- Night Shade
+- Light Screen
+- Reflect
+
+Baltoy
+Ability: Levitate
+Level: 14
+- Confusion
+- Bulldoze
+- Light Screen
+- Reflect
+
+Lunatone @ Sitrus Berry
+Ability: Levitate
+Level: 15
+- Rock Tomb
+- Confusion
+- Hypnosis
+- Moonlight
+
 === TRAINER_PBL_MELANIE ===
 Name: Melanie
 Class: Picnicker
@@ -1016,12 +1193,48 @@ Pic: Tuber F
 Music: Girl
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Finneon
 Modest Nature
 Ability: Swift Swim
 Level: 15
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Gust
+- Attract
+
+=== TRAINER_PBL_MINA_BOSS_6 ===
+Name: Mina
+Class: Tuber F
+Pic: Tuber F
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Starting Status: Weather Rain
+Difficulty: Brutal
+
+Finneon
+Modest Nature
+Ability: Swift Swim
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Gust
+- Attract
+
+=== TRAINER_PBL_MINA_BOSS_6 ===
+Name: Mina
+Class: Tuber F
+Pic: Tuber F
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Finneon
+Ability: Swift Swim
+Level: 14
 - Water Pulse
 - Gust
 - Attract
@@ -1033,12 +1246,48 @@ Pic: Tuber M
 Music: Girl
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Pyukumuku
 Calm Nature
 Ability: Innards Out
 Level: 16
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Counter
+- Mirror Coat
+- Block
+
+=== TRAINER_PBL_ZACK_BOSS_6 ===
+Name: Zack
+Class: Tuber M
+Pic: Tuber M
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Starting Status: Weather Rain
+Difficulty: Brutal
+
+Pyukumuku
+Calm Nature
+Ability: Innards Out
+Level: 16
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Counter
+- Mirror Coat
+- Block
+
+=== TRAINER_PBL_ZACK_BOSS_6 ===
+Name: Zack
+Class: Tuber M
+Pic: Tuber M
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Pyukumuku
+Ability: Innards Out
+Level: 15
 - Counter
 - Mirror Coat
 - Block
@@ -1050,6 +1299,7 @@ Pic: Swimmer F
 Music: Swimmer
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Goldeen
 Naughty Nature
@@ -1074,6 +1324,66 @@ Modest Nature
 Ability: Regenerator
 Level: 17
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bubble Beam
+- Ancient Power
+- Icy Wind
+
+=== TRAINER_PBL_COBY_BOSS_6 ===
+Name: Coby
+Class: Swimmer F
+Pic: Swimmer F
+Music: Swimmer
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Starting Status: Weather Rain
+Difficulty: Brutal
+
+Goldeen
+Naughty Nature
+Ability: Swift Swim
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Horn Attack
+- Peck
+
+Barboach
+Calm Nature
+Ability: Hydration
+Level: 15
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Water Pulse
+- Mud Bomb
+- Rest
+
+Corsola
+Modest Nature
+Ability: Regenerator
+Level: 17
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bubble Beam
+- Ancient Power
+- Icy Wind
+
+=== TRAINER_PBL_COBY_BOSS_6 ===
+Name: Coby
+Class: Swimmer F
+Pic: Swimmer F
+Music: Swimmer
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Goldeen
+Ability: Swift Swim
+Level: 14
+- Water Pulse
+- Horn Attack
+- Peck
+
+Corsola
+Ability: Regenerator
+Level: 16
 - Bubble Beam
 - Ancient Power
 - Icy Wind
@@ -1210,6 +1520,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Roselia @ Chesto Berry
 Timid Nature
@@ -1291,6 +1602,40 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shock Wave
 - Icy Wind
 
+=== TRAINER_PBL_WALLY_BOSS_7 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Roselia
+Ability: Poison Point
+Level: 17
+- Magical Leaf
+- Venoshock
+- Swift
+- Synthesis
+
+Fletchinder
+Ability: Flame Body
+Level: 17
+- Aerial Ace
+- Ember
+- Steel Wing
+- Natural Gift
+
+Ralts @ Sitrus Berry
+Ability: Trace
+Level: 19
+- Psybeam
+- Draining Kiss
+- Shock Wave
+- Icy Wind
+
 === TRAINER_PBL_GALACTIC_GRUNT_8C_1 ===
 Name: Grunt
 Class: Galactic
@@ -1339,6 +1684,7 @@ Music: Galactic
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Roggenrola @ Hard Stone
 Adamant Nature
@@ -1415,6 +1761,40 @@ Jolly Nature
 Ability: Thick Fat
 Level: 21
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Facade
+- Thief
+- Slack Off
+
+=== TRAINER_PBL_MARS_BOSS_8 ===
+Name: Mars
+Class: Galactic Commander
+Pic: Mars
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Roggenrola
+Ability: Sturdy
+Level: 18
+- Rock Blast
+- Bulldoze
+- Sleep Talk
+- Stealth Rock
+
+Bronzor
+Ability: Levitate
+Level: 18
+- Psywave
+- Rest
+- Sleep Talk
+- Hypnosis
+
+Purugly @ Sitrus Berry
+Ability: Thick Fat
+Level: 20
 - Fake Out
 - Facade
 - Thief
@@ -1517,12 +1897,29 @@ Pic: Camper
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Squawkabilly
 Hasty Nature
 Ability: Intimidate
 Level: 21
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aerial Ace
+- Fury Attack
+- Roost
+
+=== TRAINER_PBL_ARI_BOSS_9 ===
+Name: Ari
+Class: Winstrate
+Pic: Camper
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Squawkabilly
+Ability: Intimidate
+Level: 20
 - Aerial Ace
 - Fury Attack
 - Roost
@@ -1534,12 +1931,29 @@ Pic: Picnicker
 Music: Girl
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Carnivine
 Relaxed Nature
 Ability: Levitate
 Level: 22
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Tornado
+- Bite
+- Sleep Powder
+
+=== TRAINER_PBL_BERTHA_BOSS_9 ===
+Name: Bertha
+Class: Winstrate
+Pic: Picnicker
+Music: Girl
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Carnivine
+Ability: Levitate
+Level: 21
 - Leaf Tornado
 - Bite
 - Sleep Powder
@@ -1551,6 +1965,7 @@ Pic: Pokefan F
 Music: Twins
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Wailmer
 Relaxed Nature
@@ -1588,6 +2003,22 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Icy Wind
 - Aqua Ring
 
+=== TRAINER_PBL_CASSANDRA_BOSS_9 ===
+Name: Cassandra
+Class: Winstrate
+Pic: Pokefan F
+Music: Twins
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Wailmer
+Ability: Oblivious
+Level: 21
+- Water Pulse
+- Bounce
+- Protect
+
 === TRAINER_PBL_DOMINIC_BOSS_9 ===
 Name: Dominic
 Class: Winstrate
@@ -1595,12 +2026,29 @@ Pic: Pokefan M
 Music: Twins
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
+Difficulty: Normal
 
 Morpeko
 Jolly Nature
 Ability: Hunger Switch
-Level: 22
+Level: 23
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spark
+- Bite
+- Fake Out
+
+=== TRAINER_PBL_DOMINIC_BOSS_9 ===
+Name: Dominic
+Class: Winstrate
+Pic: Pokefan M
+Music: Twins
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Difficulty: Easy
+
+Morpeko
+Ability: Hunger Switch
+Level: 22
 - Spark
 - Bite
 - Fake Out
@@ -1679,6 +2127,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
+Difficulty: Normal
 
 Cufant @ Air Balloon
 Careful Nature
@@ -1775,6 +2224,40 @@ Sassy Nature
 Ability: Sturdy
 Level: 25
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Iron Tail
+- Bulldoze
+- Rock Tomb
+- Thunder Fang
+
+=== TRAINER_PBL_JASMINE_BOSS_10 ===
+Name: Jasmine
+Class: Leader
+Pic: Jasmine
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Cufant
+Ability: Sheer Force
+Level: 23
+- Stealth Rock
+- Iron Head
+- Rock Tomb
+- Bulldoze
+
+Togedemaru
+Ability: Iron Barbs
+Level: 23
+- Fake Out
+- U-Turn
+- Spark
+- Iron Tail
+
+Steelix @ Sitrus Berry
+Ability: Sturdy
+Level: 24
 - Iron Tail
 - Bulldoze
 - Rock Tomb
@@ -1901,6 +2384,7 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
+Difficulty: Normal
 
 Scraggy @ Eviolite
 Careful Nature
@@ -1977,6 +2461,40 @@ Hasty Nature
 Ability: Unnerve
 Level: 26
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Burning Jealousy
+- Thunder Fang
+- Scorching Sands
+
+=== TRAINER_PBL_ARCHER_BOSS_11 ===
+Name: Archer
+Class: Rainbow Rocket Executive
+Pic: Archer
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Blue
+Difficulty: Easy
+
+Scraggy
+Ability: Intimidate
+Level: 23
+- Drain Punch
+- Feint Attack
+- Fake Out
+- Swagger
+
+Dartrix
+Ability: Long Reach
+Level: 23
+- Razor Leaf
+- Pluck
+- Shadow Sneak
+- Swagger
+
+Houndoom @ Sitrus Berry
+Ability: Unnerve
+Level: 25
 - Crunch
 - Burning Jealousy
 - Thunder Fang
@@ -2080,6 +2598,7 @@ Double Battle: No
 Party Size: 4
 Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_INVER
+Difficulty: Normal
 
 === TRAINER_PBL_INVER_BOSS_12 ===
 Name: Inver
@@ -2088,10 +2607,22 @@ Pic: Psychic M
 Music: Intense
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
-Difficulty: Brutal
 Party Size: 5
 Pool Rules: Unique Types
 Copy Pool: TRAINER_POOL_INVER
+Difficulty: Brutal
+
+=== TRAINER_PBL_INVER_BOSS_12 ===
+Name: Inver
+Class: Proprietor
+Pic: Psychic M
+Music: Intense
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Party Size: 3
+Pool Rules: Unique Types
+Copy Pool: TRAINER_POOL_INVER
+Difficulty: Easy
 
 === TRAINER_PBL_VIOLET ===
 Name: Paige
@@ -2167,6 +2698,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Braixen @ Eviolite
 Timid Nature
@@ -2263,6 +2795,40 @@ Jolly Nature
 Ability: Sap Sipper
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Horn Leech
+- Rock Slide
+- Stomping Tantrum
+- Bulk Up
+
+=== TRAINER_PBL_SERENA_BOSS_13 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Braixen
+Ability: Blaze
+Level: 29
+- Burning Jealousy
+- Psyshock
+- Scorching Sands
+- Will-O-Wisp
+
+Vivillon
+Ability: Compound Eyes
+Level: 29
+- Air Slash
+- Bug Buzz
+- Draining Kiss
+- Sleep Powder
+
+Gogoat @ Lum Berry
+Ability: Sap Sipper
+Level: 31
 - Horn Leech
 - Rock Slide
 - Stomping Tantrum
@@ -2487,6 +3053,40 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Fang
 - Work Up
 
+=== TRAINER_PBL_COURTNEY_BOSS_14 ===
+Name: Courtney
+Class: Magma Admin
+Pic: Magma Admin F
+Music: Magma
+Double Battle: No
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+				
+Thievul (F)
+Ability: Stakeout
+Level: 29
+- Dark Pulse
+- Burning Jealousy
+- U-Turn
+- Attract
+
+Swoobat (F)
+Ability: Unaware
+Level: 29
+- Psychic
+- Air Slash
+- Giga Drain
+- Attract
+
+Pyroar (M) @ Sitrus Berry
+Ability: Unnerve
+Level: 31
+- Flamethrower
+- Hyper Voice
+- Thunder Fang
+- Work Up
+
 === TRAINER_PBL_DECLAN_OPTIONAL_6 ===
 Name: Declan
 Class: Aspiring Leader
@@ -2629,6 +3229,7 @@ Music: Galactic
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Tangela @ Eviolite
 Sassy Nature
@@ -2730,6 +3331,40 @@ Level: 34
 - Flamethrower
 - Play Rough
 
+=== TRAINER_PBL_JUPITER_BOSS_16 ===
+Name: Jupiter
+Class: Galactic Commander
+Pic: Jupiter
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Tangela
+Ability: Regenerator
+Level: 31
+- Giga Drain
+- Knock Off
+- Sludge Bomb
+- Sleep Powder
+
+Gastrodon
+Ability: Storm Drain
+Level: 31
+- Scald
+- Mud Shot
+- Icy Wind
+- Recover
+
+Skuntank @ Sitrus Berry
+Ability: Aftermath
+Level: 33
+- Night Slash
+- Poison Jab
+- Flamethrower
+- Play Rough
+
 === TRAINER_PBL_CHARLES_OPTIONAL_12 ===
 Name: Charles
 Class: Aspiring Leader
@@ -2796,6 +3431,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Slurpuff @ Sitrus Berry
 Ability: Unburden
@@ -2896,6 +3532,48 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Head
 - Rock Slide
 - Swords Dance
+
+=== TRAINER_PBL_LACEY_BOSS_17 ===
+Name: Lacey?
+Class: Pkmn Trainer 2
+Pic: Lacey
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Slurpuff
+Ability: Unburden
+Level: 31
+- Protect
+- Endeavor
+- Dazzling Gleam
+- Misty Explosion
+
+Whimsicott
+Ability: Infiltrator
+Level: 31
+- Protect
+- U-Turn
+- Moonblast
+- Giga Drain
+
+Wigglytuff
+Ability: Competitive
+Level: 31
+- Dazzling Gleam
+- Hyper Voice
+- Protect
+- Water Pulse
+
+Mimikyu @ Red Card
+Ability: Disguise
+Level: 33
+- Shadow Claw
+- Shadow Sneak
+- Play Rough
+- Drain Punch
 
 === TRAINER_PBL_DORIS ===
 Name: Doris
@@ -3114,6 +3792,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
+Difficulty: Normal
 
 Komala @ Chople Berry
 Adamant Nature
@@ -3215,12 +3894,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Close Combat
 - Roost
 
+=== TRAINER_PBL_LARRY_BOSS_18 ===
+Name: Larry
+Class: Leader
+Pic: Larry
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Komala
+Ability: Comatose
+Level: 36
+- Return
+- Knock Off
+- Play Rough
+- Brick Break
+
+Dudunsparce
+Ability: Serene Grace
+Level: 36
+- Body Slam
+- Throat Chop
+- Coil
+- Roost
+
+Noctowl
+Ability: Tinted Lens
+Level: 36
+- Air Slash
+- Hyper Voice
+- Hypnosis
+- Roost
+
+Staraptor @ Sitrus Berry
+Ability: Intimidate
+Level: 37
+- Facade
+- Dual Wingbeat
+- Close Combat
+- Roost
+
 === TRAINER_PBL_AQUA_GRUNT_19D_1_BOSS_19 ===
 Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt M
 Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Qwilfish
 Careful Nature
@@ -3242,12 +3964,29 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 - Ice Fang
 
+=== TRAINER_PBL_AQUA_GRUNT_19D_1_BOSS_19 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt M
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Qwilfish
+Ability: Poison Point
+Level: 33
+- Aqua Tail
+- Barb Barrage
+- Toxic Spikes
+- Self-Destruct
+
 === TRAINER_PBL_AQUA_GRUNT_19D_2_BOSS_19 ===
 Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt F
 Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Normal
 
 Chatot
 Timid Nature
@@ -3269,6 +4008,22 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Brick Break
 - Knock Off
 
+=== TRAINER_PBL_AQUA_GRUNT_19D_2_BOSS_19 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt F
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Difficulty: Easy
+
+Chatot
+Ability: Big Pecks
+Level: 33
+- Chatter
+- Uproar
+- Roost
+- Sing
+
 === TRAINER_PBL_MATT_BOSS_19 ===
 Name: Matt
 Class: Aqua Admin
@@ -3276,6 +4031,7 @@ Pic: Aqua Admin M
 Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Pelipper @ Damp Rock
 Timid Nature
@@ -3351,6 +4107,39 @@ Naive Nature
 Ability: Levitate
 Level: 38
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Grass Knot
+- Liquidation
+- Acrobatics
+
+=== TRAINER_PBL_MATT_BOSS_19 ===
+Name: Matt
+Class: Aqua Admin
+Pic: Aqua Admin M
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Pelipper
+Ability: Drizzle
+Level: 35
+- Scald
+- Air Slash
+- U-Turn
+- Sleep Talk
+
+Perrserker
+Ability: Steely Spirit
+Level: 35
+- Fake Out
+- Iron Head
+- Brick Break
+- Knock Off
+
+Eelektross
+Ability: Levitate
+Level: 37
 - Thunder
 - Grass Knot
 - Liquidation
@@ -3450,8 +4239,8 @@ Class: Leader
 Pic: Cilan
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Simisage @ Occa Berry
 Ability: Overgrow
@@ -3499,7 +4288,6 @@ Class: Leader
 Pic: Cilan
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
 
@@ -3553,14 +4341,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Focus Blast
 
+=== TRAINER_PBL_CILAN_BOSS_20 ===
+Name: Cilan
+Class: Leader
+Pic: Cilan
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Pink
+Difficulty: Easy
+
+Simisage @ Occa Berry
+Ability: Overgrow
+Level: 39
+- Grass Pledge
+- Giga Drain
+- Low Kick
+- Rock Slide
+
+Serperior
+Ability: Contrary
+Level: 38
+- Grass Pledge
+- Giga Drain
+- Light Screen
+- Reflect
+
+Torterra
+Ability: Overgrow
+Level: 38
+- Grass Pledge
+- Wood Hammer
+- High Horsepower
+- Rock Slide
+
+Chesnaught
+Ability: Bulletproof
+Level: 38
+- Grass Pledge
+- Wood Hammer
+- Hammer Arm
+- Rock Slide
+
 === TRAINER_PBL_CHILI_BOSS_20 ===
 Name: Chili
 Class: Leader
 Pic: Chili
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Simisear @ Passho Berry
 Ability: Blaze
@@ -3608,7 +4437,6 @@ Class: Leader
 Pic: Chili
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
 Mugshot: Pink
 Difficulty: Brutal
 
@@ -3662,14 +4490,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Thunder Punch
 
+=== TRAINER_PBL_CHILI_BOSS_20 ===
+Name: Chili
+Class: Leader
+Pic: Chili
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Pink
+Difficulty: Easy
+
+Simisear @ Passho Berry
+Ability: Blaze
+Level: 39
+- Fire Pledge
+- Flamethrower
+- Rock Slide
+- Grass Knot
+
+Typhlosion
+Ability: Blaze
+Level: 38
+- Fire Pledge
+- Flamethrower
+- Scorching Sands
+- Extrasensory
+
+Skeledirge
+Ability: Unaware
+Level: 38
+- Fire Pledge
+- Flamethrower
+- Shadow Ball
+- Will-O-Wisp
+
+Emboar
+Ability: Reckless
+Level: 38
+- Fire Pledge
+- Flare Blitz
+- Close Combat
+- Wild Charge
+
 === TRAINER_PBL_CRESS_BOSS_20 ===
 Name: Cress
 Class: Leader
 Pic: Cress
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Simipour @ Rindo Berry
 Ability: Torrent
@@ -3771,6 +4640,47 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Aqua Jet
 
+=== TRAINER_PBL_CRESS_BOSS_20 ===
+Name: Cress
+Class: Leader
+Pic: Cress
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Pink
+Difficulty: Easy
+
+Simipour @ Rindo Berry
+Ability: Torrent
+Level: 39
+- Water Pledge
+- Scald
+- Ice Beam
+- Icy Wind
+
+Samurott
+Ability: Torrent
+Level: 38
+- Water Pledge
+- Scald
+- Ice Beam
+- Grass Knot
+
+Swampert
+Ability: Torrent
+Level: 38
+- Water Pledge
+- Liquidation
+- High Horsepower
+- Ice Punch
+
+Quaquaval
+Ability: Moxie
+Level: 38
+- Water Pledge
+- Aqua Step
+- Close Combat
+- Acrobatics
+
 === TRAINER_PBL_BERNARD ===
 Name: Bernard
 Class: Triathlete
@@ -3867,6 +4777,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Pink
+Difficulty: Normal
 
 Talonflame @ Muscle Band
 Ability: Flame Body
@@ -3963,6 +4874,48 @@ Ability: Sharpness
 Level: 42
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sacred Sword
+- Psycho Cut
+- Leaf Blade
+- Aqua Cutter
+
+=== TRAINER_PBL_WALLY_BOSS_21 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Pink
+Difficulty: Easy
+
+Talonflame
+Ability: Flame Body
+Level: 39
+- Blaze Kick
+- Dual Wingbeat
+- Will-O-Wisp
+- Tailwind
+
+Roserade
+Ability: Poison Point
+Level: 39
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Shadow Ball
+
+Azumarill
+Ability: Huge Power
+Level: 39
+- Liquidation
+- Play Rough
+- Drain Punch
+- Aqua Jet
+
+Gallade @ Lum Berry
+Ability: Sharpness
+Level: 41
 - Sacred Sword
 - Psycho Cut
 - Leaf Blade
@@ -4112,6 +5065,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Purple
+Difficulty: Normal
 
 Mienshao @ Expert Belt
 Jolly Nature
@@ -4233,6 +5187,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Punch
 - Bullet Punch
 
+=== TRAINER_PBL_MAYLENE_BOSS_22 ===
+Name: Maylene
+Class: Leader
+Pic: Maylene
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Mienshao
+Ability: Regenerator
+Level: 42
+- Drain Punch
+- Knock Off
+- Ice Spinner
+- U-Turn
+
+Pawmot
+Ability: Iron Fist
+Level: 42
+- Double Shock
+- Drain Punch
+- Ice Punch
+- Mach Punch
+
+Lilligant-Hisui
+Ability: Chlorophyll
+Level: 42
+- Petal Blizzard
+- Brick Break
+- Poison Jab
+- Victory Dance
+
+Infernape
+Ability: Iron Fist
+Level: 42
+- Overheat
+- Brick Break
+- Grass Knot
+- Thunder Punch
+
+Medicham
+Ability: Pure Power
+Level: 43
+- Drain Punch
+- Psycho Cut
+- Ice Punch
+- Bullet Punch
+
 === TRAINER_PBL_EDGARDO ===
 Name: Edgardo
 Class: Bug Maniac
@@ -4329,6 +5333,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Vivillon @ Charti Berry
 Ability: Compound Eyes
@@ -4451,6 +5456,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Grass Knot
 
+=== TRAINER_PBL_SERENA_BOSS_23 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Vivillon
+Ability: Compound Eyes
+Level: 43
+- Sleep Powder
+- Bug Buzz
+- Hurricane
+- U-Turn
+
+Clawitzer
+Ability: Mega Launcher
+Level: 43
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Terrain Pulse
+
+Gogoat
+Ability: Grass Pelt
+Level: 43
+- Horn Leech
+- High Horsepower
+- Rock Slide
+- Bulk Up
+
+Mamoswine
+Ability: Oblivious
+Level: 43
+- Earthquake
+- Ice Shard
+- Icicle Crash
+- Rock Slide
+
+Delphox @ Focus Sash
+Ability: Blaze
+Level: 45
+- Flamethrower
+- Psyshock
+- Shadow Ball
+- Grass Knot
+
 === TRAINER_PBL_DOUGLAS ===
 Name: Douglas
 Class: Guitarist
@@ -4525,6 +5580,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Pidgeot @ Sharp Beak
 Ability: Big Pecks
@@ -4536,7 +5592,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - U-Turn
 - Roost
 
-Arcanine @ Sitrus Berry
+Arcanine @ Passho Berry
 Ability: Intimidate
 Level: 46
 Naive Nature
@@ -4566,7 +5622,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Poison Jab
 - Dual Chop
 
-Blastoise @ Power Herb
+Blastoise @ Sitrus Berry
 Ability: Torrent
 Level: 48
 Serious Nature
@@ -4574,7 +5630,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Blizzard
 - Flash Cannon
-- Skull Bash
+- Brick Break
 
 === TRAINER_PBL_BLUE_BOSS_24 ===
 Name: Blue
@@ -4596,7 +5652,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - U-Turn
 - Roost
 
-Arcanine @ Sitrus Berry
+Arcanine @ Passho Berry
 Ability: Intimidate
 Level: 46
 Naive Nature
@@ -4636,7 +5692,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Energy Ball
 - Dazzling Gleam
 
-Blastoise @ Power Herb
+Blastoise @ Sitrus Berry
 Ability: Torrent
 Level: 48
 Serious Nature
@@ -4644,7 +5700,57 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Blizzard
 - Flash Cannon
-- Skull Bash
+- Brick Break
+
+=== TRAINER_PBL_BLUE_BOSS_24 ===
+Name: Blue
+Class: Rival
+Pic: Rival Late Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Pidgeot
+Ability: Big Pecks
+Level: 45
+- Brave Bird
+- Return
+- U-Turn
+- Roost
+
+Arcanine
+Ability: Intimidate
+Level: 45
+- Flamethrower
+- Extreme Speed
+- Play Rough
+- Crunch
+
+Exeggutor
+Ability: Chlorophyll
+Level: 45
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Low Kick
+
+Machamp
+Ability: No Guard
+Level: 45
+- Dynamic Punch
+- Throat Chop
+- Poison Jab
+- Dual Chop
+
+Blastoise @ Sitrus Berry
+Ability: Torrent
+Level: 47
+- Surf
+- Blizzard
+- Flash Cannon
+- Brick Break
 
 === TRAINER_PBL_ROCKET_GRUNT_25D_1 ===
 Name: Grunt
@@ -4774,6 +5880,7 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Arbok @ Shuca Berry
 Ability: Intimidate
@@ -4890,6 +5997,56 @@ Ability: Intimidate
 Level: 50
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Play Rough
+- Iron Head
+- Fire Punch
+- Sucker Punch
+
+=== TRAINER_PBL_ARIANA_BOSS_25 ===
+Name: Ariana
+Class: Rainbow Rocket Executive
+Pic: Ariana
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Arbok
+Ability: Intimidate
+Level: 47
+- Gunk Shot
+- Crunch
+- Earthquake
+- Aqua Tail
+
+Honchkrow
+Ability: Super Luck
+Level: 47
+- Night Slash
+- Drill Peck
+- Heat Wave
+- Taunt
+
+Gliscor
+Ability: Poison Heal
+Level: 47
+- Earthquake
+- Acrobatics
+- Fling
+- Taunt
+
+Vileplume
+Ability: Effect Spore
+Level: 47
+- Giga Drain
+- Sludge Bomb
+- Synthesis
+- Strength Sap
+
+Mawile @ Mawilite
+Ability: Intimidate
+Level: 49
 - Play Rough
 - Iron Head
 - Fire Punch
@@ -5136,6 +6293,7 @@ Pic: Rival Late Frlg
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
+Difficulty: Normal
 
 Pidgeot @ Clear Amulet
 Ability: Tangled Feet
@@ -5256,6 +6414,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 - Fake Out
 
+=== TRAINER_PBL_BLUE_BOSS_27 ===
+Name: Blue
+Class: Rival
+Pic: Rival Late Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Pink
+Difficulty: Easy
+
+Pidgeot
+Ability: Tangled Feet
+Level: 49
+- Brave Bird
+- Return
+- Tailwind
+- U-Turn
+
+Arcanine
+Ability: Intimidate
+Level: 49
+- Flamethrower
+- Extreme Speed
+- Play Rough
+- Snarl
+
+Exeggutor
+Ability: Chlorophyll
+Level: 49
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Low Kick
+
+Machamp
+Ability: No Guard
+Level: 49
+- Dynamic Punch
+- Throat Chop
+- Poison Jab
+- Wide Guard
+
+Blastoise @ Mystic Water
+Ability: Torrent
+Level: 51
+- Muddy Water
+- Icy Wind
+- Flash Cannon
+- Fake Out
+
 === TRAINER_PBL_WALLY_BOSS_27 ===
 Name: Wally
 Class: Rival
@@ -5263,6 +6470,7 @@ Pic: Wally
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
+Difficulty: Normal
 
 Talonflame @ Muscle Band
 Ability: Flame Body
@@ -5383,6 +6591,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Night Slash
 - Aqua Cutter
 
+=== TRAINER_PBL_WALLY_BOSS_27 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Pink
+Difficulty: Easy
+
+Talonflame
+Ability: Flame Body
+Level: 49
+- Blaze Kick
+- Dual Wingbeat
+- Will-O-Wisp
+- Tailwind
+
+Roserade
+Ability: Poison Point
+Level: 49
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Shadow Ball
+
+Azumarill
+Ability: Huge Power
+Level: 49
+- Liquidation
+- Play Rough
+- Ice Punch
+- Aqua Jet
+
+Magnezone
+Ability: Sturdy
+Level: 49
+- Volt Switch
+- Flash Cannon
+- Thunderbolt
+- Thunder Wave
+
+Gallade @ Clear Amulet
+Ability: Sharpness
+Level: 51
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Aqua Cutter
+
 === TRAINER_PBL_SERENA_BOSS_27 ===
 Name: Serena
 Class: Rival
@@ -5390,6 +6647,7 @@ Pic: Serena
 Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Pink
+Difficulty: Normal
 
 Vivillon @ Charti Berry
 Ability: Compound Eyes
@@ -5510,6 +6768,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Grass Knot
 
+=== TRAINER_PBL_SERENA_BOSS_27 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Pink
+Difficulty: Easy
+
+Vivillon
+Ability: Compound Eyes
+Level: 49
+- Sleep Powder
+- Rage Powder
+- Hurricane
+- Tailwind
+
+Clawitzer
+Ability: Mega Launcher
+Level: 49
+- Water Pulse
+- Aura Sphere
+- Dark Pulse
+- Heal Pulse
+
+Gogoat
+Ability: Sap Sipper
+Level: 49
+- Horn Leech
+- High Horsepower
+- Rock Slide
+- Bulk Up
+
+Mamoswine
+Ability: Oblivious
+Level: 49
+- High Horsepower
+- Icicle Crash
+- Ice Shard
+- Rock Slide
+
+Delphox @ Focus Sash
+Ability: Blaze
+Level: 51
+- Heat Wave
+- Psyshock
+- Shadow Ball
+- Grass Knot
+
 === TRAINER_PBL_RAIHAN_BOSS_28 ===
 Name: Raihan
 Class: Leader
@@ -5518,6 +6825,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Purple
+Difficulty: Normal
 
 Politoed @ Damp Rock
 Ability: Drizzle
@@ -5639,6 +6947,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Thunder
 
+=== TRAINER_PBL_RAIHAN_BOSS_28 ===
+Name: Raihan
+Class: Leader
+Pic: Raihan
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Purple
+Difficulty: Easy
+
+Politoed
+Ability: Drizzle
+Level: 53
+- Weather Ball
+- Ice Beam
+- Earth Power
+- Rain Dance
+
+Goodra
+Ability: Hydration
+Level: 53
+- Dragon Pulse
+- Thunder
+- Sludge Bomb
+- Rest
+
+Heliolisk
+Ability: Dry Skin
+Level: 53
+- Thunder
+- Hyper Voice
+- Grass Knot
+- Rain Dance
+
+Archaludon
+Ability: Stamina
+Level: 54
+- Electro Shot
+- Dragon Pulse
+- Flash Cannon
+- Body Press
+
+Dragonite @ Wise Glasses
+Ability: Multiscale
+Level: 54
+- Hurricane
+- Dragon Pulse
+- Surf
+- Thunder
+
 === TRAINER_PBL_THADDEUS_OPTIONAL_21 ===
 Name: Thaddeus
 Class: Aspiring Leader
@@ -5724,12 +7082,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Glaceon @ Occa Berry
 Ability: Snow Cloak
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Calm Nature
+- Ice Beam
+- Freeze-Dry
+- Alluring Voice
+- Mirror Coat
+
+=== TRAINER_PBL_ARITA_BOSS_29 ===
+Name: Arita
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Glaceon
+Ability: Snow Cloak
+Level: 54
 - Ice Beam
 - Freeze-Dry
 - Alluring Voice
@@ -5743,12 +7120,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Leafeon @ Life Orb
 Ability: Chlorophyll
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Jolly Nature
+- Leaf Blade
+- Knock Off
+- Aerial Ace
+- Swords Dance
+
+=== TRAINER_PBL_SAITO_BOSS_29 ===
+Name: Saito
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Leafeon
+Ability: Chlorophyll
+Level: 54
 - Leaf Blade
 - Knock Off
 - Aerial Ace
@@ -5762,12 +7158,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Umbreon @ Leftovers
 Ability: Synchronize
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Bold Nature
+- Dark Pulse
+- Alluring Voice
+- Moonlight
+- Calm Mind
+
+=== TRAINER_PBL_EMIKO_BOSS_29 ===
+Name: Emiko
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Umbreon
+Ability: Synchronize
+Level: 54
 - Dark Pulse
 - Alluring Voice
 - Moonlight
@@ -5781,12 +7196,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Espeon @ Twisted Spoon
 Ability: Magic Bounce
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Grass Knot
+
+=== TRAINER_PBL_NAOKO_BOSS_29 ===
+Name: Naoko
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Espeon
+Ability: Magic Bounce
+Level: 54
 - Psychic
 - Dazzling Gleam
 - Shadow Ball
@@ -5800,12 +7234,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Flareon @ Toxic Orb
 Ability: Guts
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Adamant Nature
+- Flare Blitz
+- Facade
+- Quick Attack
+- Endeavor
+
+=== TRAINER_PBL_MIKI_BOSS_29 ===
+Name: Miki
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Flareon
+Ability: Guts
+Level: 54
 - Flare Blitz
 - Facade
 - Quick Attack
@@ -5819,12 +7272,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Jolteon @ Magnet
 Ability: Volt Absorb
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Modest Nature
+- Thunderbolt
+- Alluring Voice
+- Shadow Ball
+- Sleep Talk
+
+=== TRAINER_PBL_SAYO_BOSS_29 ===
+Name: Sayo
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Jolteon
+Ability: Volt Absorb
+Level: 54
 - Thunderbolt
 - Alluring Voice
 - Shadow Ball
@@ -5838,12 +7310,31 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Green
+Difficulty: Normal
 
 Vaporeon @ Wacan Berry
 Ability: Water Absorb
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Sassy Nature
+- Scald
+- Ice Beam
+- Wish
+- Acid Armor
+
+=== TRAINER_PBL_KUNI_BOSS_29 ===
+Name: Kuni
+Class: Kimono Girl
+Pic: Kimono Girl
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Green
+Difficulty: Easy
+
+Vaporeon
+Ability: Water Absorb
+Level: 54
 - Scald
 - Ice Beam
 - Wish
@@ -6177,6 +7668,7 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Weezing @ Payapa Berry
 Timid Nature
@@ -6298,6 +7790,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Drill Run
 - Knock Off
 
+=== TRAINER_PBL_PROTON_BOSS_30 ===
+Name: Proton
+Class: Rainbow Rocket Executive
+Pic: Proton
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Weezing
+Ability: Levitate
+Level: 53
+- Sludge Bomb
+- Will-O-Wisp
+- Pain Split
+- Toxic Spikes
+
+Hypno
+Ability: Insomnia
+Level: 53
+- Hypnosis
+- Psychic
+- Future Sight
+- Dazzling Gleam
+
+Typhlosion-Hisui
+Ability: Blaze
+Level: 53
+- Infernal Parade
+- Lava Plume
+- Focus Blast
+- Fire Spin
+
+Jellicent
+Ability: Cursed Body
+Level: 53
+- Scald
+- Hex
+- Toxic
+- Recover
+
+Beedrill @ Beedrillite
+Ability: Sniper
+Level: 55
+- U-Turn
+- Poison Jab
+- Drill Run
+- Knock Off
+
 === TRAINER_PBL_COURTNEY_BOSS_30 ===
 Name: Courtney
 Class: Magma Admin
@@ -6305,6 +7847,7 @@ Pic: Magma Admin F
 Music: Magma
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Thievul (F) @ Chople Berry
 Modest Nature
@@ -6425,6 +7968,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 - Sleep Talk
 
+=== TRAINER_PBL_COURTNEY_BOSS_30 ===
+Name: Courtney
+Class: Magma Admin
+Pic: Magma Admin F
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Thievul (F)
+Ability: Unburden
+Level: 55
+- Snarl
+- Dark Pulse
+- Grass Knot
+- Burning Jealousy
+
+Nidoqueen
+Ability: Sheer Force
+Level: 55
+- Sludge Bomb
+- Earth Power
+- Ice Beam
+- Thunderbolt
+
+Swoobat (F)
+Ability: Simple
+Level: 55
+- Air Slash
+- Psychic
+- Heat Wave
+- Calm Mind
+
+Tsareena
+Ability: Queenly Majesty
+Level: 55
+- Power Whip
+- Knock Off
+- Triple Axel
+- U-Turn
+
+Pyroar (M) @ Pyroarite
+Ability: Moxie
+Level: 56
+- Heat Wave
+- Solar Beam
+- Flamethrower
+- Sleep Talk
+
 === TRAINER_PBL_TABITHA_BOSS_30 ===
 Name: Tabitha
 Class: Magma Admin
@@ -6432,6 +8024,7 @@ Pic: Magma Admin
 Music: Magma
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Torkoal @ Heat Rock
 Quiet Nature
@@ -6552,6 +8145,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leech Seed
 - Rage Powder
 
+=== TRAINER_PBL_TABITHA_BOSS_30 ===
+Name: Tabitha
+Class: Magma Admin
+Pic: Magma Admin
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Torkoal
+Ability: Drought
+Level: 55
+- Heat Wave
+- Solar Beam
+- Earth Power
+- Sunny Day
+
+Victreebel
+Ability: Chlorophyll
+Level: 55
+- Power Whip
+- Sludge Bomb
+- Weather Ball
+- Sunny Day
+
+Crustle
+Ability: Sturdy
+Level: 55
+- Rock Slide
+- X-Scissor
+- Solar Blade
+- Wide Guard
+
+Donphan
+Ability: Sturdy
+Level: 55
+- High Horsepower
+- Rock Slide
+- Fire Fang
+- Sunny Day
+
+Scovillain @ Scovillainite
+Ability: Chlorophyll
+Level: 56
+- Giga Drain
+- Flamethrower
+- Leech Seed
+- Rage Powder
+
 === TRAINER_PBL_MATT_BOSS_30 ===
 Name: Matt
 Class: Aqua Admin
@@ -6559,6 +8201,7 @@ Pic: Aqua Admin M
 Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Pelipper @ Damp Rock
 Timid Nature
@@ -6679,6 +8322,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Electroweb
 
+=== TRAINER_PBL_MATT_BOSS_30 ===
+Name: Matt
+Class: Aqua Admin
+Pic: Aqua Admin M
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Pelipper
+Ability: Drizzle
+Level: 56
+- Scald
+- Hurricane
+- Wide Guard
+- Rain Dance
+
+Perrserker
+Ability: Steely Spirit
+Level: 56
+- Fake Out
+- Iron Head
+- Close Combat
+- Play Rough
+
+Floatzel
+Ability: Swift Swim
+Level: 56
+- Wave Crash
+- Ice Spinner
+- Flip Turn
+- Rain Dance
+
+Dragalge
+Ability: Adaptability
+Level: 56
+- Sludge Bomb
+- Dragon Pulse
+- Scald
+- Electroweb
+
+Eelektross @ Eelektrossite
+Ability: Levitate
+Level: 57
+- Thunder
+- Muddy Water
+- Giga Drain
+- Electroweb
+
 === TRAINER_PBL_SHELLY_BOSS_30 ===
 Name: Shelly
 Class: Aqua Admin
@@ -6686,6 +8378,7 @@ Pic: Aqua Admin F
 Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Crawdaunt @ Covert Cloak
 Adamant Nature
@@ -6806,6 +8499,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Liquidation
 - Drill Run
 
+=== TRAINER_PBL_SHELLY_BOSS_30 ===
+Name: Shelly
+Class: Aqua Admin
+Pic: Aqua Admin F
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Crawdaunt
+Ability: Adaptability
+Level: 56
+- Knock Off
+- Crabhammer
+- Close Combat
+- Aqua Jet
+
+Armaldo
+Ability: Swift Swim
+Level: 56
+- Rock Slide
+- X-Scissor
+- Aqua Tail
+- Aqua Jet
+
+Escavalier
+Ability: Overcoat
+Level: 56
+- Megahorn
+- Iron Head
+- Drill Run
+- Close Combat
+
+Cloyster
+Ability: Skill Link
+Level: 56
+- Icicle Spear
+- Rock Blast
+- Liquidation
+- Shell Smash
+
+Golisopod @ Golisopite
+Ability: Emergency Exit
+Level: 57
+- Leech Life
+- Iron Head
+- Liquidation
+- Drill Run
+
 === TRAINER_PBL_MARS_BOSS_30 ===
 Name: Mars
 Class: Galactic Commander
@@ -6813,6 +8555,7 @@ Pic: Mars
 Music: Galactic
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Purugly @ Life Orb
 Brave Nature
@@ -6933,6 +8676,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Calm Mind
 - Will-O-Wisp
 
+=== TRAINER_PBL_MARS_BOSS_30 ===
+Name: Mars
+Class: Galactic Commander
+Pic: Mars
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Purugly
+Ability: Defiant
+Level: 57
+- Fake Out
+- Double-Edge
+- Knock Off
+- Hypnosis
+
+Bronzong
+Ability: Levitate
+Level: 57
+- Heavy Slam
+- Hypnosis
+- Gravity
+- Trick Room
+
+Gigalith
+Ability: Sand Stream
+Level: 57
+- Rock Slide
+- Stone Edge
+- Heavy Slam
+- Wide Guard
+
+Beheeyem
+Ability: Analytic
+Level: 57
+- Psychic
+- Shadow Ball
+- Gravity
+- Trick Room
+
+Sableye @ Sablenite
+Ability: Stall
+Level: 58
+- Dark Pulse
+- Recover
+- Calm Mind
+- Will-O-Wisp
+
 === TRAINER_PBL_JUPITER_BOSS_30 ===
 Name: Jupiter
 Class: Galactic Commander
@@ -6940,6 +8732,7 @@ Pic: Jupiter
 Music: Galactic
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Aromatisse @ Covert Cloak
 Relaxed Nature
@@ -7060,6 +8853,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Recover
 - Trick Room
 
+=== TRAINER_PBL_JUPITER_BOSS_30 ===
+Name: Jupiter
+Class: Galactic Commander
+Pic: Jupiter
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Aromatisse
+Ability: Aroma Veil
+Level: 57
+- Moonblast
+- Heal Pulse
+- Helping Hand
+- Trick Room
+
+Skuntank
+Ability: Aftermath
+Level: 57
+- Sucker Punch
+- Gunk Shot
+- Fire Blast
+- Play Rough
+
+Gastrodon
+Ability: Storm Drain
+Level: 57
+- Muddy Water
+- Earth Power
+- Ice Beam
+- Sleep Talk
+
+Tangrowth
+Ability: Regenerator
+Level: 57
+- Power Whip
+- Knock Off
+- Sludge Bomb
+- Focus Blast
+
+Slowbro @ Slowbronite
+Ability: Own Tempo
+Level: 58
+- Scald
+- Psyshock
+- Recover
+- Trick Room
+
 === TRAINER_PBL_ARCHER_BOSS_30 ===
 Name: Archer
 Class: Rainbow Rocket Executive
@@ -7067,6 +8909,7 @@ Pic: Archer
 Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Scrafty @ Clear Amulet
 Adamant Nature
@@ -7197,6 +9040,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Sludge Bomb
 
+=== TRAINER_PBL_ARCHER_BOSS_30 ===
+Name: Archer
+Class: Rainbow Rocket Executive
+Pic: Archer
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Scrafty
+Ability: Intimidate
+Level: 58
+- Knock Off
+- Drain Punch
+- Ice Punch
+- Fake Out
+
+Corviknight
+Ability: Mirror Armor
+Level: 58
+- Brave Bird
+- Body Press
+- Iron Defense
+- Tailwind
+
+Inteleon
+Ability: Sniper
+Level: 58
+- Snipe Shot
+- Ice Beam
+- Dark Pulse
+- Icy Wind
+
+Decidueye
+Ability: Long Reach
+Level: 58
+- Spirit Shackle
+- Leaf Blade
+- Shadow Sneak
+- Brave Bird
+
+Houndoom @ Houndoominite
+Ability: Flash Fire
+Level: 59
+- Flamethrower
+- Dark Pulse
+- Heat Wave
+- Sludge Bomb
+
 === TRAINER_PBL_ARIANA_BOSS_30 ===
 Name: Ariana
 Class: Rainbow Rocket Executive
@@ -7204,6 +9096,7 @@ Pic: Ariana
 Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
+Difficulty: Normal
 
 Gliscor @ Covert Cloak
 Jolly Nature
@@ -7329,6 +9222,56 @@ Adamant Nature
 Ability: Intimidate
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Play Rough
+- Iron Head
+- Rock Slide
+- Knock Off
+
+=== TRAINER_PBL_ARIANA_BOSS_30 ===
+Name: Ariana
+Class: Rainbow Rocket Executive
+Pic: Ariana
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Mugshot: Blue
+Difficulty: Easy
+
+Gliscor
+Ability: Hyper Cutter
+Level: 58
+- High Horsepower
+- Dual Wingbeat
+- Crabhammer
+- Tailwind
+
+Vileplume
+Ability: Effect Spore
+Level: 58
+- Giga Drain
+- Sludge Bomb
+- Dazzling Gleam
+- Pollen Puff
+
+Honchkrow
+Ability: Moxie
+Level: 58
+- Brave Bird
+- Dark Pulse
+- Superpower
+- Tailwind
+
+Arbok
+Jolly Nature
+Ability: Intimidate
+Level: 59
+- Gunk Shot
+- Knock Off
+- Stomping Tantrum
+- Aqua Tail
+
+Mawile @ Mawilite
+Ability: Intimidate
+Level: 59
 - Play Rough
 - Iron Head
 - Rock Slide
@@ -7540,6 +9483,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Talonflame @ Charti Berry
 Adamant Nature
@@ -7671,6 +9615,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Knock Off
 - Swords Dance
 
+=== TRAINER_PBL_WALLY_BOSS_32 ===
+Name: Wally
+Class: Rival
+Pic: Wally
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Talonflame
+Ability: Gale Wings
+Level: 64
+- Brave Bird
+- Flare Blitz
+- Will-O-Wisp
+- Roost
+
+Roserade
+Ability: Technician
+Level: 63
+- Grass Knot
+- Sludge Bomb
+- Sleep Powder
+- Dazzling Gleam
+
+Magnezone
+Ability: Analytic
+Level: 63
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Body Press
+
+Azumarill
+Ability: Huge Power
+Level: 63
+- Liquidation
+- Play Rough
+- Aqua Jet
+- Ice Punch
+
+Gallade @ Galladite
+Ability: Sharpness
+Level: 64
+- Close Combat
+- Zen Headbutt
+- Knock Off
+- Swords Dance
+
 === TRAINER_PBL_BLUE_BOSS_32 ===
 Name: Blue
 Class: Rival
@@ -7679,6 +9673,7 @@ Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Pidgeot @ Life Orb
 Naive Nature
@@ -7810,6 +9805,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dark Pulse
 - Ice Beam
 
+=== TRAINER_PBL_BLUE_BOSS_32 ===
+Name: Blue
+Class: Rival
+Pic: Rival Late Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Pidgeot
+Ability: Keen Eye
+Level: 64
+- Brave Bird
+- Return
+- U-Turn
+- Heat Wave
+
+Arcanine
+Ability: Intimidate
+Level: 63
+- Flare Blitz
+- Wild Charge
+- Close Combat
+- Extreme Speed
+
+Exeggutor
+Ability: Chlorophyll
+Level: 63
+- Leaf Storm
+- Psyshock
+- Giga Drain
+- Future Sight
+
+Machamp
+Ability: No Guard
+Level: 63
+- Dynamic Punch
+- Stone Edge
+- Knock Off
+- Poison Jab
+
+Blastoise @ Blastoisinite
+Ability: Torrent
+Level: 64
+- Shell Smash
+- Water Pulse
+- Dark Pulse
+- Ice Beam
+
 === TRAINER_PBL_SERENA_BOSS_31 ===
 Name: Serena
 Class: Rival
@@ -7818,6 +9863,7 @@ Music: Female
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Pink
+Difficulty: Normal
 
 Vivillon @ Focus Sash
 Timid Nature
@@ -7944,6 +9990,56 @@ Timid Nature
 Ability: Blaze
 Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Psyshock
+- Dazzling Gleam
+- Nasty Plot
+
+=== TRAINER_PBL_SERENA_BOSS_31 ===
+Name: Serena
+Class: Rival
+Pic: Serena
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Pink
+Difficulty: Easy
+
+Vivillon
+Ability: Compound Eyes
+Level: 64
+- Sleep Powder
+- Hurricane
+- Energy Ball
+- Quiver Dance
+
+Clawitzer
+Ability: Mega Launcher
+Level: 63
+- Water Pulse
+- Dark Pulse
+- Aura Sphere
+- Ice Beam
+
+Gogoat
+Ability: Sap Sipper
+Level: 63
+- Horn Leech
+- Earthquake
+- Rock Slide
+- Bulk Up
+
+Mamoswine
+Ability: Thick Fat
+Level: 63
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Rock Slide
+
+Delphox @ Delphoxite
+Ability: Blaze
+Level: 64
 - Flamethrower
 - Psyshock
 - Dazzling Gleam
@@ -8277,6 +10373,7 @@ Music: Magma
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Camerupt @ Cameruptite
 Modest Nature
@@ -8408,6 +10505,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Crash
 - Bulk Up
 
+=== TRAINER_PBL_MAXIE_BOSS_34 ===
+Name: Maxie
+Class: Magma Leader
+Pic: Magma Leader Maxie
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Camerupt @ Cameruptite
+Ability: Solid Rock
+Level: 69
+- Flamethrower
+- Earth Power
+- Solar Beam
+- Stealth Rock
+
+Venusaur
+Ability: Chlorophyll
+Level: 67
+- Giga Drain
+- Sludge Bomb
+- Weather Ball
+- Sunny Day
+
+Hydreigon
+Ability: Levitate
+Level: 67
+- Draco Meteor
+- Dark Pulse
+- Fire Blast
+- Flash Cannon
+
+Conkeldurr
+Ability: Guts
+Level: 67
+- Drain Punch
+- Facade
+- Knock Off
+- Mach Punch
+
+Groudon
+Ability: Drought
+Level: 69
+- Precipice Blades
+- Stone Edge
+- Heat Crash
+- Bulk Up
+
 === TRAINER_PBL_ARCHIE_BOSS_34 ===
 Name: Archie
 Class: Aqua Leader
@@ -8416,6 +10563,7 @@ Music: Aqua
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Sharpedo @ Sharpedonite
 Adamant Nature
@@ -8547,6 +10695,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 - Calm Mind
 
+=== TRAINER_PBL_ARCHIE_BOSS_34 ===
+Name: Archie
+Class: Aqua Leader
+Pic: Aqua Leader Archie
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Sharpedo @ Sharpedonite
+Ability: Speed Boost
+Level: 69
+- Crunch
+- Liquidation
+- Ice Fang
+- Protect
+
+Overqwil
+Ability: Swift Swim
+Level: 67
+- Gunk Shot
+- Crunch
+- Liquidation
+- Rain Dance
+
+Kilowattrel
+Ability: Volt Absorb
+Level: 67
+- Thunder
+- Hurricane
+- Weather Ball
+- Volt Switch
+
+Dhelmise
+Ability: Steelworker
+Level: 67
+- Power Whip
+- Poltergeist
+- Liquidation
+- Anchor Shot
+
+Kyogre
+Ability: Drizzle
+Level: 69
+- Origin Pulse
+- Thunder
+- Ice Beam
+- Calm Mind
+
 === TRAINER_PBL_CYRUS_BOSS_34 ===
 Name: Cyrus
 Class: Galactic Boss
@@ -8556,6 +10754,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
 Starting Status: Trick Room
+Difficulty: Normal
 
 Musharna @ Kasib Berry
 Relaxed Nature
@@ -8688,6 +10887,57 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Focus Blast
 - Thunder
 
+=== TRAINER_PBL_CYRUS_BOSS_34 ===
+Name: Cyrus
+Class: Galactic Boss
+Pic: Cyrus
+Music: Galactic
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Blue
+Starting Status: Trick Room
+Difficulty: Easy
+
+Musharna
+Ability: Telepathy
+Level: 67
+- Hypnosis
+- Psychic
+- Gravity
+- Sleep Talk
+
+Golem-Alola
+Ability: Galvanize
+Level: 67
+- Explosion
+- Facade
+- Stone Edge
+- Sleep Talk
+
+Flapple
+Ability: Hustle
+Level: 67
+- Grav Apple
+- Dragon Rush
+- Facade
+- Sleep Talk
+
+Dialga
+Ability: Telepathy
+Level: 69
+- Roar of Time
+- Flash Cannon
+- Focus Blast
+- Fire Blast
+
+Palkia
+Ability: Telepathy
+Level: 69
+- Spacial Rend
+- Surf
+- Focus Blast
+- Thunder
+
 === TRAINER_PBL_GIOVANNI_BOSS_34 ===
 Name: Giovanni
 Class: Rainbow Rocket Boss
@@ -8696,6 +10946,7 @@ Music: Rocket
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Tyranitar @ Focus Sash
 Adamant Nature
@@ -8757,6 +11008,56 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Power-Up Punch
 - Crunch
 
+=== TRAINER_PBL_GIOVANNI_BOSS_34 ===
+Name: Giovanni
+Class: Rainbow Rocket Boss
+Pic: Rainbow Rocket Giovanni
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Tyranitar
+Ability: Sand Stream
+Level: 69
+- Stealth Rock
+- Stone Edge
+- Knock Off
+- Earthquake
+
+Rhyperior
+Ability: Solid Rock
+Level: 68
+- Stone Edge
+- Earthquake
+- Temper Flare
+- Ice Punch
+
+Gholdengo
+Ability: Good as Gold
+Level: 68
+- Make It Rain
+- Shadow Ball
+- Dazzling Gleam
+- Recover
+
+Kingambit
+Ability: Supreme Overlord
+Level: 68
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Low Kick
+
+Kangaskhan @ Kangaskhanite
+Ability: Inner Focus
+Level: 69
+- Fake Out
+- Body Slam
+- Power-Up Punch
+- Crunch
+
 === TRAINER_PBL_GIOVANNI_BOSS_34_MEWTWO_Y ===
 Name: Giovanni
 Class: Rainbow Rocket Boss
@@ -8766,11 +11067,32 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Starting Status: Psychic Terrain
+Difficulty: Normal
 
 Mewtwo @ Mewtwonite Y
 Timid Nature
 Ability: Pressure
 Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psystrike
+- Flamethrower
+- Ice Beam
+- Aura Sphere
+
+=== TRAINER_PBL_GIOVANNI_BOSS_34_MEWTWO_Y ===
+Name: Giovanni
+Class: Rainbow Rocket Boss
+Pic: Rainbow Rocket Giovanni
+Music: Rocket
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Starting Status: Psychic Terrain
+Difficulty: Easy
+
+Mewtwo @ Mewtwonite Y
+Ability: Pressure
+Level: 69
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psystrike
 - Flamethrower
@@ -8805,6 +11127,7 @@ Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: Yes
 Mugshot: Blue
+Difficulty: Normal
 
 Whimsicott @ Focus Sash
 Ability: Prankster
@@ -8816,15 +11139,15 @@ Bold Nature
 - Giga Drain
 - Moonblast
 
-Primarina @ Throat Spray
-Ability: Liquid Voice
+Mimikyu @ Clear Amulet
+Ability: Disguise
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Bold Nature
-- Hyper Voice
-- Dazzling Gleam
-- Icy Wind
-- Psychic
+Jolly Nature
+- Swords Dance
+- Shadow Claw
+- Play Rough
+- Drain Punch
 
 Slurpuff @ Sitrus Berry
 Ability: Unburden
@@ -8836,15 +11159,15 @@ Jolly Nature
 - Drain Punch
 - Facade
 
-Mimikyu @ Clear Amulet
-Ability: Disguise
+Primarina @ Throat Spray
+Ability: Liquid Voice
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Swords Dance
-- Shadow Claw
-- Play Rough
-- Drain Punch
+Bold Nature
+- Hyper Voice
+- Dazzling Gleam
+- Icy Wind
+- Psychic
 
 Wigglytuff @ Light Clay
 Ability: Competitive
@@ -8886,15 +11209,15 @@ Bold Nature
 - Giga Drain
 - Moonblast
 
-Primarina @ Throat Spray
-Ability: Liquid Voice
+Mimikyu @ Clear Amulet
+Ability: Disguise
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Bold Nature
-- Hyper Voice
-- Dazzling Gleam
-- Icy Wind
-- Psychic
+Jolly Nature
+- Swords Dance
+- Shadow Claw
+- Play Rough
+- Drain Punch
 
 Slurpuff @ Sitrus Berry
 Ability: Unburden
@@ -8906,15 +11229,15 @@ Jolly Nature
 - Drain Punch
 - Facade
 
-Mimikyu @ Clear Amulet
-Ability: Disguise
+Primarina @ Throat Spray
+Ability: Liquid Voice
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Swords Dance
-- Shadow Claw
-- Play Rough
-- Drain Punch
+Bold Nature
+- Hyper Voice
+- Dazzling Gleam
+- Icy Wind
+- Psychic
 
 Scream Tail @ Light Clay
 Ability: Protosynthesis
@@ -8936,6 +11259,56 @@ Jolly Nature
 - Rock Slide
 - Swords Dance
 
+=== TRAINER_PBL_LACEY_BOSS_35 ===
+Name: Lacey
+Class: Elite Four
+Pic: Lacey
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Blue
+Difficulty: Easy
+
+Whimsicott
+Ability: Prankster
+Level: 69
+- Tailwind
+- Encore
+- Giga Drain
+- Moonblast
+
+Mimikyu
+Ability: Disguise
+Level: 69
+- Swords Dance
+- Shadow Claw
+- Play Rough
+- Drain Punch
+
+Slurpuff
+Ability: Unburden
+Level: 69
+- Belly Drum
+- Play Rough
+- Drain Punch
+- Facade
+
+Wigglytuff
+Ability: Competitive
+Level: 70
+- Hyper Voice
+- Dazzling Gleam
+- Light Screen
+- Reflect
+
+Excadrill @ Excadrite
+Ability: Sand Force
+Level: 70
+- Earthquake
+- Iron Head
+- Rock Slide
+- Swords Dance
+
 === TRAINER_PBL_KOGA_BOSS_35 ===
 Name: Koga
 Class: Elite Four
@@ -8944,6 +11317,7 @@ Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Glimmora @ Focus Sash
 Ability: Toxic Debris
@@ -9075,6 +11449,56 @@ Timid Nature
 - Sludge Wave
 - U-Turn
 
+=== TRAINER_PBL_KOGA_BOSS_35 ===
+Name: Koga
+Class: Elite Four
+Pic: Leader Koga Frlg
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Glimmora
+Ability: Toxic Debris
+Level: 70
+- Stealth Rock
+- Mortal Spin
+- Power Gem
+- Earth Power
+
+Crobat
+Ability: Inner Focus
+Level: 70
+- Brave Bird
+- Heat Wave
+- Giga Drain
+- Roost
+
+Muk-Alola
+Ability: Poison Touch
+Level: 70
+- Gunk Shot
+- Knock Off
+- Pursuit
+- Fire Punch
+
+Salazzle
+Ability: Corrosion
+Level: 71
+- Flamethrower
+- Sludge Bomb
+- Toxic
+- Substitute
+
+Greninja @ Greninjite
+Ability: Protean
+Level: 71
+- Surf
+- Dark Pulse
+- Sludge Wave
+- U-Turn
+
 === TRAINER_PBL_GLACIA_BOSS_35 ===
 Name: Glacia
 Class: Elite Four
@@ -9083,6 +11507,7 @@ Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Darmanitan-Galar @ Choice Scarf
 Ability: Gorilla Tactics
@@ -9214,6 +11639,56 @@ Timid Nature
 - Thunderbolt
 - Will-O-Wisp
 
+=== TRAINER_PBL_GLACIA_BOSS_35 ===
+Name: Glacia
+Class: Elite Four
+Pic: Elite Four Glacia
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Darmanitan-Galar
+Ability: Gorilla Tactics
+Level: 71
+- Icicle Crash
+- Flare Blitz
+- Earthquake
+- U-Turn
+
+Baxcalibur
+Ability: Ice Body
+Level: 71
+- Glaive Rush
+- Icicle Crash
+- Earthquake
+- Ice Shard
+
+Slowking-Galar
+Ability: Regenerator
+Level: 71
+- Chilly Reception
+- Sludge Bomb
+- Future Sight
+- Flamethrower
+
+Walrein
+Ability: Ice Body
+Level: 72
+- Scald
+- Blizzard
+- Super Fang
+- Protect
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 72
+- Blizzard
+- Shadow Ball
+- Thunderbolt
+- Will-O-Wisp
+
 === TRAINER_PBL_SHAUNTAL_BOSS_35 ===
 Name: Shauntal
 Class: Elite Four
@@ -9222,6 +11697,7 @@ Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Meowscarada @ Choice Band
 Ability: Protean
@@ -9353,6 +11829,56 @@ Timid Nature
 - Energy Ball
 - Psychic
 
+=== TRAINER_PBL_SHAUNTAL_BOSS_35 ===
+Name: Shauntal
+Class: Elite Four
+Pic: Shauntal
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Meowscarada
+Ability: Protean
+Level: 72
+- Knock Off
+- Flower Trick
+- Triple Axel
+- U-Turn
+
+Aegislash
+Ability: Stance Change
+Level: 72
+- King's Shield
+- Shadow Ball
+- Shadow Sneak
+- Close Combat
+
+Basculegion
+Ability: Adaptability
+Level: 72
+- Last Respects
+- Wave Crash
+- Flip Turn
+- Aqua Jet
+
+Mismagius
+Ability: Levitate
+Level: 73
+- Shadow Ball
+- Dazzling Gleam
+- Psychic Noise
+- Mystical Fire
+
+Chandelure @ Chandelurite
+Ability: Infiltrator
+Level: 73
+- Shadow Ball
+- Flamethrower
+- Energy Ball
+- Psychic
+
 === TRAINER_PBL_CYNTHIA_BOSS_35 ===
 Name: Cynthia
 Class: Champion
@@ -9361,6 +11887,7 @@ Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
+Difficulty: Normal
 
 Spiritomb @ Leftovers
 Ability: Pressure
@@ -9491,6 +12018,64 @@ Brave Nature
 - Poltergeist
 - Will-O-Wisp
 - Shadow Sneak
+
+=== TRAINER_PBL_CYNTHIA_BOSS_35 ===
+Name: Cynthia
+Class: Champion
+Pic: Cynthia
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Easy
+
+Spiritomb
+Ability: Pressure
+Level: 75
+- Foul Play
+- Hex
+- Pain Split
+- Will-O-Wisp
+
+Milotic
+Ability: Marvel Scale
+Level: 75
+- Scald
+- Ice Beam
+- Recover
+- Toxic
+
+Togekiss
+Ability: Serene Grace
+Level: 75
+- Air Slash
+- Dazzling Gleam
+- Aura Sphere
+- Thunder Wave
+
+Volcarona
+Ability: Flame Body
+Level: 75
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+- Quiver Dance
+
+Lucario
+Ability: Inner Focus
+Level: 76
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Swords Dance
+
+Garchomp @ Garchompite
+Ability: Rough Skin
+Level: 77
+- Dragon Claw
+- Earthquake
+- Poison Jab
+- Flamethrower
 
 === TRAINER_PBL_COLRESS_BOSS_35 ===
 Name: Colress
