@@ -991,7 +991,7 @@ Mugshot: Pink
 Fennekin @ Wise Glasses
 Modest Nature
 Ability: Blaze
-Level: 13
+Level: 3
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Incinerate
 - Swift
@@ -1001,7 +1001,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Skiddo @ Muscle Band
 Adamant Nature
 Ability: Sap Sipper
-Level: 13
+Level: 3
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Razor Leaf
 - Bulldoze
@@ -1011,7 +1011,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Vivillon @ Oran Berry
 Timid Nature
 Ability: Shield Dust
-Level: 15
+Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Struggle Bug
 - Gust
@@ -2338,7 +2338,7 @@ Mugshot: Pink
 
 Pidgeotto @ Sharp Beak
 Ability: Keen Eye
-Level: 23
+Level: 3
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Return
@@ -2348,7 +2348,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Arcanine @ Charcoal
 Ability: Intimidate
-Level: 23
+Level: 3
 Careful Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Fang
@@ -2358,7 +2358,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Exeggutor @ Sitrus Berry
 Ability: Chlorophyll
-Level: 23
+Level: 3
 Bold Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psyshock
@@ -2368,7 +2368,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Wartortle @ Eviolite
 Ability: Torrent
-Level: 25
+Level: 1
 Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Water Pulse
