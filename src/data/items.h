@@ -14863,20 +14863,20 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_CardKey,
     },
 
-    [ITEM_LIFT_KEY] =
+    [ITEM_MUSIC_PLAYER] =
     {
-        .name = ITEM_NAME("Lift Key"),
+        .name = ITEM_NAME("Music Player"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "An elevator key\n"
-            "used in Team\n"
-            "Rocket's Hideout."),
+            "A music player that\n"
+            "allows you to\n"
+            "listen to songs."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_LiftKey,
-        .iconPalette = gItemIconPalette_Key,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_MusicPlayer,
+        .iconPic = gItemIcon_MusicPlayer,
+        .iconPalette = gItemIconPalette_MusicPlayer,
     },
 
     [ITEM_INFINITE_REPEL] =

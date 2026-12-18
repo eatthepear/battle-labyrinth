@@ -1955,6 +1955,9 @@ const u16 gItemIconPalette_CardKey[] = INCGFX_U16("graphics/items/icon_palettes/
 
 const u32 gItemIcon_LiftKey[] = INCGFX_U32("graphics/items/icons/lift_key.png", ".4bpp.smol");
 
+const u32 gItemIcon_MusicPlayer[] = INCGFX_U32("graphics/items/icons/music_player.png", ".4bpp.smol");
+const u16 gItemIconPalette_MusicPlayer[] = INCGFX_U16("graphics/items/icon_palettes/music_player.pal", ".gbapal");
+
 const u32 gItemIcon_SilphScope[] = INCGFX_U32("graphics/items/icons/silph_scope.png", ".4bpp.smol");
 const u16 gItemIconPalette_SilphScope[] = INCGFX_U16("graphics/items/icon_palettes/silph_scope.pal", ".gbapal");
 

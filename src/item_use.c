@@ -1676,6 +1676,19 @@ void ItemUseOutOfBattle_TownMap(u8 taskId)
     }
 }
 
+static void ItemUseOnFieldCB_MusicPlayer(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(EventScript_MusicPlayer);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_MusicPlayer(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_MusicPlayer;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
 void ItemUseOutOfBattle_EndlessRepel(u8 taskId)
 {
     bool8 endlessRepelOn = FlagGet(WE_FLAG_NO_ENCOUNTER);

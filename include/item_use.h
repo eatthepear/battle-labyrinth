@@ -49,8 +49,8 @@ void Task_ItemUse_CloseMessageBoxAndReturnToField_VsSeeker(u8 taskId);
 void DisplayDadsAdviceCannotUseItemMessage(u8 taskId, bool8 isUsingRegisteredKeyItemOnField);
 void ItemUseOutOfBattle_PokeFlute(u8 taskId);
 void ItemUseOutOfBattle_TownMap(u8 taskId);
+void ItemUseOutOfBattle_MusicPlayer(u8 taskId);
 void ItemUseOutOfBattle_EndlessRepel(u8 taskId);
-void ItemUseOutOfBattle_Notebook(u8 taskId);
 void ItemUseOutOfBattle_TimeCrystal(u8 taskId);
 void ItemUseOutOfBattle_Pokevial(u8); //Pokevial Branch
 bool8 ItemfinderCheckForHiddenItems(const struct MapEvents *, u8);
