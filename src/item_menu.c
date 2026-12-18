@@ -54,6 +54,8 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
+#if !SWSH_BAG_MENU
+
 #define TAG_POCKET_SCROLL_ARROW 110
 #define TAG_BAG_SCROLL_ARROW    111
 
@@ -3120,54 +3122,4 @@ static s32 CompareItemsByIndex(enum Pocket pocketId, struct ItemSlot item1, stru
 
     return 0; // Cannot have multiple stacks of indexed items
 }
-
-// tx_registered_items_menu, based on code from ghoulslash
-static void ResetRegisteredItem(u16 itemId)
-{
-    TxRegItemsMenu_RemoveRegisteredItem(itemId);
-}
-
-static void ItemMenu_FinishRegister(u8 taskId)
-{
-    s16* data = gTasks[taskId].data;
-    u16* scrollPos = &gBagPosition.scrollPosition[gBagPosition.pocket];
-    u16* cursorPos = &gBagPosition.cursorPosition[gBagPosition.pocket];
-
-    DestroyListMenuTask(data[0], scrollPos, cursorPos);
-    LoadBagItemListBuffers(gBagPosition.pocket);
-    data[0] = ListMenuInit(&gMultiuseListMenuTemplate, *scrollPos, *cursorPos);
-    ScheduleBgCopyTilemapToVram(0);
-    ItemMenu_Cancel(taskId);
-}
-
-static void ItemMenu_FailRegister(u8 taskId) //returns error message if no free slot left
-{
-    s16* data = gTasks[taskId].data;
-    u16* scrollPos = &gBagPosition.scrollPosition[gBagPosition.pocket];
-    u16* cursorPos = &gBagPosition.cursorPosition[gBagPosition.pocket];
-
-    DestroyListMenuTask(data[0], scrollPos, cursorPos);
-    LoadBagItemListBuffers(gBagPosition.pocket);
-    data[0] = ListMenuInit(&gMultiuseListMenuTemplate, *scrollPos, *cursorPos);
-    ScheduleBgCopyTilemapToVram(0);
-    ItemMenu_Cancel2(taskId);
-}
-
-static void ItemMenu_RegisterList(u8 taskId)
-{
-    if (TxRegItemsMenu_AddRegisteredItem(gSpecialVar_ItemId))
-        gTasks[taskId].func = ItemMenu_FinishRegister;
-    else
-        gTasks[taskId].func = ItemMenu_FailRegister;
-}
-
-static void ItemMenu_Deselect(u8 taskId)
-{
-    s16* data = gTasks[taskId].data;
-    int listPosition = ListMenu_ProcessInput(tListTaskId);
-    u16 itemId = GetBagItemId(gBagPosition.pocket, listPosition);
-
-    ResetRegisteredItem(itemId);
-
-    gTasks[taskId].func = ItemMenu_FinishRegister;
-}
+#endif // !SWSH_BAG_MENU

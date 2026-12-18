@@ -18,7 +18,6 @@ void TxRegItemsMenu_RemoveRegisteredItem(u16 itemId);
 void TxRegItemsMenu_CompactRegisteredItems(void);
 bool8 TxRegItemsMenu_AddRegisteredItem(u16 itemId);
 bool8 TxRegItemsMenu_CheckRegisteredHasItem(u16 itemId);
-bool8 TxRegItemsMenu_AddRegisteredItem(u16 itemId);
 u8 TxRegItemsMenu_GetRegisteredItemIndex(u16 itemId);
 
 #endif
