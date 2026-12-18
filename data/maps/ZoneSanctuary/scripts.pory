@@ -1104,7 +1104,7 @@ script EventScript_WhenUReadyDialogue {
 	}
 	call(EventScript_BufferCurrentZoneName)
 	setspeaker("Colress")
-	msgbox(format("When you are prepared to enter {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, speak to me."))
+	msgbox(format("When you are prepared to enter\n{COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, speak to me."))
 	closemessage
 }
 
@@ -1118,10 +1118,8 @@ script EventScript_Shop_Cowgirl {
 		setflag(FLAG_COWGIRL_INTRO)
 	}
 	call(Sanctuary_EventScript_MoveCameraUp)
-	showmoneybox(18, 0)
 	setvar(VAR_TEMP_0, 0)
 	call(EventScript_Shop_FarmersStand)
-	hidemoneybox
 	setspeaker("Cowgirl")
 	msgbox(format("So long, partner!"))
 	closemessage
@@ -1418,6 +1416,7 @@ script EventScript_Shop_FarmersStand_BuyItem {
 			msgbox(Text_Shop_FarmersStand_YouCantPurchaseMore)
 			return
 		}
+		showmoneybox(18, 0)
 		buffernumberstring(0, VAR_FARM_STOCK)
 		bufferitemnameplural(1, VAR_TEMP_0, 2)
 		setspeaker("Cowgirl")
@@ -1454,6 +1453,7 @@ script EventScript_Shop_FarmersStand_BuyItem {
 					waitse
 					additem(VAR_TEMP_0, 1)
 					subvar(VAR_FARM_STOCK, 1)
+					hidemoneybox
 					return
 				}
 			case 1:
@@ -1474,6 +1474,7 @@ script EventScript_Shop_FarmersStand_BuyItem {
 					waitse
 					additem(VAR_TEMP_0, 5)
 					subvar(VAR_FARM_STOCK, 5)
+					hidemoneybox
 					return
 				}
 			case 2:
@@ -1494,10 +1495,12 @@ script EventScript_Shop_FarmersStand_BuyItem {
 					waitse
 					additem(VAR_TEMP_0, 10)
 					subvar(VAR_FARM_STOCK, 10)
+					hidemoneybox
 					return
 				}
 			case 3:
 			case MULTI_B_PRESSED:
+				hidemoneybox
 				return
 		}
 	}
