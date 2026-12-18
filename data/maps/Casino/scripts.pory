@@ -256,69 +256,61 @@ script Casino_EventScript_CheckWinnings {
 	hidecoinsbox
 }
 
-raw `
-Casino_EventScript_Gacha_Basic::
+script Casino_EventScript_Gacha_Basic {
 	lockall
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoCoinCase
-	setvar VAR_0x8004, 1
-	call Casino_EventScript_GachaCommon
+	setvar(VAR_0x8004, 1)
+	call(Casino_EventScript_GachaCommon)
 	releaseall
 	end
+}
 
-Casino_EventScript_GachaCommon::
-	playbgm MUS_RG_CINNABAR, FALSE
-	special StartGacha
+script Casino_EventScript_Gacha_Great {
+	lockall
+	setvar(VAR_0x8004, 2)
+	call(Casino_EventScript_GachaCommon)
+	releaseall
+	end
+}
+
+script Casino_EventScript_Gacha_Ultra {
+	lockall
+	setvar(VAR_0x8004, 3)
+	call(Casino_EventScript_GachaCommon)
+	releaseall
+	end
+}
+
+script Casino_EventScript_Gacha_Master {
+	lockall
+	setvar(VAR_0x8004, 4)
+	call(Casino_EventScript_GachaCommon)
+	releaseall
+	end
+}
+
+script Casino_EventScript_GachaCommon {
+	playbgm(MUS_RG_CINNABAR, FALSE)
+	special(StartGacha)
 	waitstate
-	savebgm MUS_DUMMY
+	savebgm(MUS_DUMMY)
 	fadedefaultbgm
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Casino_EventScript_RecieveGachaMonParty
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Casino_EventScript_RecieveGachaMonPC
-Casino_EventScript_GachaEnd:
+	if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
+		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+		if (var(VAR_RESULT) == YES) {
+			call(Common_EventScript_GetGiftMonPartySlot)
+			call(Common_EventScript_NameReceivedPartyMon)
+		}
+	} else {
+		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+		if (var(VAR_RESULT) == YES) {
+			call(Common_EventScript_NameReceivedBoxMon)
+		}
+		call(Common_EventScript_TransferredToPC)
+	}
 	return
+}
 
-Casino_EventScript_RecieveGachaMonParty:
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Casino_EventScript_GachaEnd
-	call Common_EventScript_GetGiftMonPartySlot
-	call Common_EventScript_NameReceivedPartyMon
-	goto Casino_EventScript_GachaEnd
-
-Casino_EventScript_RecieveGachaMonPC:
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Casino_EventScript_TransferGachaMonToPC
-	call Common_EventScript_NameReceivedBoxMon
-Casino_EventScript_TransferGachaMonToPC:
-	call Common_EventScript_TransferredToPC
-	goto Casino_EventScript_GachaEnd
-
-Casino_EventScript_Gacha_Great::
-	lockall
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoCoinCase
-	setvar VAR_0x8004, 2
-	call Casino_EventScript_GachaCommon
-	releaseall
-	end
-	
-Casino_EventScript_Gacha_Ultra::
-	lockall
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoCoinCase
-	setvar VAR_0x8004, 3
-	call Casino_EventScript_GachaCommon
-	releaseall
-	end
-	
-Casino_EventScript_Gacha_Master::
-	lockall
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoCoinCase
-	setvar VAR_0x8004, 4
-	call Casino_EventScript_GachaCommon
-	releaseall
-	end
-
+raw `
 Casino_EventScript_CoinsClerk::
 	lock
 	faceplayer
