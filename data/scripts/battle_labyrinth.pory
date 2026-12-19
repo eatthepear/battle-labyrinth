@@ -1686,18 +1686,18 @@ script EventScript_Notes_Evolutions {
 			case SPECIES_CUBONE:
 				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
-				msgbox(format("{STR_VAR_1} and can evolve into its regional variant in Breezy Meadow."))
+				msgbox(format("{STR_VAR_1} can evolve into its regional variant in Breezy Meadow."))
 			case SPECIES_KOFFING:
 			case SPECIES_MIME_JR:
 				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
-				msgbox(format("{STR_VAR_1} and can evolve into its regional variant in Sanctuary."))
+				msgbox(format("{STR_VAR_1} can evolve into its regional variant in Sanctuary."))
 			case SPECIES_DEWOTT:
 			case SPECIES_PETILIL:
 			case SPECIES_GOOMY:
 				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
-				msgbox(format("{STR_VAR_1} and can evolve into its regional variant in Quiet Field."))
+				msgbox(format("{STR_VAR_1} can evolve into its regional variant in Quiet Field."))
 			case 0:
 			case MULTI_B_PRESSED:
 				setvar(VAR_TEMP_0, 0)
