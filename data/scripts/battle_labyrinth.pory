@@ -1529,8 +1529,8 @@ script EventScript_Notes_Pokemon {
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 2:
-				msgbox(format("Many Pokémon have evolution methods that are another option from their default or directly replace the default.\pThis includes Friendship evolutions, gender based evolutions, weak Pokémon evolutions, and hard to achieve evolutions.\pYou can see how to evolve a Pokémon in the Pokédex."))
-				msgbox(format("The next page notes Pokémon with major evolution changes. Would you like to read it?"), MSGBOX_YESNO)
+				helpwindow(HELP_CHANGES_EVOLUTIONS)
+				msgbox(format("The next page lists evolution changes. Would you like to read it?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
 					call(EventScript_Notes_Evolutions)
 				}
@@ -1546,6 +1546,7 @@ script EventScript_Notes_Pokemon {
 }
 
 script EventScript_Notes_Evolutions {
+	setvar(VAR_TEMP_0, 1)
 	while {
 		message(format("Which Pokémon's evolution change would you like to read?"))
 		waitmessage
@@ -1646,46 +1647,60 @@ script EventScript_Notes_Evolutions {
 		dynmultipush("Petilil - Map", SPECIES_PETILIL)
 		dynmultipush("Goomy - Map", SPECIES_GOOMY)
 		dynmultipush("Back", 0)
-		dynmultistack(0, 0, FALSE, 6, FALSE, 1, DYN_MULTICHOICE_CB_NONE)
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_TEMP_0, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
 			default:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
 				msgbox(format("{STR_VAR_1} now evolves using a level up evolution at a new level."))
 			case SPECIES_EEVEE:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Eevee evolves into Espeon using a Sun Stone, Umbreon using a Moon Stone, and Sylveon using a Shiny Stone."))
 			case SPECIES_GIMMIGHOUL:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Gimmighoul evolves into Gholdengo using a Dusk Stone."))
 			case SPECIES_MILCERY:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Milcery evolves into Alcremie using a Shiny Stone."))
 			case SPECIES_COMBEE:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Combee now evolves into Vespiquen regardless of gender and evolves at a new level."))
 			case SPECIES_KIRLIA:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Kirlia now evolves into Gallade regardless of gender."))
 			case SPECIES_SNORUNT:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Snorunt now evolves into Froslass regardless of gender."))
 			case SPECIES_SALANDIT:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Salandit now evolves into Salazzle regardless of gender."))
 			case SPECIES_STANTLER:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				msgbox(format("Stantler now evolves into Wyrdeer when it levels up knowing Psyshield Bash."))
 			case SPECIES_RUFFLET:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
 				msgbox(format("{STR_VAR_1} now evolves using a level up evolution at a new level, and can evolve into its regional variant in Quiet Field."))
 			case SPECIES_PIKACHU:
 			case SPECIES_EXEGGCUTE:
 			case SPECIES_CUBONE:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
 				msgbox(format("{STR_VAR_1} and can evolve into its regional variant in Breezy Meadow."))
 			case SPECIES_KOFFING:
 			case SPECIES_MIME_JR:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
 				msgbox(format("{STR_VAR_1} and can evolve into its regional variant in Sanctuary."))
 			case SPECIES_DEWOTT:
 			case SPECIES_PETILIL:
 			case SPECIES_GOOMY:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 				bufferspeciesname(0, VAR_RESULT)
 				msgbox(format("{STR_VAR_1} and can evolve into its regional variant in Quiet Field."))
 			case 0:
 			case MULTI_B_PRESSED:
+				setvar(VAR_TEMP_0, 0)
 				return
 		}
 	}

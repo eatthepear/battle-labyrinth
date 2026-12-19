@@ -1513,6 +1513,18 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR GREEN}Secret Final Boss{COLOR DARK_GRAY}"),
     },
 
+    [HELP_CHANGES_EVOLUTIONS] =
+    {
+        .header = COMPOUND_STRING("Pokémon Changes: Evolution"),
+        .desc = COMPOUND_STRING("Some Pokémon evolutions have been\n"
+                                "edited from their default:\n"
+                                "- Friendship evolutions\n"
+                                "- Gender based evolutions\n"
+                                "- other evolutions for balance reasons\n"
+                                "You can see how to evolve a Pokémon from\n"
+                                "its {COLOR GREEN}Pokédex{COLOR DARK_GRAY} page."),
+    },
+
     [HELP_CHANGES_ACCURACY] =
     {
         .header = COMPOUND_STRING("Battle Changes: Accuracy"),
