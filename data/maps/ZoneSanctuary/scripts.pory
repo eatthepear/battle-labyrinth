@@ -744,7 +744,7 @@ script EventScript_GameIntro_Difficulty {
 		dynmultipush("Normal", SPECIES_CHARMELEON)
 		dynmultipush("Hard", SPECIES_CHARIZARD)
 		dynmultipush("Brutal", SPECIES_CHARIZARD_MEGA_X)
-		dynmultistack(0, 0, TRUE, 4, FALSE, SPECIES_CHARMELEON, DYN_MULTICHOICE_CB_SHOW_PKMN)
+		dynmultistack(0, 0, FALSE, 4, FALSE, SPECIES_CHARMELEON, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
 			case SPECIES_CHARMANDER:
 				helpwindow(HELP_DIFFICULTY_EASY)
@@ -755,6 +755,7 @@ script EventScript_GameIntro_Difficulty {
 					return
 				}
 			case SPECIES_CHARMELEON:
+			case MULTI_B_PRESSSED:
 				helpwindow(HELP_DIFFICULTY_NORMAL)
 				msgbox(format("Are you sure you want to play on {COLOR GREEN}Normal{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
