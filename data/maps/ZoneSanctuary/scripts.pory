@@ -756,7 +756,7 @@ script EventScript_GameIntro_Difficulty {
 					return
 				}
 			case SPECIES_CHARMELEON:
-			case MULTI_B_PRESSSED:
+			case MULTI_B_PRESSED:
 				helpwindow(HELP_DIFFICULTY_NORMAL)
 				msgbox(format("Are you sure you want to play on {COLOR GREEN}Normal{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
