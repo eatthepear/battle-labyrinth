@@ -682,7 +682,7 @@ script Sanctuary_EventScript_GameIntro {
 		msgbox(format("As a new challenger, you will receive a Starter Pokémon.\p"
 		"You may have your choice of any of the generation 1-9 Starter Pokémon.\p"
 		"Choose carefully as these Pokémon are very rare."))
-		call(Sanctuary_EventScript_HandleStarterSelectionDefault)
+		call(Sanctuary_EventScript_StarterSelect)
 	}
 	bufferleadmonspeciesname(0)
 	setspeaker(SP_NAME_COLRESS)
@@ -811,7 +811,7 @@ script EventScript_GameIntro_Nuzlocke {
 	}
 }
 
-script Sanctuary_EventScript_HandleStarterSelectionDefault {
+script Sanctuary_EventScript_StarterSelect {
 	setvar(VAR_TEMP_3, SPECIES_BULBASAUR)
 	while {
 		setspeaker(SP_NAME_COLRESS)
