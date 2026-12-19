@@ -1800,7 +1800,9 @@ script EventScript_Notes_Other {
 }
 
 script EventScript_Notes_Tips {
+	setvar(VAR_TEMP_1, HELP_SIGNS_START)
 	while {
+		setspeaker(SP_NAME_NONE)
 		message(format("Choose a tip."))
 		setvar(VAR_TEMP_0, HELP_SIGNS_START)
 		while (var(VAR_TEMP_0) <= HELP_SIGNS_END) {
@@ -1810,58 +1812,16 @@ script EventScript_Notes_Tips {
 		}
 		dynmultipush("Back", 0)
 		waitmessage
-		dynmultistack(0, 0, FALSE, 6, FALSE, HELP_SIGNS_START, DYN_MULTICHOICE_CB_NONE)
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_TEMP_1, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
-			case HELP_SIGN_NOTES:
-				call(EventScript_Sign_Notes)
-			case HELP_SIGN_COMPLETING_A_ZONE:
-				call(EventScript_Sign_CompletingAZone)
-			case HELP_SIGN_ZONE_INFO:
-				call(EventScript_Sign_ZoneInfo)
-			case HELP_CHANGES_SURVEIL:
-				call(EventScript_Sign_Surveil)
-			case HELP_SIGN_DOWSING_MACHINE:
-				call(EventScript_Sign_DowsingMachine)
-			case HELP_SIGN_LEADER:
-				call(EventScript_Sign_Leader)
-			case HELP_SIGN_OPTIONAL_BOSSES:
-				call(EventScript_Sign_OptionalBosses)
-			case HELP_SIGN_POKEMON_CHANGES:
-				call(EventScript_Sign_PokemonChanges)
-			case HELP_SIGN_POKEDEX_INFO:
-				call(EventScript_Sign_PokedexInfo)
-			case HELP_SIGN_BAG_TIPS:
-				call(EventScript_Sign_BagTips)
-			case HELP_SIGN_CHANGE_MUSIC:
-				call(EventScript_Sign_ChangeMusic)
-			case HELP_SIGN_STATS_IV_EV:
-				call(EventScript_Sign_StatsIVEV)
-			case HELP_SIGN_LEVEL_CAP:
-				call(EventScript_Sign_LevelCap)
-			case HELP_SIGN_BATTLE_CHANGES:
-				call(EventScript_Sign_BattleChanges)
-			case HELP_SIGN_SELECT_SWITCH:
-				call(EventScript_Sign_SelectSwitch)
-			case HELP_SIGN_SHOP_UPGRADE:
-				call(EventScript_Sign_ShopUpgrade)
-			case HELP_SIGN_SANCTUARY_AREAS:
-				call(EventScript_Sign_SanctuaryAreas)
-			case HELP_SIGN_GAUNTLET:
-				call(EventScript_Sign_Gauntlet)
-			case HELP_SIGN_RESTORE_HELD_ITEMS:
-				call(EventScript_Sign_RestoreHeldItems)
-			case HELP_SIGN_ESCAPE_ROPE:
-				call(EventScript_Sign_EscapeRope)
-			case HELP_SIGN_CASINO:
-				call(EventScript_Sign_Casino)
-			case HELP_SIGN_PUZZLE_HINT_SKIP:
-				call(EventScript_Sign_PuzzleHintSkip)
-			case HELP_SIGN_TAG_SURVEIL:
-				call(EventScript_Sign_TagSurveil)
 			case 0:
 			case MULTI_B_PRESSED:
 				setvar(VAR_TEMP_0, 0)
+				setvar(VAR_TEMP_1, 0)
 				return
+			default:
+				copyvar(VAR_TEMP_1, VAR_RESULT)
+				helpwindow(VAR_RESULT)
 		}
 	}
 }

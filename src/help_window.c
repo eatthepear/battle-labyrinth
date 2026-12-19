@@ -7,6 +7,7 @@
 #include "help_window.h"
 #include "constants/songs.h"
 #include "data/help_window.h"
+#include "event_data.h"
 
 static u8 helpWindowId = 0;
 static const struct WindowTemplate sHelpWindowTemplate = {
@@ -21,7 +22,7 @@ static const struct WindowTemplate sHelpWindowTemplate = {
 
 void ShowHelpInfoWindow(struct ScriptContext *ctx)
 {
-    u16 helpTutorialId = ScriptReadHalfword(ctx);
+    u16 helpTutorialId = VarGet(ScriptReadHalfword(ctx));
     PlaySE(SE_RG_HELP_OPEN);
     u32 xOffset;
     u32 yOffset;
