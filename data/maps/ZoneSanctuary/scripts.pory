@@ -1522,7 +1522,7 @@ script EventScript_Fisherman {
 		msgbox(format("A Fisherman deigns to spread his love of fishing with others!"))
 		giveitem(ITEM_SUPER_ROD)
 	}
-	msgbox(format("A Fisherman always fishes if he can, and encourages others to fish as well!\pWhen you use the Hidden Machine {COLOR GREEN}Surf{COLOR DARK_GRAY} outside battle to cross water, you'll find the same Pokémon as fishing!"))
+	msgbox(format("A Fisherman always fishes if he can, and encourages others to fish as well!\pThough fishing in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} is prohibited!"))
 	closemessage
 	applymovement(LOCALID_FISHERMAN, Common_Movement_FaceRight)
 	waitmovement(LOCALID_FISHERMAN)
