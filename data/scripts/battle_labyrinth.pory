@@ -1801,7 +1801,7 @@ script EventScript_Notes_Other {
 
 script EventScript_Notes_Tips {
 	while {
-		message(format("Select which tip you'd like to read."))
+		message(format("Choose a tip."))
 		setvar(VAR_TEMP_0, HELP_SIGNS_START)
 		while (var(VAR_TEMP_0) <= HELP_SIGNS_END) {
 			special(BufferHelpWindowName)

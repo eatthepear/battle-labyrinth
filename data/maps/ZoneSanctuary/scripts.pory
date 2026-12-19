@@ -38,6 +38,7 @@ script EventScript_Colress_Menu {
 	while {
 		dynmultipush("Next Zone", 0)
 		dynmultipush("Game Version", 1)
+		dynmultipush("Tips", 2)
 		dynmultipush("Exit", 4)
 		dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
@@ -45,6 +46,8 @@ script EventScript_Colress_Menu {
 				call(EventScript_NextZone)
 			case 1:
 				msgbox(format("This is v0.3.0 of {COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}.\pPlease save your game so that you can transfer your save to the next beta version.\pIf you're playing this version in 2027 or later, please instead find the full release on HackDex!"))
+			case 2:
+				call(EventScript_Notes_Tips)
 			case 4:
 			case MULTI_B_PRESSED:
 				return
