@@ -1639,6 +1639,16 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "opposing Pokémon."),
     },
 
+    [HELP_CHANGES_TECHNICAL_MACHINES] =
+    {
+        .header = COMPOUND_STRING("Technical Machines"),
+        .desc = COMPOUND_STRING("A Technical Machine (TM for short) teaches a\n"
+                                "a move to an eligible Pokémon!\n\n"
+                                "TMs can be used multiple times.\n"
+                                "A TM doesn't restore PP while you're in a\n"
+                                "new {COLOR GREEN}Zone{COLOR DARK_GRAY}."),
+    },
+
     [HELP_CHANGES_HIDDEN_MACHINES] =
     {
         .header = COMPOUND_STRING("Hidden Machines"),

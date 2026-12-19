@@ -1748,7 +1748,7 @@ script EventScript_Notes_Items {
 			case ITEM_INFINITE_REPEL:
 				helpwindow(HELP_INFINITE_REPEL)
 			case ITEM_TM_RETURN:
-				msgbox(format("TMs are infinite use, but do not restore PP if you are in a new {COLOR GREEN}Zone{COLOR DARK_GRAY}."))
+				helpwindow(HELP_CHANGES_TECHNICAL_MACHINES)
 			case ITEM_HM_SURF:
 				helpwindow(HELP_CHANGES_HIDDEN_MACHINES)
 			case ITEM_HONEY:
@@ -1756,7 +1756,7 @@ script EventScript_Notes_Items {
 			case ITEM_ABILITY_SNACK:
 				msgbox(format("The {COLOR GREEN}Ability Snack{COLOR DARK_GRAY} costs ¥80 and functions the same as an Ability Capsule."))
 			case ITEM_SERIOUS_MINT:
-				msgbox(format("Mints change natures permanently."))
+				msgbox(format("Mints change natures permanently and now costs ¥80."))
 			case ITEM_AMULET_COIN:
 				helpwindow(HELP_CHANGES_ITEM_PRICE)
 			case ITEM_HEXORB:
