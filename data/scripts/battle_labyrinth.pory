@@ -1743,7 +1743,7 @@ script EventScript_Notes_Items {
 		switch (var(VAR_RESULT)) {
 			case ITEM_POKEVIAL:
 				helpwindow(HELP_POKEVIAL)
-			case ITEM_RARE_CANDY:
+			case ITEM_ENDLESS_CANDY:
 				helpwindow(HELP_ENDLESS_CANDY)
 			case ITEM_INFINITE_REPEL:
 				helpwindow(HELP_INFINITE_REPEL)

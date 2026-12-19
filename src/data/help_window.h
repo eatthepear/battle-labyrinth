@@ -1626,11 +1626,10 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Endless Candy"),
         .desc = COMPOUND_STRING("The {COLOR GREEN}Endless Candy{COLOR DARK_GRAY} can be used to increase\n"
-                                "your Pokémon's level.\n\n"
-                                "If you are in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}, the maximum\n"
-                                "level is the current level cap.\n"
-                                "If you are in a {COLOR GREEN}Zone{COLOR DARK_GRAY}, the maximum level is\n"
-                                "the prior level cap."),
+                                "your Pokémon's level up to the level cap.\n\n"
+                                "While you are in a new {COLOR GREEN}Zone{COLOR DARK_GRAY}, it can only\n"
+                                "increase your Pokémon's level up to the\n"
+                                "prior level cap instead."),
     },
 
     [HELP_CHANGES_SURVEIL] =
