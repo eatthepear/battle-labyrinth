@@ -3232,7 +3232,7 @@ const struct ItemInfo gItemsInfo[] =
             "the genes of an\n"
             "ancient Pokémon."),
     #if I_KEY_FOSSILS >= GEN_4
-        .price = 1000,
+        .price = 7000,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
     #else

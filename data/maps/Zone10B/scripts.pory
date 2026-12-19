@@ -5,33 +5,31 @@ script Zone10B_EventScript_RuinManiac {
 	faceplayer
 	if (flag(FLAG_ZONE10B_FOSSIL_RECEIVED) == FALSE) {
 		msgbox("You get a Fossil!\nYou get a Fossil!\lEverybody gets a Fossil!")
-		setflag(FLAG_ZONE10B_FOSSIL_RECEIVED)
 		if (flag(FLAG_SETTINGS_NUZLOCKE)) {
-			random(11)
+			random(10)
 			switch (var(VAR_RESULT)) {
 				case 0:
 					giveitem(ITEM_DOME_FOSSIL)
 				case 1:
 					giveitem(ITEM_HELIX_FOSSIL)
 				case 2:
-					giveitem(ITEM_OLD_AMBER)
-				case 3:
 					giveitem(ITEM_ROOT_FOSSIL)
-				case 4:
+				case 3:
 					giveitem(ITEM_CLAW_FOSSIL)
-				case 5:
+				case 4:
 					giveitem(ITEM_SKULL_FOSSIL)
-				case 6:
+				case 5:
 					giveitem(ITEM_ARMOR_FOSSIL)
-				case 7:
+				case 6:
 					giveitem(ITEM_COVER_FOSSIL)
-				case 8:
+				case 7:
 					giveitem(ITEM_PLUME_FOSSIL)
-				case 9:
+				case 8:
 					giveitem(ITEM_JAW_FOSSIL)
-				case 10:
+				case 9:
 					giveitem(ITEM_SAIL_FOSSIL)
 			}
+			setflag(FLAG_ZONE10B_FOSSIL_RECEIVED)
 		} else {
 			message(format("Which Fossil do you want?"))
 			waitmessage
@@ -45,9 +43,20 @@ script Zone10B_EventScript_RuinManiac {
 			dynmultipush("Plume Fossil", ITEM_PLUME_FOSSIL)
 			dynmultipush("Jaw Fossil", ITEM_JAW_FOSSIL)
 			dynmultipush("Sail Fossil", ITEM_SAIL_FOSSIL)
-			dynmultipush("Old Amber", ITEM_OLD_AMBER)
-			dynmultistack(0, 0, TRUE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SHOW_ITEM)
-			giveitem(VAR_RESULT)
+			dynmultipush("Exit", 0)
+			dynmultistack(0, 0, FALSE, 6, FALSE, 1, DYN_MULTICHOICE_CB_SHOW_ITEM)
+			switch (var(VAR_RESULT)) {
+				default:
+					giveitem(VAR_RESULT)
+					setflag(FLAG_ZONE10B_FOSSIL_RECEIVED)
+				case 0:
+				case MULTI_B_PRESSED:
+					msgbox(format("You can take your time to decide!"))
+					applymovement(LOCALID_RUIN_MANIAC_10B, Common_Movement_FaceLeft)
+					waitmovement(0)
+					release
+					end
+			}
 		}
 	}
 	msgbox(format("Hope you enjoy your Fossil!"))

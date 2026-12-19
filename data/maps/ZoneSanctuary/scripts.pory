@@ -2515,8 +2515,14 @@ script EventScript_Shop_Varrick_Treasures {
 		case 24:
 		case 25:
 			pokemart(Shop_Treasures_5)
-		default:
+		case 26:
+		case 27:
+		case 28:
+		case 29:
+		case 30:
 			pokemart(Shop_Treasures_6)
+		default:
+			pokemart(Shop_Treasures_7)
 	}
 }
 
@@ -2544,12 +2550,46 @@ mart Shop_Treasures_5 {
 }
 
 mart Shop_Treasures_6 {
+	ITEM_BOTTLE_CAP
 	ITEM_HEART_SCALE
 	ITEM_RED_SHARD
 	ITEM_BLUE_SHARD
 	ITEM_YELLOW_SHARD
 	ITEM_GREEN_SHARD
+    ITEM_HELIX_FOSSIL
+    ITEM_DOME_FOSSIL
+    ITEM_ROOT_FOSSIL
+    ITEM_CLAW_FOSSIL
+    ITEM_ARMOR_FOSSIL
+    ITEM_SKULL_FOSSIL
+    ITEM_COVER_FOSSIL
+    ITEM_PLUME_FOSSIL
+    ITEM_JAW_FOSSIL
+    ITEM_SAIL_FOSSIL
+}
+
+mart Shop_Treasures_7 {
 	ITEM_BOTTLE_CAP
+	ITEM_HEART_SCALE
+	ITEM_RED_SHARD
+	ITEM_BLUE_SHARD
+	ITEM_YELLOW_SHARD
+	ITEM_GREEN_SHARD
+    ITEM_OLD_AMBER
+    ITEM_HELIX_FOSSIL
+    ITEM_DOME_FOSSIL
+    ITEM_ROOT_FOSSIL
+    ITEM_CLAW_FOSSIL
+    ITEM_ARMOR_FOSSIL
+    ITEM_SKULL_FOSSIL
+    ITEM_COVER_FOSSIL
+    ITEM_PLUME_FOSSIL
+    ITEM_JAW_FOSSIL
+    ITEM_SAIL_FOSSIL
+    ITEM_FOSSILIZED_BIRD
+    ITEM_FOSSILIZED_FISH
+    ITEM_FOSSILIZED_DRAKE
+    ITEM_FOSSILIZED_DINO
 }
 
 script EventScript_Shop_Varrick_XItems {
