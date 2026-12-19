@@ -128,10 +128,10 @@ script Zone1A_EventScript_GiveFWG {
 		dynmultipush("{STR_VAR_1}", VAR_TEMP_D)
 		bufferspeciesname(0, VAR_TEMP_E)
 		dynmultipush("{STR_VAR_1}", VAR_TEMP_E)
-		dynmultipush("Exit", 1)
-		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_SHOW_PKMN)
+		dynmultipush("Exit", 0)
+		dynmultistack(0, 0, FALSE, 6, 0, 1, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
-			case 1:
+			case 0:
 			case MULTI_B_PRESSED:
 				msgbox(Zone1A_Text_FWG_ComeBack)
 				release

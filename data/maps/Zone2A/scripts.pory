@@ -295,10 +295,10 @@ script Zone2A_EventScript_BuyBug {
 		dynmultipush("{STR_VAR_1}", VAR_TEMP_9)
 		bufferspeciesname(0, VAR_TEMP_A)
 		dynmultipush("{STR_VAR_1}", VAR_TEMP_A)
-		dynmultipush("Exit", 1)
-		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_SHOW_PKMN)
+		dynmultipush("Exit", 0)
+		dynmultistack(0, 0, FALSE, 6, 0, 1, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
-			case 1:
+			case 0:
 			case MULTI_B_PRESSED:
 				closemessage
 				hidemoneybox
