@@ -724,6 +724,8 @@ script Sanctuary_EventScript_GameIntro {
 			additem(ITEM_OUTFIT_BOX)
 		}
 	}
+	setspeaker(SP_NAME_NONE)
+	msgbox(format("Level Cap set to {COLOR GREEN}5{COLOR DARK_GRAY}."))
 	setvar(VAR_ZONE, 1)
 	call(EventScript_WhenUReadyDialogue)
 	applymovement(LOCALID_COLRESS, Sanctuary_Movement_Colress_WalkUp)
