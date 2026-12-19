@@ -563,6 +563,17 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: Loose Pokémon"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_15] =
+    {
+        .header = COMPOUND_STRING("Zone 15 Optional"),
+        .desc = COMPOUND_STRING("Aqua Admin {COLOR BLUE}Shelly{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Golisopod{COLOR DARK_GRAY}, {COLOR GREEN}Crawdaunt{COLOR DARK_GRAY}, {COLOR GREEN}Armaldo{COLOR DARK_GRAY}, {COLOR GREEN}Escavalier{COLOR DARK_GRAY}\n\n"
+                                "Theme: See {COLOR BLUE}Shelly{COLOR DARK_GRAY} by the Sea Shore\n"
+                                "Reward: {COLOR GREEN}Shell Bell{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Shelly{COLOR DARK_GRAY} will be here until\n"
+                                "you complete Zone 29."),
+    },
+
     [HELP_NOTEBOOK_BOSS_16] =
     {
         .header = COMPOUND_STRING("Zone 16 Boss"),
@@ -624,6 +635,17 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Komala{COLOR DARK_GRAY}, {COLOR GREEN}Dudunsparce{COLOR DARK_GRAY}, {COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Lickilicky{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Normal{COLOR DARK_GRAY}-type specialist"),
+    },
+
+    [HELP_NOTEBOOK_OPTIONAL_18] =
+    {
+        .header = COMPOUND_STRING("Zone 18 Optional"),
+        .desc = COMPOUND_STRING("Magma Admin {COLOR BLUE}Tabitha{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Victreebel{COLOR DARK_GRAY}, {COLOR GREEN}Crustle{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain{COLOR DARK_GRAY}\n\n"
+                                "Theme: Sun's Revenge\n"
+                                "Reward: {COLOR GREEN}Utility Umbrella{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Tabitha{COLOR DARK_GRAY} will be here until\n"
+                                "you complete Zone 29."),
     },
 
     [HELP_NOTEBOOK_BOSS_19] =

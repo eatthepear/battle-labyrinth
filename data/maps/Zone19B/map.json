@@ -22,7 +22,7 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 7,
+      "x": 3,
       "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -35,7 +35,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 15,
+      "x": 11,
       "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -48,7 +48,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 21,
+      "x": 17,
       "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -61,7 +61,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 40,
+      "x": 36,
       "y": 19,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -74,7 +74,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 38,
+      "x": 34,
       "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -87,7 +87,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 44,
+      "x": 40,
       "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -100,7 +100,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 33,
+      "x": 29,
       "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -113,7 +113,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
-      "x": 28,
+      "x": 24,
       "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -127,20 +127,18 @@
   ],
   "warp_events": [
     {
-      "x": 21,
+      "x": 17,
       "y": 46,
       "elevation": 0,
       "dest_map": "MAP_ZONE19C",
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [
-
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 11,
+      "x": 7,
       "y": 9,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
@@ -148,7 +146,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 23,
+      "x": 19,
       "y": 11,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
@@ -156,7 +154,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 30,
+      "x": 26,
       "y": 7,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
@@ -164,7 +162,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 34,
+      "x": 30,
       "y": 6,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
@@ -172,7 +170,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 41,
+      "x": 37,
       "y": 4,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
@@ -180,7 +178,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 45,
+      "x": 41,
       "y": 8,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",
@@ -188,7 +186,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 39,
+      "x": 35,
       "y": 15,
       "elevation": 3,
       "item": "ITEM_NORMAL_TERA_SHARD",

@@ -5328,7 +5328,7 @@
     {
       "id": "LAYOUT_ZONE18A",
       "name": "Zone18A_Layout",
-      "width": 56,
+      "width": 60,
       "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Slateport",
@@ -5350,7 +5350,7 @@
     {
       "id": "LAYOUT_ZONE19A",
       "name": "Zone19A_Layout",
-      "width": 56,
+      "width": 60,
       "height": 30,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Underwater",
@@ -5361,7 +5361,7 @@
     {
       "id": "LAYOUT_ZONE19B",
       "name": "Zone19B_Layout",
-      "width": 50,
+      "width": 46,
       "height": 60,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Underwater",

@@ -183,6 +183,51 @@ script Zone18A_EventScript_Doctor {
 	end
 }
 
+script Zone18A_EventScript_Tabitha {
+	lock
+	if (defeated(TRAINER_PBL_TABITHA_OPTIONAL_18)) {
+		call(Zone18A_EventScript_Tabitha_End)
+	}
+	setspeaker("Tabitha")
+	msgbox(format("Hmmm… So, {COLOR GREEN}Team Aqua{COLOR DARK_GRAY}'s hideout isn't here, either… Darn it all! Blast it!"))
+	closemessage
+	applymovement(VAR_LAST_TALKED, Common_Movement_ExclamationMark)
+	playse(SE_PIN)
+	waitmovement(0)
+	waitse
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
+	setspeaker("Tabitha")
+	msgbox(format("Ah! You, trainer!\pI am {COLOR BLUE}Tabitha{COLOR DARK_GRAY} of {COLOR GREEN}Team Magma{COLOR DARK_GRAY}.\pSay, are you interested in a battle to quell my frustration?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		setspeaker("Tabitha")
+		msgbox(format("Right, right… Argh! Where could this stupid hideout be?\pThey always keep moving their hideouts, so I can never find them no matter how hard I try!"))
+		closemessage
+		turnobject(VAR_LAST_TALKED, DIR_NORTH)
+		release
+		end
+	}
+	setspeaker("Tabitha")
+	msgbox(format("Hehehe… Excellent! I'll burn you up to a crisp, and feel all better about not being able to find the hideout after!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_TABITHA_OPTIONAL_18, format("Hyuhn?"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Tabitha")
+	msgbox(format("Losing to a kid… It pains me, but it's happened once before already, so that's that.\pAt least our battle helped take my mind off things.\pHere, take this, as a token of my appreciation."))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_UTILITY_UMBRELLA)
+	call(Zone18A_EventScript_Tabitha_End)
+}
+
+script Zone18A_EventScript_Tabitha_End {
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
+	setspeaker("Tabitha")
+	msgbox(format("{COLOR GREEN}Team Magma{COLOR DARK_GRAY} and {COLOR GREEN}Team Aqua{COLOR DARK_GRAY} are sworn enemies.\pLuckily for us, {COLOR GREEN}Team Magma{COLOR DARK_GRAY} has the benefit of a great patron on our side! Hahaha!"))
+	release
+	end
+}
+
 script Zone18A_EventScript_LinkingCord {
 	lock
 	if (flag(FLAG_ITEM_ZONE18A_LINKING_CORD)) {

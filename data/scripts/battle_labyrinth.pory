@@ -842,7 +842,7 @@ script EventScript_Notes_ZoneInfo {
 			clearflag(FLAG_TEMP_2)
 		case 15:
 			setvar(VAR_TEMP_2, 1)
-			clearflag(FLAG_TEMP_2)
+			setflag(FLAG_TEMP_2)
 		case 16:
 			setvar(VAR_TEMP_2, 1)
 			clearflag(FLAG_TEMP_2)
@@ -852,7 +852,7 @@ script EventScript_Notes_ZoneInfo {
 		case 18:
 		case 19:
 			setvar(VAR_TEMP_2, 2)
-			clearflag(FLAG_TEMP_2)
+			setflag(FLAG_TEMP_2)
 		case 20:
 			setvar(VAR_TEMP_2, 1)
 			clearflag(FLAG_TEMP_2)
@@ -1485,6 +1485,11 @@ script EventScript_Notes_Optional {
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_11)
 		case 12:
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_12)
+		case 15:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_15)
+		case 18:
+		case 19:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_18)
 		case 21:
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_21)
 		case 22:
@@ -2550,7 +2555,6 @@ script Debug_CheatStart_PBL_GiveItems {
 		return
 	}
 	additem(ITEM_SUN_STONE)
-    additem(ITEM_UTILITY_UMBRELLA)
     additem(ITEM_ZOOM_LENS)
     additem(ITEM_WIDE_LENS)
 	additem(ITEM_TM_REST)
@@ -2566,9 +2570,9 @@ script Debug_CheatStart_PBL_GiveItems {
 	if (var(VAR_ZONE) == 15) {
 		return
 	}
-	additem(ITEM_SHELL_BELL)
 	additem(ITEM_ICE_STONE)
 	additem(ITEM_TM_AURORA_VEIL)
+	additem(ITEM_SHELL_BELL)
 	additem(ITEM_TM_VOLT_SWITCH)
 	additem(ITEM_TM_THUNDER_WAVE)
 	additem(ITEM_HM_SURF)
@@ -2600,6 +2604,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_RAIN_DANCE)
 	additem(ITEM_TM_SANDSTORM)
 	additem(ITEM_LINKING_CORD)
+    additem(ITEM_UTILITY_UMBRELLA)
 	additem(ITEM_TM_FACADE)
 	additem(ITEM_TM_HYPER_VOICE)
 	additem(ITEM_TM_FLIP_TURN)

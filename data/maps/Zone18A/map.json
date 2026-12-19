@@ -61,8 +61,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_0",
-      "x": 30,
-      "y": 5,
+      "x": 47,
+      "y": 10,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
@@ -193,6 +193,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone18A_EventScript_Doctor",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TABITHA",
+      "x": 53,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone18A_EventScript_Tabitha",
+      "flag": "FLAG_BEAT_BOSS_29"
     }
   ],
   "warp_events": [

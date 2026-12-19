@@ -3091,6 +3091,55 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Fang
 - Work Up
 
+=== TRAINER_PBL_SHELLY_OPTIONAL_15 ===
+Name: Shelly
+Class: Aqua Admin
+Pic: Aqua Admin F
+Music: Aqua
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+
+Golisopod @ Sitrus Berry
+Adamant Nature
+Ability: Emergency Exit
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- First Impression
+- Liquidation
+- Leech Life
+- Aqua Jet
+
+Crawdaunt @ Focus Sash
+Adamant Nature
+Ability: Adaptability
+Level: 2
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Crabhammer
+- Aqua Jet
+- Endeavor
+
+Armaldo @ Passho Berry
+Jolly Nature
+Ability: Battle Armor
+Level: 2
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- X-Scissor
+- Aqua Tail
+- Aqua Jet
+
+Escavalier @ Occa Berry
+Brave Nature
+Ability: Shell Armor
+Level: 2
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- X-Scissor
+- Iron Head
+- Drill Run
+- Pursuit
+
 === TRAINER_PBL_DECLAN_OPTIONAL_6 ===
 Name: Declan
 Class: Aspiring Leader
@@ -3794,6 +3843,55 @@ Double Battle: No
 
 Chansey
 Level: 35
+
+=== TRAINER_PBL_TABITHA_OPTIONAL_18 ===
+Name: Tabitha
+Class: Magma Admin
+Pic: Magma Admin
+Music: Magma
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+
+Torkoal @ Heat Rock
+Quiet Nature
+Ability: Drought
+Level: 2
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Lava Plume
+- Solar Beam
+- Rock Slide
+- Scorching Sands
+
+Victreebel @ Focus Sash
+Hasty Nature
+Ability: Chlorophyll
+Level: 2
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Poison Jab
+- Weather Ball
+- Sunny Day
+
+Crustle @ Charti Berry
+Adamant Nature
+Ability: Sturdy
+Level: 2
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- X-Scissor
+- Earthquake
+- Solar Blade
+
+Scovillain @ Sitrus Berry
+Timid Nature
+Ability: Chlorophyll
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Energy Ball
+- Flamethrower
+- Sunny Day
+- Growth
 
 === TRAINER_PBL_LARRY_BOSS_18 ===
 Name: Larry

@@ -4728,6 +4728,10 @@ u16 GetNumTrainersRemaining(void)
         break;
     case 15:
         count += 2 * !FlagGet(FLAG_BEAT_BOSS_15);
+        if (FlagGet(FLAG_BEAT_BOSS_29) == FALSE)
+        {
+            count += !HasTrainerBeenFought(TRAINER_PBL_SHELLY_OPTIONAL_15);
+        }
         break;
     case 16:
         for (trainer = TRAINER_PBL_IONA; trainer <= TRAINER_PBL_GALACTIC_GRUNT_16A_2; trainer++) {
@@ -4747,6 +4751,10 @@ u16 GetNumTrainersRemaining(void)
         }
         count += !HasTrainerBeenFought(TRAINER_PBL_ALEXANDER_DOCTOR_18A);
         count += !FlagGet(FLAG_BEAT_BOSS_18);
+        if (FlagGet(FLAG_BEAT_BOSS_29) == FALSE)
+        {
+            count += !HasTrainerBeenFought(TRAINER_PBL_TABITHA_OPTIONAL_18);
+        }
         count += 3 * !FlagGet(FLAG_BEAT_BOSS_19);
         break;
     case 20:

@@ -8,7 +8,7 @@ mapscripts Zone15A_MapScripts {
 		} else {
 			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
 		}
-		if (flag(FLAG_ITEM_ZONE15A_SHELL_BELL)) {
+		if (flag(FLAG_ITEM_ZONE15A_RANDOM_3)) {
 			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
 		} else {
 			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST)
@@ -327,6 +327,38 @@ script Zone15A_EventScript_Sophocles_TriggerBoss {
 	end
 }
 
+script Zone15A_EventScript_Shelly {
+	lock
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
+	if (defeated(TRAINER_PBL_SHELLY_OPTIONAL_15)) {
+		call(Zone15A_EventScript_Shelly_End)
+	}
+	setspeaker("Shelly")
+	msgbox(format("Oh, a trainer!\pI am {COLOR BLUE}Shelly{COLOR DARK_GRAY} of {COLOR GREEN}Team Aqua{COLOR DARK_GRAY}.\pI appreciate Pokémon from the ocean more than all else, especially those with shells.\pI've been in this cave looking for a {COLOR GREEN}Shellder{COLOR DARK_GRAY}, and have had no luck so far.\pAre you perhaps interested in a battle to quell my boredom?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("Ah, I suppose it's too cold for a proper battle.\pStill, if you change your mind, I'll be here."))
+		release
+		end
+	}
+	msgbox(format("Excellent! This battle will excite the wild Pokémon, and find me a {COLOR GREEN}Shellder{COLOR DARK_GRAY} in no time!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_SHELLY_OPTIONAL_15, format("Wh-what was that!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Shelly")
+	msgbox(format("You're quite tough, for a kid!\pLosing stings, but it was an entertaining battle, at least.\pI want you to have this."))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_SHELL_BELL)
+	call(Zone15A_EventScript_Shelly_End)
+}
+
+script Zone15A_EventScript_Shelly_End {
+	setspeaker("Shelly")
+	msgbox(format("I think this pocket of water connects to the ocean somewhere, which is why there's Pokémon native to the ocean in the water.\pThough I surmise it's probably too cold to {COLOR GREEN}Dive{COLOR DARK_GRAY} here, so that's not an option.\pOh well, I just have to fish and wait for this {COLOR GREEN}Shellder{COLOR DARK_GRAY} to bite!"))
+	release
+	end
+}
+
 script Zone15A_EventScript_Random1 {
 	lock
 	if (flag(FLAG_ITEM_ZONE15A_RANDOM_1)) {
@@ -345,9 +377,9 @@ script Zone15A_EventScript_Random1 {
 	end
 }
 
-script Zone15A_EventScript_ShellBell {
+script Zone15A_EventScript_Random3 {
 	lock
-	if (flag(FLAG_ITEM_ZONE15A_SHELL_BELL)) {
+	if (flag(FLAG_ITEM_ZONE15A_RANDOM_3)) {
 		msgbox(gText_ItemChestIsEmpty)
 		release
 		end
@@ -355,7 +387,7 @@ script Zone15A_EventScript_ShellBell {
 	waitse
 	removeobject(VAR_LAST_TALKED)
 	setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
-	setflag(FLAG_ITEM_ZONE15A_SHELL_BELL)
+	setflag(FLAG_ITEM_ZONE15A_RANDOM_3)
 	addobject(VAR_LAST_TALKED)
 	finditem(ITEM_SHELL_BELL)
 	release

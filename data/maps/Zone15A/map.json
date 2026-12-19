@@ -37,7 +37,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone15A_EventScript_ShellBell",
+      "script": "Zone15A_EventScript_Random3",
       "flag": "0"
     },
     {
@@ -203,6 +203,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EventScript_Ampharosite",
       "flag": "FLAG_ITEM_ZONE15A_AMPHAROSITE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SHELLY",
+      "x": 76,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone15A_EventScript_Shelly",
+      "flag": "FLAG_BEAT_BOSS_29"
     }
   ],
   "warp_events": [
