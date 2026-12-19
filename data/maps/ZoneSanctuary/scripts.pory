@@ -3864,6 +3864,7 @@ script EventScript_Shop_Lelouch_MoveTutor_Green {
 		if (var(VAR_ZONE) > 25) {
 			dynmultipush("Dragon Cheer - 12", MOVE_DRAGON_CHEER)
 			if (var(VAR_DIFFICULTY) != DIFFICULTY_BRUTAL) {
+				dynmultipush("Baton Pass - 12", MOVE_BATON_PASS)
 				dynmultipush("Dragon Dance - 12", MOVE_DRAGON_DANCE)
 				dynmultipush("Misty Terrain - 12", MOVE_MISTY_TERRAIN)
 				dynmultipush("Electric Terrain - 12", MOVE_ELECTRIC_TERRAIN)
@@ -3914,6 +3915,7 @@ script EventScript_Shop_Lelouch_MoveTutor_Green {
                 copyvar(VAR_0x8005, VAR_RESULT)
                 setvar(VAR_TEMP_1, 8)
                 setvar(VAR_TEMP_2, ITEM_GREEN_SHARD)
+			case MOVE_BATON_PASS:
 			case MOVE_DRAGON_CHEER:
 			case MOVE_DRAGON_DANCE:
 			case MOVE_MISTY_TERRAIN:
@@ -4098,6 +4100,7 @@ script TutorDummy {
 	setvar(VAR_0x8005, MOVE_STEALTH_ROCK)
 	setvar(VAR_0x8005, MOVE_SPIKES)
 	setvar(VAR_0x8005, MOVE_TOXIC_SPIKES)
+	setvar(VAR_0x8005, MOVE_BATON_PASS)
 	setvar(VAR_0x8005, MOVE_DRAGON_CHEER)
 	setvar(VAR_0x8005, MOVE_DRAGON_DANCE)
 	setvar(VAR_0x8005, MOVE_MISTY_TERRAIN)

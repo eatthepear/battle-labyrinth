@@ -3084,6 +3084,7 @@ static const u16 RestrictedMoves[] =
     MOVE_WIDE_GUARD,
     MOVE_SUBSTITUTE,
     MOVE_SHED_TAIL,
+    MOVE_BATON_PASS,
 };
 
 bool32 IsMoveRestricted(enum Move move)
