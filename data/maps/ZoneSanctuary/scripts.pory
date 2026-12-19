@@ -3150,10 +3150,12 @@ script EventScript_Shop_Lelouch {
 		setspeaker("Lelouch")
 		msgbox(format("I provide a variety of services to improve one's Pokémon.\pBut I require special items in exchange for my services."))
 		setflag(FLAG_LELOUCH_INTRO)
+		helpwindow(HELP_SIGN_SHOP_UPGRADE)
 	}
 	if (var(VAR_ZONE) <= 5) {
 		setspeaker("Lelouch")
 		msgbox(format("You… are not ready yet."))
+		helpwindow(HELP_SIGN_SHOP_UPGRADE)
 		release
 		end
 	}

@@ -1844,6 +1844,8 @@ script EventScript_Notes_Tips {
 				call(EventScript_Sign_BattleChanges)
 			case HELP_SIGN_SELECT_SWITCH:
 				call(EventScript_Sign_SelectSwitch)
+			case HELP_SIGN_SHOP_UPGRADE:
+				call(EventScript_Sign_ShopUpgrade)
 			case HELP_SIGN_SANCTUARY_AREAS:
 				call(EventScript_Sign_SanctuaryAreas)
 			case HELP_SIGN_GAUNTLET:
@@ -1924,6 +1926,10 @@ script EventScript_Sign_BattleChanges {
 
 script EventScript_Sign_SelectSwitch {
 	helpwindow(HELP_SIGN_SELECT_SWITCH)
+}
+
+script EventScript_Sign_ShopUpgrade {
+	helpwindow(HELP_SIGN_SHOP_UPGRADE)
 }
 
 script EventScript_Sign_Gauntlet {
