@@ -276,55 +276,37 @@ script Zone2A_EventScript_BuyBug {
 		message(format("Choose which Bug you would like."))
 		waitmessage
 		bufferspeciesname(0, VAR_TEMP_1)
-		dynmultipush("{STR_VAR_1}", 0)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_1)
 		bufferspeciesname(0, VAR_TEMP_2)
-		dynmultipush("{STR_VAR_1}", 1)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_2)
 		bufferspeciesname(0, VAR_TEMP_3)
-		dynmultipush("{STR_VAR_1}", 2)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_3)
 		bufferspeciesname(0, VAR_TEMP_4)
-		dynmultipush("{STR_VAR_1}", 3)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_4)
 		bufferspeciesname(0, VAR_TEMP_5)
-		dynmultipush("{STR_VAR_1}", 4)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_5)
 		bufferspeciesname(0, VAR_TEMP_6)
-		dynmultipush("{STR_VAR_1}", 5)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_6)
 		bufferspeciesname(0, VAR_TEMP_7)
-		dynmultipush("{STR_VAR_1}", 6)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_7)
 		bufferspeciesname(0, VAR_TEMP_8)
-		dynmultipush("{STR_VAR_1}", 7)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_8)
 		bufferspeciesname(0, VAR_TEMP_9)
-		dynmultipush("{STR_VAR_1}", 8)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_9)
 		bufferspeciesname(0, VAR_TEMP_A)
-		dynmultipush("{STR_VAR_1}", 9)
-		dynmultipush("Exit", 10)
-		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_NONE)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_A)
+		dynmultipush("Exit", 1)
+		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
-			case 0:
-				copyvar(VAR_TEMP_0, VAR_TEMP_1)
 			case 1:
-				copyvar(VAR_TEMP_0, VAR_TEMP_2)
-			case 2:
-				copyvar(VAR_TEMP_0, VAR_TEMP_3)
-			case 3:
-				copyvar(VAR_TEMP_0, VAR_TEMP_4)
-			case 4:
-				copyvar(VAR_TEMP_0, VAR_TEMP_5)
-			case 5:
-				copyvar(VAR_TEMP_0, VAR_TEMP_6)
-			case 6:
-				copyvar(VAR_TEMP_0, VAR_TEMP_7)
-			case 7:
-				copyvar(VAR_TEMP_0, VAR_TEMP_8)
-			case 8:
-				copyvar(VAR_TEMP_0, VAR_TEMP_9)
-			case 9:
-				copyvar(VAR_TEMP_0, VAR_TEMP_A)
-			case 10:
 			case MULTI_B_PRESSED:
 				closemessage
 				hidemoneybox
 				msgbox(format("You don't want any? Fine. More for me."))
 				release
 				end
+			default:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 		}
 	}
 	if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
@@ -336,14 +318,19 @@ script Zone2A_EventScript_BuyBug {
 			end
 		}
 	} else {
+		showmonpic(VAR_TEMP_0, 1, 3)
+		playmoncry(VAR_TEMP_0, 0)
+		waitmoncry
 		bufferspeciesname(0, VAR_TEMP_0)
 		msgbox(format("Just to confirm…\pYou're sure you want to buy {STR_VAR_1} for ¥200?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == NO) {
+			hidemonpic
 			hidemoneybox
 			msgbox(format("You don't want any? Fine. More for me."))
 			release
 			end
 		}
+		hidemonpic
 	}
 	removemoney(200)
 	updatemoneybox

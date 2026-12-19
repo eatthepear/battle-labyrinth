@@ -119,41 +119,38 @@ script Zone1A_EventScript_GiveFWG {
 		message(format("Choose which Pokémon you would like."))
 		waitmessage
 		bufferspeciesname(0, VAR_TEMP_A)
-		dynmultipush("{STR_VAR_1}", 0)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_A)
 		bufferspeciesname(0, VAR_TEMP_B)
-		dynmultipush("{STR_VAR_1}", 1)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_B)
 		bufferspeciesname(0, VAR_TEMP_C)
-		dynmultipush("{STR_VAR_1}", 2)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_C)
 		bufferspeciesname(0, VAR_TEMP_D)
-		dynmultipush("{STR_VAR_1}", 3)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_D)
 		bufferspeciesname(0, VAR_TEMP_E)
-		dynmultipush("{STR_VAR_1}", 4)
-		dynmultipush("Exit", 5)
-		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_NONE)
+		dynmultipush("{STR_VAR_1}", VAR_TEMP_E)
+		dynmultipush("Exit", 1)
+		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
-			case 0:
-				copyvar(VAR_TEMP_0, VAR_TEMP_A)
 			case 1:
-				copyvar(VAR_TEMP_0, VAR_TEMP_B)
-			case 2:
-				copyvar(VAR_TEMP_0, VAR_TEMP_C)
-			case 3:
-				copyvar(VAR_TEMP_0, VAR_TEMP_D)
-			case 4:
-				copyvar(VAR_TEMP_0, VAR_TEMP_E)
-			case 5:
 			case MULTI_B_PRESSED:
 				msgbox(Zone1A_Text_FWG_ComeBack)
 				release
 				end
+			default:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
 		}
+		showmonpic(VAR_TEMP_0, 1, 3)
+		playmoncry(VAR_TEMP_0, 0)
+		waitmoncry
 		bufferspeciesname(0, VAR_TEMP_0)
 		msgbox(format("Are you sure you want {STR_VAR_1}?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == NO) {
+			hidemonpic
 			msgbox(Zone1A_Text_FWG_ComeBack)
 			release
 			end
 		}
+		hidemonpic
 	}
 	bufferspeciesname(0, VAR_TEMP_0)
 	msgbox("Here's your {STR_VAR_1}.")
