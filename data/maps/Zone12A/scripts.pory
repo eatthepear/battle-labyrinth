@@ -86,6 +86,7 @@ script Zone12A_EventScript_TriggerKimonoGirl {
 	removeobject(LOCALID_KIMONO_GIRL_12A)
 	setvar(VAR_ZONE_12_STATE, 1)
 	fadedefaultbgm
+	helpwindow(HELP_SIGN_RESTORE_HELD_ITEMS)
 	releaseall
 	end
 }

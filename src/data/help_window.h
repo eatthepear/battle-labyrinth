@@ -1805,8 +1805,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_RESTORE_HELD_ITEMS] =
     {
         .header = COMPOUND_STRING("Held Items"),
-        .desc = COMPOUND_STRING("All held items (except Berries) are\n"
-                                "restored after battle.\n\n"),
+        .desc = COMPOUND_STRING("As in Generation 9, all held items\n"
+                                "(except Berries) are restored after battle."),
     },
 
     [HELP_SIGN_ESCAPE_ROPE] =
