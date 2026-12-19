@@ -758,9 +758,7 @@ script EventScript_Notes {
 			case 1:
 				call(EventScript_Notes_ChangesFromVanilla)
 			case 2:
-				call(EventScript_Difficulty_Info)
-				setspeaker(SP_NAME_NONE)
-				msgbox(format("You can change any difficulty settings in the Options menu."))
+				call(EventScript_Difficulty)
 			case 3:
 				call(EventScript_Notes_Tips)
 			case 4:
@@ -1964,7 +1962,7 @@ script Zone7A_EventScript_HealSign {
 	msgbox(format("A stop for weary travelers."), MSGBOX_SIGN)
 }
 
-script EventScript_Difficulty_Info {
+script EventScript_Difficulty {
 	while {
 		setspeaker(SP_NAME_NONE)
 		message(format("Which difficulty would you like to know about?"))
@@ -1995,16 +1993,51 @@ script EventScript_Difficulty_Info {
 			dynmultipush("Nuzlocke", 5)
 		}
 		dynmultipush("Back", 4)
-		dynmultistack(0, 0, FALSE, 5, FALSE, VAR_DIFFICULTY, DYN_MULTICHOICE_CB_NONE)
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_DIFFICULTY, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
 				helpwindow(HELP_DIFFICULTY_EASY)
+				if (var(VAR_DIFFICULTY) != DIFFICULTY_EASY) {
+					msgbox(format("Would you like to change the difficulty to {COLOR GREEN}Easy{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
+					if (var(VAR_RESULT) == YES) {
+						msgbox(format("Difficulty set to {COLOR GREEN}Easy{COLOR DARK_GRAY}."))
+						setvar(VAR_DIFFICULTY, DIFFICULTY_EASY)
+						clearflag(FLAG_TRUE_BRUTAL)
+						return
+					}
+				}
 			case 1:
 				helpwindow(HELP_DIFFICULTY_NORMAL)
+				if (var(VAR_DIFFICULTY) != DIFFICULTY_NORMAL) {
+					msgbox(format("Would you like to change the difficulty to {COLOR GREEN}Normal{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
+					if (var(VAR_RESULT) == YES) {
+						msgbox(format("Difficulty set to {COLOR GREEN}Normal{COLOR DARK_GRAY}."))
+						setvar(VAR_DIFFICULTY, DIFFICULTY_NORMAL)
+						clearflag(FLAG_TRUE_BRUTAL)
+						return
+					}
+				}
 			case 2:
 				helpwindow(HELP_DIFFICULTY_HARD)
+				if (var(VAR_DIFFICULTY) != DIFFICULTY_HARD) {
+					msgbox(format("Would you like to change the difficulty to {COLOR GREEN}Hard{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
+					if (var(VAR_RESULT) == YES) {
+						msgbox(format("Difficulty set to {COLOR GREEN}Hard{COLOR DARK_GRAY}."))
+						setvar(VAR_DIFFICULTY, DIFFICULTY_HARD)
+						clearflag(FLAG_TRUE_BRUTAL)
+						return
+					}
+				}
 			case 3:
 				helpwindow(HELP_DIFFICULTY_BRUTAL)
+				if (var(VAR_DIFFICULTY) != DIFFICULTY_BRUTAL) {
+					msgbox(format("Would you like to change the difficulty to {COLOR GREEN}Brutal{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
+					if (var(VAR_RESULT) == YES) {
+						msgbox(format("Difficulty set to {COLOR GREEN}Brutal{COLOR DARK_GRAY}."))
+						setvar(VAR_DIFFICULTY, DIFFICULTY_BRUTAL)
+						return
+					}
+				}
 			case 5:
 				helpwindow(HELP_NUZLOCKE)
 			case 4:
