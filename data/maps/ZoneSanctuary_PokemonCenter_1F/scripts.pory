@@ -6,7 +6,7 @@ script EventScript_Joy {
 	if (flag(FLAG_JOY_INTRO) == false) {
 		setflag(FLAG_JOY_INTRO)
 		setspeaker("???")
-		msgbox(format("Welcome to {COLOR GREEN}Joy's Center of Restoration{COLOR DARK_GRAY}! My name is Joy."))
+		msgbox(format("Welcome to {COLOR GREEN}Joy's Center of Restoration{COLOR DARK_GRAY}! My name is {COLOR BLUE}Joy{COLOR DARK_GRAY}."))
 		setspeaker("Joy")
 		msgbox(format("I used to work at the Pokémon Center, but they gave terrible pay.\pSo now, this building, {COLOR GREEN}Joy's Center of Restoration{COLOR DARK_GRAY}, is my own! I own it! Isn't that amazing?\pAnyways, not only do we encourage folks to use the building as a social space, we also still heal your Pokémon and offer access to the PC, for free!"), MSGBOX_DEFAULT)
 	}
