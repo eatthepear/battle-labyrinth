@@ -365,6 +365,7 @@ script Sanctuary_EventScript_EnterSanctuary {
 			giveitem(ITEM_TM_BULLDOZE)
 			setspeaker(SP_NAME_COLRESS)
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 8 - Virtus Cave{COLOR DARK_GRAY} is…"))
+			msgbox(format("The {COLOR GREEN}{PKMN} Escape Rope{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_ESCAPE_ROPE)
 			helpwindow(HELP_SIGN_ESCAPE_ROPE)
