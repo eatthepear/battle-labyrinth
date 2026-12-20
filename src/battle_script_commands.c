@@ -7169,17 +7169,15 @@ void BS_ItemRestoreHP(void)
         }
         else
 #endif
+        if (gBattleStruct->itemPartyIndex[gBattlerAttacker] == gBattlerPartyIndexes[gBattlerAttacker])
         {
-            if (gBattleStruct->itemPartyIndex[gBattlerAttacker] == gBattlerPartyIndexes[gBattlerAttacker])
-            {
-                battler = gBattlerAttacker;
-            }
-            else if (IsDoubleBattle()
-                && gBattleStruct->itemPartyIndex[gBattlerAttacker] == gBattlerPartyIndexes[GetPartnerBattler(gBattlerAttacker)]
-                && !HasPartnerTrainer(gBattlerAttacker))
-            {
-                    battler = GetPartnerBattler(gBattlerAttacker);
-            }
+            battler = gBattlerAttacker;
+        }
+        else if (IsDoubleBattle()
+             && gBattleStruct->itemPartyIndex[gBattlerAttacker] == gBattlerPartyIndexes[GetPartnerBattler(gBattlerAttacker)]
+             && !HasPartnerTrainer(gBattlerAttacker))
+        {
+            battler = GetPartnerBattler(gBattlerAttacker);
         }
 
         // Get amount to heal.
