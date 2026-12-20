@@ -171,7 +171,7 @@ script Zone17A_EventScript_InitiateBossBattle {
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_HM_DIVE)
 	setspeaker("Lacey")
-	msgbox(format("That Hidden Machine, Dive, lets you travel underwater when the water is deep enough.\pThough you'll need the Normal Badge to use it outside of battle!"))
+	msgbox(format("That Hidden Machine, Dive, lets you travel underwater when the water is deep enough.\pThough you'll need the {COLOR GREEN}Normal Badge{COLOR DARK_GRAY} to use it outside of battle!"))
 	closemessage
 	applymovement(LOCALID_17A_LACEY, Common_Movement_FaceRight)
 	waitmovement(0)

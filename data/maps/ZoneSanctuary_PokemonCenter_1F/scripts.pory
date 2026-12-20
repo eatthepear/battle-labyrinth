@@ -44,7 +44,7 @@ script EventScript_AfterWhiteOutHeal_PBL {
 	msgbox(format("First, let's restore your Pokémon to full health."))
 	call(EventScript_PkmnCenterNurse_TakeAndHealPkmn)
 	setspeaker("Joy")
-	msgbox(format("Your Pokémon have been healed to perfect health.\pYou can always speak to Colress to decrease the difficulty.\pWe hope you excel!"))
+	msgbox(format("Your Pokémon have been healed to perfect health.\pYou can always speak to {COLOR BLUE}Colress{COLOR DARK_GRAY} to decrease the difficulty.\pWe hope you excel!"))
 	applymovement(VAR_LAST_TALKED, Movement_PkmnCenterNurse_Bow)
 	waitmovement(0)
 	applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)

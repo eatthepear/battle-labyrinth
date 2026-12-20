@@ -46,10 +46,10 @@ script Zone18B_EventScript_Larry {
 	msgbox(format("You're rather strong, aren't you? Enough to bring out my poker face, even.\pI lost, so that means I have to give you a badge.\pEven during my vacation."))
 	setspeaker(SP_NAME_NONE)
 	playfanfare(MUS_OBTAIN_BADGE)
-	msgbox(format("{PLAYER} received the Normal Badge from {COLOR BLUE}Larry{COLOR DARK_GRAY}!"))
+	msgbox(format("{PLAYER} received the {COLOR GREEN}Normal Badge{COLOR DARK_GRAY} from {COLOR BLUE}Larry{COLOR DARK_GRAY}!"))
 	waitfanfare
 	setspeaker("Larry")
-	msgbox(format("Having the Normal Badge lets you use the HM {COLOR GREEN}Dive{COLOR DARK_GRAY} outside battle.\pThis is for you. Though hopefully a child like you has no need to put on its namesake…"))
+	msgbox(format("Having the {COLOR GREEN}Normal Badge{COLOR DARK_GRAY} lets you use the HM {COLOR GREEN}Dive{COLOR DARK_GRAY} outside battle.\pThis is for you. Though hopefully a child like you has no need to put on its namesake…"))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_FACADE)
 	setspeaker("Larry")

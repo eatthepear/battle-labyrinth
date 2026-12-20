@@ -308,7 +308,7 @@ script Zone15A_EventScript_Sophocles_TriggerBoss {
 	msgbox(format("Look, this sort of thing deserves a badge of some sort. Here, take this!"))
 	setspeaker(SP_NAME_NONE)
 	playfanfare(MUS_OBTAIN_BADGE)
-	msgbox(format("{PLAYER} received the Charge Badge from {COLOR BLUE}Sophocles{COLOR DARK_GRAY}!"))
+	msgbox(format("{PLAYER} received the {COLOR GREEN}Charge Badge{COLOR DARK_GRAY} from {COLOR BLUE}Sophocles{COLOR DARK_GRAY}!"))
 	waitfanfare
 	setflag(FLAG_BADGE04_GET)
 	setspeaker("Sophocles")

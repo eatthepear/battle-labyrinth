@@ -47,13 +47,13 @@ script Zone3A_EventScript_Grant {
 	trainerbattle_no_intro(TRAINER_PBL_GRANT_BOSS_3, format("You have proven to be a wall that I am unable to surmount!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Grant")
-	msgbox(format("There are some things that seem out of reach no matter how hard you try.\pHowever, it's important that you never give up - no matter the opponent or the odds.\pI could tell from our battle that you and your Pokémon understand that.\pTo commemorate such an impressive show of teamwork, please accept the Cliff Badge!"))
+	msgbox(format("There are some things that seem out of reach no matter how hard you try.\pHowever, it's important that you never give up - no matter the opponent or the odds.\pI could tell from our battle that you and your Pokémon understand that.\pTo commemorate such an impressive show of teamwork, please accept the {COLOR GREEN}Cliff Badge{COLOR DARK_GRAY}!"))
 	setspeaker(SP_NAME_NONE)
 	playfanfare(MUS_OBTAIN_BADGE)
-	msgbox(format("{PLAYER} received the Cliff Badge from {COLOR BLUE}Grant{COLOR DARK_GRAY}!"))
+	msgbox(format("{PLAYER} received the {COLOR GREEN}Cliff Badge{COLOR DARK_GRAY} from {COLOR BLUE}Grant{COLOR DARK_GRAY}!"))
 	waitfanfare
 	setspeaker("Grant")
-	msgbox(format("With the Cliff Badge in your grasp, you should have no issues using the HM {COLOR GREEN}Rock Smash{COLOR DARK_GRAY} outside battle!\pYour Pokémon don't need to know the move to use it, just having the HM and the requisite Gym Badge is enough!\pIn addition, take this!"))
+	msgbox(format("With the {COLOR GREEN}Cliff Badge{COLOR DARK_GRAY} in your grasp, you should have no issues using the HM {COLOR GREEN}Rock Smash{COLOR DARK_GRAY} outside battle!\pYour Pokémon don't need to know the move to use it, just having the HM and the requisite Gym Badge is enough!\pIn addition, take this!"))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_TM_ROCK_TOMB, 1)
 	setspeaker("Grant")
@@ -108,7 +108,7 @@ script Zone3A_EventScript_Fern {
 
 script Zone3A_EventScript_Fern_End {
 	setspeaker("Fern")
-	msgbox(format("A {COLOR GREEN}Metronome{COLOR DARK_GRAY} boosts the power of a move used consecutively in battle.\pWait, what do you mean it doesn't boost the power of Rollout?\pThese interactions are so confusing!"))
+	msgbox(format("A {COLOR GREEN}Metronome{COLOR DARK_GRAY} boosts the power of a move used consecutively in battle.\pWait, what do you mean it doesn't boost the power of {COLOR GREEN}Rollout{COLOR DARK_GRAY}?\pThese interactions are so confusing!"))
 	release
 	end
 }

@@ -316,10 +316,10 @@ script Zone20B_EventScript_StartBossBattle {
     waitmovement(0)
 	fadescreenswapbuffers(FADE_FROM_BLACK)
 	setspeaker("Cori")
-	msgbox(format("Gym Badges are a proof of a Trainer's abilities.\pSince you completed our challenge and won your Tag Battle, please take the Trio Badge!"))
+	msgbox(format("Gym Badges are a proof of a Trainer's abilities.\pSince you completed our challenge and won your Tag Battle, please take the {COLOR GREEN}Trio Badge{COLOR DARK_GRAY}!"))
 	setspeaker(SP_NAME_NONE)
 	playfanfare(MUS_OBTAIN_BADGE)
-	msgbox(format("{PLAYER} received the Trio Badge from {COLOR BLUE}Cori{COLOR DARK_GRAY}, {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Chili{COLOR DARK_GRAY}, and {COLOR BLUE}Cress{COLOR DARK_GRAY}!"))
+	msgbox(format("{PLAYER} received the {COLOR GREEN}Trio Badge{COLOR DARK_GRAY} from {COLOR BLUE}Cori{COLOR DARK_GRAY}, {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Chili{COLOR DARK_GRAY}, and {COLOR BLUE}Cress{COLOR DARK_GRAY}!"))
 	waitfanfare
 	setspeaker("Cori")
 	msgbox(format("That badge lets you use {COLOR GREEN}Strength{COLOR DARK_GRAY} outside battle!\pAlso, my brothers have some things for you as well!"))

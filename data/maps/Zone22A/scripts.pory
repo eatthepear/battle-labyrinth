@@ -109,7 +109,7 @@ script Zone22A_EventScript_Maylene {
 	msgbox(format("…OK. You win. That was a tough loss. I learned a lot from it.\pPlease, accept this Gym Badge."))
 	setspeaker(SP_NAME_NONE)
 	playfanfare(MUS_OBTAIN_BADGE)
-	msgbox(format("{PLAYER} received the Cobble Badge from {COLOR BLUE}Maylene{COLOR DARK_GRAY}!"))
+	msgbox(format("{PLAYER} received the {COLOR GREEN}Cobble Badge{COLOR DARK_GRAY} from {COLOR BLUE}Maylene{COLOR DARK_GRAY}!"))
 	waitfanfare
 	setspeaker("Maylene")
 	msgbox(format("Um… I should explain about that Badge.\pIf you have that Badge, you can use the HM Rock Climb outside of battle, which lets you scale rocky cliff faces.\pOh, and please take this as well."))
