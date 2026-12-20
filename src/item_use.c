@@ -410,7 +410,9 @@ static void ItemUseOnFieldCB_Itemfinder(u8 taskId)
 {
     if (I_ORAS_DOWSING_FLAG != 0)
     {
-        if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) && !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_UNDERWATER))
+        if (VarGet(VAR_OVERWORLD_SPEEDUP) > 0)
+            DisplayItemMessageOnField(taskId, COMPOUND_STRING("The Dowsing Machine is incompatible\nwith Overworld Speedup."), Task_CloseItemfinderMessage);
+        else if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING) && !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_UNDERWATER))
             gTasks[taskId].func = Task_UseORASDowsingMachine;
         else
             DisplayItemMessageOnField(taskId, gText_DadsAdvice, Task_CloseItemfinderMessage);
