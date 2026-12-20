@@ -1759,7 +1759,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Dowsing Machine"),
         .desc = COMPOUND_STRING("You can use the {COLOR GREEN}Dowsing Machine{COLOR DARK_GRAY} to help you\n"
-                                "find such hidden items.\n\n"
+                                "find hidden items.\n\n"
                                 "As you get closer to a hidden item, the\n"
                                 "Dowsing Machine will make noises, change\n"
                                 "color, and shake until it shakes red,\n"
