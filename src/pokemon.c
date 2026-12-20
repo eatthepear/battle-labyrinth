@@ -54,6 +54,7 @@
 #include "sound.h"
 #include "string_util.h"
 #include "strings.h"
+#include "swsh_storage_system.h"
 #include "task.h"
 #include "test_runner.h"
 #include "text.h"
@@ -6597,12 +6598,6 @@ bool32 IsSpeciesForeignRegionalForm(enum Species species, enum Region currentReg
             return TRUE;
     }
     return FALSE;
-}
-
-void DeletePartyMon(u8 position)
-{
-    PurgeMonOrBoxMon(TOTAL_BOXES_COUNT, position);
-    CompactPartySlots();
 }
 
 enum Type GetTeraTypeFromPersonality(struct Pokemon *mon)

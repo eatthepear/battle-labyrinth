@@ -4596,7 +4596,7 @@ bool8 SendChosenMonToPC(void)
     SetMonData(pokemon, MON_DATA_HELD_ITEM, &monItem);
 
     CopyMonToPC(pokemon);
-    DeletePartyMon(VarGet(VAR_TEMP_3));
+    ZeroMonData(pokemon);
     return FALSE;
 }
 

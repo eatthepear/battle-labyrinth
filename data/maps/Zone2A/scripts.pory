@@ -342,8 +342,8 @@ script Zone2A_EventScript_BuyBug {
 	message(format("{PLAYER} received the {STR_VAR_1}!"))
 	waitmessage
 	waitfanfare
-	specialvar(VAR_RESULT, CalculatePlayerPartyCount)
-	if (var(VAR_RESULT) == PARTY_SIZE) {
+	specialvar(VAR_TEMP_3, CalculatePlayerPartyCount)
+	if (var(VAR_TEMP_3) == PARTY_SIZE) {
 		msgbox(format("Your party is full. Would you like to send a party Pokémon to the PC and add {STR_VAR_1} to your party?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
 			call(EventScript_ChoosePartyMonToSend)
@@ -354,7 +354,7 @@ script Zone2A_EventScript_BuyBug {
 		bufferspeciesname(0, VAR_TEMP_0)
 		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			call(Common_EventScript_GetGiftMonPartySlot)
+			copyvar(VAR_0x8004, VAR_TEMP_3)
 			call(Common_EventScript_NameReceivedPartyMon)
 		}
 	} else {
