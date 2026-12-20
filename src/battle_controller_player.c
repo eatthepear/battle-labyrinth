@@ -2424,7 +2424,6 @@ enum
     EFFECTIVENESS_NO_EFFECT,
     EFFECTIVENESS_MOSTLY_INEFFECTIVE,
     EFFECTIVENESS_NOT_VERY_EFFECTIVE,
-    EFFECTIVENESS_VERY_NOT_VERY_EFFECTIVE,
     EFFECTIVENESS_NORMAL,
     EFFECTIVENESS_SUPER_EFFECTIVE,
     EFFECTIVENESS_EXTREMELY_EFFECTIVE,
@@ -2510,44 +2509,45 @@ static u32 CheckTargetTypeEffectiveness(enum BattlerId battler)
 static void MoveSelectionDisplayMoveEffectiveness(u32 foeEffectiveness, enum BattlerId battler)
 {
     static const u8 noIcon[] =  _("");
-    static const u8 effectiveIcon[] =  _("{COLOR LIGHT_GREEN}1x");
-    static const u8 extremeleyEffectiveIcon[] =  _("{COLOR GREEN}4x");
-    static const u8 superEffectiveIcon[] =  _("{COLOR GREEN}2x");
-    static const u8 notVeryEffectiveIcon[] =  _("{COLOR RED}.5x");
-    static const u8 mostlyIneffectiveIcon[] =  _("{COLOR RED}.25x");
-    static const u8 immuneIcon[] =  _("{COLOR LIGHT_GRAY}0x");
+    static const u8 effectiveIcon[] =  _("{COLOR LIGHT_GREEN}1x {CIRCLE_HOLLOW}");
+    static const u8 extremeleyEffectiveIcon[] =  _("{COLOR GREEN}4x {STAR}");
+    static const u8 superEffectiveIcon[] =  _("{COLOR GREEN}2x {TRIANGLE}");
+    static const u8 notVeryEffectiveIcon[] =  _("{COLOR RED}.5x {TRIANGLE_UPSIDE_DOWN}");
+    static const u8 mostlyIneffectiveIcon[] =  _("{COLOR RED}.25x ");
+    static const u8 immuneIcon[] =  _("{COLOR LIGHT_GRAY}0x {BIG_MULT_X}");
     struct ChooseMoveStruct *moveInfo = (struct ChooseMoveStruct *)(&gBattleResources->bufferA[battler][4]);
-    u8 *txtPtr;
-
-    txtPtr = StringCopy(gDisplayedStringBattle, gText_MoveInterfacePP);
 
     if (!IsBattleMoveStatus(moveInfo->moves[gMoveSelectionCursor[battler]]))
     {
         switch (foeEffectiveness)
         {
         case EFFECTIVENESS_EXTREMELY_EFFECTIVE:
-            StringCopy(txtPtr, extremeleyEffectiveIcon);
+            StringCopy(gDisplayedStringBattle, extremeleyEffectiveIcon);
             break;
         case EFFECTIVENESS_SUPER_EFFECTIVE:
-            StringCopy(txtPtr, superEffectiveIcon);
+            StringCopy(gDisplayedStringBattle, superEffectiveIcon);
             break;
         case EFFECTIVENESS_NOT_VERY_EFFECTIVE:
-            StringCopy(txtPtr, notVeryEffectiveIcon);
+            StringCopy(gDisplayedStringBattle, notVeryEffectiveIcon);
             break;
         case EFFECTIVENESS_MOSTLY_INEFFECTIVE:
-            StringCopy(txtPtr, mostlyIneffectiveIcon);
+            StringCopy(gDisplayedStringBattle, mostlyIneffectiveIcon);
             break;
         case EFFECTIVENESS_NO_EFFECT:
-            StringCopy(txtPtr, immuneIcon);
+            StringCopy(gDisplayedStringBattle, immuneIcon);
             break;
         case EFFECTIVENESS_NORMAL:
-            StringCopy(txtPtr, effectiveIcon);
+            StringCopy(gDisplayedStringBattle, effectiveIcon);
             break;
         default:
         case EFFECTIVENESS_CANNOT_VIEW:
-            StringCopy(txtPtr, noIcon);
+            StringCopy(gDisplayedStringBattle, noIcon);
             break;
         }
+    }
+    else
+    {
+        StringCopy(gDisplayedStringBattle, noIcon);
     }
 
     BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_PP);
