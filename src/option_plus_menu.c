@@ -3,6 +3,7 @@
 #include "main.h"
 #include "menu.h"
 #include "scanline_effect.h"
+#include "oras_dowse.h"
 #include "palette.h"
 #include "sprite.h"
 #include "task.h"
@@ -1403,6 +1404,7 @@ static void Task_OptionMenuFadeOut(u8 taskId)
     if (!gPaletteFade.active)
     {
         PlayBGM(GetCurrentMapMusic());
+        EndORASDowsing();
         DestroyTask(taskId);
         FreeAllWindowBuffers();
         FREE_AND_SET_NULL(sOptions);
