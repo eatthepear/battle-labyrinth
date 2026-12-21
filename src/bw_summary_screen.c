@@ -5574,8 +5574,7 @@ static inline bool32 ShouldShowPokedex(void)
          && !sMonSummaryScreen->summary.isEgg
          && ((sMonSummaryScreen->mode == SUMMARY_MODE_NORMAL) || (sMonSummaryScreen->mode == SUMMARY_MODE_BOX) || (sMonSummaryScreen->mode == SUMMARY_MODE_BOX_CURSOR))
          && !InBattleFactory() 
-         && !InSlateportBattleTent()
-         && GetPlayerIDAsU32() == sMonSummaryScreen->summary.OTID);
+         && !InSlateportBattleTent());
 }
 
 static void ShowCancelOrRenameOrPokedexPrompt(void)

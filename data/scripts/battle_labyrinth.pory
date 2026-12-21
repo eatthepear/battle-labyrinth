@@ -617,6 +617,12 @@ script EventScript_ChoosePartyMonToSend {
 	}
 }
 
+script EventScript_DontTradeFainted {
+	msgbox(format("Hey! Don't trade me a fainted Pokémon!"))
+	release
+	end
+}
+
 script EventScript_PorygonExit {
     lock
 	faceplayer

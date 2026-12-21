@@ -1215,18 +1215,18 @@ static const struct InGameTrade sIngameTrades[] =
     
     [INGAME_TRADE_FARFETCHD_PBL] =
     {
-        .nickname = _("Zaggers"),
+        .nickname = _("JiuCaiHeZi"),
         .species = SPECIES_FARFETCHD_GALAR,
-        .ivs = {0, 0, 0, 0, 0, 0},
-        .abilityNum = 0,
+        .ivs = {20, 31, 20, 20, 20, 20},
+        .abilityNum = 2,
         .otId = 73996,
         .conditions = {5, 5, 5, 30, 5},
         .personality = 0x8B,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_LEEK,
         .mailNum = 1,
         .otName = _("Charles"),
         .otGender = MALE,
-        .sheen = 10,
+        .sheen = 10, // this is the level
         .requestedSpecies = SPECIES_FARFETCHD
     },
     [INGAME_TRADE_DELIBIRD] =

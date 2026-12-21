@@ -2723,6 +2723,8 @@
 	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, \declineTradeJump
 	specialvar VAR_0x800B, GetTradeSpecies
 	goto_if_ne VAR_0x800B, VAR_0x8009, \wrongMonJump
+	specialvar VAR_RESULT, IsPokemonFainted
+	goto_if_eq VAR_RESULT, YES, EventScript_DontTradeFainted
 	special CreateInGameTradePokemon
 	special DoInGameTradeScene
 	bufferspeciesname STR_VAR_1, VAR_0x8009
