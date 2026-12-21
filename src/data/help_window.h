@@ -1618,8 +1618,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Some items have had their prices changed\n"
                                 "from vanilla Pokémon games.\n"
                                 "{COLOR GREEN}Honey{COLOR DARK_GRAY}, {COLOR GREEN}Mints{COLOR DARK_GRAY}, & {COLOR GREEN}Exp. Candies{COLOR DARK_GRAY} cost ¥80.\n"
-                                "{COLOR GREEN}Shards{COLOR DARK_GRAY} cost ¥200.\n"
-                                "{COLOR GREEN}Heart Scales{COLOR DARK_GRAY} cost ¥2400.\n"
+                                "{COLOR GREEN}Shards{COLOR DARK_GRAY} cost ¥400.\n"
+                                "{COLOR GREEN}Heart Scales{COLOR DARK_GRAY} cost ¥4800.\n"
                                 "{COLOR GREEN}Old Ambers{COLOR DARK_GRAY} cost ¥7000."),
     },
 

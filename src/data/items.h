@@ -2889,7 +2889,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_RED_SHARD] =
     {
         .name = ITEM_NAME("Red Shard"),
-        .price = 200,
+        .price = 400,
         .description = COMPOUND_STRING(
             "A shard from an\n"
             "ancient item. Can\n"
@@ -2906,7 +2906,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_BLUE_SHARD] =
     {
         .name = ITEM_NAME("Blue Shard"),
-        .price = 200,
+        .price = 400,
         .description = COMPOUND_STRING(
             "A shard from an\n"
             "ancient item. Can\n"
@@ -2923,7 +2923,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_YELLOW_SHARD] =
     {
         .name = ITEM_NAME("Yellow Shard"),
-        .price = 200,
+        .price = 400,
         .description = COMPOUND_STRING(
             "A shard from an\n"
             "ancient item. Can\n"
@@ -2940,7 +2940,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_GREEN_SHARD] =
     {
         .name = ITEM_NAME("Green Shard"),
-        .price = 200,
+        .price = 400,
         .description = COMPOUND_STRING(
             "A shard from an\n"
             "ancient item. Can\n"
@@ -2957,7 +2957,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_HEART_SCALE] =
     {
         .name = ITEM_NAME("Heart Scale"),
-        .price = 2400,
+        .price = 4800,
         .description = COMPOUND_STRING(
             "A lovely scale.\n"
             "It is coveted by\n"
