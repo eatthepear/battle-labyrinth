@@ -1646,6 +1646,16 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}every 5th Zone{COLOR DARK_GRAY}."),
     },
 
+    [HELP_LELOUCH] =
+    {
+        .header = COMPOUND_STRING("Lelouch's Services Stand"),
+        .desc = COMPOUND_STRING("{COLOR GREEN}Lelouch's Services Stand{COLOR DARK_GRAY} offers many useful\n\n"
+                                "services to trainers.\n\n"
+                                "He asks for various rare items in exchange.\n"
+                                "These items can be found in the overworld\n"
+                                "or purchased from {COLOR BLUE}Varrick{COLOR DARK_GRAY}."),
+    },
+
     [HELP_INFINITE_REPEL] =
     {
         .header = COMPOUND_STRING("Infinite Repel"),

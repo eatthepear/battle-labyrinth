@@ -3098,7 +3098,8 @@ script EventScript_Shop_Lelouch_Services {
 		if (var(VAR_ZONE) > 25) {
 			dynmultipush("IV Training", 3)
 		}
-		dynmultipush("Exit", 4)
+		dynmultipush("Shop Info", 4)
+		dynmultipush("Exit", 5)
 		dynmultistack(0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
@@ -3111,6 +3112,8 @@ script EventScript_Shop_Lelouch_Services {
 			case 3:
 				call(EventScript_Shop_Lelouch_IVTraining)
 			case 4:
+				helpwindow(HELP_LELOUCH)
+			case 5:
 			case MULTI_B_PRESSED:
 				return
 		}
