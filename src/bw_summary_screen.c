@@ -464,11 +464,6 @@ static const u8 sButtons_Gfx[][4 * TILE_SIZE_4BPP] = {
     INCGFX_U8("graphics/summary_screen/bw/b_button.png", ".4bpp"),
 };
 
-#if BW_SUMMARY_BW_TYPE_ICONS == TRUE
-static const u32 sMoveTypes_Gfx_BW[]                        = INCBIN_U32("graphics/types_bw/move_types_bw.4bpp.smol");
-static const u16 sMoveTypes_Pal_BW[]                        = INCBIN_U16("graphics/types_bw/move_types_bw.gbapal");
-#endif
-static const u32 sTeraTypes_Gfx[]                           = INCBIN_U32("graphics/types_bw/tera/tera_types_bw.4bpp.smol");
 static const u32 sSummaryMoveSelect_Gfx_BW[]                = INCGFX_U32("graphics/summary_screen/bw/move_select.png", ".4bpp.smol");
 static const u16 sSummaryMoveSelect_Pal_BW[]                = INCGFX_U16("graphics/summary_screen/bw/move_select.pal", ".gbapal");
 static const u16 sMarkings_Pal_BW[]                         = INCGFX_U16("graphics/summary_screen/bw/markings.pal", ".gbapal");
@@ -2124,11 +2119,7 @@ static bool8 DecompressGraphics(void)
         sMonSummaryScreen->switchCounter++;
         break;
     case 22:
-    #if BW_SUMMARY_BW_TYPE_ICONS == TRUE
-        LoadPalette(sMoveTypes_Pal_BW, OBJ_PLTT_ID(13), 3 * PLTT_SIZE_4BPP);
-    #else
         LoadPalette(gMoveTypes_Pal, OBJ_PLTT_ID(13), 3 * PLTT_SIZE_4BPP);
-    #endif
         sMonSummaryScreen->switchCounter++;
         break;
     case 23:
