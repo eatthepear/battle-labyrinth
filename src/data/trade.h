@@ -1221,29 +1221,29 @@ static const struct InGameTrade sIngameTrades[] =
         .abilityNum = 2,
         .otId = 73996,
         .conditions = {5, 5, 5, 30, 5},
-        .personality = 0x8B,
+        .personality = 0x80,
         .heldItem = ITEM_LEEK,
-        .mailNum = 1,
+        .mailNum = 255,
         .otName = _("Charles"),
         .otGender = MALE,
         .sheen = 10, // this is the level
         .requestedSpecies = SPECIES_FARFETCHD
     },
-    [INGAME_TRADE_DELIBIRD] =
+    [INGAME_TRADE_SNOM_PBL] =
     {
-        .nickname = _("Klaus"),
-        .species = SPECIES_DELIBIRD,
-        .ivs = {28, 26, 4, 17, 27, 29},
+        .nickname = _("Eve"),
+        .species = SPECIES_SNOM,
+        .ivs = {20, 20, 20, 20, 31, 20},
         .abilityNum = 2,
         .otId = 46285,
         .conditions = {5, 5, 5, 30, 5},
-        .personality = 0x60,
-        .heldItem = ITEM_NEVER_MELT_ICE,
-        .mailNum = -1,
+        .personality = 0x73,
+        .heldItem = ITEM_SNOWBALL,
+        .mailNum = 255,
         .otName = _("Aidan"),
         .otGender = MALE,
         .sheen = 15,
-        .requestedSpecies = SPECIES_NONE
+        .requestedSpecies = SPECIES_DELIBIRD
     }
 };
 

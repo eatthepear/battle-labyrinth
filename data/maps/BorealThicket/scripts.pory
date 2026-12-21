@@ -33,6 +33,37 @@ script BorealThicket_EventScript_BirdKeeperFlyingTaxi {
     end
 }
 
+script BorealThicket_EventScript_Trade {
+	lock
+	faceplayer
+	if (flag(FLAG_BOREAL_THICKET_TRADE)) {
+		msgbox(BorealThicket_Text_BeGood)
+		release
+		end
+	}
+	ingame_trade(INGAME_TRADE_SNOM_PBL, format("Excuse me, I'm looking to add some holiday cheer to my team.\pIf you have a {STR_VAR_1}, I'll trade you this {STR_VAR_2}."), BorealThicket_EventScript_DeclineTrade, BorealThicket_EventScript_NotRequestedMon, BorealThicket_Text_BeGood)
+	setflag(FLAG_BOREAL_THICKET_TRADE)
+	release
+	end
+}
+
+script BorealThicket_EventScript_DeclineTrade {
+	msgbox(format("I tried trading with the Flying Taxi man, but he said his Delibird is the only way to return to Breezy Meadow."))
+	release
+	end
+}
+
+script BorealThicket_EventScript_NotRequestedMon {
+	bufferspeciesname(STR_VAR_1, VAR_0x8009)
+	msgbox(format("That Pokémon isn't right… I want a {STR_VAR_1}…"), MSGBOX_DEFAULT)
+	release
+	end
+}
+
+text BorealThicket_Text_BeGood {
+	format("Thank you for trading! Happy holidays!")
+}
+
 script BorealThicket_EventScript_NeverMeltIce {
 	lock
 	if (flag(FLAG_ITEM_BOREAL_THICKET_NEVER_MELT_ICE)) {

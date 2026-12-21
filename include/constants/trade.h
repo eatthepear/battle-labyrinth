@@ -23,7 +23,7 @@ enum InGameTradeID
     INGAME_TRADE_SEEL,
     // PBL
     INGAME_TRADE_FARFETCHD_PBL,
-    INGAME_TRADE_DELIBIRD,
+    INGAME_TRADE_SNOM_PBL,
 };
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
