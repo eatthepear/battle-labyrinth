@@ -132,12 +132,12 @@ script Zone30D_EventScript_Blue_Intro {
 	releaseall
 }
 
-script Zone30D_EventScript_PorygonGiver {
+script Zone30D_EventScript_TypeNullGiver {
 	lock
 	faceplayer
 	msgbox(format("Oh… You rescued me…\pI used to work for Silph Co., but then {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY} came along and took over the building.\pThey locked me in this room, with little food or water… But now you've saved me!\pHow can I repay you… Perhaps this Pokémon can help you?"))
 	playfanfare(MUS_OBTAIN_ITEM)
-	message(format("{PLAYER} received a Porygon!"))
+	message(format("{PLAYER} received a Type: Null!"))
 	waitmessage
 	waitfanfare
 	specialvar(VAR_TEMP_3, CalculatePlayerPartyCount)
@@ -147,17 +147,17 @@ script Zone30D_EventScript_PorygonGiver {
 			call(EventScript_ChoosePartyMonToSend)
 		}
 	}
-	givemon(SPECIES_PORYGON, 50, metLocation=METLOC_ZONE_30_PORYGON)
+	givemon(SPECIES_TYPE_NULL, 50, metLocation=METLOC_ZONE_30_TYPE_NULL)
 	if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
-		bufferspeciesname(0, SPECIES_PORYGON)
+		bufferspeciesname(0, SPECIES_TYPE_NULL)
 		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
 			copyvar(VAR_0x8004, VAR_TEMP_3)
 			call(Common_EventScript_NameReceivedPartyMon)
 		}
 	} else {
-		bufferspeciesname(0, SPECIES_PORYGON)
-		setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PORYGON)
+		bufferspeciesname(0, SPECIES_TYPE_NULL)
+		setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_TYPE_NULL)
 		msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
 			call(Common_EventScript_NameReceivedBoxMon)
@@ -166,27 +166,26 @@ script Zone30D_EventScript_PorygonGiver {
 	}
 	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 	if (var(VAR_TEMP_0) == 35) {
-		applymovement(LOCALID_PORYGON_GIVER, Zone30D_Movement_PorygonGiver_RunPlayerRight)
+		applymovement(LOCALID_TYPE_NULL_GIVER, Zone30D_Movement_TypeNull_RunPlayerRight)
 		waitmovement(0)
 	} else {
-		applymovement(LOCALID_PORYGON_GIVER, Zone30D_Movement_PorygonGiver_Run)
+		applymovement(LOCALID_TYPE_NULL_GIVER, Zone30D_Movement_TypeNull_Run)
 		waitmovement(0)
 	}
-	removeobject(LOCALID_PORYGON_GIVER)
-	setflag(FLAG_ZONE30D_GIVEN_PORYGON)
-	msgbox(format("I had been doing research with Porygon for Silph Co., but now "))
+	removeobject(LOCALID_TYPE_NULL_GIVER)
+	setflag(FLAG_ZONE30D_GIVEN_TYPE_NULL)
 	release
 	end
 }
 
-movement Zone30D_Movement_PorygonGiver_Run {
+movement Zone30D_Movement_TypeNull_Run {
 	walk_right
 	walk_down * 3
 	walk_right * 4
 	walk_down * 3
 }
 
-movement Zone30D_Movement_PorygonGiver_RunPlayerRight {
+movement Zone30D_Movement_TypeNull_RunPlayerRight {
 	walk_down
 	walk_right
 	walk_down * 2

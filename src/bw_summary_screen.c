@@ -4051,7 +4051,7 @@ static void BufferMonTrainerMemo(void)
             case METLOC_BOUGHT_PIKA_CLONE:
                 text = COMPOUND_STRING("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\nbought from a man\nat {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
                 break;
-            case METLOC_ZONE_30_PORYGON:
+            case METLOC_ZONE_30_TYPE_NULL:
                 text = COMPOUND_STRING("{DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5} nature,\nreceived from a scientist\nat {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.");
                 break;
             case METLOC_REVIVED_FOSSIL:

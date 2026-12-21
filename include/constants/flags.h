@@ -229,7 +229,7 @@ enum CustomScriptsFlags {
     FLAG_ZONE18A_DOCTOR_USED, // move on full release
     FLAG_ZONE24A_DOCTOR_USED, // move on full release
     FLAG_ZONE28B_DOCTOR_USED, // move on full release
-    FLAG_ZONE30D_GIVEN_PORYGON, // move on full release
+    FLAG_ZONE30D_GIVEN_TYPE_NULL, // move on full release
     FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER,
     FLAG_CASINO_UNLOCKED_FRLG_MUSIC,
     FLAG_CASINO_UNLOCKED_DPPT_MUSIC,
