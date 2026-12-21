@@ -826,7 +826,7 @@ script Casino_EventScript_Gacha_Great {
 	lockall
 	call(Casino_EventScript_CheckNuzlockeEncounter)
 	if (flag(FLAG_BADGE04_GET) == FALSE) {
-		msgbox(format("There's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+		msgbox(format("It looks like this is the Great Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
 		release
 		end
 	}
@@ -839,8 +839,8 @@ script Casino_EventScript_Gacha_Great {
 script Casino_EventScript_Gacha_Ultra {
 	lockall
 	call(Casino_EventScript_CheckNuzlockeEncounter)
-	if (flag(FLAG_BADGE06_GET) == FALSE) {
-		msgbox(format("There's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+	if (flag(FLAG_BADGE08_GET) == FALSE) {
+		msgbox(format("It looks like this is the Ultra Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
 		release
 		end
 	}
@@ -853,8 +853,8 @@ script Casino_EventScript_Gacha_Ultra {
 script Casino_EventScript_Gacha_Master {
 	lockall
 	call(Casino_EventScript_CheckNuzlockeEncounter)
-	if (flag(FLAG_BADGE08_GET) == FALSE) {
-		msgbox(format("There's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+	if (flag(FLAG_SYS_GAME_CLEAR) == FALSE) {
+		msgbox(format("It looks like this is the Master Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
 		release
 		end
 	}
