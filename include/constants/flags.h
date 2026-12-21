@@ -236,7 +236,8 @@ enum CustomScriptsFlags {
     FLAG_CASINO_UNLOCKED_HGSS_MUSIC,
     FLAG_CASINO_UNLOCKED_BW_MUSIC,
     FLAG_ZONE3A_TRADE, // move on full release
-    FLAG_BOREAL_THICKET_TRADE,
+    FLAG_BOREAL_THICKET_TRADE, // move on full release
+    FLAG_ZONE6A_TRADE, // move on full release
 };
 
 // Hidden Items

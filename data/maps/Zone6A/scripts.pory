@@ -260,6 +260,37 @@ script Zone6A_EventScript_KimonoGirl {
 	releaseall
 }
 
+script Zone6A_EventScript_Trade {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE6A_TRADE)) {
+		msgbox(Zone6A_Text_BeGood)
+		release
+		end
+	}
+	ingame_trade(INGAME_TRADE_SKRELP_PBL, format("I'm looking for a Pokémon with the {COLOR GREEN}Mega Launcher{COLOR DARK_GRAY} ability, specifically a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}.\pIf you have a {STR_VAR_1}, I'll trade you this {STR_VAR_2}."), Zone6A_EventScript_DeclineTrade, Zone6A_EventScript_NotRequestedMon, Zone6A_Text_BeGood)
+	setflag(FLAG_ZONE6A_TRADE)
+	release
+	end
+}
+
+script Zone6A_EventScript_DeclineTrade {
+	msgbox(format("No! My {COLOR GREEN}Mega Launcher{COLOR DARK_GRAY} plans!"))
+	release
+	end
+}
+
+script Zone6A_EventScript_NotRequestedMon {
+	bufferspeciesname(STR_VAR_1, VAR_0x8009)
+	msgbox(format("I want a {STR_VAR_1}…"), MSGBOX_DEFAULT)
+	release
+	end
+}
+
+text Zone6A_Text_BeGood {
+	format("Yes! {COLOR GREEN}Mega Launcher{COLOR DARK_GRAY} unlocked! All systems, go!")
+}
+
 script Zone6A_EventScript_NetBall {
 	lock
 	if (flag(FLAG_ITEM_ZONE6A_NET_BALL)) {

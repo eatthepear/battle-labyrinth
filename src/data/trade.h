@@ -1244,6 +1244,22 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = MALE,
         .sheen = 15,
         .requestedSpecies = SPECIES_DELIBIRD
+    },
+    [INGAME_TRADE_SKRELP_PBL] =
+    {
+        .nickname = _("Lumi"),
+        .species = SPECIES_SKRELP,
+        .ivs = {20, 20, 20, 20, 20, 31},
+        .abilityNum = 2,
+        .otId = 9853,
+        .conditions = {5, 5, 5, 30, 5},
+        .personality = 0x78,
+        .heldItem = ITEM_LUMINOUS_MOSS,
+        .mailNum = 255,
+        .otName = _("Benny"),
+        .otGender = MALE,
+        .sheen = 15,
+        .requestedSpecies = SPECIES_CLAUNCHER
     }
 };
 

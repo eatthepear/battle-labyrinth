@@ -24,6 +24,7 @@ enum InGameTradeID
     // PBL
     INGAME_TRADE_FARFETCHD_PBL,
     INGAME_TRADE_SNOM_PBL,
+    INGAME_TRADE_SKRELP_PBL,
 };
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
