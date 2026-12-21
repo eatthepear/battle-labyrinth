@@ -580,7 +580,7 @@ gSpecials::
 	def_special GetCaughtSpeciesCount
 	def_special GetNumTrainersRemaining
 	def_special RandomItemChest
-	def_special IsPokemonFainted
+	def_special IsTradePokemonFainted
 	def_special GetHiddenGrottoSpecies
 	def_special BufferCurrentLevelCap
 	def_special BufferLevelCap

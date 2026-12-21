@@ -5016,9 +5016,10 @@ u16 RandomHiddenShard(void)
     return item;
 }
 
-bool8 IsPokemonFainted(void)
+bool8 IsTradePokemonFainted(void)
 {
-    return GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_HP) == 0;
+    struct BoxPokemon *boxMon = GetSelectedBoxMonFromPcOrParty();
+    return (GetBoxMonData(boxMon, MON_DATA_HP_LOST) >= GetBoxMonData(boxMon, MON_DATA_MAX_HP));
 }
 
 u16 GetGameStatSavedGame(void)
