@@ -65,21 +65,10 @@ script EventScript_Chansey {
 	end
 }
 
-script EventScript_SavesQuestBoy {
+script EventScript_SpeedupBoy {
 	lock
 	faceplayer
-	specialvar(VAR_TEMP_0, GetGameStatSavedGame)
-	buffernumberstring(0, VAR_TEMP_0)
-	if (checkitem(ITEM_EXP_SHARE) == FALSE) {
-		msgbox(format("Saving your progress is important while playing games.\pI learned that the hard way!\pDon't be like me!\pI'll give you something if you can save your game 50 times!"))
-		if (var(VAR_TEMP_0) >= 50) {
-			msgbox(format("Wow!\pYou've saved your game {STR_VAR_1} times!\pThat's amazing!\pHere, as a reward, take this nifty {COLOR GREEN}Exp. Share{COLOR DARK_GRAY}!\pIt lets you toggle the Exp. All setting on or off."))
-			giveitem(ITEM_EXP_SHARE)
-			release
-			end
-		}
-	}
-	msgbox(format("You've saved your game {STR_VAR_1} times so far!\pDon't forget to save your game!"))
+	msgbox(format("A lot of people play ROM hacks using their emulator speedup.\pMe, though? I like listening to the music in the game, so I changed the {COLOR GREEN}Overworld Speed{COLOR DARK_GRAY} and {COLOR GREEN}Battle Speed{COLOR DARK_GRAY} in the {COLOR GREEN}Options menu{COLOR DARK_GRAY}!"))
 	release
 	end
 }
