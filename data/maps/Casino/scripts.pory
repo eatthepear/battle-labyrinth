@@ -4,6 +4,88 @@ mapscripts Casino_MapScripts {
     ]
 }
 
+script Casino_EventScript_CoinsClerk {
+	lock
+	faceplayer
+	showmoneybox(0, 0)
+	showcoinsbox(0, 5)
+	message(format("This is the Casino! Play any number of our games and earn Coins for free, then exchange them for prizes!\pYou can also buy 50 Coins for ¥1000 if you'd prefer to get prizes without playing games."))
+	waitmessage
+	dynmultichoice(15, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "  50 Coins    ¥1,000", "500 Coins  ¥10,000", "Exit")
+	switch (var(VAR_RESULT)) {
+		case 0:
+			checkcoins(VAR_TEMP_1)
+			if (var(VAR_TEMP_1) >= MAX_COINS + 1 - 50) {
+				msgbox(format("Oh? Your Coin Case is full."))
+				hidemoneybox
+				hidecoinsbox
+				release
+				end
+			}
+			checkmoney(1000)
+			if (var(VAR_RESULT) == FALSE) {
+				msgbox(gText_YouDontHaveEnoughMoney)
+				hidemoneybox
+				hidecoinsbox
+				release
+				end
+			}
+			msgbox(format("Remember, many of our games are free to earn Coins.\pAre you sure you want to buy 50 Coins for ¥1,000?"), MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				msgbox(format("Have fun at the Casino!"))
+				hidemoneybox
+				hidecoinsbox
+				release
+				end
+			}
+			addcoins(50)
+			removemoney(1000)
+			updatemoneybox
+			updatecoinsbox
+			playse(SE_SHOP)
+			msgbox(format("Thank you very much! Here are your Coins!"))
+			hidemoneybox
+			hidecoinsbox
+			release
+			end
+		case 1:
+			checkcoins(VAR_TEMP_1)
+			if (var(VAR_TEMP_1) >= MAX_COINS + 1 - 500) {
+				msgbox(format("Oh? Your Coin Case is full."))
+				hidemoneybox
+				hidecoinsbox
+				release
+				end
+			}
+			checkmoney(10000)
+			if (var(VAR_RESULT) == FALSE) {
+				msgbox(gText_YouDontHaveEnoughMoney)
+				hidemoneybox
+				hidecoinsbox
+				release
+				end
+			}
+			msgbox(format("Remember, many of our games are free to earn Coins.\pAre you sure you want to buy 500 Coins for ¥10,000?"), MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				msgbox(format("Have fun at the Casino!"))
+				hidemoneybox
+				hidecoinsbox
+				release
+				end
+			}
+			addcoins(500)
+			removemoney(10000)
+			updatemoneybox
+			updatecoinsbox
+			playse(SE_SHOP)
+			msgbox(format("Thank you very much! Here are your Coins!"))
+			hidemoneybox
+			hidecoinsbox
+			release
+			end
+	}
+}
+
 script Casino_EventScript_PrizeCorner_Music {
 	lock
 	faceplayer
@@ -456,93 +538,6 @@ script Casino_EventScript_GachaCommon {
 }
 
 raw `
-Casino_EventScript_CoinsClerk::
-	lock
-	faceplayer
-	msgbox Casino_Text_ThisIsMauvilleGameCorner, MSGBOX_DEFAULT
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NeedCoinCase
-	message Casino_Text_WereYouLookingForCoins
-	waitmessage
-	showmoneybox 0, 0
-	showcoinsbox 0, 5
-	goto Casino_EventScript_ChooseCoinsDefault50
-
-Casino_EventScript_ChooseCoinsDefault50::
-	multichoicedefault 15, 0, MULTI_GAME_CORNER_COINS, 0, FALSE
-	switch VAR_RESULT
-	case 0, Casino_EventScript_Buy50Coins
-	case 1, Casino_EventScript_Buy500Coins
-	goto Casino_EventScript_CancelBuyCoins
-	end
-
-@ Unused
-Casino_EventScript_ChooseCoinsDefault500::
-	multichoicedefault 15, 0, MULTI_GAME_CORNER_COINS, 1, FALSE
-	switch VAR_RESULT
-	case 0, Casino_EventScript_Buy50Coins
-	case 1, Casino_EventScript_Buy500Coins
-	goto Casino_EventScript_CancelBuyCoins
-	end
-
-Casino_EventScript_Buy50Coins::
-	checkcoins VAR_TEMP_1
-	goto_if_ge VAR_TEMP_1, (MAX_COINS + 1 - 50), Casino_EventScript_NoRoomForCoins
-	checkmoney COINS_PRICE_50
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NotEnoughMoney
-	addcoins 50
-	removemoney COINS_PRICE_50
-	updatemoneybox
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_ThankYouHereAreYourCoins, MSGBOX_DEFAULT
-	hidemoneybox
-	hidecoinsbox
-	release
-	end
-
-Casino_EventScript_Buy500Coins::
-	checkcoins VAR_TEMP_1
-	goto_if_ge VAR_TEMP_1, (MAX_COINS + 1 - 500), Casino_EventScript_NoRoomForCoins
-	checkmoney COINS_PRICE_500
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NotEnoughMoney
-	addcoins 500
-	removemoney COINS_PRICE_500
-	updatemoneybox
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_ThankYouHereAreYourCoins, MSGBOX_DEFAULT
-	hidemoneybox
-	hidecoinsbox
-	release
-	end
-
-Casino_EventScript_NeedCoinCase::
-	msgbox Casino_Text_NeedCoinCaseForCoins, MSGBOX_DEFAULT
-	release
-	end
-
-Casino_EventScript_NotEnoughMoney::
-	msgbox Casino_Text_DontHaveEnoughMoney, MSGBOX_DEFAULT
-	hidemoneybox
-	hidecoinsbox
-	release
-	end
-
-Casino_EventScript_CancelBuyCoins::
-	msgbox Casino_Text_DontNeedCoinsThen, MSGBOX_DEFAULT
-	hidemoneybox
-	hidecoinsbox
-	release
-	end
-
-Casino_EventScript_NoRoomForCoins::
-	msgbox Casino_Text_CoinCaseIsFull, MSGBOX_DEFAULT
-	hidemoneybox
-	hidecoinsbox
-	release
-	end
-
 Casino_EventScript_PrizeCornerDolls::
 	lock
 	faceplayer
@@ -1426,33 +1421,6 @@ Casino_Text_Bouncer2:
 Casino_Text_Pachinko:
 	.string "A Drop Spin Machine!\n"
 	.string "It's 3 Coins per ball.$"
-	
-Casino_Text_NeedCoinCaseForCoins:
-	.string "Okay, you wanted some Coins for\n"
-	.string "the games?\p"
-	.string "But you don't have a Coin Case for\n"
-	.string "stowing the Coins.$"
-
-Casino_Text_WereYouLookingForCoins:
-	.string "Were you looking for Coins?\p"
-	.string "It's ¥1000 for 50 Coins.\n"
-	.string "Would you like some?$"
-
-Casino_Text_ThankYouHereAreYourCoins:
-	.string "Thank you very much!\n"
-	.string "Here are your Coins!$"
-
-Casino_Text_DontHaveEnoughMoney:
-	.string "Um… You don't appear to have\n"
-	.string "enough money…$"
-
-Casino_Text_CoinCaseIsFull:
-	.string "Oh?\n"
-	.string "Your Coin Case is full.$"
-
-Casino_Text_DontNeedCoinsThen:
-	.string "Oh… You don't need Coins, then?\n"
-	.string "Good luck on your adventure!$"
 
 Casino_Text_ExchangeCoinsForPrizes:
 	.string "Welcome.\p"
