@@ -86,6 +86,14 @@ script Casino_EventScript_CoinsClerk {
 	}
 }
 
+script Casino_EventScript_PrizeCornerRecommender {
+	lock
+	faceplayer
+	msgbox(format("Welcome to the Casino! We offer a mix of games here.\pMany of our games are free to play and earn Coins for free, such as the Pinball machines or Flutterfree.\pThere are others that require betting to play, such as Voltorb Flip or Blackjack.\pPlay whichever games you'd like!"))
+	release
+	end
+}
+
 script Casino_EventScript_PrizeCorner_Music {
 	lock
 	faceplayer
@@ -197,7 +205,7 @@ text Casino_Text_WhichPrize {
 }
 
 text Casino_Text_NotEnoughCoins {
-	format("Which prize would you like?")
+	format("You don't have enough Coins for that.")
 }
 
 script BouncerCheck {
