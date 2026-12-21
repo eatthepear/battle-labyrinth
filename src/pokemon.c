@@ -4991,6 +4991,22 @@ u16 GetBattleBGM(void)
                 return MUS_HG_VS_GYM_LEADER_KANTO;
             case 5:
                 return MUS_BW_VS_GYM_LEADER;
+            case 6:
+                switch (Random() % 6)
+                {
+                case 1:
+                    return MUS_RG_VS_GYM_LEADER;
+                case 2:
+                    return MUS_DP_VS_GYM_LEADER;
+                case 3:
+                    return MUS_HG_VS_GYM_LEADER;
+                case 4:
+                    return MUS_HG_VS_GYM_LEADER_KANTO;
+                case 5:
+                    return MUS_BW_VS_GYM_LEADER;
+                default:
+                    return MUS_VS_GYM_LEADER;
+                }
             default:
                 return MUS_VS_GYM_LEADER;
             }
@@ -5025,6 +5041,22 @@ u16 GetBattleBGM(void)
                 return MUS_HG_VS_GYM_LEADER_KANTO;
             case 5:
                 return MUS_BW_VS_ELITE_FOUR;
+            case 6:
+                switch (Random() % 6)
+                {
+                case 1:
+                    return MUS_RG_VS_GYM_LEADER;
+                case 2:
+                    return MUS_DP_VS_ELITE_FOUR;
+                case 3:
+                    return MUS_HG_VS_GYM_LEADER;
+                case 4:
+                    return MUS_HG_VS_GYM_LEADER_KANTO;
+                case 5:
+                    return MUS_BW_VS_ELITE_FOUR;
+                default:
+                    return MUS_VS_ELITE_FOUR;
+                }
             default:
                 return MUS_VS_ELITE_FOUR;
             }
@@ -5069,6 +5101,22 @@ u16 GetBattleBGM(void)
                 return MUS_HG_VS_TRAINER_KANTO;
             case 5:
                 return MUS_BW_VS_TRAINER;
+            case 6:
+                switch (Random() % 6)
+                {
+                case 1:
+                    return MUS_RG_VS_TRAINER;
+                case 2:
+                    return MUS_DP_VS_TRAINER;
+                case 3:
+                    return MUS_HG_VS_TRAINER;
+                case 4:
+                    return MUS_HG_VS_TRAINER_KANTO;
+                case 5:
+                    return MUS_BW_VS_TRAINER;
+                default:
+                    return MUS_VS_TRAINER;
+                }
             default:
                 return MUS_VS_TRAINER;
             }
@@ -5091,6 +5139,22 @@ u16 GetBattleBGM(void)
             return MUS_HG_VS_WILD_KANTO;
         case 5:
             return MUS_BW_VS_TRAINER;
+        case 6:
+            switch (Random() % 6)
+            {
+                case 1:
+                    return MUS_RG_VS_WILD;
+                case 2:
+                    return MUS_DP_VS_WILD;
+                case 3:
+                    return MUS_HG_VS_WILD;
+                case 4:
+                    return MUS_HG_VS_WILD_KANTO;
+                case 5:
+                    return MUS_BW_VS_TRAINER;
+                default:
+                    return MUS_VS_WILD;
+            }
         default:
             return MUS_VS_WILD;
         }

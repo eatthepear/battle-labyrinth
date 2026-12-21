@@ -1820,19 +1820,19 @@ static void Cmd_getexp(void)
                     BattleStopLowHpSound();
                     switch (VarGet(VAR_WILD_MUSIC))
                     {
-                    case 2:
+                    case 1:
                         PlayBGM(MUS_RG_VICTORY_WILD);
                         break;
-                    case 3:
+                    case 2:
                         PlayBGM(MUS_DP_VICTORY_WILD);
+                        break;
+                    case 3:
+                        PlayBGM(MUS_HG_VICTORY_WILD);
                         break;
                     case 4:
                         PlayBGM(MUS_HG_VICTORY_WILD);
                         break;
                     case 5:
-                        PlayBGM(MUS_HG_VICTORY_WILD);
-                        break;
-                    case 6:
                         PlayBGM(MUS_BW_VICTORY_WILD);
                         break;
                     default:
