@@ -7011,7 +7011,8 @@ void CreateMonFromTemplate(struct Pokemon *mon, const struct PokemonTemplate *mo
     SetMonData(mon, MON_DATA_IS_EGG, &isEgg);
 
     metloc_u8_t metLocation = ResolveMetLcation(monTemplate->metLocation);
-    SetMonData(mon, MON_DATA_MET_LOCATION, &metLocation);
+    if (metLocation != 0)
+        SetMonData(mon, MON_DATA_MET_LOCATION, &metLocation);
 
     CalculateMonStats(mon);
     TryFormChange(mon, FORM_CHANGE_ITEM_HOLD, B_TRAINER_PLAYER);
