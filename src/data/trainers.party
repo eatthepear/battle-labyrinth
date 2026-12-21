@@ -12246,6 +12246,130 @@ Jolly Nature
 - Earthquake
 - Thunder Punch
 
+=== TRAINER_PBL_GRANT_BOSS_REMATCH ===
+Name: Grant
+Class: Leader
+Pic: Grant
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Tyrantrum
+
+=== TRAINER_PBL_TATE_AND_LIZA_BOSS_REMATCH ===
+Name: Tate & Liza
+Class: Leader
+Pic: Leader Tate And Liza
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Purple
+Difficulty: Normal
+
+Lunatone
+
+Solrock
+
+=== TRAINER_PBL_JASMINE_BOSS_REMATCH ===
+Name: Jasmine
+Class: Leader
+Pic: Jasmine
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Steelix
+
+=== TRAINER_PBL_SOPHOCLES_BOSS_REMATCH ===
+Name: Sophocles
+Class: Leader
+Pic: Grant
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Raichu
+
+=== TRAINER_PBL_LARRY_BOSS_REMATCH ===
+Name: Larry
+Class: Leader
+Pic: Larry
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Staraptor
+
+=== TRAINER_PBL_CILAN_BOSS_REMATCH ===
+Name: Cilan
+Class: Leader
+Pic: Cilan
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Simisage
+
+=== TRAINER_PBL_CRESS_BOSS_REMATCH ===
+Name: Cress
+Class: Leader
+Pic: Cress
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Simipour
+
+=== TRAINER_PBL_CHILI_BOSS_REMATCH ===
+Name: Chili
+Class: Leader
+Pic: Chili
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Simisear
+
+=== TRAINER_PBL_MAYLENE_BOSS_REMATCH ===
+Name: Maylene
+Class: Leader
+Pic: Maylene
+Music: Female
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Normal
+
+Medicham
+
+=== TRAINER_PBL_RAIHAN_BOSS_REMATCH ===
+Name: Raihan
+Class: Leader
+Pic: Raihan
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+Mugshot: Purple
+Difficulty: Normal
+
+Archaludon
+
+Helioptile
+
 === TRAINER_POOL_ZONE_1 ===
 Name: Trainer Pool
 Class: Champion
