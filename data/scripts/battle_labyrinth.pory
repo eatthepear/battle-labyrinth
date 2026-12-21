@@ -2040,10 +2040,16 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 		dynmultipush("Default tracks", 0)
 		dynmultipush("RSE Tracks", 1)
 		if (flag(FLAG_CASINO_UNLOCKED_FRLG_MUSIC)) {
-			dynmultipush("FRLG Tracks", 1)
+			dynmultipush("FRLG Tracks", 2)
 		}
 		if (flag(FLAG_CASINO_UNLOCKED_DPPT_MUSIC)) {
-			dynmultipush("DPPt Tracks", 1)
+			dynmultipush("DPPt Tracks", 3)
+		}
+		if (flag(FLAG_CASINO_UNLOCKED_HGSS_MUSIC)) {
+			dynmultipush("HGSS Tracks", 4)
+		}
+		if (flag(FLAG_CASINO_UNLOCKED_BW_MUSIC)) {
+			dynmultipush("BW Tracks", 5)
 		}
 		dynmultipush("Exit", 6)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
@@ -2061,15 +2067,14 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 			case 1:
 				call(EventScript_MusicPlayer_RSEMusic)
 			case 2:
-				call(EventScript_MusicPlayer_FRLGMusic)
+				// call(EventScript_MusicPlayer_FRLGMusic)
 			case 3:
-				call(EventScript_MusicPlayer_DPPtMusic)
-			// case 3:
-			// 	call(EventScript_MusicPlayer_RSEMusic)
-			// case 4:
-			// 	call(EventScript_MusicPlayer_RSEMusic)
-			// case 5:
-			// 	call(EventScript_MusicPlayer_RSEMusic)
+				// call(EventScript_MusicPlayer_DPPtMusic)
+			case 4:
+				// call(EventScript_MusicPlayer_HGSSMusic)
+			case 5:
+				// call(EventScript_MusicPlayer_BWMusic)
+				msgbox(format("You've unlocked these tracks, but the wiring is not finished yet.\pCheck back in the next update!"))
 			case 6:
 			case MULTI_B_PRESSED:
 				return
@@ -2160,6 +2165,46 @@ script EventScript_MusicPlayer_DPPtMusic {
 			playbgm(VAR_MUSIC_PLAYER, TRUE)
 		}
 		dynmultipush("Route 201", MUS_DP_ROUTE201_DAY)
+		dynmultipush("Return", 1)
+		message(format("Select which track you'd like to listen to."))
+		waitmessage
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			default:
+				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
+			case 1:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
+}
+
+script EventScript_MusicPlayer_HGSSMusic {
+	while {
+		if (var(VAR_MUSIC_PLAYER) != 0) {
+			playbgm(VAR_MUSIC_PLAYER, TRUE)
+		}
+		dynmultipush("Route 29", MUS_HG_ROUTE29)
+		dynmultipush("Return", 1)
+		message(format("Select which track you'd like to listen to."))
+		waitmessage
+		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			default:
+				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
+			case 1:
+			case MULTI_B_PRESSED:
+				return
+		}
+	}
+}
+
+script EventScript_MusicPlayer_BWMusic {
+	while {
+		if (var(VAR_MUSIC_PLAYER) != 0) {
+			playbgm(VAR_MUSIC_PLAYER, TRUE)
+		}
+		dynmultipush("Route 1 BW", MUS_BW_ROUTE1)
 		dynmultipush("Return", 1)
 		message(format("Select which track you'd like to listen to."))
 		waitmessage
