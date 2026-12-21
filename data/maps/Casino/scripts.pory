@@ -815,6 +815,11 @@ script Casino_EventScript_CheckNuzlockeEncounter {
 
 script Casino_EventScript_Gacha_Basic {
 	lockall
+	// if (flag(FLAG_BADGE02_GET) == FALSE) {
+		msgbox(format("It looks like this is the Basic Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
+		release
+		end
+	// }
 	msgbox(format("This is the Basic Rarity gacha machine.\pIt looks like it has a minimum fee of 5 Coins."))
 	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 1)
@@ -825,11 +830,11 @@ script Casino_EventScript_Gacha_Basic {
 
 script Casino_EventScript_Gacha_Great {
 	lockall
-	if (flag(FLAG_BADGE04_GET) == FALSE) {
+	// if (flag(FLAG_BADGE04_GET) == FALSE) {
 		msgbox(format("It looks like this is the Great Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
 		release
 		end
-	}
+	// }
 	msgbox(format("This is the Great Rarity gacha machine.\pIt looks like it has a minimum fee of 50 Coins."))
 	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 2)
@@ -840,11 +845,11 @@ script Casino_EventScript_Gacha_Great {
 
 script Casino_EventScript_Gacha_Ultra {
 	lockall
-	if (flag(FLAG_BADGE08_GET) == FALSE) {
+	// if (flag(FLAG_BADGE08_GET) == FALSE) {
 		msgbox(format("It looks like this is the Ultra Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
 		release
 		end
-	}
+	// }
 	msgbox(format("This is the Ultra Rarity gacha machine.\pIt looks like it has a minimum fee of 500 Coins."))
 	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 3)
@@ -855,11 +860,11 @@ script Casino_EventScript_Gacha_Ultra {
 
 script Casino_EventScript_Gacha_Master {
 	lockall
-	if (flag(FLAG_SYS_GAME_CLEAR) == FALSE) {
+	// if (flag(FLAG_SYS_GAME_CLEAR) == FALSE) {
 		msgbox(format("It looks like this is the Master Rarity gacha machine.\pThere's a sign on the gacha machine that says it is broken but will be fixed soon!"))
 		release
 		end
-	}
+	// }
 	msgbox(format("This is the Master Rarity gacha machine.\pIt looks like it has a minimum fee of 5000 Coins."))
 	call(Casino_EventScript_CheckNuzlockeEncounter)
 	setvar(VAR_0x8004, 4)
