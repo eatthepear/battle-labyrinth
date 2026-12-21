@@ -83,6 +83,12 @@ script Casino_EventScript_CoinsClerk {
 			hidecoinsbox
 			release
 			end
+		case 2:
+		case MULTI_B_PRESSED:
+			hidemoneybox
+			hidecoinsbox
+			release
+			end
 	}
 }
 
@@ -94,11 +100,354 @@ script Casino_EventScript_PrizeCornerRecommender {
 	end
 }
 
+script Casino_EventScript_PrizeCorner_Pokemon {
+	lock
+	faceplayer
+	msgbox(format("Welcome.\pYou can exchange your Coins for Pokémon here.\pThe number of group options increases as you earn more Gym Badges."))
+	call(Casino_EventScript_CheckNuzlockeEncounter)
+	call(Casino_EventScript_PrizeCorner_Pokemon_Menu)
+	hidecoinsbox
+	release
+	end
+}
+
+script Casino_EventScript_PrizeCorner_Pokemon_Menu {
+	while {
+		message(format("Which set of Pokémon would you like?"))
+		waitmessage
+		showcoinsbox(20, 0)
+		dynmultipush("Cliff Badge {CLEAR_TO 72}50 Coins", 1)
+		dynmultipush("Mind Badge {CLEAR_TO 72}100 Coins", 2)
+		if (flag(FLAG_BADGE03_GET)) {
+			dynmultipush("Mineral Badge {CLEAR_TO 72}200 Coins", 3)
+		}
+		if (flag(FLAG_BADGE04_GET)) {
+			dynmultipush("Charge Badge {CLEAR_TO 72}300 Coins", 4)
+		}
+		if (flag(FLAG_BADGE05_GET)) {
+			dynmultipush("Normal Badge {CLEAR_TO 72}500 Coins", 5)
+		}
+		if (flag(FLAG_BADGE06_GET)) {
+			dynmultipush("Trio Badge {CLEAR_TO 72}750 Coins", 6)
+		}
+		if (flag(FLAG_BADGE07_GET)) {
+			dynmultipush("Cobble Badge {CLEAR_TO 72}1000 Coins", 7)
+		}
+		if (flag(FLAG_BADGE08_GET)) {
+			dynmultipush("Dragon Badge {CLEAR_TO 72}2000 Coins", 8)
+		}
+		dynmultipush("Exit", 9)
+		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+		switch (var(VAR_RESULT)) {
+			case 1:
+				setvar(VAR_TEMP_1, SPECIES_PANSAGE)
+				setvar(VAR_TEMP_2, SPECIES_PANSEAR)
+				setvar(VAR_TEMP_3, SPECIES_PANPOUR)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 50)
+				setvar(VAR_TEMP_6, 3)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Cliff Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Pansage, Pansear, or Panpour."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 50) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 2:
+				setvar(VAR_TEMP_1, SPECIES_SMOOCHUM)
+				setvar(VAR_TEMP_2, SPECIES_ELEKID)
+				setvar(VAR_TEMP_3, SPECIES_MAGBY)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 100)
+				setvar(VAR_TEMP_6, 3)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Mind Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Smoochum, Elekid, or Magby."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 100) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 3:
+				setvar(VAR_TEMP_1, SPECIES_TAUROS)
+				setvar(VAR_TEMP_2, SPECIES_MILTANK)
+				setvar(VAR_TEMP_3, SPECIES_NONE)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 200)
+				setvar(VAR_TEMP_6, 2)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Mineral Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Tauros or Miltank."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 200) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 4:
+				setvar(VAR_TEMP_1, SPECIES_HEATMOR)
+				setvar(VAR_TEMP_2, SPECIES_DURANT)
+				setvar(VAR_TEMP_3, SPECIES_NONE)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 300)
+				setvar(VAR_TEMP_6, 2)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Charge Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Heatmor or Durant."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 300) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 5:
+				setvar(VAR_TEMP_1, SPECIES_PINSIR)
+				setvar(VAR_TEMP_2, SPECIES_HERACROSS)
+				setvar(VAR_TEMP_3, SPECIES_NONE)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 500)
+				setvar(VAR_TEMP_6, 2)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Normal Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Pinsir or Heracross."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 500) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 6:
+				setvar(VAR_TEMP_1, SPECIES_PORYGON)
+				setvar(VAR_TEMP_2, SPECIES_ROTOM)
+				setvar(VAR_TEMP_3, SPECIES_NONE)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 750)
+				setvar(VAR_TEMP_6, 2)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Trio Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Porygon or Rotom."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 750) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 7:
+				setvar(VAR_TEMP_1, SPECIES_DRACOZOLT)
+				setvar(VAR_TEMP_2, SPECIES_DRACOVISH)
+				setvar(VAR_TEMP_3, SPECIES_ARCTOZOLT)
+				setvar(VAR_TEMP_4, SPECIES_ARCTOVISH)
+				setvar(VAR_TEMP_5, 1000)
+				setvar(VAR_TEMP_6, 4)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Cobble Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Dracozolt, Dracovish, Arctozolt, or Arctovish."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 1000) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case 8:
+				setvar(VAR_TEMP_1, SPECIES_LARVESTA)
+				setvar(VAR_TEMP_2, SPECIES_RIOLU)
+				setvar(VAR_TEMP_3, SPECIES_TOGEPI)
+				setvar(VAR_TEMP_4, SPECIES_NONE)
+				setvar(VAR_TEMP_5, 2000)
+				setvar(VAR_TEMP_6, 3)
+				if (flag(FLAG_SETTINGS_NUZLOCKE) == TRUE) {
+					msgbox(format("On {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode, you will randomly receive one of the possible Pokémon. The options are:"))
+				} else {
+					msgbox(format("Since you have the Dragon Badge, you can get one of the following Pokémon:"))
+				}
+				msgbox(format("Larvesta, Riolu, or Togepi."))
+				checkcoins(VAR_TEMP_0)
+				if (var(VAR_TEMP_0) < 2000) {
+					msgbox(Casino_Text_NotEnoughCoins)
+					return
+				}
+			case MULTI_B_PRESSED:
+			case 9:
+				return
+		}
+		call(Casino_EventScript_PrizeCorner_Pokemon_Menu_Buy)
+	}
+}
+
+script Casino_EventScript_Pokemon_SpeciesClauseMessage {
+	msgbox(format("Unfortunately, you have already obtained a Pokémon in each of these evolution lines."))
+	return
+}
+
+script Casino_EventScript_PrizeCorner_Pokemon_Menu_Buy {
+	while {
+		if (flag(FLAG_SETTINGS_NUZLOCKE) == true) {
+			setvar(VAR_TEMP_A, 0)
+			if (checkspeciesclause(VAR_TEMP_1) == TRUE) {
+				addvar(VAR_TEMP_A, 1)
+			}
+			if (checkspeciesclause(VAR_TEMP_2) == TRUE) {
+				addvar(VAR_TEMP_A, 1)
+			}
+			if (checkspeciesclause(VAR_TEMP_3) == TRUE) {
+				addvar(VAR_TEMP_A, 1)
+			}
+			if (checkspeciesclause(VAR_TEMP_4) == TRUE) {
+				addvar(VAR_TEMP_A, 1)
+			}
+			compare(VAR_TEMP_A, VAR_TEMP_6)
+			call_if_eq(Casino_EventScript_Pokemon_SpeciesClauseMessage)
+			setvar(VAR_TEMP_0, 0)
+			while (var(VAR_TEMP_0) == 0) {
+				random(VAR_TEMP_6)
+				switch (var(VAR_RESULT)) {
+					case 0:
+						if (checkspeciesclause(VAR_TEMP_1) == TRUE) {
+							continue
+						}
+						if (var(VAR_TEMP_1) == SPECIES_NONE) {
+							continue
+						}
+						copyvar(VAR_TEMP_0, VAR_TEMP_1)
+					case 1:
+						if (checkspeciesclause(VAR_TEMP_2) == TRUE) {
+							continue
+						}
+						if (var(VAR_TEMP_1) == SPECIES_NONE) {
+							continue
+						}
+						copyvar(VAR_TEMP_0, VAR_TEMP_2)
+					case 2:
+						if (checkspeciesclause(VAR_TEMP_3) == TRUE) {
+							continue
+						}
+						if (var(VAR_TEMP_1) == SPECIES_NONE) {
+							continue
+						}
+						copyvar(VAR_TEMP_0, VAR_TEMP_3)
+					case 3:
+						if (checkspeciesclause(VAR_TEMP_4) == TRUE) {
+							continue
+						}
+						if (var(VAR_TEMP_1) == SPECIES_NONE) {
+							continue
+						}
+						copyvar(VAR_TEMP_0, VAR_TEMP_4)
+				}
+			}
+		} else {
+			message(format("Choose which Pokémon you would like."))
+			if (var(VAR_TEMP_1) != SPECIES_NONE) {
+				bufferspeciesname(0, VAR_TEMP_1)
+				dynmultipush("{STR_VAR_1}", VAR_TEMP_1)
+			}
+			if (var(VAR_TEMP_2) != SPECIES_NONE) {
+				bufferspeciesname(0, VAR_TEMP_2)
+				dynmultipush("{STR_VAR_1}", VAR_TEMP_2)
+			}
+			if (var(VAR_TEMP_3) != SPECIES_NONE) {
+				bufferspeciesname(0, VAR_TEMP_3)
+				dynmultipush("{STR_VAR_1}", VAR_TEMP_3)
+			}
+			if (var(VAR_TEMP_4) != SPECIES_NONE) {
+				bufferspeciesname(0, VAR_TEMP_4)
+				dynmultipush("{STR_VAR_1}", VAR_TEMP_4)
+			}
+			dynmultipush("Exit", 0)
+			dynmultistack(0, 0, FALSE, 6, 0, 1, DYN_MULTICHOICE_CB_SHOW_PKMN)
+			switch (var(VAR_RESULT)) {
+				case 0:
+				case MULTI_B_PRESSED:
+					return
+				default:
+					copyvar(VAR_TEMP_0, VAR_RESULT)
+			}
+		}
+		if (flag(FLAG_SETTINGS_NUZLOCKE) == true) {
+			buffernumberstring(1, VAR_TEMP_5)
+			msgbox("Just to confirm…\pYou're sure you want to exchange\n{STR_VAR_2} Coins for a Pokémon?", MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				return
+			}
+		} else {
+			showmonpic(VAR_TEMP_0, 1, 3)
+			playmoncry(VAR_TEMP_0, 0)
+			waitmoncry
+			bufferspeciesname(0, VAR_TEMP_0)
+			buffernumberstring(1, VAR_TEMP_5)
+			msgbox("Just to confirm…\pYou're sure you want to exchange\n{STR_VAR_2} Coins for a {STR_VAR_1}?", MSGBOX_YESNO)
+			if (var(VAR_RESULT) == NO) {
+				hidemonpic
+				return
+			}
+			hidemonpic
+		}
+		removecoins(VAR_TEMP_5)
+		updatecoinsbox
+		msgbox(format("Thank you very much…"))
+		hidecoinsbox
+		bufferspeciesname(0, VAR_TEMP_0)
+		msgbox("Here's your {STR_VAR_1}.")
+		playfanfare(MUS_OBTAIN_ITEM)
+		message(format("{PLAYER} received the {STR_VAR_1}!"))
+		waitmessage
+		waitfanfare
+		specialvar(VAR_TEMP_3, CalculatePlayerPartyCount)
+		if (var(VAR_TEMP_3) == PARTY_SIZE) {
+			msgbox(format("Your party is full. Would you like to send a party Pokémon to the PC and add {STR_VAR_1} to your party?"), MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				call(EventScript_ChoosePartyMonToSend)
+			}
+		}
+		givemon(VAR_TEMP_0, 5)
+		if (var(VAR_RESULT) == MON_GIVEN_TO_PARTY) {
+			bufferspeciesname(0, VAR_TEMP_0)
+			msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				copyvar(VAR_0x8004, VAR_TEMP_3)
+				call(Common_EventScript_NameReceivedPartyMon)
+			}
+		} else {
+			bufferspeciesname(0, VAR_TEMP_0)
+			copyvar(VAR_TEMP_TRANSFERRED_SPECIES, VAR_TEMP_0)
+			msgbox(gText_NicknameThisPokemon, MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				call(Common_EventScript_NameReceivedBoxMon)
+			}
+			call(Common_EventScript_TransferredToPC)
+		}
+		faceplayer
+		setflag(FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER)
+		msgbox(format("Take good care of your new Pokémon."))
+		hidecoinsbox
+		release
+		end
+	}
+}
+
 script Casino_EventScript_PrizeCorner_Music {
 	lock
 	faceplayer
 	msgbox(format("Welcome.\pYou can exchange your Coins for tracks for your {COLOR GREEN}Music Player{COLOR DARK_GRAY} here."))
 	call(Casino_EventScript_PrizeCorner_Music_Menu)
+	hidecoinsbox
 	release
 	end
 }
@@ -107,13 +456,12 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 	while {
 		message(Casino_Text_WhichPrize)
 		waitmessage
-		setvar(VAR_TEMP_1, 0)
-		showcoinsbox(24, 0)
-		// dynmultipush("RSE Music - {CLEAR_TO 72}2,000 Coins", 0)
-		dynmultipush("FRLG Music - {CLEAR_TO 72}2,000 Coins", 1)
-		dynmultipush("DPPt Music - {CLEAR_TO 72}2,000 Coins", 2)
-		dynmultipush("HGSS Music - {CLEAR_TO 72}2,000 Coins", 3)
-		dynmultipush("BW Music - {CLEAR_TO 72}2,000 Coins", 4)
+		showcoinsbox(20, 0)
+		// dynmultipush("RSE Music {CLEAR_TO 72}2,000 Coins", 0)
+		dynmultipush("FRLG Music {CLEAR_TO 72}2,000 Coins", 1)
+		dynmultipush("DPPt Music {CLEAR_TO 72}2,000 Coins", 2)
+		dynmultipush("HGSS Music {CLEAR_TO 72}2,000 Coins", 3)
+		dynmultipush("BW Music {CLEAR_TO 72}2,000 Coins", 4)
 		dynmultipush("Exit", 5)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
@@ -121,7 +469,6 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 				if (flag(FLAG_CASINO_UNLOCKED_FRLG_MUSIC) == TRUE) {
 					msgbox(format("It looks like you already have FRLG music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
 				} else {
-					setvar(VAR_TEMP_1, 1)
 					msgbox(format("So your choice is FRLG music?"), MSGBOX_YESNO)
 					if (var(VAR_RESULT) == YES) {
 						checkcoins(VAR_TEMP_2)
@@ -140,7 +487,6 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 				if (flag(FLAG_CASINO_UNLOCKED_DPPT_MUSIC) == TRUE) {
 					msgbox(format("It looks like you already have DPPt music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
 				} else {
-					setvar(VAR_TEMP_1, 1)
 					msgbox(format("So your choice is DPPt Music?"), MSGBOX_YESNO)
 					if (var(VAR_RESULT) == YES) {
 						checkcoins(VAR_TEMP_2)
@@ -159,7 +505,6 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 				if (flag(FLAG_CASINO_UNLOCKED_HGSS_MUSIC) == TRUE) {
 					msgbox(format("It looks like you already have HGSS music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
 				} else {
-					setvar(VAR_TEMP_1, 1)
 					msgbox(format("So your choice is HGSS Music?"), MSGBOX_YESNO)
 					if (var(VAR_RESULT) == YES) {
 						checkcoins(VAR_TEMP_2)
@@ -178,7 +523,6 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 				if (flag(FLAG_CASINO_UNLOCKED_BW_MUSIC) == TRUE) {
 					msgbox(format("It looks like you already have BW music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
 				} else {
-					setvar(VAR_TEMP_1, 1)
 					msgbox(format("So your choice is BW Music?"), MSGBOX_YESNO)
 					if (var(VAR_RESULT) == YES) {
 						checkcoins(VAR_TEMP_2)
@@ -460,7 +804,7 @@ script Casino_EventScript_CheckWinnings {
 	hidecoinsbox
 }
 
-script Casino_EventScript_CheckNuzlockeEncounter {	
+script Casino_EventScript_CheckNuzlockeEncounter {
 	if (flag(FLAG_SETTINGS_NUZLOCKE) && flag(FLAG_CASINO_NUZLOCKE_RECEIVED_ENCOUNTER)) {
 		msgbox(format("You've already received an encounter in the Casino."))
 		releaseall
@@ -546,548 +890,6 @@ script Casino_EventScript_GachaCommon {
 }
 
 raw `
-Casino_EventScript_PrizeCornerDolls::
-	lock
-	faceplayer
-	msgbox Casino_Text_ExchangeCoinsForPrizes, MSGBOX_DEFAULT
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, TRUE, Casino_EventScript_ChooseDollPrizeMessage
-	release
-	end
-
-Casino_EventScript_ChooseDollPrizeMessage::
-	message Casino_Text_WhichPrize
-	waitmessage
-	setvar VAR_TEMP_1, 0
-	showcoinsbox 0, 0
-	goto Casino_EventScript_ChooseDollPrize
-
-Casino_EventScript_ReturnToChooseDollPrize::
-	message Casino_Text_WhichPrize
-	waitmessage
-	goto Casino_EventScript_ChooseDollPrize
-
-Casino_EventScript_ChooseDollPrize::
-	multichoice 12, 0, MULTI_GAME_CORNER_DOLLS, FALSE
-	switch VAR_RESULT
-	case 0, Casino_EventScript_TreeckoDoll
-	case 1, Casino_EventScript_TorchicDoll
-	case 2, Casino_EventScript_MudkipDoll
-	case 3, Casino_EventScript_CancelDollSelect
-	goto Casino_EventScript_CancelDollSelect
-	end
-
-Casino_EventScript_TreeckoDoll::
-	setvar VAR_TEMP_1, 1
-	bufferdecorationname STR_VAR_1, DECOR_TREECKO_DOLL
-	goto Casino_EventScript_ConfirmDollPrize
-
-Casino_EventScript_TorchicDoll::
-	setvar VAR_TEMP_1, 2
-	bufferdecorationname STR_VAR_1, DECOR_TORCHIC_DOLL
-	goto Casino_EventScript_ConfirmDollPrize
-
-Casino_EventScript_MudkipDoll::
-	setvar VAR_TEMP_1, 3
-	bufferdecorationname STR_VAR_1, DECOR_MUDKIP_DOLL
-	goto Casino_EventScript_ConfirmDollPrize
-
-Casino_EventScript_ConfirmDollPrize::
-	msgbox Casino_Text_SoYourChoiceIsX, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Casino_EventScript_CancelDollSelect
-	switch VAR_TEMP_1
-	case 1, Casino_EventScript_BuyTreeckoDoll
-	case 2, Casino_EventScript_BuyTorchicDoll
-	case 3, Casino_EventScript_BuyMudkipDoll
-	end
-
-Casino_EventScript_BuyTreeckoDoll::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, DOLL_COINS, Casino_EventScript_NotEnoughCoinsForDoll
-	bufferdecorationname STR_VAR_2, DECOR_TREECKO_DOLL
-	checkdecorspace DECOR_TREECKO_DOLL
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForDoll
-	removecoins DOLL_COINS
-	adddecoration DECOR_TREECKO_DOLL
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_SendToYourHomePC, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseDollPrize
-	end
-
-Casino_EventScript_BuyTorchicDoll::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, DOLL_COINS, Casino_EventScript_NotEnoughCoinsForDoll
-	bufferdecorationname STR_VAR_2, DECOR_TORCHIC_DOLL
-	checkdecorspace DECOR_TORCHIC_DOLL
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForDoll
-	removecoins DOLL_COINS
-	adddecoration DECOR_TORCHIC_DOLL
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_SendToYourHomePC, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseDollPrize
-	end
-
-Casino_EventScript_BuyMudkipDoll::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, DOLL_COINS, Casino_EventScript_NotEnoughCoinsForDoll
-	bufferdecorationname STR_VAR_2, DECOR_MUDKIP_DOLL
-	checkdecorspace DECOR_MUDKIP_DOLL
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForDoll
-	removecoins DOLL_COINS
-	adddecoration DECOR_MUDKIP_DOLL
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_SendToYourHomePC, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseDollPrize
-	end
-
-Casino_EventScript_NotEnoughCoinsForDoll::
-	msgbox Casino_Text_NotEnoughCoins, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseDollPrize
-	end
-
-Casino_EventScript_NoRoomForDoll::
-	call Common_EventScript_NoRoomForDecor
-	goto Casino_EventScript_ReturnToChooseDollPrize
-	end
-
-Casino_EventScript_CancelDollSelect::
-	msgbox Casino_Text_OhIsThatSo, MSGBOX_DEFAULT
-	hidecoinsbox
-	release
-	end
-
-Casino_EventScript_PrizeCornerTMs::
-	lock
-	faceplayer
-	msgbox Casino_Text_ExchangeCoinsForPrizes, MSGBOX_DEFAULT
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, TRUE, Casino_EventScript_ChooseTMPrizeMessage
-	release
-	end
-	
-Casino_EventScript_PrizeCornerNew::
-	lock
-	faceplayer
-	msgbox Casino_Text_ExchangeCoinsForPrizes, MSGBOX_DEFAULT
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, TRUE, Casino_EventScript_ChooseNewPrizeMessage
-	release
-	end	
-	
-Casino_EventScript_PrizeCornerNew2::
-	lock
-	faceplayer
-	msgbox Casino_Text_ExchangeCoinsForPrizes, MSGBOX_DEFAULT
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, TRUE, Casino_EventScript_ChooseNewPrizeMessage2
-	release
-	end		
-
-Casino_EventScript_ChooseTMPrizeMessage::
-	message Casino_Text_WhichPrize
-	waitmessage
-	setvar VAR_TEMP_1, 0
-	showcoinsbox 0, 0
-	goto Casino_EventScript_ChooseTMPrize
-	
-Casino_EventScript_ChooseNewPrizeMessage::
-	message Casino_Text_WhichPrize
-	waitmessage
-	setvar VAR_TEMP_1, 0
-	showcoinsbox 1, 1
-	goto Casino_EventScript_ChooseNewPrize	
-	
-Casino_EventScript_ChooseNewPrizeMessage2::
-	message Casino_Text_WhichPrize
-	waitmessage
-	setvar VAR_TEMP_1, 0
-	showcoinsbox 1, 1
-	goto Casino_EventScript_ChooseNewPrize2		
-
-Casino_EventScript_ReturnToChooseTMPrize::
-	message Casino_Text_WhichPrize
-	waitmessage
-	goto Casino_EventScript_ChooseTMPrize
-	
-Casino_EventScript_ReturnToChooseNewPrize::
-	message Casino_Text_WhichPrize
-	waitmessage
-	goto Casino_EventScript_ChooseNewPrize	
-	
-Casino_EventScript_ReturnToChooseNewPrize2::
-	message Casino_Text_WhichPrize
-	waitmessage
-	goto Casino_EventScript_ChooseNewPrize2	
-
-Casino_EventScript_ChooseTMPrize::
-	multichoice 12, 0, MULTI_GAME_CORNER_TMS, FALSE
-	switch VAR_RESULT
-	case 0, Casino_EventScript_TMDoubleTeam
-	case 1, Casino_EventScript_TMPsychic
-	case 2, Casino_EventScript_TMFlamethrower
-	case 3, Casino_EventScript_TMThunderbolt
-	case 4, Casino_EventScript_TMIceBeam
-	case 5, Casino_EventScript_CancelTMSelect
-	goto Casino_EventScript_CancelTMSelect
-	end
-	
-Casino_EventScript_ChooseNewPrize::
-	@ multichoice 12, 0, MULTI_GAMECORNER_NEW, FALSE
-	switch VAR_RESULT
-	case 0, Casino_EventScript_RareCandy
-	case 1, Casino_EventScript_SunStone
-	case 2, Casino_EventScript_MoonStone
-	case 3, Casino_EventScript_ChoiceBand
-	case 4, Casino_EventScript_BrightPowder
-	case 7, Casino_EventScript_CancelTMSelect
-	goto Casino_EventScript_CancelTMSelect
-	end	
-
-Casino_EventScript_ChooseNewPrize2::
-	@ multichoice 12, 0, MULTI_GAMECORNER_NEW2, FALSE
-	switch VAR_RESULT
-	case 0, Casino_EventScript_FireStone
-	case 1, Casino_EventScript_ThunderStone
-	case 2, Casino_EventScript_WaterStone
-	case 3, Casino_EventScript_LeafStone
-	case 4, Casino_EventScript_CancelTMSelect
-	goto Casino_EventScript_CancelTMSelect
-	end		
-
-Casino_EventScript_ChoiceBand::
-	setvar VAR_TEMP_1, 8
-	bufferitemname STR_VAR_1, ITEM_CHOICE_BAND
-	setvar VAR_0x8004, ITEM_CHOICE_BAND
-	goto Casino_EventScript_ConfirmNewPrize
-	
-Casino_EventScript_BrightPowder::
-	setvar VAR_TEMP_1, 9
-	bufferitemname STR_VAR_1, ITEM_BRIGHT_POWDER
-	setvar VAR_0x8004, ITEM_BRIGHT_POWDER
-	goto Casino_EventScript_ConfirmNewPrize	
-	
-Casino_EventScript_RareCandy::
-	setvar VAR_TEMP_1, 1
-	bufferitemname STR_VAR_1, ITEM_RARE_CANDY
-	setvar VAR_0x8004, ITEM_RARE_CANDY
-	goto Casino_EventScript_ConfirmNewPrize
-	
-Casino_EventScript_SunStone::
-	setvar VAR_TEMP_1, 2
-	bufferitemname STR_VAR_1, ITEM_SUN_STONE
-	setvar VAR_0x8004, ITEM_SUN_STONE
-	goto Casino_EventScript_ConfirmNewPrize
-
-Casino_EventScript_MoonStone::
-	setvar VAR_TEMP_1, 3
-	bufferitemname STR_VAR_1, ITEM_MOON_STONE
-	setvar VAR_0x8004, ITEM_MOON_STONE
-	goto Casino_EventScript_ConfirmNewPrize
-
-Casino_EventScript_ThunderStone::
-	setvar VAR_TEMP_1, 5
-	bufferitemname STR_VAR_1, ITEM_THUNDER_STONE
-	setvar VAR_0x8004, ITEM_THUNDER_STONE
-	goto Casino_EventScript_ConfirmNewPrize
-
-Casino_EventScript_WaterStone::
-	setvar VAR_TEMP_1, 6
-	bufferitemname STR_VAR_1, ITEM_WATER_STONE
-	setvar VAR_0x8004, ITEM_WATER_STONE
-	goto Casino_EventScript_ConfirmNewPrize
-
-Casino_EventScript_LeafStone::
-	setvar VAR_TEMP_1, 7
-	bufferitemname STR_VAR_1, ITEM_LEAF_STONE
-	setvar VAR_0x8004, ITEM_LEAF_STONE
-	goto Casino_EventScript_ConfirmNewPrize
-
-Casino_EventScript_FireStone::
-	setvar VAR_TEMP_1, 4
-	bufferitemname STR_VAR_1, ITEM_FIRE_STONE
-	setvar VAR_0x8004, ITEM_FIRE_STONE
-	goto Casino_EventScript_ConfirmNewPrize	
-
-Casino_EventScript_ConfirmNewPrize::
-	//special BufferItemName
-	msgbox Casino_Text_SoYourChoiceIsTheNewX, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Casino_EventScript_CancelTMSelect
-	switch VAR_TEMP_1
-	case 1, Casino_EventScript_BuyRareCandy
-	case 2, Casino_EventScript_BuySunStone
-	case 3, Casino_EventScript_BuyMoonStone
-	case 4, Casino_EventScript_BuyFireStone
-	case 5, Casino_EventScript_BuyThunderStone
-	case 6, Casino_EventScript_BuyWaterStone
-	case 7, Casino_EventScript_BuyLeafStone
-	case 8, Casino_EventScript_BuyChoiceBand
-	case 9, Casino_EventScript_BuyBrightPowder
-	
-	end
-
-Casino_EventScript_BuyBrightPowder::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, BRIGHTPOWDER_COINS, Casino_EventScript_NotEnoughCoinsForNew
-	checkitemspace ITEM_BRIGHT_POWDER
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew
-	removecoins BRIGHTPOWDER_COINS
-	additem ITEM_BRIGHT_POWDER
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end
-
-Casino_EventScript_BuyChoiceBand::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, CHOICEBAND_COINS, Casino_EventScript_NotEnoughCoinsForNew
-	checkitemspace ITEM_CHOICE_BAND
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew
-	removecoins CHOICEBAND_COINS
-	additem ITEM_CHOICE_BAND
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end
-
-Casino_EventScript_BuyRareCandy::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, RARECANDY_COINS, Casino_EventScript_NotEnoughCoinsForNew
-	checkitemspace ITEM_RARE_CANDY
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew
-	removecoins RARECANDY_COINS
-	additem ITEM_RARE_CANDY
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end
-	
-Casino_EventScript_BuySunStone::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, SUNSTONE_COINS, Casino_EventScript_NotEnoughCoinsForNew
-	checkitemspace ITEM_SUN_STONE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew
-	removecoins SUNSTONE_COINS
-	additem ITEM_SUN_STONE
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end
-
-Casino_EventScript_BuyMoonStone::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, MOONSTONE_COINS, Casino_EventScript_NotEnoughCoinsForNew
-	checkitemspace ITEM_MOON_STONE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew
-	removecoins MOONSTONE_COINS
-	additem ITEM_MOON_STONE
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end
-
-Casino_EventScript_BuyFireStone::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, FIRESTONE_COINS, Casino_EventScript_NotEnoughCoinsForNew2
-	checkitemspace ITEM_FIRE_STONE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew2
-	removecoins FIRESTONE_COINS
-	additem ITEM_FIRE_STONE
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize2
-	end
-
-Casino_EventScript_BuyThunderStone::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, THUNDERSTONE_COINS, Casino_EventScript_NotEnoughCoinsForNew2
-	checkitemspace ITEM_THUNDER_STONE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew2
-	removecoins THUNDERSTONE_COINS
-	additem ITEM_THUNDER_STONE
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize2
-	end
-
-Casino_EventScript_BuyWaterStone::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, WATERSTONE_COINS, Casino_EventScript_NotEnoughCoinsForNew2
-	checkitemspace ITEM_WATER_STONE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew2
-	removecoins WATERSTONE_COINS
-	additem ITEM_WATER_STONE
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize2
-	end
-
-Casino_EventScript_BuyLeafStone::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, LEAFSTONE_COINS, Casino_EventScript_NotEnoughCoinsForNew2
-	checkitemspace ITEM_LEAF_STONE
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForNew2
-	removecoins LEAFSTONE_COINS
-	additem ITEM_LEAF_STONE
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize2
-	end	
-
-Casino_EventScript_TMDoubleTeam::
-	setvar VAR_TEMP_1, 1
-	bufferitemname STR_VAR_1, ITEM_TM_DOUBLE_TEAM
-	setvar VAR_0x8004, ITEM_TM_DOUBLE_TEAM
-	goto Casino_EventScript_ConfirmTMPrize
-
-Casino_EventScript_TMPsychic::
-	setvar VAR_TEMP_1, 2
-	bufferitemname STR_VAR_1, ITEM_TM_PSYCHIC
-	setvar VAR_0x8004, ITEM_TM_PSYCHIC
-	goto Casino_EventScript_ConfirmTMPrize
-
-Casino_EventScript_TMFlamethrower::
-	setvar VAR_TEMP_1, 3
-	bufferitemname STR_VAR_1, ITEM_TM_FLAMETHROWER
-	setvar VAR_0x8004, ITEM_TM_FLAMETHROWER
-	goto Casino_EventScript_ConfirmTMPrize
-
-Casino_EventScript_TMThunderbolt::
-	setvar VAR_TEMP_1, 4
-	bufferitemname STR_VAR_1, ITEM_TM_THUNDERBOLT
-	setvar VAR_0x8004, ITEM_TM_THUNDERBOLT
-	goto Casino_EventScript_ConfirmTMPrize
-
-Casino_EventScript_TMIceBeam::
-	setvar VAR_TEMP_1, 5
-	bufferitemname STR_VAR_1, ITEM_TM_ICE_BEAM
-	setvar VAR_0x8004, ITEM_TM_ICE_BEAM
-	goto Casino_EventScript_ConfirmTMPrize
-
-Casino_EventScript_ConfirmTMPrize::
-	special BufferTMHMMoveName
-	msgbox Casino_Text_SoYourChoiceIsTheTMX, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Casino_EventScript_CancelTMSelect
-	switch VAR_TEMP_1
-	case 1, Casino_EventScript_BuyTMDoubleTeam
-	case 2, Casino_EventScript_BuyTMPsychic
-	case 3, Casino_EventScript_BuyTMFlamethrower
-	case 4, Casino_EventScript_BuyTMThunderbolt
-	case 5, Casino_EventScript_BuyTMIceBeam
-	end
-
-Casino_EventScript_BuyTMDoubleTeam::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_DOUBLE_TEAM_COINS, Casino_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_DOUBLE_TEAM
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForTM
-	removecoins TM_DOUBLE_TEAM_COINS
-	additem ITEM_TM_DOUBLE_TEAM
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-
-Casino_EventScript_BuyTMPsychic::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_PSYCHIC_COINS, Casino_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_PSYCHIC
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForTM
-	removecoins TM_PSYCHIC_COINS
-	additem ITEM_TM_PSYCHIC
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-
-Casino_EventScript_BuyTMFlamethrower::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_FLAMETHROWER_COINS, Casino_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_FLAMETHROWER
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForTM
-	removecoins TM_FLAMETHROWER_COINS
-	additem ITEM_TM_FLAMETHROWER
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-
-Casino_EventScript_BuyTMThunderbolt::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_THUNDERBOLT_COINS, Casino_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_THUNDERBOLT
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForTM
-	removecoins TM_THUNDERBOLT_COINS
-	additem ITEM_TM_THUNDERBOLT
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-
-Casino_EventScript_BuyTMIceBeam::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_ICE_BEAM_COINS, Casino_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_ICE_BEAM
-	goto_if_eq VAR_RESULT, FALSE, Casino_EventScript_NoRoomForTM
-	removecoins TM_ICE_BEAM_COINS
-	additem ITEM_TM_ICE_BEAM
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox Casino_Text_HereYouGo, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-
-Casino_EventScript_NotEnoughCoinsForTM::
-	msgbox Casino_Text_NotEnoughCoins, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-	
-Casino_EventScript_NotEnoughCoinsForNew::
-	msgbox Casino_Text_NotEnoughCoins, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end	
-	
-Casino_EventScript_NotEnoughCoinsForNew2::
-	msgbox Casino_Text_NotEnoughCoins, MSGBOX_DEFAULT
-	goto Casino_EventScript_ReturnToChooseNewPrize2
-	end		
-
-Casino_EventScript_NoRoomForTM::
-	call Common_EventScript_BagIsFull
-	goto Casino_EventScript_ReturnToChooseTMPrize
-	end
-	
-Casino_EventScript_NoRoomForNew::
-	call Common_EventScript_BagIsFull
-	goto Casino_EventScript_ReturnToChooseNewPrize
-	end	
-	
-Casino_EventScript_NoRoomForNew2::
-	call Common_EventScript_BagIsFull
-	goto Casino_EventScript_ReturnToChooseNewPrize2
-	end		
-
-Casino_EventScript_CancelTMSelect::
-	msgbox Casino_Text_OhIsThatSo, MSGBOX_DEFAULT
-	hidecoinsbox
-	release
-	end
-
 Casino_EventScript_Woman2::
 	msgbox Casino_Text_CoinsAreNeededToPlay, MSGBOX_NPC
 	end
@@ -1358,11 +1160,6 @@ Casino_EventScript_NoCoinCase::
 	releaseall
 	end
 
-Casino_EventScript_NoCoinCase2::
-	msgbox Casino_Text_CantBuyWithNoCoinCase, MSGBOX_DEFAULT
-	releaseall
-	end	
-
 Casino_Text_ThisIsMauvilleGameCorner:
 	.string "This is the Casino.$"
 
@@ -1406,8 +1203,8 @@ Casino_Text_Gachalady:
 	.string "Some machines are better than\n"
 	.string "others, and there are different\l"
 	.string "rarities in all of them.\p"
-	.string "New Pokémon are also weighted\n"
-	.string "By your Pokédex, so be wary.$"	
+	.string "Hopefully someone will get to\n"
+	.string "fixing any broken ones soon…$"	
 	
 Casino_Text_Employee:
 	.string "I'm on the lookout for cheaters.\n"
@@ -1429,34 +1226,6 @@ Casino_Text_Bouncer2:
 Casino_Text_Pachinko:
 	.string "A Drop Spin Machine!\n"
 	.string "It's 3 Coins per ball.$"
-
-Casino_Text_ExchangeCoinsForPrizes:
-	.string "Welcome.\p"
-	.string "You can exchange your Coins for\n"
-	.string "prizes here.$"
-
-Casino_Text_SoYourChoiceIsTheTMX:
-	.string "So your choice is\n"
-	.string "the {STR_VAR_1} {STR_VAR_2}?$"
-	
-Casino_Text_SoYourChoiceIsTheNewX:
-	.string "So your choice is\n"
-	.string "the {STR_VAR_1}?$"
-
-Casino_Text_SendToYourHomePC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
-
-Casino_Text_OhIsThatSo:
-	.string "Oh, is that so? \n"
-	.string "You need to save some Coins before\l"
-	.string "coming back here.$"
-
-Casino_Text_SoYourChoiceIsX:
-	.string "So your choice is {STR_VAR_1}?$"
-
-Casino_Text_HereYouGo:
-	.string "Here you go!$"
 
 Casino_Text_CantWinJackpot:
 	.string "There's a prize I want, but I can't win\n"
@@ -1531,9 +1300,4 @@ Casino_Text_HeresSomeSlotsInfo:
 Casino_Text_CantPlayWithNoCoinCase:
 	.string "You can't play if you don't have\n"
 	.string "a Coin Case.$"
-
-Casino_Text_CantBuyWithNoCoinCase:
-	.string "Huh? Looks like you need\n"
-	.string "a Coin Case.$"
-
 `
