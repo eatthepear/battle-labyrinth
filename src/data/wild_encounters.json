@@ -1966,7 +1966,7 @@
           "hidden_mons": {
             "encounter_rate": 0,
             "mons": [
-{ "min_level": 21, "max_level": 22, "species": "SPECIES_SLOWPOKE_GALAR" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_FOONGUS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SLOWPOKE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TANGELA" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TOTODILE" }
+{ "min_level": 21, "max_level": 22, "species": "SPECIES_SLOWPOKE_GALAR" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_FOONGUS" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_SLOWPOKE" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_GOOMY" },{ "min_level": 21, "max_level": 22, "species": "SPECIES_TOTODILE" }
             ]
           }
         },
