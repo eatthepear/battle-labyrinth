@@ -26,6 +26,56 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_Battleground {
 		release
 		end
 	}
+    if (var(VAR_BATTLEGROUND_STATE) < 2) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_GRANT)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_GRANT)
+	}
+    if (var(VAR_BATTLEGROUND_STATE) < 3) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA)
+	}
+    if (var(VAR_BATTLEGROUND_STATE) < 4) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_JASMINE)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_JASMINE)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 1) && (var(VAR_BATTLEGROUND_STATE) < 5)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_SOPHOCLES)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_SOPHOCLES)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 2) && (var(VAR_BATTLEGROUND_STATE) < 6)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_LARRY)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_LARRY)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 3) && (var(VAR_BATTLEGROUND_STATE) < 7)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_CILAN)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_CILAN)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 4) && (var(VAR_BATTLEGROUND_STATE) < 8)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_CRESS)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_CRESS)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 5)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_CHILI)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_CHILI)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 6)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_MAYLENE)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_MAYLENE)
+	}
+    if ((var(VAR_BATTLEGROUND_STATE) > 7)) {
+		clearflag(FLAG_HIDE_BATTLEGROUND_RAIHAN)
+	} else {
+		setflag(FLAG_HIDE_BATTLEGROUND_RAIHAN)
+	}
 	msgbox(format("Good luck!"))
 	closemessage
 	hidefollower

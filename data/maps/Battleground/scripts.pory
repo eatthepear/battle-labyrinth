@@ -91,11 +91,18 @@ script Battleground_EventScript_TateAndLiza {
     msgbox(format("My twin sister and I…"))
     setspeaker("Liza")
     msgbox(format("We've made amends! We're excited to battle together again!"))
-    if (var(VAR_BATTLEGROUND_STATE) != 2) {
+    if (var(VAR_BATTLEGROUND_STATE) < 2) {
         setspeaker("Tate")
         msgbox(format("But we need a bit more time to figure out our strategy…"))
         setspeaker("Liza")
         msgbox(format("Perhaps you could pass some time by defeating {COLOR BLUE}Grant{COLOR DARK_GRAY} first?"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 2) {
+        setspeaker("Tate")
+        msgbox(format("But we need a bit more time to figure out our strategy…"))
+        setspeaker("Liza")
+        msgbox(format("We just got beaten by you, after all!"))
         release
         end
     }
@@ -144,6 +151,319 @@ script Battleground_EventScript_TateAndLiza {
 	setspeaker("Liza")
 	msgbox(format("You will become even stronger! We've battled you, so we know."))
 	setvar(VAR_BATTLEGROUND_STATE, 3)
+	release
+	end
+}
+
+script Battleground_EventScript_Jasmine {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 3) {
+        setspeaker("Jasmine")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 3) {
+        setspeaker("Jasmine")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Jasmine")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_JASMINE_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Jasmine")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_ROOM_SERVICE)
+    }
+	setspeaker("Jasmine")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 4)
+	release
+	end
+}
+
+script Battleground_EventScript_Sophocles {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 4) {
+        setspeaker("Sophocles")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 4) {
+        setspeaker("Sophocles")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Sophocles")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_SOPHOCLES_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Sophocles")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_RAICHUNITE_X)
+    }
+	setspeaker("Sophocles")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 5)
+	release
+	end
+}
+
+script Battleground_EventScript_Larry {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 5) {
+        setspeaker("Larry")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 5) {
+        setspeaker("Larry")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Larry")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_LARRY_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Larry")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_STARAPTITE)
+    }
+	setspeaker("Larry")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 6)
+	release
+	end
+}
+
+script Battleground_EventScript_Cilan {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 6) {
+        setspeaker("Cilan")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 6) {
+        setspeaker("Cilan")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Cilan")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_CILAN_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Cilan")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_SCEPTILITE)
+    }
+	setspeaker("Cilan")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 7)
+	release
+	end
+}
+
+script Battleground_EventScript_Cress {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 7) {
+        setspeaker("Cress")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 7) {
+        setspeaker("Cress")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Cress")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_CRESS_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Cress")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_SWAMPERTITE)
+    }
+	setspeaker("Cress")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 8)
+	release
+	end
+}
+
+script Battleground_EventScript_Chili {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 8) {
+        setspeaker("Chili")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 8) {
+        setspeaker("Chili")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Chili")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_CHILI_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Chili")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_BLAZIKENITE)
+    }
+	setspeaker("Chili")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 9)
+	release
+	end
+}
+
+script Battleground_EventScript_Maylene {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 9) {
+        setspeaker("Maylene")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 9) {
+        setspeaker("Maylene")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Maylene")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_MAYLENE_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Maylene")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_LUCARIONITE)
+    }
+	setspeaker("Maylene")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 10)
+	release
+	end
+}
+
+script Battleground_EventScript_Raihan {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) < 10) {
+        setspeaker("Raihan")
+        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        release
+        end
+    } elif (var(VAR_BATTLEGROUND_STATE) > 10) {
+        setspeaker("Raihan")
+        msgbox(format("TODO, YOU JUST BEAT ME"))
+        release
+        end
+    }
+	setspeaker("Raihan")
+	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		release
+		end
+	}
+	msgbox(format("ME WIN NOW, TRUST!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_RAIHAN_BOSS_REMATCH, format("I DEFEATED!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Raihan")
+        msgbox(format("TAKE THIS ITEM!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_CHARIZARDITE_Y)
+        setflag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES)
+    }
+	setspeaker("Raihan")
+	msgbox(format("I LOST!"))
+	setvar(VAR_BATTLEGROUND_STATE, 11)
 	release
 	end
 }

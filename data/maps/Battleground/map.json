@@ -39,7 +39,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Battleground_EventScript_Grant",
-      "flag": "0"
+      "flag": "FLAG_HIDE_BATTLEGROUND_GRANT"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(AURORUS)",
@@ -52,7 +52,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EventScript_Aurorus",
-      "flag": "0"
+      "flag": "FLAG_HIDE_BATTLEGROUND_GRANT"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_TATE",
@@ -65,7 +65,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Battleground_EventScript_TateAndLiza",
-      "flag": "0"
+      "flag": "FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_LIZA",
@@ -78,7 +78,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Battleground_EventScript_TateAndLiza",
-      "flag": "0"
+      "flag": "FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(LUNATONE)",
@@ -91,7 +91,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EventScript_Lunatone",
-      "flag": "0"
+      "flag": "FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SOLROCK)",
@@ -104,7 +104,215 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EventScript_Solrock",
-      "flag": "0"
+      "flag": "FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_JASMINE",
+      "x": 13,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Jasmine",
+      "flag": "FLAG_HIDE_BATTLEGROUND_JASMINE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(STEELIX)",
+      "x": 12,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Steelix",
+      "flag": "FLAG_HIDE_BATTLEGROUND_JASMINE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SOPHOCLES",
+      "x": 0,
+      "y": 12,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Sophocles",
+      "flag": "FLAG_HIDE_BATTLEGROUND_SOPHOCLES"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(RAICHU)",
+      "x": 0,
+      "y": 11,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Raichu",
+      "flag": "FLAG_HIDE_BATTLEGROUND_SOPHOCLES"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LARRY",
+      "x": 18,
+      "y": 12,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Larry",
+      "flag": "FLAG_HIDE_BATTLEGROUND_LARRY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(STARAPTOR)",
+      "x": 17,
+      "y": 11,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Staraptor",
+      "flag": "FLAG_HIDE_BATTLEGROUND_LARRY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_CILAN",
+      "x": 17,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Cilan",
+      "flag": "FLAG_HIDE_BATTLEGROUND_CILAN"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SIMISAGE)",
+      "x": 18,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Simisage",
+      "flag": "FLAG_HIDE_BATTLEGROUND_CILAN"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_CRESS",
+      "x": 11,
+      "y": 4,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Cress",
+      "flag": "FLAG_HIDE_BATTLEGROUND_CRESS"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SIMIPOUR)",
+      "x": 12,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Simipour",
+      "flag": "FLAG_HIDE_BATTLEGROUND_CRESS"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_CHILI",
+      "x": 18,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Chili",
+      "flag": "FLAG_HIDE_BATTLEGROUND_CHILI"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SIMISEAR)",
+      "x": 16,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Simisear",
+      "flag": "FLAG_HIDE_BATTLEGROUND_CHILI"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAYLENE",
+      "x": 6,
+      "y": 8,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Maylene",
+      "flag": "FLAG_HIDE_BATTLEGROUND_MAYLENE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MEDICHAM)",
+      "x": 5,
+      "y": 8,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Medicham",
+      "flag": "FLAG_HIDE_BATTLEGROUND_MAYLENE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_RAIHAN",
+      "x": 4,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Battleground_EventScript_Raihan",
+      "flag": "FLAG_HIDE_BATTLEGROUND_RAIHAN"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ARCHALUDON)",
+      "x": 3,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_SLOWLY_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_Archaludon",
+      "flag": "FLAG_HIDE_BATTLEGROUND_RAIHAN"
     }
   ],
   "warp_events": [
