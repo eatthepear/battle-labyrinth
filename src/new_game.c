@@ -174,6 +174,9 @@ static void ResetOutfitData(void)
     UnlockOutfit(OUTFIT_MAY);
     UnlockOutfit(OUTFIT_ETHAN);
     UnlockOutfit(OUTFIT_KRIS);
+    UnlockOutfit(OUTFIT_LUCAS);
+    UnlockOutfit(OUTFIT_DAWN);
+    gSaveBlock2Ptr->currOutfitId = OUTFIT_BRENDAN;
 }
 
 void NewGameInitData(void)

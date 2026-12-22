@@ -623,6 +623,22 @@ const u32 gObjectEventPic_MegaStone[] = INCGFX_U32("graphics/object_events/pics/
 const u16 gObjectEventPal_MegaStone[] = INCGFX_U16("graphics/object_events/pics/misc/mega_stone.png", ".gbapal");
 const u32 gObjectEventPic_Doctor[] = INCGFX_U32("graphics/object_events/pics/people/doctor.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u16 gObjectEventPal_Doctor[] = INCGFX_U16("graphics/object_events/pics/people/doctor.png", ".gbapal");
+const u32 gObjectEventPic_LucasNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/lucas/walking.4bpp", "graphics/object_events/pics/people/lucas/running.4bpp");
+const u16 gObjectEventPal_Lucas[] = INCGFX_U16("graphics/object_events/pics/people/lucas/walking.png", ".gbapal");
+const u32 gObjectEventPic_LucasMachBike[] = INCGFX_U32("graphics/object_events/pics/people/lucas/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LucasAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/lucas/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LucasSurfing[] = INCGFX_U32("graphics/object_events/pics/people/lucas/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LucasFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/lucas/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LucasUnderwater[] = INCGFX_U32("graphics/object_events/pics/people/lucas/underwater.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_LucasFishing[] = INCGFX_U32("graphics/object_events/pics/people/lucas/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_DawnNormalRunning[] = INCBIN_U32("graphics/object_events/pics/people/dawn/walking.4bpp", "graphics/object_events/pics/people/dawn/running.4bpp");
+const u16 gObjectEventPal_Dawn[] = INCGFX_U16("graphics/object_events/pics/people/dawn/walking.png", ".gbapal");
+const u32 gObjectEventPic_DawnMachBike[] = INCGFX_U32("graphics/object_events/pics/people/dawn/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_DawnAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/dawn/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_DawnSurfing[] = INCGFX_U32("graphics/object_events/pics/people/dawn/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_DawnFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/dawn/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_DawnUnderwater[] = INCGFX_U32("graphics/object_events/pics/people/dawn/underwater.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_DawnFishing[] = INCGFX_U32("graphics/object_events/pics/people/dawn/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
 
 const u32 gFieldEffectObjectPic_SnowFootprints[] = INCGFX_U32("graphics/field_effects/pics/snow_footprints.png", ".4bpp");
 #if IS_FRLG

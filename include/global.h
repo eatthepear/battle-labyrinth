@@ -675,9 +675,10 @@ struct SaveBlock2
     /*0x624*/ u16 contestLinkResults[CONTEST_CATEGORIES_COUNT][CONTESTANT_COUNT];
 #endif //FREE_OTHER_PBL
              u16 playerBike:1;
-             u16 currOutfitId:4;
+             u16 oldOutfitId:4; // full release
              u16 outfits[NUM_OUTFIT_OWNED_BYTES];
-              u8 customFiller[1448];
+             u16 currOutfitId:6;
+             u8 customFiller[1442];
     /*0x64C*/ struct BattleFrontier frontier;
 }; // sizeof=0xF2C
 

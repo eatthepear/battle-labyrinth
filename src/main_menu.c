@@ -489,8 +489,8 @@ static const u8 *const sPresetNames[] = {
     COMPOUND_STRING("May"),
     COMPOUND_STRING("Ethan"),
     COMPOUND_STRING("Kris"),
-    COMPOUND_STRING("Brendan"),
-    COMPOUND_STRING("Brendan"),
+    COMPOUND_STRING("Lucas"),
+    COMPOUND_STRING("Dawn"),
     COMPOUND_STRING("Brendan"),
     COMPOUND_STRING("Brendan"),
 };
@@ -1268,6 +1268,8 @@ static void HighlightSelectedMainMenuItem(enum PartyMenuType menuType, u8 select
 #define tMaySpriteId data[11]
 #define tEthanSpriteId data[12]
 #define tKrisSpriteId data[13]
+#define tLucasSpriteId data[14]
+#define tDawnSpriteId data[15]
 
 static void Task_NewGameBirchSpeech_Init(u8 taskId)
 {
@@ -1585,21 +1587,11 @@ static void Task_NewGameBirchSpeech_ChooseGender(u8 taskId)
     switch (gender)
     {
     case OUTFIT_BRENDAN:
-        PlaySE(SE_SELECT);
-        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
-        gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
-        break;
     case OUTFIT_MAY:
-        PlaySE(SE_SELECT);
-        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
-        gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
-        break;
     case OUTFIT_ETHAN:
-        PlaySE(SE_SELECT);
-        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
-        gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
-        break;
     case OUTFIT_KRIS:
+    case OUTFIT_LUCAS:
+    case OUTFIT_DAWN:
         PlaySE(SE_SELECT);
         // NewGameBirchSpeech_ClearGenderWindow(1, 1);
         gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
@@ -1627,6 +1619,12 @@ static void Task_NewGameBirchSpeech_ChooseGender(u8 taskId)
             case OUTFIT_KRIS:
                 gSprites[gTasks[taskId].tKrisSpriteId].x = DISPLAY_WIDTH;
                 break;
+            case OUTFIT_LUCAS:
+                gSprites[gTasks[taskId].tLucasSpriteId].x = DISPLAY_WIDTH;
+                break;
+            case OUTFIT_DAWN:
+                gSprites[gTasks[taskId].tDawnSpriteId].x = DISPLAY_WIDTH;
+                break;
         }
         gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
         NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 0);
@@ -1648,6 +1646,12 @@ static void Task_NewGameBirchSpeech_ChooseGender(u8 taskId)
                 break;
             case OUTFIT_KRIS:
                 gSprites[gTasks[taskId].tKrisSpriteId].x = 0;
+                break;
+            case OUTFIT_LUCAS:
+                gSprites[gTasks[taskId].tLucasSpriteId].x = 0;
+                break;
+            case OUTFIT_DAWN:
+                gSprites[gTasks[taskId].tDawnSpriteId].x = 0;
                 break;
         }
         gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
@@ -1679,6 +1683,12 @@ static void Task_NewGameBirchSpeech_SlideOutOldGenderSprite(u8 taskId)
                 break;
             case OUTFIT_KRIS:
                 spriteId = gTasks[taskId].tKrisSpriteId;
+                break;
+            case OUTFIT_LUCAS:
+                spriteId = gTasks[taskId].tLucasSpriteId;
+                break;
+            case OUTFIT_DAWN:
+                spriteId = gTasks[taskId].tDawnSpriteId;
                 break;
         }
         // gSprites[spriteId].x = DISPLAY_WIDTH;
@@ -1733,6 +1743,12 @@ static void Task_NewGameBirchSpeech_SlideOutOldGenderSpriteLeft(u8 taskId)
                 break;
             case OUTFIT_KRIS:
                 spriteId = gTasks[taskId].tKrisSpriteId;
+                break;
+            case OUTFIT_LUCAS:
+                spriteId = gTasks[taskId].tLucasSpriteId;
+                break;
+            case OUTFIT_DAWN:
+                spriteId = gTasks[taskId].tDawnSpriteId;
                 break;
         }
         // gSprites[spriteId].x = DISPLAY_WIDTH;
@@ -1861,6 +1877,8 @@ static void Task_NewGameBirchSpeech_ReshowBirchLotad(u8 taskId)
         gSprites[gTasks[taskId].tMaySpriteId].invisible = TRUE;
         gSprites[gTasks[taskId].tEthanSpriteId].invisible = TRUE;
         gSprites[gTasks[taskId].tKrisSpriteId].invisible = TRUE;
+        gSprites[gTasks[taskId].tLucasSpriteId].invisible = TRUE;
+        gSprites[gTasks[taskId].tDawnSpriteId].invisible = TRUE;
         spriteId = gTasks[taskId].tBirchSpriteId;
         gSprites[spriteId].x = 136;
         gSprites[spriteId].y = 60;
@@ -1924,6 +1942,12 @@ static void Task_NewGameBirchSpeech_AreYouReady(u8 taskId)
                 break;
             case OUTFIT_KRIS:
                 spriteId = gTasks[taskId].tKrisSpriteId;
+                break;
+            case OUTFIT_LUCAS:
+                spriteId = gTasks[taskId].tLucasSpriteId;
+                break;
+            case OUTFIT_DAWN:
+                spriteId = gTasks[taskId].tDawnSpriteId;
                 break;
         }
         gSprites[spriteId].x = 120;
@@ -2050,6 +2074,14 @@ static void CB2_NewGameBirchSpeech_ReturnFromNamingScreen(void)
             gTasks[taskId].tPlayerOutfit = OUTFIT_KRIS;
             spriteId = gTasks[taskId].tKrisSpriteId;
             break;
+        case OUTFIT_LUCAS:
+            gTasks[taskId].tPlayerOutfit = OUTFIT_LUCAS;
+            spriteId = gTasks[taskId].tLucasSpriteId;
+            break;
+        case OUTFIT_DAWN:
+            gTasks[taskId].tPlayerOutfit = OUTFIT_DAWN;
+            spriteId = gTasks[taskId].tDawnSpriteId;
+            break;
     }
     gSprites[spriteId].x = 120;
     gSprites[spriteId].y = 60;
@@ -2102,6 +2134,8 @@ static void AddBirchSpeechObjects(u8 taskId)
     u8 maySpriteId;
     u8 ethanSpriteId;
     u8 krisSpriteId;
+    u8 lucasSpriteId;
+    u8 dawnSpriteId;
 
     birchSpriteId = AddNewGameBirchObject(0x88, 0x3C, 1);
     gSprites[birchSpriteId].callback = SpriteCB_Null;
@@ -2133,6 +2167,16 @@ static void AddBirchSpeechObjects(u8 taskId)
     gSprites[krisSpriteId].invisible = TRUE;
     gSprites[krisSpriteId].oam.priority = 0;
     gTasks[taskId].tKrisSpriteId = krisSpriteId;
+    lucasSpriteId = CreateTrainerSprite(GetPlayerTrainerPicIdByOutfit(OUTFIT_LUCAS), 120, 60, 0, NULL);
+    gSprites[lucasSpriteId].callback = SpriteCB_Null;
+    gSprites[lucasSpriteId].invisible = TRUE;
+    gSprites[lucasSpriteId].oam.priority = 0;
+    gTasks[taskId].tLucasSpriteId = lucasSpriteId;
+    dawnSpriteId = CreateTrainerSprite(GetPlayerTrainerPicIdByOutfit(OUTFIT_DAWN), 120, 60, 0, NULL);
+    gSprites[dawnSpriteId].callback = SpriteCB_Null;
+    gSprites[dawnSpriteId].invisible = TRUE;
+    gSprites[dawnSpriteId].oam.priority = 0;
+    gTasks[taskId].tDawnSpriteId = dawnSpriteId;
 }
 
 #undef tPlayerSpriteId
@@ -2144,6 +2188,8 @@ static void AddBirchSpeechObjects(u8 taskId)
 #undef tMaySpriteId
 #undef tEthanSpriteId
 #undef tKrisSpriteId
+#undef tLucasSpriteId
+#undef tDawnSpriteId
 
 #define tMainTask data[0]
 #define tAlphaCoeff1 data[1]

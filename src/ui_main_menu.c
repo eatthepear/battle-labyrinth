@@ -226,6 +226,10 @@ static const u16 sEthanMugshot_Pal[] = INCGFX_U16("graphics/ui_main_menu/ethan_m
 static const u32 sEthanMugshot_Gfx[] = INCGFX_U32("graphics/ui_main_menu/ethan_mugshot.png", ".4bpp.smol");
 static const u16 sKrisMugshot_Pal[] = INCGFX_U16("graphics/ui_main_menu/kris_mugshot.png", ".gbapal");
 static const u32 sKrisMugshot_Gfx[] = INCGFX_U32("graphics/ui_main_menu/kris_mugshot.png", ".4bpp.smol");
+static const u16 sLucasMugshot_Pal[] = INCGFX_U16("graphics/ui_main_menu/lucas_mugshot.png", ".gbapal");
+static const u32 sLucasMugshot_Gfx[] = INCGFX_U32("graphics/ui_main_menu/lucas_mugshot.png", ".4bpp.smol");
+static const u16 sDawnMugshot_Pal[] = INCGFX_U16("graphics/ui_main_menu/dawn_mugshot.png", ".gbapal");
+static const u32 sDawnMugshot_Gfx[] = INCGFX_U32("graphics/ui_main_menu/dawn_mugshot.png", ".4bpp.smol");
 
 
 //
@@ -289,6 +293,32 @@ static const struct CompressedSpriteSheet sSpriteSheet_KrisMugshot =
 static const struct SpritePalette sSpritePal_KrisMugshot =
 {
     .data = sKrisMugshot_Pal,
+    .tag = TAG_MUGSHOT
+};
+
+static const struct CompressedSpriteSheet sSpriteSheet_LucasMugshot =
+{
+    .data = sLucasMugshot_Gfx,
+    .size = 64*64*1/2,
+    .tag = TAG_MUGSHOT,
+};
+
+static const struct SpritePalette sSpritePal_LucasMugshot =
+{
+    .data = sLucasMugshot_Pal,
+    .tag = TAG_MUGSHOT
+};
+
+static const struct CompressedSpriteSheet sSpriteSheet_DawnMugshot =
+{
+    .data = sDawnMugshot_Gfx,
+    .size = 64*64*1/2,
+    .tag = TAG_MUGSHOT,
+};
+
+static const struct SpritePalette sSpritePal_DawnMugshot =
+{
+    .data = sDawnMugshot_Pal,
     .tag = TAG_MUGSHOT
 };
 
@@ -638,7 +668,7 @@ static bool8 MainMenu_LoadGraphics(void) // Load all the tilesets, tilemaps, spr
     {
     case 0:
         ResetTempTileDataBuffers();
-        if (gSaveBlock2Ptr->currOutfitId == OUTFIT_BRENDAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_ETHAN)
+        if (gSaveBlock2Ptr->currOutfitId == OUTFIT_BRENDAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_ETHAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_LUCAS)
         {
             DecompressAndCopyTileDataToVram(1, sMainBgTiles, 0, 0, 0);
         }
@@ -651,7 +681,7 @@ static bool8 MainMenu_LoadGraphics(void) // Load all the tilesets, tilemaps, spr
     case 1:
         if (FreeTempTileDataBuffersIfPossible() != TRUE)
         {
-            if (gSaveBlock2Ptr->currOutfitId == OUTFIT_BRENDAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_ETHAN)
+            if (gSaveBlock2Ptr->currOutfitId == OUTFIT_BRENDAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_ETHAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_LUCAS)
             {
                 DecompressDataWithHeaderWram(sMainBgTilemap, sBg1TilemapBuffer);
             }
@@ -704,6 +734,20 @@ static bool8 MainMenu_LoadGraphics(void) // Load all the tilesets, tilemaps, spr
                 LoadSpritePalette(&sSpritePal_IconBoxFem);
                 LoadCompressedSpriteSheet(&sSpriteSheet_KrisMugshot);
                 LoadSpritePalette(&sSpritePal_KrisMugshot);
+                LoadPalette(sMainBgPaletteFem, 0, 32);
+                break;
+            case OUTFIT_LUCAS:
+                LoadCompressedSpriteSheet(&sSpriteSheet_IconBox);
+                LoadSpritePalette(&sSpritePal_IconBox);
+                LoadCompressedSpriteSheet(&sSpriteSheet_LucasMugshot);
+                LoadSpritePalette(&sSpritePal_LucasMugshot);
+                LoadPalette(sMainBgPalette, 0, 32);
+                break;
+            case OUTFIT_DAWN:
+                LoadCompressedSpriteSheet(&sSpriteSheet_IconBoxFem);
+                LoadSpritePalette(&sSpritePal_IconBoxFem);
+                LoadCompressedSpriteSheet(&sSpriteSheet_DawnMugshot);
+                LoadSpritePalette(&sSpritePal_DawnMugshot);
                 LoadPalette(sMainBgPaletteFem, 0, 32);
                 break;
         }

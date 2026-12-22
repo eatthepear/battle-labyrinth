@@ -1445,7 +1445,7 @@ static void ShowSaveInfoWindow(void)
     sSaveInfoWindowId = AddWindow(&saveInfoWindow);
     DrawStdWindowFrame(sSaveInfoWindowId, FALSE);
 
-    if (gSaveBlock2Ptr->currOutfitId == OUTFIT_MAY || gSaveBlock2Ptr->currOutfitId == OUTFIT_KRIS)
+    if (gSaveBlock2Ptr->currOutfitId == OUTFIT_MAY || gSaveBlock2Ptr->currOutfitId == OUTFIT_KRIS || gSaveBlock2Ptr->currOutfitId == OUTFIT_DAWN)
         color = TEXT_COLOR_RED;  // Red when female, blue when male.
     else
         color = TEXT_COLOR_BLUE;

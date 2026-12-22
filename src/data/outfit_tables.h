@@ -109,4 +109,42 @@ const struct Outfit gOutfits[OUTFIT_COUNT] =
             [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_ETHAN_FIELD_MOVE
         }
     },
+    [OUTFIT_LUCAS] = {
+        .isHidden = FALSE,
+        .name = COMPOUND_STRING("Lucas"),
+        .desc = COMPOUND_STRING("Avatars from the Sinnoh games."),
+        .trainerPics = TRAINER_PIC_LUCAS,
+        .avatarGfxIds = {
+            [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_LUCAS_NORMAL,
+            [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_LUCAS_ACRO_BIKE,
+            [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_LUCAS_SURFING,
+            [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_LUCAS_UNDERWATER
+        },
+        .animGfxIds = {
+            [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_LUCAS_FIELD_MOVE,
+            [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_LUCAS_FISHING,
+            [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_LUCAS_FIELD_MOVE,
+            [PLAYER_AVATAR_GFX_DECORATING] = OBJ_EVENT_GFX_LUCAS_FIELD_MOVE,
+            [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_LUCAS_FIELD_MOVE
+        }
+    },
+    [OUTFIT_DAWN] = {
+        .isHidden = FALSE,
+        .name = COMPOUND_STRING("Dawn"),
+        .desc = COMPOUND_STRING("Avatars from the Sinnoh games."),
+        .trainerPics = TRAINER_PIC_DAWN,
+        .avatarGfxIds = {
+            [PLAYER_AVATAR_STATE_NORMAL] =     OBJ_EVENT_GFX_DAWN_NORMAL,
+            [PLAYER_AVATAR_STATE_BIKE] =       OBJ_EVENT_GFX_DAWN_ACRO_BIKE,
+            [PLAYER_AVATAR_STATE_SURFING] =    OBJ_EVENT_GFX_DAWN_SURFING,
+            [PLAYER_AVATAR_STATE_UNDERWATER] = OBJ_EVENT_GFX_DAWN_UNDERWATER
+        },
+        .animGfxIds = {
+            [PLAYER_AVATAR_GFX_FIELD_MOVE] = OBJ_EVENT_GFX_DAWN_FIELD_MOVE,
+            [PLAYER_AVATAR_GFX_FISHING] =    OBJ_EVENT_GFX_DAWN_FISHING,
+            [PLAYER_AVATAR_GFX_WATERING] =   OBJ_EVENT_GFX_DAWN_FIELD_MOVE,
+            [PLAYER_AVATAR_GFX_DECORATING] = OBJ_EVENT_GFX_DAWN_FIELD_MOVE,
+            [PLAYER_AVATAR_GFX_VSSEEKER] =   OBJ_EVENT_GFX_DAWN_FIELD_MOVE
+        }
+    }
 };

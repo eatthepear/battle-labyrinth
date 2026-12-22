@@ -655,6 +655,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Chili,                 OBJ_EVENT_PAL_TAG_CHILI},
     {gObjectEventPal_MegaStone,             OBJ_EVENT_PAL_TAG_MEGA_STONE},
     {gObjectEventPal_Doctor,                OBJ_EVENT_PAL_TAG_DOCTOR},
+    {gObjectEventPal_Lucas,                 OBJ_EVENT_PAL_TAG_LUCAS},
+    {gObjectEventPal_Dawn,                  OBJ_EVENT_PAL_TAG_DAWN},
     {gObjectEventPaletteNeonLight,          OBJ_EVENT_PAL_TAG_NEON_LIGHT},
 #ifdef BUGFIX
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
@@ -3368,6 +3370,12 @@ u8 LoadPlayerObjectEventPalette(enum Gender gender)
             break;
         case OUTFIT_ETHAN:
             paletteTag = OBJ_EVENT_PAL_TAG_ETHAN;
+            break;
+        case OUTFIT_LUCAS:
+            paletteTag = OBJ_EVENT_PAL_TAG_LUCAS;
+            break;
+        case OUTFIT_DAWN:
+            paletteTag = OBJ_EVENT_PAL_TAG_DAWN;
             break;
     }
     return LoadObjectEventPalette(paletteTag);

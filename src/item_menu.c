@@ -880,14 +880,14 @@ static bool8 LoadBagMenu_Graphics(void)
         }
         break;
     case 2:
-        if (!IsWallysBag() && gSaveBlock2Ptr->currOutfitId != OUTFIT_BRENDAN && gSaveBlock2Ptr->currOutfitId != OUTFIT_ETHAN)
+        if (!IsWallysBag() && gSaveBlock2Ptr->currOutfitId != OUTFIT_BRENDAN && gSaveBlock2Ptr->currOutfitId != OUTFIT_ETHAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_LUCAS)
             LoadPalette(gBagScreenFemale_Pal, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
         else
             LoadPalette(gBagScreenMale_Pal, BG_PLTT_ID(0), 2 * PLTT_SIZE_4BPP);
         gBagMenu->graphicsLoadState++;
         break;
     case 3:
-        if (IsWallysBag() == TRUE || gSaveBlock2Ptr->currOutfitId == OUTFIT_BRENDAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_ETHAN)
+        if (IsWallysBag() == TRUE || gSaveBlock2Ptr->currOutfitId == OUTFIT_BRENDAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_ETHAN || gSaveBlock2Ptr->currOutfitId == OUTFIT_LUCAS)
             LoadCompressedSpriteSheet(&gBagMaleSpriteSheet);
         else
             LoadCompressedSpriteSheet(&gBagFemaleSpriteSheet);
