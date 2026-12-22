@@ -4017,6 +4017,14 @@ script EventScript_Scovillain {
 	release
 }
 
+script EventScript_Pignite {
+	lock
+	playmoncry(SPECIES_PIGNITE, CRY_MODE_NORMAL)
+	msgbox(format("Pig!"))
+	waitmoncry
+	release
+}
+
 script EventScript_Braixen {
 	lock
 	playmoncry(SPECIES_BRAIXEN, CRY_MODE_NORMAL)

@@ -3844,14 +3844,14 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 
-Torkoal @ Heat Rock
-Quiet Nature
+Ninetales @ Heat Rock
+Timid Nature
 Ability: Drought
 Level: 2
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Lava Plume
+- Flamethrower
 - Solar Beam
-- Rock Slide
+- Extrasensory
 - Scorching Sands
 
 Victreebel @ Focus Sash
@@ -3874,15 +3874,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Solar Blade
 
-Scovillain @ Sitrus Berry
-Timid Nature
-Ability: Chlorophyll
+Emboar @ Sitrus Berry
+Jolly Nature
+Ability: Reckless
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Energy Ball
-- Flamethrower
-- Sunny Day
-- Growth
+- Flare Blitz
+- Drain Punch
+- Wild Charge
+- Bulk Up
 
 === TRAINER_PBL_LARRY_BOSS_18 ===
 Name: Larry
@@ -4525,15 +4525,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar @ Passho Berry
-Ability: Reckless
+Blaziken @ Passho Berry
+Ability: Blaze
 Level: 39
-Brave Nature
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
-- Flare Blitz
-- Close Combat
-- Wild Charge
+- Blaze Kick
+- Sky Uppercut
+- Rock Slide
 
 === TRAINER_PBL_CHILI_BOSS_20 ===
 Name: Chili
@@ -4574,15 +4574,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar @ Passho Berry
-Ability: Reckless
+Blaziken @ Passho Berry
+Ability: Blaze
 Level: 39
-Brave Nature
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
-- Flare Blitz
-- Close Combat
-- Wild Charge
+- Blaze Kick
+- Sky Uppercut
+- Rock Slide
 
 Charizard @ Charizardite-X
 Ability: Blaze
@@ -4621,14 +4621,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar
-Ability: Reckless
+Blaziken
+Ability: Blaze
 Level: 38
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
-- Flare Blitz
-- Close Combat
-- Wild Charge
+- Blaze Kick
+- Sky Uppercut
+- Rock Slide
 
 === TRAINER_PBL_CRESS_BOSS_20 ===
 Name: Cress
@@ -7902,7 +7902,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Normal
 
-Thievul (F) @ Chople Berry
+Thievul (F) @ Focus Sash
 Modest Nature
 Ability: Unburden
 Level: 56
@@ -7961,7 +7961,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Brutal
 
-Thievul (F) @ Chople Berry
+Thievul (F) @ Focus Sash
 Modest Nature
 Ability: Unburden
 Level: 56
@@ -8001,7 +8001,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Triple Axel
 - U-Turn
 
-Salazzle @ Focus Sash
+Salazzle @ Shuca Berry
 Timid Nature
 Ability: Corrosion
 Level: 56
@@ -8075,14 +8075,14 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Normal
 
-Torkoal @ Heat Rock
-Quiet Nature
+Ninetales @ Heat Rock
+Timid Nature
 Ability: Drought
 Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Solar Beam
-- Earth Power
+- Snarl
 - Sunny Day
 
 Victreebel @ Focus Sash
@@ -8115,15 +8115,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Fang
 - Sunny Day
 
-Scovillain @ Scovillainite
-Bold Nature
-Ability: Chlorophyll
+Emboar @ Emboarite
+Adamant Nature
+Ability: Blaze
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Flamethrower
-- Leech Seed
-- Rage Powder
+- Flare Blitz
+- Drain Punch
+- High Horsepower
+- Bulk Up
 
 === TRAINER_PBL_TABITHA_BOSS_30 ===
 Name: Tabitha
@@ -8134,14 +8134,14 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Brutal
 
-Torkoal @ Heat Rock
-Quiet Nature
+Ninetales @ Heat Rock
+Timid Nature
 Ability: Drought
 Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Solar Beam
-- Earth Power
+- Snarl
 - Sunny Day
 
 Victreebel @ Focus Sash
@@ -8184,15 +8184,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Parting Shot
 - Fake Out
 
-Scovillain @ Scovillainite
-Bold Nature
-Ability: Chlorophyll
+Emboar @ Emboarite
+Adamant Nature
+Ability: Blaze
 Level: 57
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Flamethrower
-- Leech Seed
-- Rage Powder
+- Flare Blitz
+- Drain Punch
+- High Horsepower
+- Bulk Up
 
 === TRAINER_PBL_TABITHA_BOSS_30 ===
 Name: Tabitha
@@ -8203,13 +8203,13 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Mugshot: Blue
 Difficulty: Easy
 
-Torkoal
+Ninetales
 Ability: Drought
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Heat Wave
 - Solar Beam
-- Earth Power
+- Snarl
 - Sunny Day
 
 Victreebel
@@ -8230,14 +8230,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Solar Blade
 - Wide Guard
 
-Scovillain @ Scovillainite
-Ability: Chlorophyll
+Emboar @ Emboarite
+Ability: Blaze
 Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Flamethrower
-- Leech Seed
-- Rage Powder
+- Flare Blitz
+- Drain Punch
+- High Horsepower
+- Bulk Up
 
 === TRAINER_PBL_MATT_BOSS_30 ===
 Name: Matt

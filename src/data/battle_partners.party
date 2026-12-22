@@ -222,15 +222,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar @ Passho Berry
-Ability: Reckless
+Blaziken @ Passho Berry
+Ability: Blaze
 Level: 39
-Brave Nature
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
-- Flare Blitz
-- Close Combat
-- Wild Charge
+- Blaze Kick
+- Sky Uppercut
+- Rock Slide
 
 === PARTNER_PBL_CHILI_20 ===
 Name: Chili
@@ -270,15 +270,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar @ Passho Berry
-Ability: Reckless
+Blaziken @ Passho Berry
+Ability: Blaze
 Level: 39
-Brave Nature
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
-- Flare Blitz
-- Close Combat
-- Wild Charge
+- Blaze Kick
+- Sky Uppercut
+- Rock Slide
 
 Charizard @ Charizardite-X
 Ability: Blaze
@@ -316,14 +316,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 - Will-O-Wisp
 
-Emboar
-Ability: Reckless
+Blaziken
+Ability: Blaze
 Level: 38
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Pledge
-- Flare Blitz
-- Close Combat
-- Wild Charge
+- Blaze Kick
+- Sky Uppercut
+- Rock Slide
 
 === PARTNER_PBL_CRESS_20 ===
 Name: Cress
