@@ -1260,6 +1260,22 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = MALE,
         .sheen = 15,
         .requestedSpecies = SPECIES_CLAUNCHER
+    },
+    [INGAME_TRADE_ALOMOMOLA_PBL] =
+    {
+        .nickname = _("Hannah"),
+        .species = SPECIES_ALOMOMOLA,
+        .ivs = {31, 20, 20, 20, 20, 20},
+        .abilityNum = 2,
+        .otId = 60042,
+        .conditions = {5, 5, 5, 30, 5},
+        .personality = 0x64,
+        .heldItem = ITEM_HEART_SCALE,
+        .mailNum = 255,
+        .otName = _("David"),
+        .otGender = MALE,
+        .sheen = 30,
+        .requestedSpecies = SPECIES_LUVDISC
     }
 };
 

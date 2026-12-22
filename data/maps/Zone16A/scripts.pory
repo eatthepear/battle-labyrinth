@@ -131,6 +131,37 @@ script Zone16A_EventScript_SandPile {
 	end
 }
 
+script Zone16A_EventScript_Trade {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE16A_TRADE)) {
+		msgbox(Zone16A_Text_BeGood)
+		release
+		end
+	}
+	ingame_trade(INGAME_TRADE_ALOMOMOLA_PBL, format("Hello, do you have a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}? I'm thinking of giving one to my crush.\pIf you have a {STR_VAR_1}, I'll trade you this {STR_VAR_2}."), Zone16A_EventScript_DeclineTrade, Zone16A_EventScript_NotRequestedMon, Zone16A_Text_BeGood)
+	setflag(FLAG_ZONE16A_TRADE)
+	release
+	end
+}
+
+script Zone16A_EventScript_DeclineTrade {
+	msgbox(format("Aww…"))
+	release
+	end
+}
+
+script Zone16A_EventScript_NotRequestedMon {
+	bufferspeciesname(STR_VAR_1, VAR_0x8009)
+	msgbox(format("My crush wants a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}…"), MSGBOX_DEFAULT)
+	release
+	end
+}
+
+text Zone16A_Text_BeGood {
+	format("Yay, a {COLOR GREEN}Luvdisc{COLOR DARK_GRAY}! She'll love it for sure!")
+}
+
 script Zone16A_EventScript_TMFly {
 	lock
 	if (flag(FLAG_ITEM_ZONE16A_TM_FLY)) {
