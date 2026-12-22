@@ -26,6 +26,7 @@ enum InGameTradeID
     INGAME_TRADE_SNOM_PBL,
     INGAME_TRADE_SKRELP_PBL,
     INGAME_TRADE_ALOMOMOLA_PBL,
+    INGAME_TRADE_SCOLIPEDE_PBL,
 };
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon

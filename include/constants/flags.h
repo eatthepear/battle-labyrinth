@@ -239,6 +239,7 @@ enum CustomScriptsFlags {
     FLAG_BOREAL_THICKET_TRADE, // move on full release
     FLAG_ZONE6A_TRADE, // move on full release
     FLAG_ZONE16A_TRADE, // move on full release
+    FLAG_ZONE23A_TRADE, // move on full release
 };
 
 // Hidden Items

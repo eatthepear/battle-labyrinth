@@ -88,6 +88,37 @@ movement Zone23A_Movement_Serena_WalkLeft {
 	walk_left * 6
 }
 
+script Zone23A_EventScript_Trade {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE23A_TRADE)) {
+		msgbox(Zone23A_Text_BeGood)
+		release
+		end
+	}
+	ingame_trade(INGAME_TRADE_SCOLIPEDE_PBL, format("Help! My Pokémon is too fast for me to keep up with!\pI need something more caring, like a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}!\pIf you have a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, I'll trade you this {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}."), Zone23A_EventScript_DeclineTrade, Zone23A_EventScript_NotRequestedMon, Zone23A_Text_BeGood)
+	setflag(FLAG_ZONE23A_TRADE)
+	release
+	end
+}
+
+script Zone23A_EventScript_DeclineTrade {
+	msgbox(format("Seriously, help! My {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY} is way too fast for me to control!"))
+	release
+	end
+}
+
+script Zone23A_EventScript_NotRequestedMon {
+	bufferspeciesname(STR_VAR_1, VAR_0x8009)
+	msgbox(format("I need a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, please!"), MSGBOX_DEFAULT)
+	release
+	end
+}
+
+text Zone23A_Text_BeGood {
+	format("Phew! Thank you so much!\pI hope my {COLOR GREEN}Scolipede{COLOR DARK_GRAY} can be better taken care of by you!")
+}
+
 script Zone23A_EventScript_DuskStone {
 	lock
 	if (flag(FLAG_ITEM_ZONE23A_DUSK_STONE)) {
