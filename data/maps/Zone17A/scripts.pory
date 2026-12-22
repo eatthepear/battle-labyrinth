@@ -118,17 +118,32 @@ script Zone17A_EventScript_StopLeave {
 }
 
 script Zone17A_EventScript_RiddleSign {
-	lock
-	checkitem(ITEM_ODD_KEYSTONE, 1)
-	if (var(VAR_RESULT) == TRUE) {
-		msgbox("There is a spot that looks like it\ncan fit the Odd Keystone.\pWould you like to place the\nOdd Keystone?", MSGBOX_YESNO)
+	lockall
+	if (checkitem(ITEM_ODD_KEYSTONE) == TRUE) {
+		msgbox(format("There is a spot that looks like it can fit the Odd Keystone.\pWould you like to place the Odd Keystone in the slot?"), MSGBOX_YESNO)
 		if (var(VAR_RESULT) == YES) {
-			goto(Zone17A_StartSpiritombBattle)
+			removeitem(ITEM_ODD_KEYSTONE)
+			msgbox("{PLAYER} placed the Odd Keystone.")
+			closemessage
+			delay(48)
+			setwildbattle(SPECIES_SPIRITOMB, 40)
+			playmoncry(SPECIES_SPIRITOMB, 2)
+			delay(40)
+			waitmoncry
+			dowildbattle
+			specialvar(VAR_RESULT, GetBattleOutcome)
+			if (var(VAR_RESULT) == B_OUTCOME_RAN) {
+				msgbox("Spiritomb disappeared…")
+			}
+			releaseall
+			end
 		}
 	}
 	helpwindow(HELP_INSCRIPTION_ZONE17A)
-	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
-	release
+	if (var(VAR_ZONE_17_STATE) != 22) {
+		helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
+	}
+	releaseall
 	end
 }
 
@@ -214,27 +229,6 @@ movement Zone17A_Movement_Lacey_WalkAwayLeft {
 movement Zone17A_Movement_Lacey_WalkAway {
 	walk_left
 	walk_down * 6
-}
-
-script Zone17A_StartSpiritombBattle {
-	removeitem(ITEM_ODD_KEYSTONE)
-	msgbox("{PLAYER} placed the Odd Keystone.")
-	closemessage
-	delay(48)
-	setwildbattle(SPECIES_SPIRITOMB, 45, ITEM_NONE)
-	playmoncry(SPECIES_SPIRITOMB, 2)
-	delay(40)
-	waitmoncry
-	dowildbattle
-	specialvar(VAR_RESULT, GetBattleOutcome)
-	if (var(VAR_RESULT) == B_OUTCOME_RAN) {
-		msgbox("Spiritomb disappeared…")
-	}
-	if (var(VAR_RESULT) == B_OUTCOME_PLAYER_TELEPORTED) {
-		msgbox("Spiritomb disappeared…")
-	}
-	release
-	end
 }
 
 // The dates are:
