@@ -241,6 +241,7 @@ enum CustomScriptsFlags {
     FLAG_ZONE16A_TRADE, // move on full release
     FLAG_ZONE21A_TRADE, // move on full release
     FLAG_ZONE23A_TRADE, // move on full release
+    FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES,
 };
 
 // Hidden Items

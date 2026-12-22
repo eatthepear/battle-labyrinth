@@ -3888,6 +3888,15 @@ script EventScript_Lunatone {
 	release
 }
 
+script EventScript_Solrock {
+	lock
+	faceplayer
+	playmoncry(SPECIES_SOLROCK, CRY_MODE_NORMAL)
+	msgbox(format("Sol!"))
+	waitmoncry
+	release
+}
+
 script EventScript_Krabby {
 	lock
 	faceplayer
@@ -3924,6 +3933,15 @@ script EventScript_Amaura {
 	faceplayer
 	playmoncry(SPECIES_AMAURA, CRY_MODE_NORMAL)
 	msgbox(format("Maura!"))
+	waitmoncry
+	release
+}
+
+script EventScript_Aurorus {
+	lock
+	faceplayer
+	playmoncry(SPECIES_AURORUS, CRY_MODE_NORMAL)
+	msgbox(format("Auro!"))
 	waitmoncry
 	release
 }

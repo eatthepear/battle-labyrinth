@@ -45,3 +45,105 @@ script Battleground_EventScript_Scott {
     release
     end
 }
+
+script Battleground_EventScript_Grant {
+    lock
+    faceplayer
+    if (var(VAR_BATTLEGROUND_STATE) != 1) {
+        setspeaker("Grant")
+        msgbox(format("{PLAYER}! Excellent to see you here.\pWe've already battled recently, perhaps another time!"))
+        release
+        end
+    }
+	setspeaker("Grant")
+	msgbox(format("There is only one thing I wish for.\pThat by surpassing one another, we find a way to even greater heights.\pWould you like to help me prove this maxim?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("Take a deep breath, and prepare yourself for the climb!"))
+		release
+		end
+	}
+	msgbox(format("I've trained my Pokémon well since our last battle.\pLet's see how you fare!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_GRANT_BOSS_REMATCH, format("You continue to be a wall that I am unable to surmount!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Grant")
+        msgbox(format("To commemorate such an impressive show of teamwork, please accept this gift!"))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_AERODACTYLITE)
+    }
+	setspeaker("Grant")
+	msgbox(format("Yes, this is the way it should be.\pThis way both humans and Pokémon will grow."))
+	setvar(VAR_BATTLEGROUND_STATE, 2)
+	release
+	end
+}
+
+script Battleground_EventScript_TateAndLiza {
+    lock
+    faceplayer
+    setspeaker("Tate")
+    msgbox(format("We foresaw you coming, {PLAYER}!"))
+    setspeaker("Liza")
+    msgbox(format("Yes, {PLAYER}! Good to see you!"))
+    setspeaker("Tate")
+    msgbox(format("My twin sister and I…"))
+    setspeaker("Liza")
+    msgbox(format("We've made amends! We're excited to battle together again!"))
+    if (var(VAR_BATTLEGROUND_STATE) != 2) {
+        setspeaker("Tate")
+        msgbox(format("But we need a bit more time to figure out our strategy…"))
+        setspeaker("Liza")
+        msgbox(format("Perhaps you could pass some time by defeating {COLOR BLUE}Grant{COLOR DARK_GRAY} first?"))
+        release
+        end
+    }
+    setspeaker("Tate")
+    msgbox(format("We're twins!"))
+    setspeaker("Liza")
+    msgbox(format("We're twins!"))
+    setspeaker("Tate")
+    msgbox(format("We don't need to talk because…"))
+    setspeaker("Liza")
+    msgbox(format("We can each determine what…"))
+    setspeaker("Tate")
+    msgbox(format("The other is thinking…"))
+    setspeaker("Liza")
+    msgbox(format("All in our minds!"))
+    setspeaker("Tate")
+    msgbox(format("This combination of ours…"))
+    setspeaker("Liza")
+    msgbox(format("Can you beat it?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+        setspeaker("Tate")
+		msgbox(format("Wise to think before battle!"))
+        setspeaker("Liza")
+		msgbox(format("Yes, yes, we'll prepare too!"))
+		release
+		end
+	}
+    setspeaker("Tate")
+    msgbox(format("I like your confidence!"))
+    setspeaker("Liza")
+    msgbox(format("You won't beat us easily!"))
+	call(EventScript_HealPreBoss)
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_TATE_AND_LIZA_BOSS_REMATCH, format("What? Our combination… was shattered!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
+        setspeaker("Liza")
+        msgbox(format("It can't be helped. You've won…"))
+        setspeaker("Tate")
+        msgbox(format("So, in recognition, take this."))
+        setspeaker(SP_NAME_NONE)
+        giveitem(ITEM_LIGHT_CLAY)
+    }
+	setspeaker("Tate")
+	msgbox(format("Looks like the bond between you and your Pokémon is far stronger than the bond that we share as twins."))
+	setspeaker("Liza")
+	msgbox(format("You will become even stronger! We've battled you, so we know."))
+	setvar(VAR_BATTLEGROUND_STATE, 3)
+	release
+	end
+}
