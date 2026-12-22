@@ -3354,10 +3354,10 @@ u8 LoadObjectEventPaletteCopy(u16 originalTag, u16 copyTag)
     return LoadSpritePalette(&palette);
 }
 
-u8 LoadPlayerObjectEventPalette(enum Gender gender)
+u8 LoadPlayerObjectEventPalette(enum OutfitID outfit)
 {
     u16 paletteTag;
-    switch (gSaveBlock2Ptr->currOutfitId) {
+    switch (outfit) {
         case OUTFIT_BRENDAN:
         default:
             paletteTag = OBJ_EVENT_PAL_TAG_BRENDAN;
