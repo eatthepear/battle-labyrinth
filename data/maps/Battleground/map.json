@@ -2,7 +2,7 @@
   "id": "MAP_BATTLEGROUND",
   "name": "Battleground",
   "layout": "LAYOUT_BATTLEGROUND",
-  "music": "MUS_B_TOWER_RS",
+  "music": "MUS_PL_FIGHT_AREA_DAY",
   "region_map_section": "MAPSEC_SANCTUARY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
