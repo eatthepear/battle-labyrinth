@@ -88,6 +88,37 @@ script Zone21A_EventScript_TriggerWally {
 	end
 }
 
+script Zone21A_EventScript_Trade {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE21A_TRADE)) {
+		msgbox(Zone21A_Text_BeGood)
+		release
+		end
+	}
+	ingame_trade(INGAME_TRADE_SCOLIPEDE_PBL, format("Help! My Pokémon is too fast for me to keep up with!\pI need something more caring, like a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}!\pIf you have a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, I'll trade you this {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}."), Zone21A_EventScript_DeclineTrade, Zone21A_EventScript_NotRequestedMon, Zone21A_Text_BeGood)
+	setflag(FLAG_ZONE21A_TRADE)
+	release
+	end
+}
+
+script Zone21A_EventScript_DeclineTrade {
+	msgbox(format("Seriously, help! My {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY} is way too fast for me to control!"))
+	release
+	end
+}
+
+script Zone21A_EventScript_NotRequestedMon {
+	bufferspeciesname(STR_VAR_1, VAR_0x8009)
+	msgbox(format("I need a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, please!"), MSGBOX_DEFAULT)
+	release
+	end
+}
+
+text Zone21A_Text_BeGood {
+	format("Phew! Thank you so much!\pI hope my {COLOR GREEN}Scolipede{COLOR DARK_GRAY} can be better taken care of by you!")
+}
+
 script Zone21A_EventScript_Bernard {
 	trainerbattle_single(TRAINER_PBL_BERNARD, format("Welcome to Double Battle Road, where we only battle in Double Battles!"), format("I definitely didn't expect to lose!"))
 	msgbox(format("All battles on Double Battle Road are Double Battles!\pBut contrary to popular belief, you don't actually need a Bike to go on Double Battle road."), MSGBOX_AUTOCLOSE)
