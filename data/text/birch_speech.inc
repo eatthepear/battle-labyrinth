@@ -28,7 +28,8 @@ gText_Birch_AndYouAre::
 	.string "It will be confidential.$"
 
 gText_Birch_BoyOrGirl::
-	.string "Please select your avatar.$"
+	.string "Please select your avatar.\n"
+	.string "Use {LEFT_ARROW} and {RIGHT_ARROW} to toggle between options.$"
 
 gText_Birch_WhatsYourName::
 	.string "Please enter your name.$"

@@ -1557,7 +1557,7 @@ static void Task_NewGameBirchSpeech_WaitToShowGenderMenu(u8 taskId)
 {
     if (!RunTextPrintersAndIsPrinter0Active())
     {
-        NewGameBirchSpeech_ShowGenderMenu();
+        // NewGameBirchSpeech_ShowGenderMenu();
         gTasks[taskId].func = Task_NewGameBirchSpeech_ChooseGender;
     }
 }
@@ -1571,32 +1571,28 @@ static void Task_NewGameBirchSpeech_ChooseGender(u8 taskId)
     {
     case OUTFIT_BRENDAN:
         PlaySE(SE_SELECT);
-        gSaveBlock2Ptr->currOutfitId = gender;
-        NewGameBirchSpeech_ClearGenderWindow(1, 1);
+        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
         gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
         break;
     case OUTFIT_MAY:
         PlaySE(SE_SELECT);
-        gSaveBlock2Ptr->currOutfitId = gender;
-        NewGameBirchSpeech_ClearGenderWindow(1, 1);
+        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
         gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
         break;
     case OUTFIT_ETHAN:
         PlaySE(SE_SELECT);
-        gSaveBlock2Ptr->currOutfitId = gender;
-        NewGameBirchSpeech_ClearGenderWindow(1, 1);
+        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
         gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
         break;
     case OUTFIT_KRIS:
         PlaySE(SE_SELECT);
-        gSaveBlock2Ptr->currOutfitId = gender;
-        NewGameBirchSpeech_ClearGenderWindow(1, 1);
+        // NewGameBirchSpeech_ClearGenderWindow(1, 1);
         gTasks[taskId].func = Task_NewGameBirchSpeech_WhatsYourName;
         break;
     default: //repeat task if nothing is selected
         break;
     }
-    gender2 = Menu_GetCursorPos();
+    gender2 = gSaveBlock2Ptr->currOutfitId;
     if (gender2 != gTasks[taskId].tPlayerOutfit)
     {
         gTasks[taskId].tPlayerOutfit = gender2;
@@ -2213,7 +2209,7 @@ static void NewGameBirchSpeech_StartFadePlatformOut(u8 taskId, u8 delay)
 #undef tDelay
 #undef tDelayTimer
 
-static void NewGameBirchSpeech_ShowGenderMenu(void)
+static UNUSED void NewGameBirchSpeech_ShowGenderMenu(void)
 {
     DrawMainMenuWindowBorder(&sNewGameBirchSpeechTextWindows[1], 0xF3);
     FillWindowPixelBuffer(1, PIXEL_FILL(1));
@@ -2225,7 +2221,32 @@ static void NewGameBirchSpeech_ShowGenderMenu(void)
 
 static s8 NewGameBirchSpeech_ProcessGenderMenuInput(void)
 {
-    return Menu_ProcessInputNoWrap();
+    // return Menu_ProcessInputNoWrap();
+    if (JOY_NEW(A_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        return gSaveBlock2Ptr->currOutfitId;
+    }
+    else if (JOY_NEW(DPAD_LEFT))
+    {
+        PlaySE(SE_SELECT);
+        if (gSaveBlock2Ptr->currOutfitId > 0)
+            gSaveBlock2Ptr->currOutfitId -= 1;
+        else
+            gSaveBlock2Ptr->currOutfitId = OUTFIT_COUNT - 1;
+        return MENU_NOTHING_CHOSEN;
+    }
+    else if (JOY_NEW(DPAD_RIGHT))
+    {
+        PlaySE(SE_SELECT);
+        if (gSaveBlock2Ptr->currOutfitId == OUTFIT_COUNT - 1)
+            gSaveBlock2Ptr->currOutfitId = 0;
+        else
+            gSaveBlock2Ptr->currOutfitId += 1;
+        return MENU_NOTHING_CHOSEN;
+    }
+
+    return MENU_NOTHING_CHOSEN;
 }
 
 void NewGameBirchSpeech_SetDefaultPlayerName(u8 nameId)
@@ -2346,7 +2367,7 @@ static void ClearMainMenuWindowTilemap(const struct WindowTemplate *template)
     CopyBgTilemapBufferToVram(template->bg);
 }
 
-static void NewGameBirchSpeech_ClearGenderWindowTilemap(u8 bg, u8 x, u8 y, u8 width, u8 height, u8 unused)
+static UNUSED void NewGameBirchSpeech_ClearGenderWindowTilemap(u8 bg, u8 x, u8 y, u8 width, u8 height, u8 unused)
 {
     FillBgTilemapBufferRect(bg, 0, x + 255, y + 255, width + 2, height + 2, 2);
 }
@@ -2362,13 +2383,14 @@ static void NewGameBirchSpeech_ClearGenderWindow(u8 windowId, bool8 copyToVram)
 
 static void NewGameBirchSpeech_ClearWindow(u8 windowId)
 {
-    u8 bgColor = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_BACKGROUND);
-    u8 maxCharWidth = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_WIDTH);
-    u8 maxCharHeight = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT);
-    u8 winWidth = GetWindowAttribute(windowId, WINDOW_WIDTH);
-    u8 winHeight = GetWindowAttribute(windowId, WINDOW_HEIGHT);
+    // u8 bgColor = GetFontAttribute(FONT_NORMAL, FONTATTR_COLOR_BACKGROUND);
+    // u8 maxCharWidth = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_WIDTH);
+    // u8 maxCharHeight = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT);
+    // u8 winWidth = GetWindowAttribute(windowId, WINDOW_WIDTH);
+    // u8 winHeight = GetWindowAttribute(windowId, WINDOW_HEIGHT);
 
-    FillWindowPixelRect(windowId, bgColor, 0, 0, maxCharWidth * winWidth, maxCharHeight * winHeight);
+    // FillWindowPixelRect(windowId, bgColor, 0, 0, maxCharWidth * winWidth, maxCharHeight * winHeight);
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(1));
     CopyWindowToVram(windowId, COPYWIN_GFX);
 }
 
