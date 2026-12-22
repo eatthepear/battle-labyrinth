@@ -596,6 +596,7 @@
 #define METATILE_RocketCastle_Yellow        0x843
 
 // gTileset_RocketCo
+#define METATILE_RocketCo_ElevatorDoor                   0x839
 #define METATILE_RocketCo_Floor                          0x800
 #define METATILE_RocketCo_Floor_ShadeFull                0x801
 #define METATILE_RocketCo_Floor_WallLeftCorner           0x826

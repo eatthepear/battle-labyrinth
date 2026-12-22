@@ -149,6 +149,7 @@ static const u16 sDoorNullPalette48[16] = {};
 static const u8 sDoorAnimTiles_TrainerHillRoofElevator[] = INCGFX_U8("graphics/door_anims/trainer_hill_roof_elevator.png", ".4bpp");
 static const u16 sDoorNullPalette49[16] = {};
 static const u8 sDoorAnimTiles_SanctuaryPokeCenter[] = INCGFX_U8("graphics/door_anims/sanctuary_poke_center.png", ".4bpp");
+static const u8 sDoorAnimTiles_RocketCoElevator[] = INCGFX_U8("graphics/door_anims/rocket_co_elevator.png", ".4bpp");
 
 #if IS_FRLG
 
@@ -313,6 +314,7 @@ static const u8 sDoorAnimPalettes_BattleTentInterior[] = {9, 9, 9, 9, 9, 9, 9, 9
 static const u8 sDoorAnimPalettes_TrainerHillLobbyElevator[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_TrainerHillRoofElevator[] = {9, 9, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_SanctuaryPokeCenter[] = {3, 3, 12, 12, 12, 12, 12, 12};
+static const u8 sDoorAnimPalettes_RocketCoElevator[] = {7, 7, 12, 12, 12, 12, 12, 12};
 
 #if IS_FRLG
 
@@ -800,6 +802,14 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .size = DOOR_SIZE_1x2,
         .tiles = sDoorAnimTiles_SanctuaryPokeCenter,
         .palettes = sDoorAnimPalettes_SanctuaryPokeCenter
+    },
+    {
+        .metatileNum = METATILE_RocketCo_ElevatorDoor,
+        .tileset = &gTileset_RocketCo,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_RocketCoElevator,
+        .palettes = sDoorAnimPalettes_RocketCoElevator
     },
 #else
     {
