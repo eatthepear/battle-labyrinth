@@ -625,7 +625,8 @@
 #define METATILE_SaffronCity_SilphCoDoor  0x8BC
 
 // gTileset_Sanctuary
-#define METATILE_Sanctuary_Door  0x962
+#define METATILE_Sanctuary_Door                          0x962
+#define METATILE_Sanctuary_Door_Sanctuary_PokemonCenter  0x82A
 
 // gTileset_SeaCottage
 #define METATILE_SeaCottage_Teleporter_CableBall_Bottom  0x8BA
