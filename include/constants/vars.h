@@ -131,9 +131,10 @@
 #define VAR_ZONE_34_STATE_ARCHIE                    0x4075
 #define VAR_ZONE_34_STATE_CYRUS                    0x4076
 #define VAR_ZONE_35_STATE                    0x4077
+#define VAR_BATTLEGROUND_STATE                    0x4078
 
 // Gacha expansion vars
-#define VAR_CASINO_STATE 0x40A0
+#define VAR_SANCTUARY_2F_STATE 0x40A0
 #define VAR_DERBY_VAR_RACER_NAME_1 0x40A1
 #define VAR_DERBY_VAR_RACER_NAME_2 0x40A2
 #define VAR_DERBY_VAR_RACER_NAME_3 0x40A3

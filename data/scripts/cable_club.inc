@@ -134,7 +134,7 @@ CableClub_EventScript_ExitMinigameRoom::
 
 CableClub_EventScript_CloseLinkAndExitLinkRoom::
 	special CloseLink
-	setvar VAR_CASINO_STATE, 0
+	setvar VAR_SANCTUARY_2F_STATE, 0
 	goto_if_eq VAR_0x8007, 0, CableClub_EventScript_PlayerExitLinkRoom
 	applymovement VAR_0x8007, Movement_AttendantFaceLeft
 	waitmovement 0
@@ -191,19 +191,16 @@ CableClub_EventScript_ExitUnionRoom::
 	call CableClub_EventScript_PlayerExitUnionRoom
 	call CableClub_EventScript_CloseUnionRoomBarrier
 	special DrawWholeMapView
-	playse SE_CLICK
-	erasebox 0, 0, 29, 19
 	releaseall
 	end
 
 CableClub_EventScript_PlayerExitUnionRoom::
-	setvar VAR_CABLE_CLUB_STATE, 0
+	setvar VAR_SANCTUARY_2F_STATE, 0
 	goto_if_eq VAR_0x8007, 0, CableClub_EventScript_PlayerExitLinkRoom
 	applymovement LOCALID_PLAYER, Movement_PlayerFaceAttendantRight
 	waitmovement 0
 	applymovement VAR_0x8007, Movement_AttendantFaceLeft
 	waitmovement 0
-	call CableClub_EventScript_TrainerCardDataOverwritten
 	return
 
 CableClub_EventScript_TrainerCardDataOverwritten::

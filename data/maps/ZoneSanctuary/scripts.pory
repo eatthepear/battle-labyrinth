@@ -16,6 +16,7 @@ script ZoneSanctuary_EventScript_Colress {
 	if (var(VAR_ZONE) >= 11 && checkitem(ITEM_COIN_CASE) == FALSE) { // remove during full release
 		additem(ITEM_COIN_CASE)
 		msgbox(format("Added Coin Case to your inventory after an update."))
+		helpwindow(HELP_SIGN_CASINO)
 	}
 	if (var(VAR_ZONE) >= 10 && checkitem(ITEM_MUSIC_PLAYER) == FALSE) { // remove during full release
 		additem(ITEM_MUSIC_PLAYER)
@@ -25,6 +26,11 @@ script ZoneSanctuary_EventScript_Colress {
 		additem(ITEM_ESCAPE_ROPE)
 		msgbox(format("Added Escape Rope to your inventory after an update."))
 		helpwindow(HELP_SIGN_ESCAPE_ROPE)
+	}
+	if (var(VAR_ZONE) >= 31 && checkitem(ITEM_CONTEST_PASS) == FALSE) { // remove during full release
+		additem(ITEM_CONTEST_PASS)
+		msgbox(format("Added Battleground Pass to your inventory after an update."))
+		helpwindow(HELP_SIGN_BATTLEGROUND)
 	}
 	setspeaker(SP_NAME_COLRESS)
 	message(format("Greetings, {PLAYER}.\pWhat can I help you with?"))
@@ -461,13 +467,14 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_TM_ROCK_SLIDE)
 		case 29:
-			msgbox(format("The {COLOR GREEN}Loaded Dice{COLOR DARK_GRAY}!"))
-			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_LOADED_DICE)
-		case 30:
 			msgbox(format("A {COLOR GREEN}Gold Bottle Cap{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_GOLD_BOTTLE_CAP)
+		case 30:
+			msgbox(format("The {COLOR GREEN}Battleground Pass{COLOR DARK_GRAY}!"))
+			setspeaker(SP_NAME_NONE)
+			giveitem(ITEM_CONTEST_PASS)
+			helpwindow(HELP_SIGN_BATTLEGROUND)
 		case 31:
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 31 - Victory Road{COLOR DARK_GRAY} is…"))
 			msgbox(format("The {COLOR GREEN}Assault Vest{COLOR DARK_GRAY}!"))

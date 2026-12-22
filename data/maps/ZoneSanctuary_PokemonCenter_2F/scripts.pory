@@ -1,12 +1,55 @@
 mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {
 	MAP_SCRIPT_ON_FRAME_TABLE [
-		VAR_CASINO_STATE, 1: CableClub_EventScript_ExitLinkRoom
+		VAR_SANCTUARY_2F_STATE, 1: CableClub_EventScript_ExitLinkRoom
+		VAR_SANCTUARY_2F_STATE, 2: CableClub_EventScript_ExitUnionRoom
 	]
 	MAP_SCRIPT_ON_LOAD {
-		if (var(VAR_CASINO_STATE) == 1) {
+		if (var(VAR_SANCTUARY_2F_STATE) == 1) {
 			call(CableClub_EventScript_OpenDirectCornerBarrier)
 		}
+		if (var(VAR_SANCTUARY_2F_STATE) == 2) {
+			call(CableClub_EventScript_OpenUnionRoomBarrier)
+		}
 	}
+}
+
+script ZoneSanctuary_PokemonCenter_2F_EventScript_Battleground {
+	lock
+	faceplayer
+	msgbox(format("Hello, would you like to enter the Battleground?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		release
+		end
+	}
+	if (checkitem(ITEM_CONTEST_PASS) == FALSE) {
+		msgbox(format("Sorry, you do not have a Battleground Pass, so you cannot enter the Battleground."))
+		release
+		end
+	}
+	msgbox(format("Good luck!"))
+	closemessage
+	hidefollower
+	copyvar(VAR_0x8007, VAR_LAST_TALKED)
+	call(CableClub_EventScript_OpenUnionRoomBarrier)
+	special(DrawWholeMapView)
+	playse(SE_CLICK)
+	delay(60)
+	applymovement(VAR_LAST_TALKED, Movement_AttendantFaceLeft)
+	waitmovement(0)
+	closemessage
+	applymovement(LOCALID_PLAYER, Movement_PlayerApproachLinkRoomLeft)
+	waitmovement(0)
+	opendoor(5, 1)
+	waitdooranim
+	applymovement(LOCALID_PLAYER, Movement_PlayerEnterLinkRoom)
+	waitmovement(0)
+	hideplayer
+	closedoor(5, 1)
+	waitdooranim
+	warp(MAP_BATTLEGROUND, 0)
+	waitstate
+	release
+	end
 }
 
 script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
@@ -14,7 +57,6 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
 	faceplayer
 	msgbox(format("Hello, would you like to enter the Casino?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("Oke."))
 		release
 		end
 	}

@@ -2753,7 +2753,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_NASTY_PLOT)
 	additem(ITEM_TM_ROCK_POLISH)
 	additem(ITEM_TM_SWORDS_DANCE)
-	additem(ITEM_LOADED_DICE)
+	additem(ITEM_GOLD_BOTTLE_CAP)
 
 	if (var(VAR_ZONE) == 30) {
 		return
@@ -2766,7 +2766,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_PSYCHIC)
 	additem(ITEM_TM_TRIPLE_AXEL)
 	additem(ITEM_MASTER_BALL)
-	additem(ITEM_GOLD_BOTTLE_CAP)
+	additem(ITEM_CONTEST_PASS)
 
 	if (var(VAR_ZONE) == 31) {
 		return

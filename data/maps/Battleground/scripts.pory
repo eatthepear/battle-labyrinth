@@ -1,1 +1,47 @@
-mapscripts Battleground_MapScripts {}
+mapscripts Battleground_MapScripts {
+	MAP_SCRIPT_ON_FRAME_TABLE [
+		VAR_SANCTUARY_2F_STATE, 0: Battleground_EventScript_ScottHello
+    ]
+}
+
+script Battleground_EventScript_ScottHello {
+	lockall
+	applymovement(LOCALID_SCOTT_BATTLEGROUND, Common_Movement_WalkInPlaceFasterRight)
+	waitmovement(0)
+	playse(SE_PIN)
+	applymovement(LOCALID_SCOTT_BATTLEGROUND, Common_Movement_ExclamationMark)
+	waitmovement(0)
+	applymovement(LOCALID_SCOTT_BATTLEGROUND, Common_Movement_Delay48)
+	waitmovement(0)
+	applymovement(LOCALID_SCOTT_BATTLEGROUND, Common_Movement_WalkRight)
+	waitmovement(0)
+    if (var(VAR_BATTLEGROUND_STATE) == 0) {
+        setspeaker("Scott")
+        msgbox(format("Hey! My name's {COLOR BLUE}Scott{COLOR DARK_GRAY}, and this is the {COLOR GREEN}Battleground{COLOR DARK_GRAY}.\pOnly the best of the best get invited here, through a {COLOR GREEN}Battleground Pass{COLOR DARK_GRAY}, which I see you have, great!\pYou must be a trainer with great potential, then!\pI'm looking forward to some great battles!"))
+        closemessage
+        setvar(VAR_BATTLEGROUND_STATE, 1)
+    } else {
+        setspeaker("Scott")
+        msgbox(format("Hey! Welcome back to the {COLOR GREEN}Battleground{COLOR DARK_GRAY}!"), MSGBOX_DEFAULT)
+        closemessage
+    }
+	setvar(VAR_SANCTUARY_2F_STATE, 2)
+	applymovement(LOCALID_SCOTT_BATTLEGROUND, Battleground_Movement_Scott_Leave)
+	waitmovement(0)
+	releaseall
+	end
+}
+
+movement Battleground_Movement_Scott_Leave {
+	walk_left
+	walk_in_place_faster_right
+}
+
+script Battleground_EventScript_Scott {
+    lock
+    faceplayer
+    setspeaker("Scott")
+    msgbox(format("Hey, nice to see you!\pLet's see some great battles!"))
+    release
+    end
+}

@@ -1,6 +1,6 @@
 mapscripts Casino_MapScripts {
 	MAP_SCRIPT_ON_FRAME_TABLE [
-		VAR_CASINO_STATE, 0: BouncerCheck
+		VAR_SANCTUARY_2F_STATE, 0: BouncerCheck
     ]
 }
 

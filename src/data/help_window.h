@@ -1901,6 +1901,14 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "to toggle between the opposing teams."),
     },
 
+    [HELP_SIGN_BATTLEGROUND] =
+    {
+        .header = COMPOUND_STRING("Battleground"),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Battleground Pass{COLOR DARK_GRAY} allows you to enter the {COLOR GREEN}Battleground{COLOR DARK_GRAY}\n"
+                                "from the second floor of the Pokémon Center.\n\n"
+                                "The {COLOR GREEN}Battleground{COLOR DARK_GRAY} has old opponents keen for a rematch."),
+    },
+
     // end regular signs here
 
     [HELP_PSYCHIC_TERRAIN] =
