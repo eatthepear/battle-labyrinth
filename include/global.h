@@ -678,7 +678,7 @@ struct SaveBlock2
              u16 oldOutfitId:4; // full release
              u16 outfits[NUM_OUTFIT_OWNED_BYTES];
              u16 currOutfitId:6;
-             u8 customFiller[1442];
+             u8 customFiller[1446];
     /*0x64C*/ struct BattleFrontier frontier;
 }; // sizeof=0xF2C
 
