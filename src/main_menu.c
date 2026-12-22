@@ -225,6 +225,8 @@ static void NewGameBirchSpeech_ClearGenderWindow(u8, u8);
 static void Task_NewGameBirchSpeech_WhatsYourName(u8);
 static void Task_NewGameBirchSpeech_SlideOutOldGenderSprite(u8);
 static void Task_NewGameBirchSpeech_SlideInNewGenderSprite(u8);
+static void Task_NewGameBirchSpeech_SlideOutOldGenderSpriteLeft(u8);
+static void Task_NewGameBirchSpeech_SlideInNewGenderSpriteLeft(u8);
 static void Task_NewGameBirchSpeech_WaitForWhatsYourNameToPrint(u8);
 static void Task_NewGameBirchSpeech_WaitPressBeforeNameChoice(u8);
 static void Task_NewGameBirchSpeech_StartNamingScreen(u8);
@@ -1489,7 +1491,7 @@ static void Task_NewGameBirchSpeech_StartBirchLotadPlatformFade(u8 taskId)
         gSprites[gTasks[taskId].tBirchSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
         gSprites[gTasks[taskId].tLotadSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
         NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 2);
-        NewGameBirchSpeech_StartFadePlatformIn(taskId, 1);
+        // NewGameBirchSpeech_StartFadePlatformIn(taskId, 1);
         gTasks[taskId].tTimer = 64;
         gTasks[taskId].func = Task_NewGameBirchSpeech_SlidePlatformAway;
     }
@@ -1499,8 +1501,8 @@ static void Task_NewGameBirchSpeech_SlidePlatformAway(u8 taskId)
 {
     if (gTasks[taskId].tBG1HOFS != -60)
     {
-        gTasks[taskId].tBG1HOFS -= 2;
-        SetGpuReg(REG_OFFSET_BG1HOFS, gTasks[taskId].tBG1HOFS);
+        gTasks[taskId].tBG1HOFS -= 4;
+        // SetGpuReg(REG_OFFSET_BG1HOFS, gTasks[taskId].tBG1HOFS);
     }
     else
     {
@@ -1523,14 +1525,14 @@ static void Task_NewGameBirchSpeech_StartPlayerFadeIn(u8 taskId)
         {
             u8 spriteId = gTasks[taskId].tBrendanSpriteId;
 
-            gSprites[spriteId].x = 180;
+            gSprites[spriteId].x = 120;
             gSprites[spriteId].y = 60;
             gSprites[spriteId].invisible = FALSE;
             gSprites[spriteId].oam.objMode = ST_OAM_OBJ_BLEND;
             gTasks[taskId].tPlayerSpriteId = spriteId;
             gTasks[taskId].tPlayerOutfit = OUTFIT_BRENDAN;
             NewGameBirchSpeech_StartFadeInTarget1OutTarget2(taskId, 2);
-            NewGameBirchSpeech_StartFadePlatformOut(taskId, 1);
+            // NewGameBirchSpeech_StartFadePlatformOut(taskId, 1);
             gTasks[taskId].func = Task_NewGameBirchSpeech_WaitForPlayerFadeIn;
         }
     }
@@ -1562,10 +1564,23 @@ static void Task_NewGameBirchSpeech_WaitToShowGenderMenu(u8 taskId)
     }
 }
 
+static u8 ShouldFadeOutfit(u8 old, u8 new)
+{
+    if ((old == OUTFIT_END) && (new == 0))
+        return 1;
+    if ((new == OUTFIT_END) && (old == 0))
+        return 2;
+    if (old < new)
+        return 1;
+    if (new < old)
+        return 2;
+    return 0;
+}
+
 static void Task_NewGameBirchSpeech_ChooseGender(u8 taskId)
 {
     enum OutfitID gender = NewGameBirchSpeech_ProcessGenderMenuInput();
-    enum Gender gender2;
+    enum OutfitID newOutfit;
 
     switch (gender)
     {
@@ -1592,13 +1607,52 @@ static void Task_NewGameBirchSpeech_ChooseGender(u8 taskId)
     default: //repeat task if nothing is selected
         break;
     }
-    gender2 = gSaveBlock2Ptr->currOutfitId;
-    if (gender2 != gTasks[taskId].tPlayerOutfit)
+
+    newOutfit = gSaveBlock2Ptr->currOutfitId;
+    u8 direction = ShouldFadeOutfit(gTasks[taskId].tPlayerOutfit, newOutfit);
+    if (direction == 1)
     {
-        gTasks[taskId].tPlayerOutfit = gender2;
+        gTasks[taskId].tPlayerOutfit = newOutfit;
+        switch (gTasks[taskId].tPlayerOutfit) {
+            default:
+            case OUTFIT_BRENDAN:
+                gSprites[gTasks[taskId].tBrendanSpriteId].x = DISPLAY_WIDTH;
+                break;
+            case OUTFIT_MAY:
+                gSprites[gTasks[taskId].tMaySpriteId].x = DISPLAY_WIDTH;
+                break;
+            case OUTFIT_ETHAN:
+                gSprites[gTasks[taskId].tEthanSpriteId].x = DISPLAY_WIDTH;
+                break;
+            case OUTFIT_KRIS:
+                gSprites[gTasks[taskId].tKrisSpriteId].x = DISPLAY_WIDTH;
+                break;
+        }
         gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
         NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 0);
         gTasks[taskId].func = Task_NewGameBirchSpeech_SlideOutOldGenderSprite;
+    }
+    else if (direction == 2)
+    {
+        gTasks[taskId].tPlayerOutfit = newOutfit;
+        switch (gTasks[taskId].tPlayerOutfit) {
+            default:
+            case OUTFIT_BRENDAN:
+                gSprites[gTasks[taskId].tBrendanSpriteId].x = 0;
+                break;
+            case OUTFIT_MAY:
+                gSprites[gTasks[taskId].tMaySpriteId].x = 0;
+                break;
+            case OUTFIT_ETHAN:
+                gSprites[gTasks[taskId].tEthanSpriteId].x = 0;
+                break;
+            case OUTFIT_KRIS:
+                gSprites[gTasks[taskId].tKrisSpriteId].x = 0;
+                break;
+        }
+        gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
+        NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 0);
+        gTasks[taskId].func = Task_NewGameBirchSpeech_SlideOutOldGenderSpriteLeft;
     }
 }
 
@@ -1607,7 +1661,7 @@ static void Task_NewGameBirchSpeech_SlideOutOldGenderSprite(u8 taskId)
     u8 spriteId = gTasks[taskId].tPlayerSpriteId;
     if (gTasks[taskId].tIsDoneFadingSprites == 0)
     {
-        gSprites[spriteId].x += 4;
+        gSprites[spriteId].x -= 8;
     }
     else
     {
@@ -1627,7 +1681,7 @@ static void Task_NewGameBirchSpeech_SlideOutOldGenderSprite(u8 taskId)
                 spriteId = gTasks[taskId].tKrisSpriteId;
                 break;
         }
-        gSprites[spriteId].x = DISPLAY_WIDTH;
+        // gSprites[spriteId].x = DISPLAY_WIDTH;
         gSprites[spriteId].y = 60;
         gSprites[spriteId].invisible = FALSE;
         gTasks[taskId].tPlayerSpriteId = spriteId;
@@ -1641,13 +1695,67 @@ static void Task_NewGameBirchSpeech_SlideInNewGenderSprite(u8 taskId)
 {
     u8 spriteId = gTasks[taskId].tPlayerSpriteId;
 
-    if (gSprites[spriteId].x > 180)
+    if (gSprites[spriteId].x > 120)
     {
-        gSprites[spriteId].x -= 4;
+        gSprites[spriteId].x -= 8;
     }
     else
     {
-        gSprites[spriteId].x = 180;
+        gSprites[spriteId].x = 120;
+        if (gTasks[taskId].tIsDoneFadingSprites)
+        {
+            gSprites[spriteId].oam.objMode = ST_OAM_OBJ_NORMAL;
+            gTasks[taskId].func = Task_NewGameBirchSpeech_ChooseGender;
+        }
+    }
+}
+
+static void Task_NewGameBirchSpeech_SlideOutOldGenderSpriteLeft(u8 taskId)
+{
+    u8 spriteId = gTasks[taskId].tPlayerSpriteId;
+    if (gTasks[taskId].tIsDoneFadingSprites == 0)
+    {
+        gSprites[spriteId].x += 8;
+    }
+    else
+    {
+        gSprites[spriteId].invisible = TRUE;
+        switch (gTasks[taskId].tPlayerOutfit) {
+            default:
+            case OUTFIT_BRENDAN:
+                spriteId = gTasks[taskId].tBrendanSpriteId;
+                break;
+            case OUTFIT_MAY:
+                spriteId = gTasks[taskId].tMaySpriteId;
+                break;
+            case OUTFIT_ETHAN:
+                spriteId = gTasks[taskId].tEthanSpriteId;
+                break;
+            case OUTFIT_KRIS:
+                spriteId = gTasks[taskId].tKrisSpriteId;
+                break;
+        }
+        // gSprites[spriteId].x = DISPLAY_WIDTH;
+        gSprites[spriteId].y = 60;
+        gSprites[spriteId].invisible = FALSE;
+        gTasks[taskId].tPlayerSpriteId = spriteId;
+        gSprites[spriteId].oam.objMode = ST_OAM_OBJ_BLEND;
+        NewGameBirchSpeech_StartFadeInTarget1OutTarget2(taskId, 0);
+        gTasks[taskId].func = Task_NewGameBirchSpeech_SlideInNewGenderSpriteLeft;
+    }
+}
+
+static void Task_NewGameBirchSpeech_SlideInNewGenderSpriteLeft(u8 taskId)
+{
+    u8 spriteId = gTasks[taskId].tPlayerSpriteId;
+
+    if (gSprites[spriteId].x < 120)
+    {
+        gSprites[spriteId].x += 8;
+    }
+    else
+    {
+        gSprites[spriteId].x = 120;
         if (gTasks[taskId].tIsDoneFadingSprites)
         {
             gSprites[spriteId].oam.objMode = ST_OAM_OBJ_NORMAL;
@@ -1720,7 +1828,7 @@ static void Task_NewGameBirchSpeech_ProcessNameYesNoMenu(u8 taskId)
         PlaySE(SE_SELECT);
         gSprites[gTasks[taskId].tPlayerSpriteId].oam.objMode = ST_OAM_OBJ_BLEND;
         NewGameBirchSpeech_StartFadeOutTarget1InTarget2(taskId, 2);
-        NewGameBirchSpeech_StartFadePlatformIn(taskId, 1);
+        // NewGameBirchSpeech_StartFadePlatformIn(taskId, 1);
         gTasks[taskId].func = Task_NewGameBirchSpeech_SlidePlatformAway2;
         break;
     case MENU_B_PRESSED:
@@ -1735,7 +1843,7 @@ static void Task_NewGameBirchSpeech_SlidePlatformAway2(u8 taskId)
     if (gTasks[taskId].tBG1HOFS)
     {
         gTasks[taskId].tBG1HOFS += 2;
-        SetGpuReg(REG_OFFSET_BG1HOFS, gTasks[taskId].tBG1HOFS);
+        // SetGpuReg(REG_OFFSET_BG1HOFS, gTasks[taskId].tBG1HOFS);
     }
     else
     {
@@ -1918,7 +2026,7 @@ static void CB2_NewGameBirchSpeech_ReturnFromNamingScreen(void)
     ResetTasks();
     taskId = CreateTask(Task_NewGameBirchSpeech_ReturnFromNamingScreenShowTextbox, 0);
     gTasks[taskId].tTimer = 5;
-    gTasks[taskId].tBG1HOFS = -60;
+    gTasks[taskId].tBG1HOFS = 0;
     ScanlineEffect_Stop();
     ResetSpriteData();
     FreeAllSpritePalettes();
@@ -1943,11 +2051,11 @@ static void CB2_NewGameBirchSpeech_ReturnFromNamingScreen(void)
             spriteId = gTasks[taskId].tKrisSpriteId;
             break;
     }
-    gSprites[spriteId].x = 180;
+    gSprites[spriteId].x = 120;
     gSprites[spriteId].y = 60;
     gSprites[spriteId].invisible = FALSE;
     gTasks[taskId].tPlayerSpriteId = spriteId;
-    SetGpuReg(REG_OFFSET_BG1HOFS, -60);
+    // SetGpuReg(REG_OFFSET_BG1HOFS, -60);
     BeginNormalPaletteFade(PALETTES_ALL, 0, 16, 0, RGB_BLACK);
     SetGpuReg(REG_OFFSET_WIN0H, 0);
     SetGpuReg(REG_OFFSET_WIN0V, 0);
@@ -2233,13 +2341,13 @@ static s8 NewGameBirchSpeech_ProcessGenderMenuInput(void)
         if (gSaveBlock2Ptr->currOutfitId > 0)
             gSaveBlock2Ptr->currOutfitId -= 1;
         else
-            gSaveBlock2Ptr->currOutfitId = OUTFIT_COUNT - 1;
+            gSaveBlock2Ptr->currOutfitId = OUTFIT_END;
         return MENU_NOTHING_CHOSEN;
     }
     else if (JOY_NEW(DPAD_RIGHT))
     {
         PlaySE(SE_SELECT);
-        if (gSaveBlock2Ptr->currOutfitId == OUTFIT_COUNT - 1)
+        if (gSaveBlock2Ptr->currOutfitId == OUTFIT_END)
             gSaveBlock2Ptr->currOutfitId = 0;
         else
             gSaveBlock2Ptr->currOutfitId += 1;
@@ -2367,12 +2475,12 @@ static void ClearMainMenuWindowTilemap(const struct WindowTemplate *template)
     CopyBgTilemapBufferToVram(template->bg);
 }
 
-static UNUSED void NewGameBirchSpeech_ClearGenderWindowTilemap(u8 bg, u8 x, u8 y, u8 width, u8 height, u8 unused)
+static void NewGameBirchSpeech_ClearGenderWindowTilemap(u8 bg, u8 x, u8 y, u8 width, u8 height, u8 unused)
 {
     FillBgTilemapBufferRect(bg, 0, x + 255, y + 255, width + 2, height + 2, 2);
 }
 
-static void NewGameBirchSpeech_ClearGenderWindow(u8 windowId, bool8 copyToVram)
+static UNUSED void NewGameBirchSpeech_ClearGenderWindow(u8 windowId, bool8 copyToVram)
 {
     CallWindowFunction(windowId, NewGameBirchSpeech_ClearGenderWindowTilemap);
     FillWindowPixelBuffer(windowId, PIXEL_FILL(1));
