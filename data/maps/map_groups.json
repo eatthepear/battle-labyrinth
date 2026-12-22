@@ -143,7 +143,8 @@
     "HiddenGrotto_Zone21A",
     "HiddenGrotto_Zone27A",
     "HiddenGrotto_Zone31B",
-    "Casino"
+    "Casino",
+    "Battleground"
   ],
   "gMapGroup_ZonesMinor": [
     "Zone4B",

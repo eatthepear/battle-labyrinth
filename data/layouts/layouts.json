@@ -11157,6 +11157,17 @@
       "border_filepath": "data/layouts/Casino/border.bin",
       "blockdata_filepath": "data/layouts/Casino/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BATTLEGROUND",
+      "name": "Battleground_Layout",
+      "width": 19,
+      "height": 17,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_BattleFrontier",
+      "border_filepath": "data/layouts/Battleground/border.bin",
+      "blockdata_filepath": "data/layouts/Battleground/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
