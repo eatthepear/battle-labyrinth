@@ -5322,6 +5322,64 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Punch
 - Bullet Punch
 
+=== TRAINER_PBL_THADDEUS_OPTIONAL_21 ===
+Name: Thaddeus
+Class: Aspiring Leader
+Pic: Roughneck
+Music: Intense
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Liepard @ Focus Sash
+Rash Nature
+Ability: Unburden
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dark Pulse
+- Play Rough
+- Burning Jealousy
+- Fake Out
+
+Lokix @ Black Glasses
+Naive Nature
+Ability: Tinted Lens
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U-Turn
+- Knock Off
+- First Impression
+- Sucker Punch
+
+Drapion @ Scope Lens
+Jolly Nature
+Ability: Sniper
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Night Slash
+- Cross Poison
+- Aqua Tail
+- Earthquake
+
+Malamar @ Tanga Berry
+Jolly Nature
+Ability: Contrary
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Superpower
+- Throat Chop
+- Psycho Cut
+- Poison Jab
+
+Obstagoon @ Flame Orb
+Jolly Nature
+Ability: Guts
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Facade
+- Knock Off
+- Close Combat
+- Bulk Up
+
 === TRAINER_PBL_EDGARDO ===
 Name: Edgardo
 Class: Bug Maniac
@@ -7053,64 +7111,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Flash Cannon
 - Body Press
-
-=== TRAINER_PBL_THADDEUS_OPTIONAL_21 ===
-Name: Thaddeus
-Class: Aspiring Leader
-Pic: Roughneck
-Music: Intense
-AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
-
-Liepard @ Focus Sash
-Rash Nature
-Ability: Unburden
-Level: 1
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Dark Pulse
-- Play Rough
-- Burning Jealousy
-- Fake Out
-
-Lokix @ Black Glasses
-Naive Nature
-Ability: Tinted Lens
-Level: 1
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- U-Turn
-- Knock Off
-- First Impression
-- Sucker Punch
-
-Drapion @ Scope Lens
-Jolly Nature
-Ability: Sniper
-Level: 1
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Night Slash
-- Cross Poison
-- Aqua Tail
-- Earthquake
-
-Malamar @ Tanga Berry
-Jolly Nature
-Ability: Contrary
-Level: 1
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Superpower
-- Throat Chop
-- Psycho Cut
-- Poison Jab
-
-Obstagoon @ Flame Orb
-Jolly Nature
-Ability: Guts
-Level: 0
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Facade
-- Knock Off
-- Close Combat
-- Bulk Up
 
 === TRAINER_PBL_ZUKI_BOSS_29 ===
 Name: Zuki
