@@ -119,6 +119,15 @@ text Zone23A_Text_BeGood {
 	format("Another fine addition to my {COLOR GREEN}Spinda{COLOR DARK_GRAY} collection!")
 }
 
+script Zone23A_EventScript_Koga {
+	lock
+	faceplayer
+	setspeaker("Koga")
+	msgbox(format("Hello."))
+	release
+	end
+}
+
 script Zone23A_EventScript_DuskStone {
 	lock
 	if (flag(FLAG_ITEM_ZONE23A_DUSK_STONE)) {
