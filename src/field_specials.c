@@ -4786,6 +4786,7 @@ u16 GetNumTrainersRemaining(void)
                 count += 1;
         }
         count += !FlagGet(FLAG_BEAT_BOSS_23);
+        count += !HasTrainerBeenFought(TRAINER_PBL_KOGA_OPTIONAL_23);
         break;
     case 24:
     case 25:

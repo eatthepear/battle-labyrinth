@@ -241,6 +241,7 @@ enum CustomScriptsFlags {
     FLAG_ZONE16A_TRADE, // move on full release
     FLAG_ZONE21A_TRADE, // move on full release
     FLAG_ZONE23A_TRADE, // move on full release
+    FLAG_HIDE_ZONE23A_KOGA, // move on full release
     FLAG_HIDE_BATTLEGROUND_GRANT,
     FLAG_HIDE_BATTLEGROUND_TATE_AND_LIZA,
     FLAG_HIDE_BATTLEGROUND_JASMINE,

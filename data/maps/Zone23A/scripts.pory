@@ -123,7 +123,36 @@ script Zone23A_EventScript_Koga {
 	lock
 	faceplayer
 	setspeaker("Koga")
-	msgbox(format("Hello."))
+	msgbox(format("Fwahahaha! A mere child like you manages to find my training spot, and dares to challenge me, a member of the {COLOR GREEN}Elite Four{COLOR DARK_GRAY}?\pThe very idea makes me shiver with mirth!\pTell me, you are here to battle me, yes?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("Fwahahaha! Very well then, retreat as you must!"), MSGBOX_AUTOCLOSE)
+		releaseall
+		end
+	}
+	msgbox(format("Very well, I shall show you true terror as a ninja master!\pPoison brings steady doom. Sleep renders foes helpless.\pDespair to the creeping horror of Poison-type Pokémon!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_KOGA_OPTIONAL_23, format("Humph! You have proven your worth!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Koga")
+	msgbox(format("Despite the adverse conditions, you were able to press forward. Most impressive.\pHere, take this."))
+	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+		setspeaker(SP_NAME_NONE)
+		giveitem(ITEM_NUGGET)
+	} else {
+		setspeaker(SP_NAME_NONE)
+		giveitem(ITEM_GLIMMORANITE)
+		setspeaker("Koga")
+		msgbox(format("And this as well - my favorite."))
+		setspeaker(SP_NAME_NONE)
+		giveitem(ITEM_GRENINJITE)
+	}
+	setspeaker("Koga")
+	msgbox(format("Perhaps you might be able to defeat the {COLOR GREEN}Pokémon League{COLOR DARK_GRAY}, if you were to focus all your efforts.\pAs a member of its {COLOR GREEN}Elite Four{COLOR DARK_GRAY}, I look forward to battling you again!\pFor now, a ninja such as myself will disappear…"))
+	closemessage
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	removeobject(VAR_LAST_TALKED)
+	setflag(FLAG_HIDE_ZONE23A_KOGA)
+	fadescreenswapbuffers(FADE_FROM_BLACK)
 	release
 	end
 }

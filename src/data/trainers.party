@@ -7112,6 +7112,76 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 - Body Press
 
+=== TRAINER_PBL_KOGA_OPTIONAL_23 ===
+Name: Koga
+Class: Elite Four
+Pic: Leader Koga Frlg
+Music: Elite Four
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Blue
+Difficulty: Normal
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Stealth Rock
+- Mortal Spin
+- Power Gem
+- Earth Power
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Brave Bird
+- Heat Wave
+- Giga Drain
+- Roost
+
+Sneasler @ White Herb
+Ability: Unburden
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dire Claw
+- Close Combat
+- Throat Chop
+- Swords Dance
+
+Muk-Alola @ Assault Vest
+Ability: Poison Touch
+Level: 71
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Gunk Shot
+- Knock Off
+- Pursuit
+- Fire Punch
+
+Salazzle @ Black Sludge
+Ability: Corrosion
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Flamethrower
+- Sludge Bomb
+- Toxic
+- Substitute
+
+Greninja @ Greninjite
+Ability: Protean
+Level: 72
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Surf
+- Dark Pulse
+- Sludge Wave
+- U-Turn
+
 === TRAINER_PBL_ZUKI_BOSS_29 ===
 Name: Zuki
 Class: Kimono Girl
