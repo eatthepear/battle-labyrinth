@@ -587,7 +587,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 16 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Jupiter{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Tangela{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Slowbro{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Drampa{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
     },
 
@@ -1106,7 +1106,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Mega Slowbro{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Mega Drampa{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"
                                 "{COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY},\n"
@@ -1119,7 +1119,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Farigiraf{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Dusknoir{COLOR DARK_GRAY}, {COLOR GREEN}Mega Slowbro{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Dusknoir{COLOR DARK_GRAY}, {COLOR GREEN}Mega Drampa{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"
                                 "{COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY},\n"
@@ -1132,7 +1132,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Tangrowth{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Mega Slowbro{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mega Drampa{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"
                                 "{COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY},\n"

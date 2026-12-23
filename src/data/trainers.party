@@ -3300,10 +3300,10 @@ Modest Nature
 Ability: Storm Drain
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Scald
+- Water Pulse
 - Mud Shot
 - Icy Wind
-- Recover
+- Ancient Power
 
 Skuntank @ Sitrus Berry
 Naive Nature
@@ -3350,20 +3350,20 @@ Modest Nature
 Ability: Storm Drain
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Scald
+- Water Pulse
 - Mud Shot
 - Icy Wind
-- Recover
+- Ancient Power
 
-Slowbro @ Wacan Berry
-Sassy Nature
-Ability: Regenerator
+Drampa @ Roseli Berry
+Modest Nature
+Ability: Berserk
 Level: 32
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Scald
-- Psyshock
-- Ice Beam
-- Teleport
+- Dragon Pulse
+- Hyper Voice
+- Extrasensory
+- Glare
 
 Skuntank @ Sitrus Berry
 Naive Nature
@@ -3398,10 +3398,10 @@ Gastrodon
 Ability: Storm Drain
 Level: 31
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Scald
+- Water Pulse
 - Mud Shot
 - Icy Wind
-- Recover
+- Ancient Power
 
 Skuntank @ Sitrus Berry
 Ability: Aftermath
@@ -8709,10 +8709,10 @@ Relaxed Nature
 Ability: Stall
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Dark Pulse
-- Recover
-- Calm Mind
+- Foul Play
+- Snarl
 - Will-O-Wisp
+- Gravity
 
 === TRAINER_PBL_MARS_BOSS_30 ===
 Name: Mars
@@ -8778,10 +8778,10 @@ Relaxed Nature
 Ability: Stall
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Dark Pulse
-- Recover
-- Calm Mind
+- Foul Play
+- Snarl
 - Will-O-Wisp
+- Gravity
 
 === TRAINER_PBL_MARS_BOSS_30 ===
 Name: Mars
@@ -8823,10 +8823,10 @@ Sableye @ Sablenite
 Ability: Stall
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Dark Pulse
-- Recover
-- Calm Mind
+- Foul Play
+- Snarl
 - Will-O-Wisp
+- Gravity
 
 === TRAINER_PBL_JUPITER_BOSS_30 ===
 Name: Jupiter
@@ -8877,15 +8877,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Sludge Bomb
 - Focus Blast
 
-Slowbro @ Slowbronite
-Sassy Nature
-Ability: Own Tempo
+Drampa @ Drampanite
+Quiet Nature
+Ability: Berserk
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Scald
-- Psyshock
-- Recover
-- Trick Room
+- Hyper Voice
+- Fire Blast
+- Hydro Pump
+- Thunder
 
 === TRAINER_PBL_JUPITER_BOSS_30 ===
 Name: Jupiter
@@ -8946,15 +8946,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Gravity
 - Trick Room
 
-Slowbro @ Slowbronite
-Sassy Nature
-Ability: Own Tempo
+Drampa @ Drampanite
+Quiet Nature
+Ability: Berserk
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Scald
-- Psyshock
-- Recover
-- Trick Room
+- Hyper Voice
+- Fire Blast
+- Hydro Pump
+- Thunder
 
 === TRAINER_PBL_JUPITER_BOSS_30 ===
 Name: Jupiter
@@ -8992,14 +8992,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Sludge Bomb
 - Focus Blast
 
-Slowbro @ Slowbronite
-Ability: Own Tempo
+Drampa @ Drampanite
+Ability: Berserk
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Scald
-- Psyshock
-- Recover
-- Trick Room
+- Hyper Voice
+- Fire Blast
+- Hydro Pump
+- Thunder
 
 === TRAINER_PBL_ARCHER_BOSS_30 ===
 Name: Archer
