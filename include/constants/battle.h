@@ -731,6 +731,9 @@ enum FaintedActions
     F(STARTING_STATUS_WEATHER_FOG,                    weatherFog,                 (u32, 1)) /* Permanent Fog */                            \
     F(STARTING_STATUS_WEATHER_FOG_TEMPORARY,          weatherFogTemporary,        (u32, 1)) /* Temporary Fog */                            \
     F(STARTING_STATUS_GRAVITY,                        gravity,                    (u32, 1)) /* Gravity (Permanent) */                   \
+    F(STARTING_STATUS_WEATHER_SUN_PRIMAL,             weatherSunPrimal,           (u32, 1)) /* Extremely Harsh Sunlight (Permanent) */  \
+    F(STARTING_STATUS_WEATHER_RAIN_PRIMAL,            weatherRainPrimal,          (u32, 1)) /* Heavy Rain (Permanent) */  \
+    F(STARTING_STATUS_WEATHER_STRONG_WINDS,           weatherStrongWinds,         (u32, 1)) /* Strong Winds (Permanent) */  \
 
 #define UNPACK_STARTING_STATUS_ENUMS(_enum, ...) _enum,
 

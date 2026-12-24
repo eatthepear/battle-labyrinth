@@ -186,7 +186,7 @@ const struct BattleWeatherInfo gBattleWeatherInfo[BATTLE_WEATHER_COUNT] = {
         .flag = B_WEATHER_RAIN_PRIMAL,
         .rock = HOLD_EFFECT_DAMP_ROCK,
         .abilityStartMessage = B_MSG_STARTED_PRIMORDIAL_SEA,
-        .moveStartMessage = B_MSG_STARTED_RAIN, // Placeholder
+        .moveStartMessage = B_MSG_STARTED_PRIMORDIAL_SEA_MOVE,
         .endMessage = B_MSG_WEATHER_END_RAIN,
         .continuesMessage = B_MSG_WEATHER_TURN_RAIN,
         .animation = B_ANIM_RAIN_CONTINUES,
@@ -222,7 +222,7 @@ const struct BattleWeatherInfo gBattleWeatherInfo[BATTLE_WEATHER_COUNT] = {
         .flag = B_WEATHER_SUN_PRIMAL,
         .rock = HOLD_EFFECT_HEAT_ROCK,
         .abilityStartMessage = B_MSG_STARTED_DESOLATE_LAND,
-        .moveStartMessage = B_MSG_STARTED_SUNLIGHT, // Placeholder
+        .moveStartMessage = B_MSG_STARTED_DESOLATE_LAND_MOVE,
         .endMessage = B_MSG_WEATHER_END_SUN,
         .continuesMessage = B_MSG_WEATHER_TURN_SUN,
         .animation = B_ANIM_SUN_CONTINUES,
@@ -282,7 +282,7 @@ const struct BattleWeatherInfo gBattleWeatherInfo[BATTLE_WEATHER_COUNT] = {
         .flag = B_WEATHER_STRONG_WINDS,
         .rock = HOLD_EFFECT_NONE,
         .abilityStartMessage = B_MSG_STARTED_STRONG_WINDS,
-        .moveStartMessage = B_MSG_STARTED_RAIN, // Placeholder
+        .moveStartMessage = B_MSG_STARTED_STRONG_WINDS_MOVE,
         .endMessage = B_MSG_WEATHER_END_STRONG_WINDS,
         .continuesMessage = B_MSG_WEATHER_TURN_STRONG_WINDS,
         .animation = B_ANIM_STRONG_WINDS,
@@ -2760,8 +2760,26 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
                         STATUS_FIELD_GRAVITY,
                         B_MSG_SET_GRAVITY,
                         B_ANIM_GRAVITY,
-                        &gFieldTimers.trickRoomTimer, gStartingStatuses.gravity ? 0 : 5);
+                        &gFieldTimers.gravityTimer, gStartingStatuses.gravity ? 0 : 5);
             gStartingStatuses.gravity = FALSE;
+            return effect;
+        }
+        else if (gStartingStatuses.weatherSunPrimal)
+        {
+            effect = SetStartingWeatherStatus(BATTLE_WEATHER_SUN_PRIMAL, gStartingStatuses.weatherSunPrimal);
+            gStartingStatuses.weatherSunPrimal = FALSE;
+            return effect;
+        }
+        else if (gStartingStatuses.weatherRainPrimal)
+        {
+            effect = SetStartingWeatherStatus(BATTLE_WEATHER_RAIN_PRIMAL, gStartingStatuses.weatherRainPrimal);
+            gStartingStatuses.weatherRainPrimal = FALSE;
+            return effect;
+        }
+        else if (gStartingStatuses.weatherStrongWinds)
+        {
+            effect = SetStartingWeatherStatus(BATTLE_WEATHER_STRONG_WINDS, gStartingStatuses.weatherStrongWinds);
+            gStartingStatuses.weatherStrongWinds = FALSE;
             return effect;
         }
         break;

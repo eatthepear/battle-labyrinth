@@ -10567,6 +10567,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
+Starting Status: Weather Sun Primal
 
 Camerupt @ Charcoal
 Modest Nature
@@ -10762,6 +10763,7 @@ AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
 Mugshot: Blue
 Difficulty: Brutal
+Starting Status: Weather Rain Primal
 
 Sharpedo @ Focus Sash
 Adamant Nature
