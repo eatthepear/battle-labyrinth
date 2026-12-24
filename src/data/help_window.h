@@ -341,7 +341,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 8 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Mars{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Roggenrola{COLOR DARK_GRAY}, {COLOR GREEN}Bronzor{COLOR DARK_GRAY}, {COLOR GREEN}Sableye{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Roggenrola{COLOR DARK_GRAY}, {COLOR GREEN}Bronzor{COLOR DARK_GRAY}, {COLOR GREEN}Banette{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Mars{COLOR DARK_GRAY}"),
     },
 
@@ -1104,7 +1104,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 30 Boss: Galactic Commanders"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Mega Banette{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Mega Drampa{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"
@@ -1117,7 +1117,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 30 Boss: Galactic Commanders"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Farigiraf{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Beheeyem{COLOR DARK_GRAY}, {COLOR GREEN}Farigiraf{COLOR DARK_GRAY}, {COLOR GREEN}Mega Banette{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Tangrowth{COLOR DARK_GRAY}, {COLOR GREEN}Dusknoir{COLOR DARK_GRAY}, {COLOR GREEN}Mega Drampa{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"
@@ -1130,7 +1130,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 30 Boss: Galactic Commanders"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Mars{COLOR DARK_GRAY}: {COLOR GREEN}Purugly{COLOR DARK_GRAY}, {COLOR GREEN}Bronzong{COLOR DARK_GRAY}, {COLOR GREEN}Gigalith{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Mega Sableye{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mega Banette{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Jupiter{COLOR DARK_GRAY}: {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}, {COLOR GREEN}Tangrowth{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Mega Drampa{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}A Trick of Gravity{COLOR DARK_GRAY}\n"

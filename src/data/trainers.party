@@ -1735,15 +1735,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Talk
 - Hypnosis
 
-Sableye @ Leftovers
+Banette @ Colbur Berry
 Careful Nature
-Ability: Prankster
+Ability: Insomnia
 Level: 19
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Night Shade
-- Brick Break
-- Recover
+- Knock Off
+- Shadow Sneak
 - Will-O-Wisp
+- Destiny Bond
 
 Purugly @ Sitrus Berry
 Jolly Nature
@@ -8704,15 +8704,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Gravity
 - Trick Room
 
-Sableye @ Sablenite
-Relaxed Nature
-Ability: Stall
+Banette @ Banettite
+Brave Nature
+Ability: Frisk
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Foul Play
-- Snarl
-- Will-O-Wisp
-- Gravity
+- Poltergeist
+- Gunk Shot
+- Destiny Bond
+- Trick Room
 
 === TRAINER_PBL_MARS_BOSS_30 ===
 Name: Mars
@@ -8773,15 +8773,15 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Gravity
 - Trick Room
 
-Sableye @ Sablenite
-Relaxed Nature
-Ability: Stall
+Banette @ Banettite
+Brave Nature
+Ability: Frisk
 Level: 59
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Foul Play
-- Snarl
-- Will-O-Wisp
-- Gravity
+- Poltergeist
+- Gunk Shot
+- Destiny Bond
+- Trick Room
 
 === TRAINER_PBL_MARS_BOSS_30 ===
 Name: Mars
@@ -8819,14 +8819,14 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 - Heavy Slam
 - Wide Guard
 
-Sableye @ Sablenite
-Ability: Stall
+Banette @ Banettite
+Ability: Frisk
 Level: 58
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-- Foul Play
-- Snarl
-- Will-O-Wisp
-- Gravity
+- Poltergeist
+- Gunk Shot
+- Destiny Bond
+- Trick Room
 
 === TRAINER_PBL_JUPITER_BOSS_30 ===
 Name: Jupiter
