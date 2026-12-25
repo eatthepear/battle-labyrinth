@@ -2753,7 +2753,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_NASTY_PLOT)
 	additem(ITEM_TM_ROCK_POLISH)
 	additem(ITEM_TM_SWORDS_DANCE)
-	additem(ITEM_GOLD_BOTTLE_CAP)
+	additem(ITEM_SACRED_ASH)
 
 	if (var(VAR_ZONE) == 30) {
 		return
@@ -2777,8 +2777,8 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_EARTHQUAKE)
 	additem(ITEM_TM_STONE_EDGE)
 	additem(ITEM_BOTTLE_CAP, 3)
-	additem(ITEM_ASSAULT_VEST)
 	additem(ITEM_LIFE_ORB)
+	additem(ITEM_LUCKY_EGG)
 
 	if (var(VAR_ZONE) == 33) {
 		return
@@ -2786,7 +2786,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_TRICK_ROOM)
 	additem(ITEM_TM_EXPLOSION)
 	additem(ITEM_TM_TOXIC)
-	additem(ITEM_LEFTOVERS)
+	additem(ITEM_GOLD_BOTTLE_CAP)
 	pokevialincreasesize
 	pokevialincreasesize
 	pokevialincreasesize
