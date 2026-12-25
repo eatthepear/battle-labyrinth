@@ -24,7 +24,7 @@ script Zone31C_EventScript_Serena {
 	setspeaker("Serena")
 	msgbox(format("You know, it's because I met you that I was able to get this far…\pWell, our journey's not over yet! Who knows how strong we'll get.\pHere, this item should prove useful for you."))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_CHOICE_SCARF)
+	giveitem(ITEM_BOTTLE_CAP)
 	setspeaker("Serena")
 	msgbox(format("It's hard to put a finger on it exactly, but I feel like you and I are alike.\pAnd that's why I didn't want to lose to you.\pBut I think the reason we're so alike is because we have so many things in common. I'm really happy that we're friends…"))
 	closemessage

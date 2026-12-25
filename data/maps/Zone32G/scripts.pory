@@ -50,7 +50,7 @@ script Zone32G_EventScript_Blue {
 	setspeaker("Blue")
 	msgbox(format("That loosened me up. I'm ready for anything!\p{PLAYER}, you need more practice! But hey, you know that!\pHey, I know, you should take this!"))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_CHOICE_SPECS)
+	giveitem(ITEM_BOTTLE_CAP)
 	setspeaker("Blue")
 	msgbox(format("Well, I'm out of here. I'm gonna catch just a few more Pokémon!\pSmell ya!"))
 	closemessage

@@ -2530,7 +2530,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_NATURAL_GIFT)
 	additem(ITEM_MAGNET)
 	additem(ITEM_SMOKE_BALL)
-	additem(ITEM_RED_SHARD, 5)
+	additem(ITEM_RED_SHARD, 10)
 	additem(ITEM_FOCUS_BAND)
 	additem(ITEM_TM_BULLDOZE)
 
@@ -2615,7 +2615,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_METAL_COAT)
 	additem(ITEM_SHALOUR_SABLE, 5)
 	additem(ITEM_TM_ATTRACT)
-	additem(ITEM_YELLOW_SHARD, 5)
+	additem(ITEM_YELLOW_SHARD, 10)
 	additem(ITEM_TM_GYRO_BALL)
 
 	if (var(VAR_ZONE) == 15) {
@@ -2776,9 +2776,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	additem(ITEM_TM_DRACO_METEOR)
 	additem(ITEM_TM_EARTHQUAKE)
 	additem(ITEM_TM_STONE_EDGE)
-	additem(ITEM_CHOICE_BAND)
-	additem(ITEM_CHOICE_SPECS)
-	additem(ITEM_CHOICE_SCARF)
+	additem(ITEM_BOTTLE_CAP, 3)
 	additem(ITEM_ASSAULT_VEST)
 	additem(ITEM_LIFE_ORB)
 

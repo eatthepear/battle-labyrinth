@@ -69,7 +69,7 @@ script Zone8D_EventScript_BossBattle {
 	setspeaker("Mars")
 	msgbox(format("We were here collecting Shards in the caves on behalf of {COLOR GREEN}our new parent organization{COLOR DARK_GRAY}.\pWe've collected enough for our mission, so I can leave a few scraps to you."))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_RED_SHARD, 5)
+	giveitem(ITEM_RED_SHARD, 10)
 	closemessage
 	applymovement(LOCALID_MARS, Common_Movement_FaceLeft)
 	waitmovement(0)

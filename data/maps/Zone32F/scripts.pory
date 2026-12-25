@@ -24,7 +24,7 @@ script Zone32F_EventScript_Wally {
 	setspeaker("Wally")
 	msgbox(format("… … Arghhh!!!\p… … …Hah.\p{PLAYER}, you… And your Pokémon, too…\pThank you for not holding back when you battled against us… For not holding back when you beat us… And… Gallade… Everyone…. Thank you so much…\pI feel like I've been able to take another step forward thanks to you! Oh! I know! I'll give you this to keep. I hope it will always remind you of your battle with me… and with Gallade and the rest of my team."))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_CHOICE_BAND)
+	giveitem(ITEM_BOTTLE_CAP)
 	setspeaker("Wally")
 	msgbox(format("I couldn't beat you this time, {PLAYER}.\pBut I'll stay here and continue training.\pAnd one day… Look out! I swear I'll catch up to you one day!\pWhen I do, promise we'll battle again! That's a promise I intend to live up to!"))
 	closemessage
