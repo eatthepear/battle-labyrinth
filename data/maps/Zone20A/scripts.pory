@@ -5,7 +5,7 @@ mapscripts Zone20A_MapScripts {
 		} else {
 			setvar(VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_ITEM_CHEST)
 		}
-		if (flag(FLAG_ITEM_ZONE20A_EXPERT_BELT)) {
+		if (flag(FLAG_ITEM_ZONE20A_RANDOM_1)) {
 			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
 		} else {
 			setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST)
@@ -63,9 +63,9 @@ script Zone20A_EventScript_ShinyStone {
 	end
 }
 
-script Zone20A_EventScript_ExpertBelt {
+script Zone20A_EventScript_Random1 {
 	lock
-	if (flag(FLAG_ITEM_ZONE20A_EXPERT_BELT)) {
+	if (flag(FLAG_ITEM_ZONE20A_RANDOM_1)) {
 		msgbox(gText_ItemChestIsEmpty)
 		release
 		end
@@ -73,9 +73,10 @@ script Zone20A_EventScript_ExpertBelt {
 	waitse
 	removeobject(VAR_LAST_TALKED)
 	setvar(VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ITEM_CHEST_OPEN)
-	setflag(FLAG_ITEM_ZONE20A_EXPERT_BELT)
+	setflag(FLAG_ITEM_ZONE20A_RANDOM_1)
 	addobject(VAR_LAST_TALKED)
-	finditem(ITEM_EXPERT_BELT)
+	specialvar(VAR_TEMP_1, RandomItemChest)
+	finditem(VAR_TEMP_1, VAR_TEMP_0)
 	release
 	end
 }
