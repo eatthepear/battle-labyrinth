@@ -71,7 +71,7 @@ script Battleground_EventScript_Grant {
         setspeaker("Grant")
         msgbox(format("To commemorate such an impressive show of teamwork, please accept this gift!"))
         setspeaker(SP_NAME_NONE)
-        giveitem(ITEM_AERODACTYLITE)
+        giveitem(ITEM_HEAVY_DUTY_BOOTS)
     }
 	setspeaker("Grant")
 	msgbox(format("Yes, this is the way it should be.\pThis way both humans and Pokémon will grow."))
@@ -185,7 +185,7 @@ script Battleground_EventScript_Jasmine {
         setspeaker("Jasmine")
         msgbox(format("TAKE THIS ITEM!"))
         setspeaker(SP_NAME_NONE)
-        giveitem(ITEM_ROOM_SERVICE)
+        giveitem(ITEM_ASSAULT_VEST)
     }
 	setspeaker("Jasmine")
 	msgbox(format("I LOST!"))
@@ -224,7 +224,7 @@ script Battleground_EventScript_Sophocles {
         setspeaker("Sophocles")
         msgbox(format("TAKE THIS ITEM!"))
         setspeaker(SP_NAME_NONE)
-        giveitem(ITEM_RAICHUNITE_X)
+        giveitem(ITEM_CHOICE_SPECS)
     }
 	setspeaker("Sophocles")
 	msgbox(format("I LOST!"))
@@ -263,7 +263,7 @@ script Battleground_EventScript_Larry {
         setspeaker("Larry")
         msgbox(format("TAKE THIS ITEM!"))
         setspeaker(SP_NAME_NONE)
-        giveitem(ITEM_STARAPTITE)
+        giveitem(ITEM_CHOICE_BAND)
     }
 	setspeaker("Larry")
 	msgbox(format("I LOST!"))
@@ -302,7 +302,7 @@ script Battleground_EventScript_Cilan {
         setspeaker("Cilan")
         msgbox(format("TAKE THIS ITEM!"))
         setspeaker(SP_NAME_NONE)
-        giveitem(ITEM_SCEPTILITE)
+        giveitem(ITEM_CHOICE_SCARF)
     }
 	setspeaker("Cilan")
 	msgbox(format("I LOST!"))
@@ -341,7 +341,7 @@ script Battleground_EventScript_Cress {
         setspeaker("Cress")
         msgbox(format("TAKE THIS ITEM!"))
         setspeaker(SP_NAME_NONE)
-        giveitem(ITEM_SWAMPERTITE)
+        giveitem(ITEM_LEFTOVERS)
     }
 	setspeaker("Cress")
 	msgbox(format("I LOST!"))
