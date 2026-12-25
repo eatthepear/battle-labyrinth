@@ -111,6 +111,55 @@ bool32 AllowedAbilitySlotByDifficulty(enum Species species, u8 abilitySlot)
 
     switch (species)
     {
+        // boosting abilities
+        // 
+        // // protean abilities
+        // case SPECIES_SCORBUNNY:
+        // case SPECIES_RABOOT:
+        // case SPECIES_CINDERACE:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // case SPECIES_FROAKIE:
+        // case SPECIES_FROGADIER:
+        // case SPECIES_GRENINJA:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // case SPECIES_SPRIGATITO:
+        // case SPECIES_FLORAGATO:
+        // case SPECIES_MEOWSCARADA:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // // terrain abilities
+        // case SPECIES_WEEZING_GALAR:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // case SPECIES_PINCURCHIN:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // case SPECIES_INDEEDEE_M:
+        // case SPECIES_INDEEDEE_F:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // case SPECIES_GROOKEY:
+        // case SPECIES_THWACKEY:
+        // case SPECIES_RILLABOOM:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // weather abilities
         case SPECIES_LARVITAR:
         case SPECIES_PUPITAR:
         case SPECIES_TYRANITAR:
@@ -124,6 +173,12 @@ bool32 AllowedAbilitySlotByDifficulty(enum Species species, u8 abilitySlot)
                 return TRUE;
             else
                 return FALSE;
+        // case SPECIES_VULPIX:
+        // case SPECIES_NINETALES:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
         case SPECIES_TORKOAL:
             if (abilitySlot != 1)
                 return TRUE;
@@ -138,6 +193,24 @@ bool32 AllowedAbilitySlotByDifficulty(enum Species species, u8 abilitySlot)
         case SPECIES_SNOVER:
         case SPECIES_ABOMASNOW:
             if (abilitySlot == 2)
+                return TRUE;
+            else
+                return FALSE;
+        // case SPECIES_VULPIX_ALOLA:
+        // case SPECIES_NINETALES_ALOLA:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        // case SPECIES_AMAURA:
+        // case SPECIES_AURORUS:
+        //     if (abilitySlot != 2)
+        //         return TRUE;
+        //     else
+        //         return FALSE;
+        case SPECIES_SILICOBRA:
+        case SPECIES_SANDACONDA:
+            if (abilitySlot != 0)
                 return TRUE;
             else
                 return FALSE;
