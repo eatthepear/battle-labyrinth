@@ -3857,6 +3857,22 @@ static void ItemMenu_UseTMHM(u8 taskId)
 #endif
 }
 
+// skips ItemUseOutOfBattle_TMHM boot-up/teach prompts sequences and goes straight to choosing a mon
+static void ItemMenu_UseHexOrb(u8 taskId)
+{
+    PlaySE(SE_PC_LOGIN);
+    gItemUseCB = ItemUseCB_UseHexorb;
+    if (FlagGet(FLAG_CHALLENGING_ELITE_FOUR))
+    {
+        DisplayItemMessage(taskId, FONT_NORMAL, COMPOUND_STRING("You can't use the Hexorb while\nin the Elite Four.{PAUSE_UNTIL_PRESS}"), HandleErrorMessage);
+    }
+    else
+    {
+        gBagMenu->newScreenCallback = CB2_ShowPartyMenuForItemUse;
+        Task_FadeAndCloseBagMenu(taskId);
+    }
+}
+
 static void ItemMenu_UseOutOfBattle(u8 taskId)
 {
     if (GetItemFieldFunc(gSpecialVar_ItemId))
@@ -3872,6 +3888,8 @@ static void ItemMenu_UseOutOfBattle(u8 taskId)
             ScheduleBgCopyTilemapToVram(1);
             if (GetItemFieldFunc(gSpecialVar_ItemId) == ItemUseOutOfBattle_TMHM)
                 ItemMenu_UseTMHM(taskId);
+            else if (GetItemFieldFunc(gSpecialVar_ItemId) == ItemUseOutOfBattle_Hexorb)
+                ItemMenu_UseHexOrb(taskId);
             else if (gBagPosition.pocket != POCKET_BERRIES)
                 GetItemFieldFunc(gSpecialVar_ItemId)(taskId);
             else
