@@ -4739,6 +4739,7 @@ u16 GetNumTrainersRemaining(void)
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
+        count += !HasTrainerBeenFought(TRAINER_PBL_ROMAN_AND_JULIE_OPTIONAL_16);
         count += !FlagGet(FLAG_BEAT_BOSS_16);
         break;
     case 17:

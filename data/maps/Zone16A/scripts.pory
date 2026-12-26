@@ -175,6 +175,38 @@ script Zone16A_EventScript_Man {
 	end
 }
 
+script Zone16A_EventScript_RomanAndJulie {
+	lock
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
+	if (defeated(TRAINER_PBL_ROMAN_AND_JULIE_OPTIONAL_16)) {
+		call(Zone16A_EventScript_RomanAndJulie_End)
+	}
+	setspeaker("Roman & Julie")
+	msgbox(format("We're on vacation, and we're dancing in the shallow water!\pWant to see our moves in battle?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("We'll just be dancing with our Pokémon here!"))
+		release
+		end
+	}
+	msgbox(format("Let's dance!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_ROMAN_AND_JULIE_OPTIONAL_16, format("We're getting tired, better take a break!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Roman & Julie")
+	msgbox(format("Thanks for such a fun time! Here's something for you to have!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_HEART_SCALE, 4)
+	call(Zone16A_EventScript_RomanAndJulie_End)
+}
+
+script Zone16A_EventScript_RomanAndJulie_End {
+	setspeaker("Roman & Julie")
+	msgbox(format("It's best to dance through life! There's no better way to live!"))
+	release
+	end
+}
+
 script Zone16A_EventScript_TMFly {
 	lock
 	if (flag(FLAG_ITEM_ZONE16A_TM_FLY)) {

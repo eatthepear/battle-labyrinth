@@ -608,6 +608,17 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_16] =
+    {
+        .header = COMPOUND_STRING("Zone 16 Optional"),
+        .desc = COMPOUND_STRING("Young Couple {COLOR BLUE}Roman & Julie{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Oricorio-Baile{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pa'u{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Oricorio-Sensu{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Theme: {COLOR GREEN}Dancer{COLOR DARK_GRAY}\n"
+                                "Reward: {COLOR GREEN}4x Heart Scales{COLOR DARK_GRAY}"),
+    },
+
     [HELP_NOTEBOOK_BOSS_17] =
     {
         .header = COMPOUND_STRING("Zone 17 Boss"),
