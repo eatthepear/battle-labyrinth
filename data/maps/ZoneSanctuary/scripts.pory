@@ -433,9 +433,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			giveitem(ITEM_MEGA_RING)
 			helpwindow(HELP_MEGA_EVOLUTION)
 		case 21:
-			msgbox(format("The {COLOR GREEN}Expert Belt{COLOR DARK_GRAY}!"))
+			msgbox(format("{COLOR GREEN}5 Heart Scales{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_EXPERT_BELT)
+			giveitem(ITEM_HEART_SCALE, 5)
 		case 22:
 			msgbox(format("The {COLOR GREEN}White Herb{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
