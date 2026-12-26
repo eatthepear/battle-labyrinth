@@ -2826,6 +2826,44 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stomping Tantrum
 - Bulk Up
 
+=== TRAINER_PBL_ERNST_OPTIONAL_13 ===
+Name: Ernst
+Class: Scientist
+Pic: Scientist
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Kabutops @ Rindo Berry
+Ability: Battle Armor
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Liquidation
+- Rock Slide
+- Aqua Jet
+- X-Scissor
+
+Cradily @ Chople Berry
+Ability: Storm Drain
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Giga Drain
+- Rock Slide
+- Earth Power
+- Sludge Bomb
+
+Archeops @ Sitrus Berry
+Ability: Defeatist
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dual Wingbeat
+- Rock Slide
+- Heat Wave
+- Earth Power
+
 === TRAINER_PBL_MAGMA_GRUNT_13B_1 ===
 Name: Grunt
 Class: Team Magma

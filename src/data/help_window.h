@@ -516,6 +516,15 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_13] =
+    {
+        .header = COMPOUND_STRING("Zone 13 Optional (requires defeating Zone 14 Boss)"),
+        .desc = COMPOUND_STRING("Scientist {COLOR BLUE}Ernst{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Kabutops{COLOR DARK_GRAY}, {COLOR GREEN}Cradily{COLOR DARK_GRAY}, {COLOR GREEN}Archeops{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR GREEN}Fossil{COLOR DARK_GRAY} Pokémon\n"
+                                "Reward: {COLOR GREEN}Fossil{COLOR DARK_GRAY} reviving services"),
+    },
+
     [HELP_NOTEBOOK_BOSS_14] =
     {
         .header = COMPOUND_STRING("Zone 14 Boss"),
