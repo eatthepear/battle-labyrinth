@@ -119,9 +119,22 @@ text Zone21A_Text_BeGood {
 	format("Phew! Thank you so much!\pI hope my {COLOR GREEN}Scolipede{COLOR DARK_GRAY} can be better taken care of by you!")
 }
 
+script Zone21A_EventScript_BattleGirl {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE21A_RECEIVED_PUNCHING_GLOVE) == false) {
+		msgbox(format("My Pokémon like to use moves like {COLOR GREEN}Mach Punch{COLOR DARK_GRAY}. To help protect them, I give them this!"), MSGBOX_DEFAULT)
+		giveitem(ITEM_PUNCHING_GLOVE)
+		setflag(FLAG_ZONE21A_RECEIVED_PUNCHING_GLOVE)
+	}
+	msgbox(format("A {COLOR GREEN}Punching Glove{COLOR DARK_GRAY} both boosts the power of punching moves and also allows it to avoid making contact!\pSo your Pokémon can avoid abilities like {COLOR GREEN}Flame Body{COLOR DARK_GRAY}, for example!"))
+	release
+	end
+}
+
 script Zone21A_EventScript_Bernard {
 	trainerbattle_single(TRAINER_PBL_BERNARD, format("Welcome to Double Battle Road, where we only battle in Double Battles!"), format("I definitely didn't expect to lose!"))
-	msgbox(format("All battles on Double Battle Road are Double Battles!\pBut contrary to popular belief, you don't actually need a Bike to go on Double Battle road."), MSGBOX_AUTOCLOSE)
+	msgbox(format("All battles on Double Battle Road are Double Battles!\pBut contrary to popular belief, you don't actually need a Bike to go on Double Battle Road."), MSGBOX_AUTOCLOSE)
 	end
 }
 

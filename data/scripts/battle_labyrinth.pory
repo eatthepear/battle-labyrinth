@@ -2633,6 +2633,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	if (var(VAR_ZONE) == 16) {
 		return
 	}
+	additem(ITEM_PROTECTIVE_PADS)
 	additem(ITEM_TM_FLY)
 	additem(ITEM_TM_POISON_JAB)
 	additem(ITEM_BOTTLE_CAP)
@@ -2675,6 +2676,7 @@ script Debug_CheatStart_PBL_GiveItems {
 	if (var(VAR_ZONE) == 21) {
 		return
 	}
+	additem(ITEM_PUNCHING_GLOVE)
 	additem(ITEM_ROCKY_HELMET)
 	additem(ITEM_HM_STRENGTH)
 	additem(ITEM_TM_ACROBATICS)

@@ -162,6 +162,19 @@ text Zone16A_Text_BeGood {
 	format("Yay, a {COLOR GREEN}Luvdisc{COLOR DARK_GRAY}! She'll love it for sure!")
 }
 
+script Zone16A_EventScript_Man {
+	lock
+	faceplayer
+	if (flag(FLAG_ZONE16A_RECEIVED_PROTECTIVE_PADS) == false) {
+		msgbox(format("When you're making contact, you need protection.\pYour Pokémon can use protection as well. Take this."), MSGBOX_DEFAULT)
+		giveitem(ITEM_PROTECTIVE_PADS)
+		setflag(FLAG_ZONE16A_RECEIVED_PROTECTIVE_PADS)
+	}
+	msgbox(format("{COLOR GREEN}Protective Pads{COLOR DARK_GRAY} help keep your Pokémon safe from abilities like {COLOR GREEN}Poison Point{COLOR DARK_GRAY}.\pIt seems protection is important for both people and Pokémon!"))
+	release
+	end
+}
+
 script Zone16A_EventScript_TMFly {
 	lock
 	if (flag(FLAG_ITEM_ZONE16A_TM_FLY)) {

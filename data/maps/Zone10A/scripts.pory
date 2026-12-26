@@ -333,7 +333,7 @@ script Zone10A_EventScript_ParasolLady {
 		giveitem(ITEM_SAFETY_GOGGLES)
 		setflag(FLAG_ZONE10A_RECEIVED_SAFETY_GOGGLES)
 	}
-	msgbox(format("Remember kids, safety first!"))
+	msgbox(format("{COLOR GREEN}Safety Goggles{COLOR DARK_GRAY} protect its holder from residual damage from the {COLOR GREEN}Sandstorm{COLOR DARK_GRAY}, as well as from powder moves like {COLOR GREEN}Sleep Powder{COLOR DARK_GRAY}."))
 	release
 	end
 }
