@@ -202,7 +202,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 4 Boss"),
         .desc = COMPOUND_STRING("Rainbow Rocket Executive {COLOR BLUE}Proton{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Koffing{COLOR DARK_GRAY}, {COLOR GREEN}Drowzee{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Poison Gas{COLOR DARK_GRAY} + {COLOR GREEN}Venoshock{COLOR DARK_GRAY}"),
     },
 
@@ -211,7 +211,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 4 Boss"),
         .desc = COMPOUND_STRING("Rainbow Rocket Executive {COLOR BLUE}Proton{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Koffing{COLOR DARK_GRAY}, {COLOR GREEN}Drowzee{COLOR DARK_GRAY}, {COLOR GREEN}Beedrill{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Poison Gas{COLOR DARK_GRAY} + {COLOR GREEN}Venoshock{COLOR DARK_GRAY}"),
     },
 
@@ -253,7 +253,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 5 Optional"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Fennekin{COLOR DARK_GRAY}, {COLOR GREEN}Skiddo{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "Reward: {COLOR GREEN}TM95 - Snarl{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Serena{COLOR DARK_GRAY} will be here until you complete Zone 6."),
@@ -614,7 +614,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Young Couple {COLOR BLUE}Roman & Julie{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Oricorio-Baile{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pa'u{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Oricorio-Sensu{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Dancer{COLOR DARK_GRAY}\n"
                                 "Reward: {COLOR GREEN}4x Heart Scales{COLOR DARK_GRAY}"),
     },
@@ -743,7 +743,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 21 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
     },
 
@@ -753,7 +753,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Magneton{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
     },
 
@@ -762,7 +762,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 21 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
     },
 
@@ -823,7 +823,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
     },
 
@@ -844,7 +844,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}.\n\n"
+                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
     },
 
