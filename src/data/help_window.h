@@ -1858,9 +1858,12 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_SIGN_RESTORE_HELD_ITEMS] =
     {
-        .header = COMPOUND_STRING("Held Items"),
-        .desc = COMPOUND_STRING("As in Generation 9, all held items\n"
-                                "(except Berries) are restored after battle."),
+        .header = COMPOUND_STRING("Held Item Restoration"),
+        .desc = COMPOUND_STRING("If an opposing Pokémon removes a held\n"
+                                "item, that item is restored after battle.\n\n"
+                                "Unlike Generation 9, consumable held items\n"
+                                "that are used up, such as a {COLOR GREEN}Focus Sash{COLOR DARK_GRAY},\n"
+                                "are used up permanently."),
     },
 
     [HELP_SIGN_ESCAPE_ROPE] =
