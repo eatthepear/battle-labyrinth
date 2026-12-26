@@ -1724,6 +1724,7 @@ script EventScript_Notes_Battle {
 		dynmultipush("Accuracy", 0)
 		dynmultipush("Experience", 1)
 		dynmultipush("Abilities", 3)
+		dynmultipush("Pre-Sleep", 4)
 		dynmultipush("Pay Day", 7)
 		dynmultipush("Back", 8)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
@@ -1738,6 +1739,8 @@ script EventScript_Notes_Battle {
 				helpwindow(HELP_CHANGES_EXPERIENCE)
 			case 3:
 				helpwindow(HELP_CHANGES_ABILITIES)
+			case 4:
+				helpwindow(HELP_CHANGES_PRESLEEP)
 			case 7:
 				msgbox(format("Pay Day does not earn money during wild battles, except on Easy difficulty."))
 			case 8:

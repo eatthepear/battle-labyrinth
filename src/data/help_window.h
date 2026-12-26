@@ -1589,6 +1589,15 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "battles unless on {COLOR GREEN}Easy{COLOR DARK_GRAY} difficulty."),
     },
 
+    [HELP_CHANGES_PRESLEEP] =
+    {
+        .header = COMPOUND_STRING("Battle Changes: Pre-Sleep"),
+        .desc = COMPOUND_STRING("If a Pokémon enters a battle asleep, its\n"
+                                "sleeping turns count is reset.\n\n"
+                                "This prevents pre-sleep strategies, which\n"
+                                "are extremely tedious to set up."),
+    },
+
     [HELP_CHANGES_DEXNAV] =
     {
         .header = COMPOUND_STRING("Changes: DexNav"),
