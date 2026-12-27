@@ -2111,8 +2111,6 @@ extern const u8 gText_EndlessRepelOn[];
 extern const u8 gText_EndlessRepelOff[];
 extern const u8 gText_YourPkmnBecameHealthy[];
 
-extern const u8 gText_SavingZone[];
-extern const u8 gText_Nuzlocke[];
 extern const u8 gText_EasyDifficulty[];
 extern const u8 gText_NormalDifficulty[];
 extern const u8 gText_HardDifficulty[];
