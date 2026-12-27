@@ -1271,7 +1271,7 @@ script EventScript_Guitarist {
 		setflag(FLAG_GUITARIST_INTRO)
 	}
 	call(EventScript_MusicMenu)
-	msgbox(format("You can also change the music from the Options menu!\pRock on!"))
+	msgbox(format("You can also change the music from the {COLOR GREEN}Options{COLOR DARK_GRAY} menu!\pRock on!"))
 	release
 }
 
@@ -2896,7 +2896,7 @@ script EventScript_Shop_Lelouch {
 	faceplayer
 	if (flag(FLAG_LELOUCH_INTRO) == false) {
 		setspeaker("???")
-		msgbox("You… What is your name?\p{PLAYER}? Curious…\nThat's a funny name…")
+		msgbox("You… What is your name?\p{COLOR BLUE}{PLAYER}{COLOR DARK_GRAY}? Curious…\nThat's a familiar name…")
 		closemessage
 		delay(16)
 		setspeaker("???")
@@ -2904,7 +2904,6 @@ script EventScript_Shop_Lelouch {
 		setspeaker("Lelouch")
 		msgbox(format("I provide a variety of services to improve one's Pokémon.\pBut I require special items in exchange for my services."))
 		setflag(FLAG_LELOUCH_INTRO)
-		helpwindow(HELP_SIGN_SHOP_UPGRADE)
 	}
 	if (var(VAR_ZONE) <= 5) {
 		setspeaker("Lelouch")

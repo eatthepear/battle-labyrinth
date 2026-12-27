@@ -1895,7 +1895,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Shop Upgrades"),
         .desc = COMPOUND_STRING("Shops in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} upgrade\n"
-                                "for every five Zones completed.\n\n"
+                                "for every five {COLOR GREEN}Zones{COLOR DARK_GRAY} completed.\n\n"
                                 "If a shop doesn't have an item or service\n"
                                 "you're looking for, come back after\n"
                                 "completing some more {COLOR GREEN}Zones{COLOR DARK_GRAY}!"),
