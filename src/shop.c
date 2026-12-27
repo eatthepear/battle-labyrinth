@@ -599,7 +599,18 @@ static void BuyMenuBuildListMenuTemplate(void)
 static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, enum Item item, u8 *name)
 {
     if (sMartInfo.martType == MART_TYPE_NORMAL)
-        CopyItemName(item, name);
+    {
+        if (GetItemPocket(item) == POCKET_TM_HM)
+        {
+            StringCopy(gStringVar1, GetMoveName(ItemIdToBattleMoveId(item)));
+            CopyItemName(item, gStringVar2);
+            StringExpandPlaceholders(name, COMPOUND_STRING("{STR_VAR_2} {STR_VAR_1}"));
+        }
+        else
+        {
+            CopyItemName(item, name);
+        }
+    }
     else
         StringCopy(name, gDecorations[item].name);
 
@@ -1038,8 +1049,6 @@ static void Task_BuyMenu(u8 taskId)
                     if (GetItemImportance(itemId))
                     {
                         ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
-                        if (GetItemPocket(itemId) == POCKET_TM_HM)
-                            StringCopy(gStringVar1, GetMoveName(ItemIdToBattleMoveId(itemId)));
                         StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
                         tItemCount = 1;
                         sShopData->totalCost = (GetItemPrice(tItemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT)) * tItemCount;
