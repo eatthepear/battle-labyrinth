@@ -196,7 +196,7 @@ script Zone16A_EventScript_RomanAndJulie {
 	setspeaker("Roman & Julie")
 	msgbox(format("Thanks for such a fun time! Here's something for you to have!"))
 	setspeaker(SP_NAME_NONE)
-	giveitem(ITEM_HEART_SCALE, 4)
+	giveitem(ITEM_HEART_SCALE, 3)
 	call(Zone16A_EventScript_RomanAndJulie_End)
 }
 

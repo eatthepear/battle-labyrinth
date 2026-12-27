@@ -414,9 +414,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_BICYCLE)
 		case 17:
-			msgbox(format("{COLOR GREEN}10 Sitrus Berries{COLOR DARK_GRAY}!"))
+			msgbox(format("The {COLOR GREEN}Power Herb{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_SITRUS_BERRY, 10)
+			giveitem(ITEM_POWER_HERB)
 		case 18:
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 18 - Beach Resort{COLOR DARK_GRAY} is…"))
 			msgbox(format("The {COLOR GREEN}King's Rock{COLOR DARK_GRAY}!"))
@@ -433,9 +433,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			giveitem(ITEM_MEGA_RING)
 			helpwindow(HELP_MEGA_EVOLUTION)
 		case 21:
-			msgbox(format("{COLOR GREEN}5 Heart Scales{COLOR DARK_GRAY}!"))
+			msgbox(format("{COLOR GREEN}3 Heart Scales{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_HEART_SCALE, 5)
+			giveitem(ITEM_HEART_SCALE, 3)
 		case 22:
 			msgbox(format("The {COLOR GREEN}White Herb{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
@@ -459,9 +459,9 @@ script Sanctuary_EventScript_EnterSanctuary {
 			giveitem(ITEM_TM_SLUDGE_WAVE)
 		case 27:
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 27 - Cinder Hike{COLOR DARK_GRAY} is…"))
-			msgbox(format("The {COLOR GREEN}Power Herb{COLOR DARK_GRAY}!"))
+			msgbox(format("{COLOR GREEN}3 Heart Scales{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
-			giveitem(ITEM_POWER_HERB)
+			giveitem(ITEM_HEART_SCALE, 3)
 			msgbox(format("Your reward for clearing {COLOR GREEN}Zone 28 - Mt. Cinder{COLOR DARK_GRAY} is…"))
 			msgbox(format("{COLOR GREEN}TM80 - Rock Slide{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)

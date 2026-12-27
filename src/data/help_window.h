@@ -617,7 +617,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Oricorio-Sensu{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Dancer{COLOR DARK_GRAY}\n"
-                                "Reward: {COLOR GREEN}4x Heart Scales{COLOR DARK_GRAY}"),
+                                "Reward: {COLOR GREEN}3x Heart Scales{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_17] =
