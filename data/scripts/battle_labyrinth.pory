@@ -3900,6 +3900,7 @@ script EventScript_Skwovet {
 script EventScript_Lunatone {
 	lock
 	faceplayer
+	setspeaker("Lunatone")
 	playmoncry(SPECIES_LUNATONE, CRY_MODE_NORMAL)
 	msgbox(format("Lunee!"))
 	waitmoncry
@@ -3909,6 +3910,7 @@ script EventScript_Lunatone {
 script EventScript_Solrock {
 	lock
 	faceplayer
+	setspeaker("Solrock")
 	playmoncry(SPECIES_SOLROCK, CRY_MODE_NORMAL)
 	msgbox(format("Sol!"))
 	waitmoncry
@@ -3940,6 +3942,7 @@ script EventScript_Psyduck {
 script EventScript_Steelix {
 	lock
 	faceplayer
+	setspeaker("Steelix")
 	playmoncry(SPECIES_STEELIX, CRY_MODE_NORMAL)
 	msgbox(format("Lix! Lix!"))
 	waitmoncry
@@ -3949,6 +3952,7 @@ script EventScript_Steelix {
 script EventScript_Amaura {
 	lock
 	faceplayer
+	setspeaker("Amaura")
 	playmoncry(SPECIES_AMAURA, CRY_MODE_NORMAL)
 	msgbox(format("Maura!"))
 	waitmoncry
@@ -3958,6 +3962,7 @@ script EventScript_Amaura {
 script EventScript_Aurorus {
 	lock
 	faceplayer
+	setspeaker("Aurorus")
 	playmoncry(SPECIES_AURORUS, CRY_MODE_NORMAL)
 	msgbox(format("Auro!"))
 	waitmoncry
@@ -3967,6 +3972,7 @@ script EventScript_Aurorus {
 script EventScript_Medicham {
 	lock
 	faceplayer
+	setspeaker("Medicham")
 	playmoncry(SPECIES_MEDICHAM, CRY_MODE_NORMAL)
 	msgbox(format("Cham!"))
 	waitmoncry
@@ -3976,6 +3982,7 @@ script EventScript_Medicham {
 script EventScript_Tangela {
 	lock
 	faceplayer
+	setspeaker("Tangela")
 	playmoncry(SPECIES_TANGELA, CRY_MODE_NORMAL)
 	msgbox(format("Tan!"))
 	waitmoncry
@@ -3985,6 +3992,7 @@ script EventScript_Tangela {
 script EventScript_Beartic {
 	lock
 	faceplayer
+	setspeaker("Beartic")
 	playmoncry(SPECIES_BEARTIC, CRY_MODE_NORMAL)
 	msgbox(format("Bear!"))
 	waitmoncry
@@ -3994,6 +4002,7 @@ script EventScript_Beartic {
 script EventScript_Archaludon {
 	lock
 	faceplayer
+	setspeaker("Archaludon")
 	playmoncry(SPECIES_ARCHALUDON, CRY_MODE_NORMAL)
 	msgbox(format("Cha!"))
 	waitmoncry
@@ -4003,6 +4012,7 @@ script EventScript_Archaludon {
 script EventScript_Kleavor {
 	lock
 	faceplayer
+	setspeaker("Kleavor")
 	playmoncry(SPECIES_KLEAVOR, CRY_MODE_NORMAL)
 	msgbox(format("Klea!"))
 	waitmoncry
@@ -4012,6 +4022,7 @@ script EventScript_Kleavor {
 script EventScript_Hawlucha {
 	lock
 	faceplayer
+	setspeaker("Hawlucha")
 	playmoncry(SPECIES_HAWLUCHA, CRY_MODE_NORMAL)
 	msgbox(format("Chaa!"))
 	waitmoncry
@@ -4021,6 +4032,7 @@ script EventScript_Hawlucha {
 script EventScript_Nidoking {
 	lock
 	faceplayer
+	setspeaker("Nidoking")
 	playmoncry(SPECIES_NIDOKING, CRY_MODE_NORMAL)
 	msgbox(format("King!"))
 	waitmoncry
@@ -4030,6 +4042,7 @@ script EventScript_Nidoking {
 script EventScript_Honchkrow {
 	lock
 	faceplayer
+	setspeaker("Honchkrow")
 	playmoncry(SPECIES_HONCHKROW, CRY_MODE_NORMAL)
 	msgbox(format("Krow!"))
 	waitmoncry
@@ -4039,6 +4052,7 @@ script EventScript_Honchkrow {
 script EventScript_Obstagoon {
 	lock
 	faceplayer
+	setspeaker("Obstagoon")
 	playmoncry(SPECIES_OBSTAGOON, CRY_MODE_NORMAL)
 	msgbox(format("Obsta!"))
 	waitmoncry
@@ -4047,6 +4061,7 @@ script EventScript_Obstagoon {
 
 script EventScript_Scovillain {
 	lock
+	setspeaker("Scovillain")
 	playmoncry(SPECIES_SCOVILLAIN, CRY_MODE_NORMAL)
 	msgbox(format("Sco!"))
 	waitmoncry
@@ -4055,6 +4070,7 @@ script EventScript_Scovillain {
 
 script EventScript_Pignite {
 	lock
+	setspeaker("Pignite")
 	playmoncry(SPECIES_PIGNITE, CRY_MODE_NORMAL)
 	msgbox(format("Pig!"))
 	waitmoncry
@@ -4063,6 +4079,7 @@ script EventScript_Pignite {
 
 script EventScript_Braixen {
 	lock
+	setspeaker("Braixen")
 	playmoncry(SPECIES_BRAIXEN, CRY_MODE_NORMAL)
 	msgbox(format("Brai!"))
 	waitmoncry
@@ -4071,25 +4088,28 @@ script EventScript_Braixen {
 
 script EventScript_TaurosPaldeaBlaze {
 	lock
+	setspeaker("Tauros")
 	playmoncry(SPECIES_TAUROS_PALDEA_BLAZE, CRY_MODE_NORMAL)
 	msgbox(format("Tau!"))
 	waitmoncry
-	msgbox(format("It seems the Tauros have locked horns and are fighting! No way past them here."))
+	msgbox(format("It seems the {COLOR GREEN}Tauros{COLOR DARK_GRAY} have locked horns and are fighting! No way past them here."))
 	release
 }
 
 script EventScript_TaurosPaldeaAqua {
 	lock
+	setspeaker("Tauros")
 	playmoncry(SPECIES_TAUROS_PALDEA_AQUA, CRY_MODE_NORMAL)
 	msgbox(format("Tau!"))
 	waitmoncry
-	msgbox(format("It seems the Tauros have locked horns and are fighting! No way past them here."))
+	msgbox(format("It seems the {COLOR GREEN}Tauros{COLOR DARK_GRAY} have locked horns and are fighting! No way past them here."))
 	release
 }
 
 script EventScript_Simisage {
 	lock
 	faceplayer
+	setspeaker("Simisage")
 	playmoncry(SPECIES_SIMISAGE, CRY_MODE_NORMAL)
 	msgbox(format("Simi!"))
 	waitmoncry
@@ -4099,6 +4119,7 @@ script EventScript_Simisage {
 script EventScript_Simisear {
 	lock
 	faceplayer
+	setspeaker("Simisear")
 	playmoncry(SPECIES_SIMISEAR, CRY_MODE_NORMAL)
 	msgbox(format("Simi!"))
 	waitmoncry
@@ -4108,6 +4129,7 @@ script EventScript_Simisear {
 script EventScript_Simipour {
 	lock
 	faceplayer
+	setspeaker("Simipour")
 	playmoncry(SPECIES_SIMIPOUR, CRY_MODE_NORMAL)
 	msgbox(format("Simi!"))
 	waitmoncry
@@ -4117,6 +4139,7 @@ script EventScript_Simipour {
 script EventScript_Staraptor {
 	lock
 	faceplayer
+	setspeaker("Staraptor")
 	playmoncry(SPECIES_STARAPTOR, CRY_MODE_NORMAL)
 	msgbox(format("Star!"))
 	waitmoncry
@@ -4126,6 +4149,7 @@ script EventScript_Staraptor {
 script EventScript_Torkoal {
 	lock
 	faceplayer
+	setspeaker("Torkoal")
 	playmoncry(SPECIES_TORKOAL, CRY_MODE_NORMAL)
 	msgbox(format("Tor!"))
 	waitmoncry
@@ -4135,6 +4159,7 @@ script EventScript_Torkoal {
 script EventScript_Raichu {
 	lock
 	faceplayer
+	setspeaker("Raichu")
 	playmoncry(SPECIES_RAICHU, CRY_MODE_NORMAL)
 	msgbox(format("Chu!"))
 	waitmoncry

@@ -1808,18 +1808,18 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Change Music"),
         .desc = COMPOUND_STRING("You can change some of the music you hear by\n"
-                                "changing your selections in the Options menu."),
+                                "changing your selections in the {COLOR GREEN}Options{COLOR DARK_GRAY} menu."),
     },
 
     [HELP_SIGN_LEADER] =
     {
         .header = COMPOUND_STRING("Gym Leader"),
-        .desc = COMPOUND_STRING("Some Zones have {COLOR GREEN}Gym Leaders{COLOR DARK_GRAY}, a particularly\n"
+        .desc = COMPOUND_STRING("Some {COLOR GREEN}Zones{COLOR DARK_GRAY} have {COLOR GREEN}Gym Leaders{COLOR DARK_GRAY}, a particularly\n"
                                 "challenging boss specializing in a single\n"
-                                "type of Pokémon.\n\n"
-                                "These Gym Leaders give multiple rewards\n"
-                                "for defeating them, including a Gym Badge.\n"
-                                "A Gym Badge lets you use a corresponding\n"
+                                "type of Pokémon.\n"
+                                "These Gym Leaders give a {COLOR GREEN}Gym Badge{COLOR DARK_GRAY} for\n"
+                                "defeating them, as well as multiple rewards.\n"
+                                "A {COLOR GREEN}Gym Badge{COLOR DARK_GRAY} lets you use a corresponding\n"
                                 "{COLOR GREEN}Hidden Machine{COLOR DARK_GRAY} outside battle."),
     },
 

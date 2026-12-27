@@ -121,27 +121,27 @@ script Zone3A_EventScript_Trade {
 		release
 		end
 	}
-	ingame_trade(INGAME_TRADE_FARFETCHD_PBL, format("Hey! Are you a {STR_VAR_2} fan?\pIf so, let's trade {STR_VAR_2}s!\pI'll trade you a Galarian {STR_VAR_2} for a Kantonian {STR_VAR_1}!"), Zone3A_EventScript_DeclineTrade, Zone3A_EventScript_NotRequestedMon, Zone3A_Text_BeGood)
+	ingame_trade(INGAME_TRADE_FARFETCHD_PBL, format("Hey! Are you a {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY} fan?\pIf so, let's trade {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}s!\pI'll trade you a {COLOR GREEN}Galarian-{STR_VAR_2}{COLOR DARK_GRAY} for a {COLOR GREEN}Kantonian-{STR_VAR_1}{COLOR DARK_GRAY}!"), Zone3A_EventScript_DeclineTrade, Zone3A_EventScript_NotRequestedMon, Zone3A_Text_BeGood)
 	setflag(FLAG_ZONE3A_TRADE)
 	release
 	end
 }
 
 script Zone3A_EventScript_DeclineTrade {
-	msgbox(format("Come back with a Kantonian Farfetch'd if you want to trade!"))
+	msgbox(format("Come back with a {COLOR GREEN}Kantonian-Farfetch'd{COLOR DARK_GRAY} if you want to trade!"))
 	release
 	end
 }
 
 script Zone3A_EventScript_NotRequestedMon {
 	bufferspeciesname(STR_VAR_1, VAR_0x8009)
-	msgbox(format("Huh? That doesn't look anything like a Kantonian {STR_VAR_1} to me."), MSGBOX_DEFAULT)
+	msgbox(format("Huh? That doesn't look anything like a {COLOR GREEN}Kantonian-{STR_VAR_1}{COLOR DARK_GRAY} to me."), MSGBOX_DEFAULT)
 	release
 	end
 }
 
 text Zone3A_Text_BeGood {
-	format("Please be good to my Farfetch'd!")
+	format("Please be good to my {COLOR GREEN}Farfetch'd{COLOR DARK_GRAY}!")
 }
 
 script Zone3A_EventScript_Random1 {
