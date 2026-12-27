@@ -291,7 +291,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 6 Optional (requires Surf)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Declan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Kricketune{COLOR DARK_GRAY}, {COLOR GREEN}Masquerain{COLOR DARK_GRAY}, {COLOR GREEN}Leavanny{COLOR DARK_GRAY}, {COLOR GREEN}Kleavor{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Kricketune{COLOR DARK_GRAY}, {COLOR GREEN}Dustox{COLOR DARK_GRAY}, {COLOR GREEN}Masquerain{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Leavanny{COLOR DARK_GRAY}, {COLOR GREEN}Kleavor{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Bug{COLOR DARK_GRAY}-type specialist\n"
                                 "Reward: {COLOR GREEN}TM81 - X-Scissor{COLOR DARK_GRAY}"),
     },
