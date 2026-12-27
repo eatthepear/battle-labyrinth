@@ -1947,7 +1947,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Puzzles"),
         .desc = COMPOUND_STRING("Many Zones have puzzles that are quite\n"
                                 "tricky to solve.\n"
-                                "In the Options menu, you can enable hints\n"
+                                "In the {COLOR GREEN}Options{COLOR DARK_GRAY} menu, you can enable hints\n"
                                 "for puzzles or skipping puzzles."),
     },
 

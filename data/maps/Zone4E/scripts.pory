@@ -140,7 +140,7 @@ script Zone4E_EventScript_PoisonBarb {
 }
 
 script Zone4E_EventScript_RocketGrunt_1 {
-	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_4E_1, format("Our Executive is up ahead doing important work! I can't let you stop him!"), format("You stopped me instead!"))
+	trainerbattle_single(TRAINER_PBL_ROCKET_GRUNT_4E_1, format("Our {COLOR GREEN}Executive{COLOR DARK_GRAY} is up ahead doing important work! I can't let you stop him!"), format("You stopped me instead!"))
 	msgbox(format("I don't know what he's doing, but I'm sure it furthers {COLOR GREEN}Team Rainbow Rocket{COLOR DARK_GRAY}'s goals!"), MSGBOX_AUTOCLOSE)
 	end
 }
