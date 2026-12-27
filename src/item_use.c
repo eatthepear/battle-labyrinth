@@ -1875,7 +1875,7 @@ void PokevialPrintDosesAndConfirmMessage(u32 currentDoses, bool32 isPlayerUsingR
 void PokevialPrintNoDosesMessage(bool32 isPlayerUsingRegisteredKeyItem, u8 taskId)
 {
     StringCopy(gStringVar2, gText_PokemonCenter);
-    StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("The {STR_VAR_1} is empty!\nRefill it by healing at a {STR_VAR_2}.{PAUSE_UNTIL_PRESS}"));
+    StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("The {STR_VAR_1} is empty!\nRefill it at a {STR_VAR_2}.{PAUSE_UNTIL_PRESS}"));
 
     if (isPlayerUsingRegisteredKeyItem)
         DisplayItemMessageOnField(taskId, gStringVar4, Task_CloseCantUseKeyItemMessage);
