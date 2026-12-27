@@ -419,7 +419,8 @@ script EventScript_PuzzleSkip {
 
 script EventScript_Max {
 	lock
-	faceplayer
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (var(VAR_ZONE) != 35) {
 		playbgm(MUS_DP_POKE_MART, FALSE)
 	}
