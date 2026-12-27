@@ -1008,7 +1008,7 @@ script EventScript_Shop_Cowgirl {
 		setflag(FLAG_COWGIRL_INTRO)
 	}
 	call(Sanctuary_EventScript_MoveCameraUp)
-	setvar(VAR_TEMP_0, 0)
+	setvar(VAR_TEMP_0, ITEM_TEACHY_TV)
 	call(EventScript_Shop_FarmersStand)
 	setspeaker("Cowgirl")
 	msgbox(format("So long, partner!"))
@@ -1024,7 +1024,7 @@ script EventScript_Shop_FarmersStand {
 		buffernumberstring(0, VAR_FARM_STOCK)
 		message("Howdy! Welcome to the {COLOR GREEN}Farmer's Stand{COLOR DARK_GRAY}.\nYou can buy up to {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY} items.")
 		waitmessage
-		dynmultipush("Shop Info", 0)
+		dynmultipush("Shop Info", ITEM_TEACHY_TV)
 		dynmultipush("Ability Snack", ITEM_ABILITY_SNACK)
 		dynmultipush("Honey", ITEM_HONEY)
 		if (var(VAR_ZONE) > 25) {
@@ -1131,167 +1131,19 @@ script EventScript_Shop_FarmersStand {
 		if (var(VAR_ZONE) > 30) {
 			dynmultipush("Exp. Candy XL", ITEM_EXP_CANDY_XL)
 		}
-		dynmultipush("Exit", 1000)
+		dynmultipush("Exit", 0)
 		dynmultistack(0, 0, FALSE, 5, FALSE, VAR_TEMP_0, DYN_MULTICHOICE_CB_SHOW_ITEM)
 		switch (var(VAR_RESULT)) {
-			case 0:
-				hidemoneybox
+			case ITEM_TEACHY_TV:
 				helpwindow(HELP_FARMERS_STAND)
-				showmoneybox(18, 0)
-				setvar(VAR_TEMP_0, ITEM_NONE)
-			case 1000:
+				setvar(VAR_TEMP_0, ITEM_TEACHY_TV)
+			case 0:
 			case MULTI_B_PRESSED:
 				return
-			case ITEM_ORAN_BERRY:
-				setvar(VAR_TEMP_0, ITEM_ORAN_BERRY)
-			case ITEM_CHERI_BERRY:
-				setvar(VAR_TEMP_0, ITEM_CHERI_BERRY)
-			case ITEM_CHESTO_BERRY:
-				setvar(VAR_TEMP_0, ITEM_CHESTO_BERRY)
-			case ITEM_PECHA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_PECHA_BERRY)
-			case ITEM_RAWST_BERRY:
-				setvar(VAR_TEMP_0, ITEM_RAWST_BERRY)
-			case ITEM_ASPEAR_BERRY:
-				setvar(VAR_TEMP_0, ITEM_ASPEAR_BERRY)
-			case ITEM_PERSIM_BERRY:
-				setvar(VAR_TEMP_0, ITEM_PERSIM_BERRY)
-			case ITEM_ABILITY_SNACK:
-				setvar(VAR_TEMP_0, ITEM_ABILITY_SNACK)
-			case ITEM_SERIOUS_MINT:
-				setvar(VAR_TEMP_0, ITEM_SERIOUS_MINT)
-			case ITEM_SITRUS_BERRY:
-				setvar(VAR_TEMP_0, ITEM_SITRUS_BERRY)
-			case ITEM_OCCA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_OCCA_BERRY)
-			case ITEM_PASSHO_BERRY:
-				setvar(VAR_TEMP_0, ITEM_PASSHO_BERRY)
-			case ITEM_WACAN_BERRY:
-				setvar(VAR_TEMP_0, ITEM_WACAN_BERRY)
-			case ITEM_RINDO_BERRY:
-				setvar(VAR_TEMP_0, ITEM_RINDO_BERRY)
-			case ITEM_YACHE_BERRY:
-				setvar(VAR_TEMP_0, ITEM_YACHE_BERRY)
-			case ITEM_CHOPLE_BERRY:
-				setvar(VAR_TEMP_0, ITEM_CHOPLE_BERRY)
-			case ITEM_KEBIA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_KEBIA_BERRY)
-			case ITEM_SHUCA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_SHUCA_BERRY)
-			case ITEM_COBA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_COBA_BERRY)
-			case ITEM_PAYAPA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_PAYAPA_BERRY)
-			case ITEM_TANGA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_TANGA_BERRY)
-			case ITEM_CHARTI_BERRY:
-				setvar(VAR_TEMP_0, ITEM_CHARTI_BERRY)
-			case ITEM_KASIB_BERRY:
-				setvar(VAR_TEMP_0, ITEM_KASIB_BERRY)
-			case ITEM_HABAN_BERRY:
-				setvar(VAR_TEMP_0, ITEM_HABAN_BERRY)
-			case ITEM_COLBUR_BERRY:
-				setvar(VAR_TEMP_0, ITEM_COLBUR_BERRY)
-			case ITEM_BABIRI_BERRY:
-				setvar(VAR_TEMP_0, ITEM_BABIRI_BERRY)
-			case ITEM_CHILAN_BERRY:
-				setvar(VAR_TEMP_0, ITEM_CHILAN_BERRY)
-			case ITEM_ROSELI_BERRY:
-				setvar(VAR_TEMP_0, ITEM_ROSELI_BERRY)
-			case ITEM_LUM_BERRY:
-				setvar(VAR_TEMP_0, ITEM_LUM_BERRY)
-			case ITEM_LONELY_MINT:
-				setvar(VAR_TEMP_0, ITEM_LONELY_MINT)
-			case ITEM_ADAMANT_MINT:
-				setvar(VAR_TEMP_0, ITEM_ADAMANT_MINT)
-			case ITEM_NAUGHTY_MINT:
-				setvar(VAR_TEMP_0, ITEM_NAUGHTY_MINT)
-			case ITEM_BRAVE_MINT:
-				setvar(VAR_TEMP_0, ITEM_BRAVE_MINT)
-			case ITEM_BOLD_MINT:
-				setvar(VAR_TEMP_0, ITEM_BOLD_MINT)
-			case ITEM_IMPISH_MINT:
-				setvar(VAR_TEMP_0, ITEM_IMPISH_MINT)
-			case ITEM_LAX_MINT:
-				setvar(VAR_TEMP_0, ITEM_LAX_MINT)
-			case ITEM_RELAXED_MINT:
-				setvar(VAR_TEMP_0, ITEM_RELAXED_MINT)
-			case ITEM_MODEST_MINT:
-				setvar(VAR_TEMP_0, ITEM_MODEST_MINT)
-			case ITEM_MILD_MINT:
-				setvar(VAR_TEMP_0, ITEM_MILD_MINT)
-			case ITEM_RASH_MINT:
-				setvar(VAR_TEMP_0, ITEM_RASH_MINT)
-			case ITEM_QUIET_MINT:
-				setvar(VAR_TEMP_0, ITEM_QUIET_MINT)
-			case ITEM_CALM_MINT:
-				setvar(VAR_TEMP_0, ITEM_CALM_MINT)
-			case ITEM_GENTLE_MINT:
-				setvar(VAR_TEMP_0, ITEM_GENTLE_MINT)
-			case ITEM_CAREFUL_MINT:
-				setvar(VAR_TEMP_0, ITEM_CAREFUL_MINT)
-			case ITEM_SASSY_MINT:
-				setvar(VAR_TEMP_0, ITEM_SASSY_MINT)
-			case ITEM_TIMID_MINT:
-				setvar(VAR_TEMP_0, ITEM_TIMID_MINT)
-			case ITEM_HASTY_MINT:
-				setvar(VAR_TEMP_0, ITEM_HASTY_MINT)
-			case ITEM_JOLLY_MINT:
-				setvar(VAR_TEMP_0, ITEM_JOLLY_MINT)
-			case ITEM_NAIVE_MINT:
-				setvar(VAR_TEMP_0, ITEM_NAIVE_MINT)
-			case ITEM_HONEY:
-				setvar(VAR_TEMP_0, ITEM_HONEY)
-			case ITEM_FIGY_BERRY:
-				setvar(VAR_TEMP_0, ITEM_FIGY_BERRY)
-			case ITEM_WIKI_BERRY:
-				setvar(VAR_TEMP_0, ITEM_WIKI_BERRY)
-			case ITEM_MAGO_BERRY:
-				setvar(VAR_TEMP_0, ITEM_MAGO_BERRY)
-			case ITEM_AGUAV_BERRY:
-				setvar(VAR_TEMP_0, ITEM_AGUAV_BERRY)
-			case ITEM_IAPAPA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_IAPAPA_BERRY)
-			case ITEM_LIECHI_BERRY:
-				setvar(VAR_TEMP_0, ITEM_LIECHI_BERRY)
-			case ITEM_GANLON_BERRY:
-				setvar(VAR_TEMP_0, ITEM_GANLON_BERRY)
-			case ITEM_SALAC_BERRY:
-				setvar(VAR_TEMP_0, ITEM_SALAC_BERRY)
-			case ITEM_PETAYA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_PETAYA_BERRY)
-			case ITEM_APICOT_BERRY:
-				setvar(VAR_TEMP_0, ITEM_APICOT_BERRY)
-			case ITEM_LANSAT_BERRY:
-				setvar(VAR_TEMP_0, ITEM_LANSAT_BERRY)
-			case ITEM_STARF_BERRY:
-				setvar(VAR_TEMP_0, ITEM_STARF_BERRY)
-			case ITEM_ENIGMA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_ENIGMA_BERRY)
-			case ITEM_MICLE_BERRY:
-				setvar(VAR_TEMP_0, ITEM_MICLE_BERRY)
-			case ITEM_CUSTAP_BERRY:
-				setvar(VAR_TEMP_0, ITEM_CUSTAP_BERRY)
-			case ITEM_JABOCA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_JABOCA_BERRY)
-			case ITEM_ROWAP_BERRY:
-				setvar(VAR_TEMP_0, ITEM_ROWAP_BERRY)
-			case ITEM_KEE_BERRY:
-				setvar(VAR_TEMP_0, ITEM_KEE_BERRY)
-			case ITEM_MARANGA_BERRY:
-				setvar(VAR_TEMP_0, ITEM_MARANGA_BERRY)
-			case ITEM_EXP_CANDY_XS:
-				setvar(VAR_TEMP_0, ITEM_EXP_CANDY_XS)
-			case ITEM_EXP_CANDY_S:
-				setvar(VAR_TEMP_0, ITEM_EXP_CANDY_S)
-			case ITEM_EXP_CANDY_M:
-				setvar(VAR_TEMP_0, ITEM_EXP_CANDY_M)
-			case ITEM_EXP_CANDY_L:
-				setvar(VAR_TEMP_0, ITEM_EXP_CANDY_L)
-			case ITEM_EXP_CANDY_XL:
-				setvar(VAR_TEMP_0, ITEM_EXP_CANDY_XL)
+			default:
+				copyvar(VAR_TEMP_0, VAR_RESULT)
+				call(EventScript_Shop_FarmersStand_BuyItem)
 		}
-		call(EventScript_Shop_FarmersStand_BuyItem)
 	}
 }
 
@@ -1300,100 +1152,97 @@ script EventScript_Shop_FarmersStand_BuyItem {
 	if (var(VAR_TEMP_0) == ITEM_NONE) {
 		return
 	}
-	while {
-		if (var(VAR_FARM_STOCK) == 0) {
-			setspeaker("Cowgirl")
-			msgbox(Text_Shop_FarmersStand_YouCantPurchaseMore)
-			return
-		}
-		showmoneybox(18, 0)
-		buffernumberstring(0, VAR_FARM_STOCK)
-		bufferitemnameplural(1, VAR_TEMP_0, 2)
+	if (var(VAR_FARM_STOCK) == 0) {
 		setspeaker("Cowgirl")
-		message("How many {STR_VAR_2} do you want?\nYou can still buy up to {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY} items.")
-		waitmessage
-		buffernumberstring(0, 80 * 1)
-		dynmultipush("One - ¥{STR_VAR_1}", 0)
-		if (var(VAR_FARM_STOCK) >= 5) {
-			buffernumberstring(1, 80 * 5)
-			dynmultipush("Five - ¥{STR_VAR_2}", 1)
-		}
-		if (var(VAR_FARM_STOCK) >= 10) {
-			buffernumberstring(2, 80 * 10)
-			dynmultipush("Ten - ¥{STR_VAR_3}", 2)
-		}
-		dynmultipush("Back", 3)
-		dynmultistack(0, 0, FALSE, 4, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
-		switch (var(VAR_RESULT)) {
-			case 0:
-				if (checkmoney(80) == FALSE) {
-					msgbox(gText_YouDontHaveEnoughMoney)
-					break
-				}
-				buffernumberstring(0, 1)
-				bufferitemnameplural(1, VAR_TEMP_0, 1)
-				buffernumberstring(2, 80)
-				setspeaker("Cowgirl")
-				msgbox("You want to buy {STR_VAR_1} {STR_VAR_2}?\nThat will be ¥{STR_VAR_3}.", MSGBOX_YESNO)
-				if (var(VAR_RESULT) == YES) {
-					removemoney(80)
-					updatemoneybox
-					playse(SE_SHOP)
-					msgbox(gText_HereYouGoThankYou)
-					waitse
-					additem(VAR_TEMP_0, 1)
-					subvar(VAR_FARM_STOCK, 1)
-					hidemoneybox
-					return
-				}
-			case 1:
-				if (checkmoney(80 * 5) == FALSE) {
-					msgbox(gText_YouDontHaveEnoughMoney)
-					break
-				}
-				buffernumberstring(0, 5)
-				bufferitemnameplural(1, VAR_TEMP_0, 5)
-				buffernumberstring(2, 80 * 5)
-				setspeaker("Cowgirl")
-				msgbox("You want to buy {STR_VAR_1} {STR_VAR_2}?\nThat will be ¥{STR_VAR_3}.", MSGBOX_YESNO)
-				if (var(VAR_RESULT) == YES) {
-					removemoney(80 * 5)
-					updatemoneybox
-					playse(SE_SHOP)
-					msgbox(gText_HereYouGoThankYou)
-					waitse
-					additem(VAR_TEMP_0, 5)
-					subvar(VAR_FARM_STOCK, 5)
-					hidemoneybox
-					return
-				}
-			case 2:
-				if (checkmoney(80 * 10) == FALSE) {
-					msgbox(gText_YouDontHaveEnoughMoney)
-					break
-				}
-				buffernumberstring(0, 10)
-				bufferitemnameplural(1, VAR_TEMP_0, 10)
-				buffernumberstring(2, 80 * 10)
-				setspeaker("Cowgirl")
-				msgbox("You want to buy {STR_VAR_1} {STR_VAR_2}?\nThat will be ¥{STR_VAR_3}.", MSGBOX_YESNO)
-				if (var(VAR_RESULT) == YES) {
-					removemoney(80 * 10)
-					updatemoneybox
-					playse(SE_SHOP)
-					msgbox(gText_HereYouGoThankYou)
-					waitse
-					additem(VAR_TEMP_0, 10)
-					subvar(VAR_FARM_STOCK, 10)
-					hidemoneybox
-					return
-				}
-			case 3:
-			case MULTI_B_PRESSED:
+		msgbox(Text_Shop_FarmersStand_YouCantPurchaseMore)
+		return
+	}
+	showmoneybox(18, 0)
+	buffernumberstring(0, VAR_FARM_STOCK)
+	bufferitemnameplural(1, VAR_TEMP_0, 2)
+	setspeaker("Cowgirl")
+	message("How many {STR_VAR_2} do you want?\nYou can still buy up to {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY} items.")
+	waitmessage
+	buffernumberstring(0, 80 * 1)
+	dynmultipush("One - ¥{STR_VAR_1}", 0)
+	if (var(VAR_FARM_STOCK) >= 5) {
+		buffernumberstring(1, 80 * 5)
+		dynmultipush("Five - ¥{STR_VAR_2}", 1)
+	}
+	if (var(VAR_FARM_STOCK) >= 10) {
+		buffernumberstring(2, 80 * 10)
+		dynmultipush("Ten - ¥{STR_VAR_3}", 2)
+	}
+	dynmultipush("Back", 3)
+	dynmultistack(0, 0, FALSE, 4, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
+	switch (var(VAR_RESULT)) {
+		case 0:
+			if (checkmoney(80) == FALSE) {
+				msgbox(gText_YouDontHaveEnoughMoney)
 				hidemoneybox
 				return
-		}
+			}
+			buffernumberstring(0, 1)
+			bufferitemnameplural(1, VAR_TEMP_0, 1)
+			buffernumberstring(2, 80)
+			setspeaker("Cowgirl")
+			msgbox("You want to buy {STR_VAR_1} {STR_VAR_2}?\nThat will be ¥{STR_VAR_3}.", MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				removemoney(80)
+				updatemoneybox
+				playse(SE_SHOP)
+				msgbox(gText_HereYouGoThankYou)
+				waitse
+				additem(VAR_TEMP_0, 1)
+				subvar(VAR_FARM_STOCK, 1)
+			}
+		case 1:
+			if (checkmoney(80 * 5) == FALSE) {
+				msgbox(gText_YouDontHaveEnoughMoney)
+				hidemoneybox
+				return
+			}
+			buffernumberstring(0, 5)
+			bufferitemnameplural(1, VAR_TEMP_0, 5)
+			buffernumberstring(2, 80 * 5)
+			setspeaker("Cowgirl")
+			msgbox("You want to buy {STR_VAR_1} {STR_VAR_2}?\nThat will be ¥{STR_VAR_3}.", MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				removemoney(80 * 5)
+				updatemoneybox
+				playse(SE_SHOP)
+				msgbox(gText_HereYouGoThankYou)
+				waitse
+				additem(VAR_TEMP_0, 5)
+				subvar(VAR_FARM_STOCK, 5)
+			}
+		case 2:
+			if (checkmoney(80 * 10) == FALSE) {
+				msgbox(gText_YouDontHaveEnoughMoney)
+				hidemoneybox
+				return
+			}
+			buffernumberstring(0, 10)
+			bufferitemnameplural(1, VAR_TEMP_0, 10)
+			buffernumberstring(2, 80 * 10)
+			setspeaker("Cowgirl")
+			msgbox("You want to buy {STR_VAR_1} {STR_VAR_2}?\nThat will be ¥{STR_VAR_3}.", MSGBOX_YESNO)
+			if (var(VAR_RESULT) == YES) {
+				removemoney(80 * 10)
+				updatemoneybox
+				playse(SE_SHOP)
+				msgbox(gText_HereYouGoThankYou)
+				waitse
+				additem(VAR_TEMP_0, 10)
+				subvar(VAR_FARM_STOCK, 10)
+			}
+		case 3:
+		case MULTI_B_PRESSED:
+			hidemoneybox
+			return
 	}
+	hidemoneybox
+	return
 }
 
 text Text_Shop_FarmersStand_YouCantPurchaseMore {
