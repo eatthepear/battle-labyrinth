@@ -91,12 +91,11 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Nuzlocke"),
         .desc = COMPOUND_STRING("The {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} challenge is a set of rules\n"
                                 "that create a higher level of difficulty.\n"
-                                "All standard Nuzlocke rules plus Species,\n"
-                                "Shiny, and Gift Clause are implemented.\n"
+                                "All standard Nuzlocke rules plus {COLOR GREEN}Species{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Shiny{COLOR DARK_GRAY}, and {COLOR GREEN}Gift{COLOR DARK_GRAY} Clause are implemented.\n"
                                 "Gift Pokémon are random among the options.\n"
-                                "DexNav encounters cannot be caught.\n"
-                                "Honey Trees always let you reroll when\n"
-                                "Species Clause triggers."),
+                                "{COLOR GREEN}DexNav{COLOR DARK_GRAY} encounters cannot be caught.\n"
+                                "{COLOR GREEN}Species Clause{COLOR DARK_GRAY} triggers {COLOR GREEN}Honey Trees{COLOR DARK_GRAY} rerolls."),
     },
 
     [HELP_NOTEBOOK_BOSS_1_GRASS_STARTER] =
@@ -1690,10 +1689,10 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("The {COLOR GREEN}Pokévial{COLOR DARK_GRAY} is a Key Item used to\n"
                                 "fully heal your party Pokémon.\n"
                                 "It has limited doses before it needs to be\n"
-                                "refilled at a Pokémon Center.\n"
+                                "refilled at a {COLOR GREEN}Pokémon Center{COLOR DARK_GRAY}.\n"
                                 "You get prompted to use it before bosses by\n"
                                 "default, though you can skip using it\n"
-                                "automatically through the Options menu."),
+                                "automatically through the {COLOR GREEN}Options{COLOR DARK_GRAY} menu."),
     },
 
     [HELP_FARMERS_STAND] =

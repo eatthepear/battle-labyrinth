@@ -672,9 +672,9 @@ script Sanctuary_EventScript_GameIntro {
 	msgbox(format("Welcome to\n{COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY}!\pI am your guide for braving the challenges ahead.\pWould you like to listen to the tutorial?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == YES) {
 		setflag(FLAG_TEMP_1)
-		msgbox(format("Pokémon Battle Labyrinth is comprised of many {COLOR GREEN}Zones{COLOR DARK_GRAY} you must traverse.\p"
+		msgbox(format("{COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY} is comprised of many {COLOR GREEN}Zones{COLOR DARK_GRAY} you must traverse.\p"
 		"In these {COLOR GREEN}Zones{COLOR DARK_GRAY}, you can encounter wild Pokémon, find great treasures, challenge fierce opponents, and more.\p"
-		"Each {COLOR GREEN}Zone{COLOR DARK_GRAY} typically contains a {COLOR GREEN}Boss{COLOR DARK_GRAY} or other difficult challenge that yields great rewards.\p"
+		"Each {COLOR GREEN}Zone{COLOR DARK_GRAY} typically contains a boss that must be defeated to progress.\p"
 		"When you complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}, you will return to this area, the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}, where you can heal your Pokémon, purchase supplies, and prepare for the next {COLOR GREEN}Zone{COLOR DARK_GRAY}.\p"
 		"Once you enter a new {COLOR GREEN}Zone{COLOR DARK_GRAY}, you will not be able to access the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} until you complete that {COLOR GREEN}Zone{COLOR DARK_GRAY}.\p"
 		"As you complete more {COLOR GREEN}Zones{COLOR DARK_GRAY}, more items and services are unlocked.\p"
@@ -697,7 +697,7 @@ script Sanctuary_EventScript_GameIntro {
 	}
 	bufferleadmonspeciesname(0)
 	setspeaker(SP_NAME_COLRESS)
-	msgbox(format("How about a nickname for your {STR_VAR_1}?"), MSGBOX_YESNO)
+	msgbox(format("How about a nickname for your {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == YES) {
 		setvar(VAR_0x8004, 0)
 		call(Common_EventScript_NameReceivedPartyMon)
@@ -735,8 +735,8 @@ script Sanctuary_EventScript_GameIntro {
 			additem(ITEM_OUTFIT_BOX)
 		}
 	}
-	setspeaker(SP_NAME_NONE)
-	msgbox(format("Level Cap set to {COLOR GREEN}5{COLOR DARK_GRAY}."))
+	setspeaker(SP_NAME_COLRESS)
+	msgbox(format("The {COLOR GREEN}Level Cap{COLOR DARK_GRAY} has been set to {COLOR GREEN}5{COLOR DARK_GRAY}."))
 	setvar(VAR_ZONE, 1)
 	call(EventScript_WhenUReadyDialogue)
 	applymovement(LOCALID_COLRESS, Sanctuary_Movement_Colress_WalkUp)
@@ -759,6 +759,7 @@ script EventScript_GameIntro_Difficulty {
 		switch (var(VAR_RESULT)) {
 			case SPECIES_CHARMANDER:
 				helpwindow(HELP_DIFFICULTY_EASY)
+				setspeaker(SP_NAME_COLRESS)
 				msgbox(format("Are you sure you want to play on {COLOR GREEN}Easy{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
 					msgbox(format("Difficulty set to {COLOR GREEN}Easy{COLOR DARK_GRAY}."))
@@ -768,6 +769,7 @@ script EventScript_GameIntro_Difficulty {
 			case SPECIES_CHARMELEON:
 			case MULTI_B_PRESSED:
 				helpwindow(HELP_DIFFICULTY_NORMAL)
+				setspeaker(SP_NAME_COLRESS)
 				msgbox(format("Are you sure you want to play on {COLOR GREEN}Normal{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
 					msgbox(format("Difficulty set to {COLOR GREEN}Normal{COLOR DARK_GRAY}."))
@@ -776,6 +778,7 @@ script EventScript_GameIntro_Difficulty {
 				}
 			case SPECIES_CHARIZARD:
 				helpwindow(HELP_DIFFICULTY_HARD)
+				setspeaker(SP_NAME_COLRESS)
 				msgbox(format("Are you sure you want to play on {COLOR GREEN}Hard{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
 					msgbox(format("Difficulty set to {COLOR GREEN}Hard{COLOR DARK_GRAY}."))
@@ -784,6 +787,7 @@ script EventScript_GameIntro_Difficulty {
 				}
 			case SPECIES_CHARIZARD_MEGA_X:
 				helpwindow(HELP_DIFFICULTY_BRUTAL)
+				setspeaker(SP_NAME_COLRESS)
 				msgbox(format("Are you sure you want to play on {COLOR GREEN}Brutal{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
 					msgbox(format("Difficulty set to {COLOR GREEN}Brutal{COLOR DARK_GRAY}."))
@@ -805,7 +809,7 @@ script EventScript_GameIntro_Nuzlocke {
 			case 0:
 				helpwindow(HELP_NUZLOCKE)
 				setspeaker(SP_NAME_COLRESS)
-				msgbox(format("It is not recommended to play Nuzlocke mode unless you are familiar with Nuzlockes already.\pNuzlocke mode can only be enabled at the beginning of the game, but can be disabled at any point."))
+				msgbox(format("It is not recommended to play {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode unless you are familiar with Nuzlockes already.\p{COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode can only be enabled at the beginning of the game, but can be disabled at any point."))
 			case 1:
 				setspeaker(SP_NAME_COLRESS)
 				msgbox(format("Are you sure you want to enable {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} mode?"), MSGBOX_YESNO)
@@ -973,7 +977,7 @@ script Sanctuary_EventScript_StarterSelect {
 			givemon(VAR_TEMP_3, 5, ITEM_NONE)
 			playfanfare(MUS_OBTAIN_ITEM)
 			setspeaker(SP_NAME_NONE)
-			message(format("{PLAYER} received the {STR_VAR_1}!"))
+			message(format("{PLAYER} received the {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}!"))
 			waitmessage
 			waitfanfare
 			return
