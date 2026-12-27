@@ -406,6 +406,38 @@ script Zone29A_EventScript_Gentleman {
 	end
 }
 
+script Zone29A_EventScript_Vanessa {
+	lock
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
+	if (defeated(TRAINER_PBL_VANESSA_OPTIONAL_29)) {
+		call(Zone29A_EventScript_Vanessa_End)
+	}
+	setspeaker("Vanessa")
+	msgbox(format("I have attempted all my life to defeat the {COLOR GREEN}Kimono Girls{COLOR DARK_GRAY} in battle, and failed every time.\pPerhaps you would be interested in a sparring match against me?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("Are you nervous about losing to an old lady? Haha!"))
+		release
+		end
+	}
+	msgbox(format("Don't underestimate a lady this old!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_VANESSA_OPTIONAL_29, format("Even defeating my Mega Pokémon…"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Vanessa")
+	msgbox(format("You are simply profound. I give you this, not because you need luck, but because it seems fortune favors you."))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_LOADED_DICE)
+	call(Zone29A_EventScript_Vanessa_End)
+}
+
+script Zone29A_EventScript_Vanessa_End {
+	setspeaker("Vanessa")
+	msgbox(format("This old lady's advice: forge your own luck, don't depend on the will of the universe."))
+	release
+	end
+}
+
 script Zone29A_EventScript_Granny {
 	lock
 	faceplayer

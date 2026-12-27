@@ -362,6 +362,7 @@ enum {
     TRAINER_PBL_ERNST_OPTIONAL_13, // move on full release
     TRAINER_PBL_ROMAN_AND_JULIE_OPTIONAL_16, // move on full release
     TRAINER_PBL_HORUS_OPTIONAL_24, // move on full release
+    TRAINER_PBL_VANESSA_OPTIONAL_29, // move on full release
     TRAINER_POOL_ZONE_1,
     TRAINER_POOL_ZONE_2,
     TRAINER_POOL_ZONE_3,

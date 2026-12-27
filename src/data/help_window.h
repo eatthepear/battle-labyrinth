@@ -1037,6 +1037,15 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: Kimono Girl"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_29] =
+    {
+        .header = COMPOUND_STRING("Zone 29 Optional"),
+        .desc = COMPOUND_STRING("Expert {COLOR BLUE}Vanessa{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Toucannon{COLOR DARK_GRAY}, {COLOR GREEN}Minccino{COLOR DARK_GRAY}, {COLOR GREEN}Cloyster{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Haxorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega-Heracross{COLOR DARK_GRAY}\n\n"
+                                "Theme: Multi-hit moves"),
+    },
+
     [HELP_NOTEBOOK_BOSS_30_PROTON] =
     {
         .header = COMPOUND_STRING("Zone 30 Boss: Proton"),

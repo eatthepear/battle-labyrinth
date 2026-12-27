@@ -4820,6 +4820,7 @@ u16 GetNumTrainersRemaining(void)
         break;
     case 29:
         count += (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL ? 8 : 7) * !FlagGet(FLAG_BEAT_BOSS_29);
+        count += !HasTrainerBeenFought(TRAINER_PBL_VANESSA_OPTIONAL_29);
         break;
     case 30:
         for (trainer = TRAINER_PBL_AQUA_GRUNT_30_1; trainer <= TRAINER_PBL_ROCKET_GRUNT_30_8; trainer++) {

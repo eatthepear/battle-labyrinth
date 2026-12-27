@@ -7305,6 +7305,64 @@ Timid Nature
 - Ice Beam
 - Mat Block
 
+=== TRAINER_PBL_VANESSA_OPTIONAL_29 ===
+Name: Vanessa
+Class: Expert
+Pic: Expert F
+Music: Cool
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Toucannon @ Wacan Berry
+Ability: Skill Link
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Sassy Nature
+- Beak Blast
+- Bullet Seed
+- Rock Blast
+- Overheat
+
+Cinccino @ Loaded Dice
+Ability: Technician
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Tail Slap
+- Bullet Seed
+- Knock Off
+- Tidy Up
+
+Cloyster @ White Herb
+Ability: Skill Link
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Icicle Spear
+- Rock Blast
+- Liquidation
+- Shell Smash
+
+Haxorus @ Loaded Dice
+Ability: Unnerve
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Scale Shot
+- Earthquake
+- Poison Jab
+- Close Combat
+
+Heracross @ Heracronite
+Ability: Swarm
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Pin Missile
+- Close Combat
+- Rock Blast
+- Earthquake
+
 === TRAINER_PBL_ZUKI_BOSS_29 ===
 Name: Zuki
 Class: Kimono Girl
