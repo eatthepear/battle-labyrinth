@@ -2383,7 +2383,7 @@ static s8 NewGameBirchSpeech_ProcessGenderMenuInput(void)
     }
     else if (JOY_NEW(DPAD_LEFT))
     {
-        PlaySE(SE_SELECT);
+        PlaySE(SE_RG_BAG_CURSOR);
         if (gSaveBlock2Ptr->currOutfitId > 0)
             gSaveBlock2Ptr->currOutfitId -= 1;
         else
@@ -2392,7 +2392,7 @@ static s8 NewGameBirchSpeech_ProcessGenderMenuInput(void)
     }
     else if (JOY_NEW(DPAD_RIGHT))
     {
-        PlaySE(SE_SELECT);
+        PlaySE(SE_RG_BAG_CURSOR);
         if (gSaveBlock2Ptr->currOutfitId == OUTFIT_END)
             gSaveBlock2Ptr->currOutfitId = 0;
         else
