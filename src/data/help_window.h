@@ -848,6 +848,17 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_23] =
+    {
+        .header = COMPOUND_STRING("Zone 23 Optional (requires Waterfall)"),
+        .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}, {COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Tentacruel{COLOR DARK_GRAY}, {COLOR GREEN}Greninja{COLOR DARK_GRAY}\n"
+                                "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
+    },
+
     [HELP_NOTEBOOK_BOSS_24] =
     {
         .header = COMPOUND_STRING("Zone 24 Boss"),
@@ -881,7 +892,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Ace Trainer {COLOR BLUE}Horus{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Weezing-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Slaking{COLOR DARK_GRAY}, {COLOR GREEN}Toedscruel{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Grafaiai{COLOR DARK_GRAY}\n"
-                                "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ability{COLOR DARK_GRAY} suppression\n"
                                 "Reward: {COLOR GREEN}Ability Shield{COLOR DARK_GRAY}"),
     },

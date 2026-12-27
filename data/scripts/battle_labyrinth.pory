@@ -870,7 +870,7 @@ script EventScript_Notes_ZoneInfo {
 			setflag(FLAG_TEMP_2)
 		case 23:
 			setvar(VAR_TEMP_2, 1)
-			clearflag(FLAG_TEMP_2)
+			setflag(FLAG_TEMP_2)
 		case 24:
 		case 25:
 			setvar(VAR_TEMP_2, 2)
@@ -1505,6 +1505,8 @@ script EventScript_Notes_Optional {
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_21)
 		case 22:
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_22)
+		case 23:
+			helpwindow(HELP_NOTEBOOK_OPTIONAL_23)
 		case 24:
 		case 25:
 			helpwindow(HELP_NOTEBOOK_OPTIONAL_24)

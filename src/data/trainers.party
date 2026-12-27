@@ -7242,69 +7242,68 @@ Class: Elite Four
 Pic: Leader Koga Frlg
 Music: Elite Four
 AI: AI_FLAG_SMART_TRAINER_PBL
-Double Battle: No
+Double Battle: Yes
 Mugshot: Blue
-Difficulty: Normal
 
 Glimmora @ Focus Sash
 Ability: Toxic Debris
-Level: 71
+Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Modest Nature
-- Stealth Rock
-- Mortal Spin
+Timid Nature
 - Power Gem
+- Sludge Bomb
 - Earth Power
-
-Crobat @ Life Orb
-Ability: Inner Focus
-Level: 71
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Brave Bird
-- Heat Wave
-- Giga Drain
-- Roost
+- Mortal Spin
 
 Sneasler @ White Herb
 Ability: Unburden
-Level: 71
+Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Jolly Nature
-- Dire Claw
+- Fake Out
 - Close Combat
+- Dire Claw
 - Throat Chop
-- Swords Dance
 
-Muk-Alola @ Assault Vest
-Ability: Poison Touch
-Level: 71
+Muk-Alola @ Air Balloon
+Ability: Power of Alchemy
+Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Adamant Nature
-- Gunk Shot
 - Knock Off
-- Pursuit
-- Fire Punch
+- Gunk Shot
+- Drain Punch
+- Pain Split
 
-Salazzle @ Black Sludge
-Ability: Corrosion
-Level: 72
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
-- Flamethrower
+- Hurricane
 - Sludge Bomb
-- Toxic
-- Substitute
+- Giga Drain
+- Tailwind
 
-Greninja @ Greninjite
-Ability: Protean
-Level: 72
+Tentacruel @ Black Sludge
+Ability: Rain Dish
+Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
-- Surf
-- Dark Pulse
+- Muddy Water
 - Sludge Wave
-- U-Turn
+- Giga Drain
+- Icy Wind
+
+Greninja @ Life Orb
+Ability: Protean
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Scald
+- Dark Pulse
+- Ice Beam
+- Mat Block
 
 === TRAINER_PBL_ZUKI_BOSS_29 ===
 Name: Zuki
@@ -11607,7 +11606,7 @@ Crobat @ Life Orb
 Ability: Inner Focus
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
+Naive Nature
 - Brave Bird
 - Heat Wave
 - Giga Drain
@@ -11677,7 +11676,7 @@ Crobat @ Life Orb
 Ability: Inner Focus
 Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
+Naive Nature
 - Brave Bird
 - Heat Wave
 - Giga Drain
