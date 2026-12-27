@@ -28,8 +28,8 @@ enum
 {
     MENU_GENERAL,
     MENU_DIFFICULTY,
-    MENU_QOL,
     MENU_SOUND,
+    MENU_QOL,
     MENU_COUNT,
 };
 
@@ -706,23 +706,23 @@ static void DrawTopBarText(void)
     {
         case MENU_GENERAL:
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 105, 1, color, 0, COMPOUND_STRING("GENERAL"));
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} QOL"));
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 175, 1, color, 0, COMPOUND_STRING("{R_BUTTON} DIFFICULTY"));
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} SOUND"));
             break;
         case MENU_DIFFICULTY:
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 105, 1, color, 0, COMPOUND_STRING("DIFFICULTY"));
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 190, 1, color, 0, COMPOUND_STRING("{R_BUTTON} QOL"));
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 190, 1, color, 0, COMPOUND_STRING("{R_BUTTON} SOUND"));
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} GENERAL"));
             break;
         case MENU_QOL:
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 105, 1, color, 0, COMPOUND_STRING("QOL"));
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} DIFFICULTY"));
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 190, 1, color, 0, COMPOUND_STRING("{R_BUTTON} SOUND"));
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} SOUND"));
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 185, 1, color, 0, COMPOUND_STRING("{R_BUTTON} GENERAL"));
             break;
         case MENU_SOUND:
             AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 105, 1, color, 0, COMPOUND_STRING("SOUND"));
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} QOL"));
-            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 185, 1, color, 0, COMPOUND_STRING("{R_BUTTON} GENERAL"));
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 2, 1, color, 0, COMPOUND_STRING("{L_BUTTON} DIFFICULTY"));
+            AddTextPrinterParameterized3(WIN_TOPBAR, FONT_SMALL, 190, 1, color, 0, COMPOUND_STRING("{R_BUTTON} QOL"));
             break;
     }
     PutWindowTilemap(WIN_TOPBAR);
@@ -1323,7 +1323,7 @@ static void Task_OptionMenuProcessInput(u8 taskId)
     }
     else if (JOY_NEW(R_BUTTON))
     {
-        if (sOptions->submenu != MENU_SOUND)
+        if (sOptions->submenu != MENU_QOL)
             sOptions->submenu++;
         else
             sOptions->submenu = 0;
@@ -1338,7 +1338,7 @@ static void Task_OptionMenuProcessInput(u8 taskId)
         if (sOptions->submenu != 0)
             sOptions->submenu--;
         else
-            sOptions->submenu = MENU_SOUND;
+            sOptions->submenu = MENU_QOL;
         
         DrawTopBarText();
         ReDrawAll();
