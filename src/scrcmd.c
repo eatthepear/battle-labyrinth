@@ -2182,16 +2182,7 @@ bool8 ScrCmd_bufferitemnameplural(struct ScriptContext *ctx)
 
     Script_RequestEffects(SCREFF_V1);
 
-    if (GetItemPocket(itemId) == POCKET_TM_HM)
-    {
-        StringCopy(gStringVar1, GetMoveName(ItemIdToBattleMoveId(itemId)));
-        CopyItemName(itemId, gStringVar2);
-        StringExpandPlaceholders(GetStringVar(stringVarIndex), COMPOUND_STRING("{STR_VAR_2} {STR_VAR_1}"));
-    }
-    else
-    {
-        CopyItemNameHandlePlural(itemId, GetStringVar(stringVarIndex), quantity);
-    }
+    CopyItemNameHandlePlural(itemId, GetStringVar(stringVarIndex), quantity);
     return FALSE;
 }
 
