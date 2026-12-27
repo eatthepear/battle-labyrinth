@@ -6054,6 +6054,13 @@ static void Cmd_givecaughtmon(void)
         if (gSelectedMonPartyId != PARTY_SLOT_CANCEL)
         {
             TryRevertPartyMonFormChange(gSelectedMonPartyId);
+            enum Item item = GetMonData(&gParties[B_TRAINER_PLAYER][gSelectedMonPartyId], MON_DATA_HELD_ITEM);
+            if (item != ITEM_NONE)
+            {
+                AddBagItem(item, 1);
+                item = ITEM_NONE;
+                SetMonData(&gParties[B_TRAINER_PLAYER][gSelectedMonPartyId], MON_DATA_HELD_ITEM, &item);
+            }
             // Mon chosen, try to put it in the PC
             if (CopyMonToPC(&gParties[B_TRAINER_PLAYER][gSelectedMonPartyId]) == MON_GIVEN_TO_PC)
             {
