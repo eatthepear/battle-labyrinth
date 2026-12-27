@@ -15,7 +15,8 @@ mapscripts Zone1A_MapScripts {
 
 script Zone1A_EventScript_GiveFWG {
 	lock
-	faceplayer
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
 	if (flag(FLAG_ZONE1A_RECEIVED_FWG)) {
 		msgbox(format("Uh… It looks like I'm actually almost out of Pokémon to give, so I can't give you anymore. Sorry!"))
 		release

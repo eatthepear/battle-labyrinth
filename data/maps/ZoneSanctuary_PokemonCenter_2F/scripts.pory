@@ -16,13 +16,13 @@ mapscripts ZoneSanctuary_PokemonCenter_2F_MapScripts {
 script ZoneSanctuary_PokemonCenter_2F_EventScript_Battleground {
 	lock
 	faceplayer
-	msgbox(format("Hello, would you like to enter the Battleground?"), MSGBOX_YESNO)
+	msgbox(format("Hello, would you like to enter the {COLOR GREEN}Battleground{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		release
 		end
 	}
 	if (checkitem(ITEM_CONTEST_PASS) == FALSE) {
-		msgbox(format("Sorry, you do not have a Battleground Pass, so you cannot enter the Battleground."))
+		msgbox(format("Sorry, you do not have a {COLOR GREEN}Battleground Pass{COLOR DARK_GRAY}, so you cannot enter the {COLOR GREEN}Battleground{COLOR DARK_GRAY}."))
 		release
 		end
 	}
@@ -105,13 +105,13 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_Battleground {
 script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
 	lock
 	faceplayer
-	msgbox(format("Hello, would you like to enter the Casino?"), MSGBOX_YESNO)
+	msgbox(format("Hello, would you like to enter the {COLOR GREEN}Casino{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		release
 		end
 	}
 	if (checkitem(ITEM_COIN_CASE) == FALSE) {
-		msgbox(format("Sorry, you do not have a Coin Case, so you cannot enter the Casino."))
+		msgbox(format("Sorry, you do not have a {COLOR GREEN}Coin Case{COLOR DARK_GRAY}, so you cannot enter the {COLOR GREEN}Casino{COLOR DARK_GRAY}."))
 		release
 		end
 	}
@@ -144,29 +144,36 @@ script ZoneSanctuary_PokemonCenter_2F_EventScript_Casino {
 script ZoneSanctuary_PokemonCenter_2F_EventScript_NameRater {
 	lock
 	faceplayer
+	setspeaker("Name Rater")
 	msgbox(ZoneSanctuary_PokemonCenter_2F_Text_PleasedToRateMonNickname, MSGBOX_YESNO)
     if (var(VAR_RESULT) == YES) {
+		setspeaker("Name Rater")
         msgbox(ZoneSanctuary_PokemonCenter_2F_Text_CritiqueWhichMonNickname)
         special(ChoosePartyMon)
         if (var(VAR_0x8004) != PARTY_SLOT_CANCEL) {
             specialvar(VAR_RESULT, ScriptGetPartyMonSpecies)
             if (var(VAR_RESULT) == SPECIES_EGG) {
+				setspeaker("Name Rater")
                 msgbox(ZoneSanctuary_PokemonCenter_2F_Text_ThatIsMerelyAnEgg)
                 release
                 end
             }
+			setspeaker("Name Rater")
             special(BufferMonNickname)
             msgbox(ZoneSanctuary_PokemonCenter_2F_Text_FineNameSuggestBetterOne, MSGBOX_YESNO)
             if (var(VAR_RESULT) == YES) {
+				setspeaker("Name Rater")
                 msgbox(ZoneSanctuary_PokemonCenter_2F_Text_WhatShallNewNameBe, MSGBOX_DEFAULT)
                 call(Common_EventScript_NameReceivedPartyMon)
                 special(BufferMonNickname)
+				setspeaker("Name Rater")
                 msgbox(ZoneSanctuary_PokemonCenter_2F_Text_MonShallBeKnownAsName, MSGBOX_DEFAULT)
                 release
                 end
             }
         }
     }
+	setspeaker("Name Rater")
 	msgbox(ZoneSanctuary_PokemonCenter_2F_Text_DoVisitAgain, MSGBOX_DEFAULT)
 	release
 	end
