@@ -17,7 +17,6 @@ script Zone7B_EventScript_BossBattle {
 		release
 		end
 	}
-	fadeoutbgm(1)
 	setspeaker("Melinda")
 	msgbox(format("I will show you how to behave in the prim and proper way!"), MSGBOX_DEFAULT)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)

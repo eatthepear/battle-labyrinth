@@ -250,7 +250,6 @@ script Zone15A_EventScript_Sophocles_TriggerBoss {
 	waitmoncry
 	msgbox(format("Ampharos looks like they're in a frenzied state!"))
 	closemessage
-	fadeoutbgm(1)
 	playmoncry(SPECIES_AMPHAROS, CRY_MODE_ENCOUNTER)
 	delay(40)
 	waitmoncry

@@ -1746,24 +1746,22 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_CHANGES_TECHNICAL_MACHINES] =
     {
         .header = COMPOUND_STRING("Technical Machines"),
-        .desc = COMPOUND_STRING("A Technical Machine (TM for short) teaches a\n"
+        .desc = COMPOUND_STRING("A {COLOR GREEN}Technical Machine{COLOR DARK_GRAY} ({COLOR GREEN}TM{COLOR DARK_GRAY} for short) teaches a\n"
                                 "a move to an eligible Pokémon!\n\n"
-                                "TMs can be used multiple times.\n"
-                                "A TM doesn't restore PP while you're in a\n"
+                                "{COLOR GREEN}TMs{COLOR DARK_GRAY} can be used multiple times.\n"
+                                "A {COLOR GREEN}TM{COLOR DARK_GRAY} doesn't restore {COLOR GREEN}PP{COLOR DARK_GRAY} while you're in a\n"
                                 "new {COLOR GREEN}Zone{COLOR DARK_GRAY}."),
     },
 
     [HELP_CHANGES_HIDDEN_MACHINES] =
     {
         .header = COMPOUND_STRING("Hidden Machines"),
-        .desc = COMPOUND_STRING("A Hidden Machine (HM for short) teaches a\n"
-                                "a move that can be used in the field!\n"
-                                "Unlike vanilla Pokémon games, HMs can be\n"
-                                "easily forgotten.\n"
-                                "In addition, HMs can be used even without\n"
-                                "any Pokémon in your party knowing the move.\n"
-                                "You just need to have the HM on hand, as\n"
-                                "well as the corresponding Gym Badge."),
+        .desc = COMPOUND_STRING("A {COLOR GREEN}Hidden Machine{COLOR DARK_GRAY} ({COLOR GREEN}HM{COLOR DARK_GRAY} for short) is like a {COLOR GREEN}TM{COLOR DARK_GRAY},\n"
+                                "but they also overcome overworld obstacles!\n\n"
+                                "{COLOR GREEN}HMs{COLOR DARK_GRAY} only require a corresponding {COLOR GREEN}Gym Badge{COLOR DARK_GRAY}\n"
+                                "to use outside battle. Your Pokémon don't\n"
+                                "even need to know the move!\n"
+                                "{COLOR GREEN}HMs{COLOR DARK_GRAY} can be easily forgotten."),
     },
 
     [HELP_SIGN_NOTES] =

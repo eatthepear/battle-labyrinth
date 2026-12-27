@@ -302,7 +302,6 @@ script Zone1A_EventScript_BossBattle {
 		closemessage
 		return
 	}
-	fadeoutbgm(1)
 	setspeaker("Cori")
 	msgbox(format("Aww, yeah!\nThis battle is gonna be awesome!"))
 	call(EventScript_HealPreBoss)

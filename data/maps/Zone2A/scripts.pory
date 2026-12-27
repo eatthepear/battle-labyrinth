@@ -116,12 +116,11 @@ script Zone2A_EventScript_TriggerBlue {
 	trainerbattle_no_intro(TRAINER_PBL_BLUE_BOSS_2, format("Awww! You just lucked out!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	setspeaker("Blue")
-	msgbox(format("So that's what defeat tastes like…\pWell, I'm never losing to anyone again!\pEspecially not you, {COLOR BLUE}{PLAYER}{COLOR DARK_GRAY}!\pLook, you look like you need a bit of help, so take this HM.\pIt can break small boulders, though you'll need the {COLOR GREEN}Cliff Badge{COLOR DARK_GRAY} to use it outside of battle."))
+	msgbox(format("So that's what defeat tastes like…\pWell, I'm never losing to anyone again!\pEspecially not you, {COLOR BLUE}{PLAYER}{COLOR DARK_GRAY}!\pLook, you look like you need a bit of help, so take this {COLOR GREEN}Hidden Machine{COLOR DARK_GRAY}.\pIt can break small boulders, though you'll need the {COLOR GREEN}Cliff Badge{COLOR DARK_GRAY} to use it outside of battle."))
 	setspeaker(SP_NAME_NONE)
 	giveitem(ITEM_HM_ROCK_SMASH)
-	helpwindow(HELP_CHANGES_HIDDEN_MACHINES)
 	setspeaker("Blue")
-	msgbox(format("I'm gonna hone my skills so I can take on a Gym Leader.\pThe next time we battle, I'm sure I'll beat you then!\pSmell ya later!"))
+	msgbox(format("I'm gonna hone my skills so I can take on a {COLOR GREEN}Gym Leader{COLOR DARK_GRAY}.\pThe next time we battle, I'm sure I'll beat you then!\pSmell ya later!"))
 	closemessage
 	playbgm(MUS_RG_RIVAL_EXIT, FALSE)
 	applymovement(LOCALID_BLUE_2A, Common_Movement_WalkDown5)
@@ -130,6 +129,7 @@ script Zone2A_EventScript_TriggerBlue {
 	removeobject(LOCALID_BLUE_2A)
 	setvar(VAR_ZONE_2_STATE, 2)
 	fadedefaultbgm
+	helpwindow(HELP_CHANGES_HIDDEN_MACHINES)
 	releaseall
 	end
 }
@@ -160,7 +160,6 @@ script Zone2A_EventScript_Shaun {
 		end
 	}
 	closemessage
-	fadeoutbgm(1)
 	setspeaker("Shaun")
 	msgbox(format("All right then, let's battle!"))
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
@@ -467,7 +466,7 @@ script Zone2A_EventScript_TMBugBite {
 
 script Zone2A_EventScript_Polly {
 	trainerbattle_single(TRAINER_PBL_POLLY, format("Our friend {COLOR BLUE}Shaun{COLOR DARK_GRAY} is our leader!\pYou'll have to defeat me to get to him!"), format("Defeated!"))
-	msgbox(format("Shaun likes to use Pokémon that enjoy Oran Berries."), MSGBOX_AUTOCLOSE)
+	msgbox(format("{COLOR BLUE}Shaun{COLOR DARK_GRAY} likes to use Pokémon that enjoy {COLOR GREEN}Oran Berries{COLOR DARK_GRAY}."), MSGBOX_AUTOCLOSE)
 	end
 }
 

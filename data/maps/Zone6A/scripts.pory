@@ -71,7 +71,6 @@ script Zone6A_EventScript_BossBattle {
 		release
 		end
 	}
-	fadeoutbgm(1)
 	setspeaker("Mina")
 	msgbox(format("Who do you think you are?"))
 	call(EventScript_HealPreBoss)
