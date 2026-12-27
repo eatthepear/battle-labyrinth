@@ -5787,6 +5787,54 @@ Double Battle: No
 Chansey
 Level: 47
 
+=== TRAINER_PBL_HORUS_OPTIONAL_24 ===
+Name: Horus
+Class: Cooltrainer
+Pic: Ace Trainer M
+Music: Cool
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: Yes
+
+Weezing-Galar @ Shuca Berry
+Ability: Neutralizing Gas
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Calm Nature
+- Strange Steam
+- Sludge Bomb
+- Heat Wave
+- Pain Split
+
+Slaking @ Chople Berry
+Ability: Truant
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Double Edge
+- Knock Off
+- High Horsepower
+- Low Kick
+
+Toedscruel @ Yache Berry
+Ability: Mycelium Might
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Spore
+- Giga Drain
+- Earth Power
+- Dazzling Gleam
+
+Grafaiai @ Focus Sash
+Ability: Prankster
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Doodle
+- Poison Jab
+- Facade
+- Knock Off
+
 === TRAINER_PBL_BLUE_BOSS_24 ===
 Name: Blue
 Class: Rival

@@ -142,6 +142,38 @@ script Zone24A_EventScript_Doctor {
 	end
 }
 
+script Zone24A_EventScript_Horus {
+	lock
+	applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+	waitmovement(0)
+	if (defeated(TRAINER_PBL_HORUS_OPTIONAL_24)) {
+		call(Zone24A_EventScript_Horus_End)
+	}
+	setspeaker("Horus")
+	msgbox(format("Greetings! Would you like to participate in a {COLOR GREEN}Double Battle{COLOR DARK_GRAY} against me? My strategy involves suppressing the Abilities of Pokémon!"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == NO) {
+		msgbox(format("That's alright! I'll find someone else to test my strategy on!"))
+		release
+		end
+	}
+	msgbox(format("With your Pokémon's abilities useless, and mine no longer restricting mine, my victory is guaranteed!"))
+	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	trainerbattle_no_intro(TRAINER_PBL_HORUS_OPTIONAL_24, format("Well done!"))
+	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setspeaker("Horus")
+	msgbox(format("You beat my strategy, fair and square! Take this as your reward!"))
+	setspeaker(SP_NAME_NONE)
+	giveitem(ITEM_ABILITY_SHIELD)
+	call(Zone24A_EventScript_Horus_End)
+}
+
+script Zone24A_EventScript_Horus_End {
+	setspeaker("Horus")
+	msgbox(format("An {COLOR GREEN}Ability Shield{COLOR DARK_GRAY} protects your Pokémon's Ability from being negated, even against other Abilities like {COLOR GREEN}Mold Breaker{COLOR DARK_GRAY}!"))
+	release
+	end
+}
+
 script Zone24A_EventScript_Douglas {
 	trainerbattle_single(TRAINER_PBL_DOUGLAS, format("You can hear my music echo throughout this canyon!\pEcho! Echo! Echo!"), format("You can hear this sad song of defeat echo!"))
 	msgbox(format("This song of mine, reverberating for all to hear… What a tragic story!"), MSGBOX_AUTOCLOSE)
