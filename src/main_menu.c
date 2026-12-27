@@ -410,9 +410,9 @@ static const struct WindowTemplate sNewGameBirchSpeechTextWindows[] =
     {
         .bg = 0,
         .tilemapLeft = 3,
-        .tilemapTop = 3,
+        .tilemapTop = 5,
         .width = 6,
-        .height = 8,
+        .height = 4,
         .paletteNum = 15,
         .baseBlock = 0x6D
     },
