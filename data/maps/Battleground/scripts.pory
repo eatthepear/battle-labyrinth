@@ -160,35 +160,35 @@ script Battleground_EventScript_Jasmine {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 3) {
         setspeaker("Jasmine")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("Oh, hello, {PLAYER}. Um…\pIf you're looking to battle, would you be able to give me a bit more time?\pMy {COLOR GREEN}Ampharos{COLOR DARK_GRAY} is still recovering from getting sick…\pMaybe talk to {COLOR BLUE}Tate and Liza{COLOR DARK_GRAY} first…"))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 3) {
         setspeaker("Jasmine")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("True to your reputation, you defeated me…"))
         release
         end
     }
 	setspeaker("Jasmine")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("Hello {PLAYER}… How are you?\pMy {COLOR GREEN}Ampharos{COLOR DARK_GRAY} was sick, but she's gotten gotten much better.\pI've also been able to take some time to myself.\pSo, what do you think? Would you like to battle me again?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("I see…"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("Are you prepared for this battle? We'll see!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_JASMINE_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_JASMINE_BOSS_REMATCH, format("You beat me again…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Jasmine")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("You've come a long way since we last battled…\pUm… I have this gift for your Pokémon…"))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_ASSAULT_VEST)
     }
 	setspeaker("Jasmine")
-	msgbox(format("I LOST!"))
+	msgbox(format("The blend of your kindness and your Pokémon's strength brought this victory to you.\pUm… Keep on doing your best… with your Pokémon."))
 	setvar(VAR_BATTLEGROUND_STATE, 4)
 	release
 	end
@@ -199,35 +199,35 @@ script Battleground_EventScript_Sophocles {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 4) {
         setspeaker("Sophocles")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("I came to keep my word about us having a battle next time, as I said after you helped rescue my Pokémon.\pI need a little more time to get my Pokémon pumped up, so maybe you could talk with {COLOR BLUE}Jasmine{COLOR DARK_GRAY} first?"))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 4) {
         setspeaker("Sophocles")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("You're great, {PLAYER}!\pYou understand Pokémon so well and know so much about Pokémon battles."))
         release
         end
     }
 	setspeaker("Sophocles")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("I came to keep my word about us having a battle next time, as I said after you helped rescue my Pokémon.\pSo, did you want to battle with me?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("I'll wait until later, then!"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("You've come a long way… It's time for me to get serious!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_SOPHOCLES_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_SOPHOCLES_BOSS_REMATCH, format("I couldn't get it done… Don't worry about it, my precious Pokémon…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Sophocles")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("This is for you. You helped me out a lot…"))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_CHOICE_SPECS)
     }
 	setspeaker("Sophocles")
-	msgbox(format("I LOST!"))
+	msgbox(format("That was amazing, {PLAYER}!\pYou know about Pokémon almost as much as my big brother!"))
 	setvar(VAR_BATTLEGROUND_STATE, 5)
 	release
 	end
@@ -238,35 +238,35 @@ script Battleground_EventScript_Larry {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 5) {
         setspeaker("Larry")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("Hello there… It's me, {COLOR BLUE}Larry{COLOR DARK_GRAY}.\pAt my Gym, I use Normal-type Pokémon, since I feel they have a lot in common with me.\pBut, well, the boss told me to use a different type here.\pI'm still trying to find the right team. Maybe you could battle with {COLOR BLUE}Sophocles{COLOR DARK_GRAY} to pass the time?"))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 5) {
         setspeaker("Larry")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("You're a bit too much for an average joe like me to handle…"))
         release
         end
     }
 	setspeaker("Larry")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("You already faced me during the Gym challenge, so…\pI doubt this will leave much of an impression on you.\pIn any case, let's get started, shall we?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("Ah. My mistake, I suppose. Apologies."))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("I'm technically off the clock now, but… fine.\pLet's have a battle."))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_LARRY_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_LARRY_BOSS_REMATCH, format("Well, I've had my fill…"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Larry")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("Here, I'll give you a reward, so… think we can call it a day?"))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_CHOICE_BAND)
     }
 	setspeaker("Larry")
-	msgbox(format("I LOST!"))
+	msgbox(format("Impressive skills…\pYou just keep getting stronger, don't you?"))
 	setvar(VAR_BATTLEGROUND_STATE, 6)
 	release
 	end

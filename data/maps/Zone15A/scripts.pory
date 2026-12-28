@@ -316,7 +316,7 @@ script Zone15A_EventScript_Sophocles_TriggerBoss {
 	giveitem(ITEM_TM_VOLT_SWITCH)
 	giveitem(ITEM_TM_THUNDER_WAVE)
 	setspeaker("Sophocles")
-	msgbox(format("Thanks again for the help!\pI'm going to take my leave now, it's cold here!"))
+	msgbox(format("Thanks again for the help!\pI'm going to take my leave now, it's cold here!\pIf we meet again, let's battle, yeah?"))
 	fadescreenswapbuffers(FADE_TO_BLACK)
 	removeobject(LOCALID_SOPHOCLES_3)
 	setflag(FLAG_BEAT_BOSS_15)
