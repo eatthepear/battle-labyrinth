@@ -1169,3 +1169,4 @@ const u8 gText_MapZone32[] = _("Zone 32: Victory Cavern");
 const u8 gText_MapZone33[] = _("Zone 33: Virtual Space");
 const u8 gText_MapZone34[] = _("Zone 34: RR Castle");
 const u8 gText_MapZone35[] = _("Zone 35: Pokémon League");
+const u8 gText_MapBattleground[] = _("Battleground");

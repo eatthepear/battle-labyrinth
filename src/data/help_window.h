@@ -1586,6 +1586,106 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR GREEN}Secret Final Boss{COLOR DARK_GRAY}"),
     },
 
+    [HELP_NOTEBOOK_BATTLEGROUND_GRANT] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Grant"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Grant{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Bastiodon{COLOR DARK_GRAY}, {COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Rampardos{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Carracosta{COLOR DARK_GRAY}, {COLOR GREEN}Aurorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega Aerodactyl{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Sandstorm{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Grant{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_TATE_AND_LIZA] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Tate & Liza"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Lunatone{COLOR DARK_GRAY}, {COLOR GREEN}Grumpig{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chimecho{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_JASMINE] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Jasmine"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Ferrothorn{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Tinkaton{COLOR DARK_GRAY}, {COLOR GREEN}Empoleon{COLOR DARK_GRAY}, {COLOR GREEN}Mega Ampharos{COLOR DARK_GRAY}\n\n"
+                                // "Condition: {COLOR GREEN}Permanent Trick Room{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Jasmine{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_SOPHOCLES] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Sophocles"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Sophocles{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pincurchin{COLOR DARK_GRAY}, {COLOR GREEN}Electrode-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Vikavolt{COLOR DARK_GRAY}, {COLOR GREEN}Mega Raichu X{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Electric Terrain{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Sophocles{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_LARRY] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Larry"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Larry{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Noivern{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Braviary-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Swellow{COLOR DARK_GRAY}, {COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Strong Winds{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Larry{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_CILAN] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Cilan"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Cradily{COLOR DARK_GRAY}, {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Serperior{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Rainbow{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Cilan{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_CRESS] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Cress"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Ludicolo{COLOR DARK_GRAY}, {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mantine{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Sea of Fire{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Cress{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_CHILI] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Chili"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain{COLOR DARK_GRAY}, {COLOR GREEN}Cinderace{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Ceruledge{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Swamp{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Chili{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_MAYLENE] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Maylene"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Pangoro{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Tailwind{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
+    },
+
+    [HELP_NOTEBOOK_BATTLEGROUND_RAIHAN] =
+    {
+        .header = COMPOUND_STRING("Battleground Boss: Raihan"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
+                                // "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
+    },
+
     [HELP_CHANGES_EVOLUTIONS] =
     {
         .header = COMPOUND_STRING("Pokémon Changes: Evolution"),

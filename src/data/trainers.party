@@ -12519,7 +12519,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Tyrantrum
+Bastiodon @ Covert Cloak
+Ability: Sturdy
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Careful Nature
+- Stealth Rock
+- Metal Burst
+- Body Press
+- Foul Play
+
+Tyrantrum @ Lum Berry
+Ability: Rock Head
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Head Smash
+- Scale Shot
+- Close Combat
+- Dragon Dance
+
+Rampardos @ Life Orb
+Ability: Sheer Force
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Rock Slide
+- Fire Punch
+- Zen Headbutt
+- Thunder Punch
+
+Carracosta @ White Herb
+Ability: Solid Rock
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Lonely Nature
+- Rock Slide
+- Aqua Jet
+- Ice Beam
+- Shell Smash
+
+Aurorus @ Power Herb
+Ability: Refrigerate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Hyper Voice
+- Meteor Beam
+- Earth Power
+- Rock Polish
+
+Aerodactyl @ Aerodactylite
+Ability: Refrigerate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Stone Edge
+- Dual Wingbeat
+- Earthquake
+- Roost
 
 === TRAINER_PBL_TATE_AND_LIZA_BOSS_REMATCH ===
 Name: Tate & Liza
@@ -12531,9 +12589,65 @@ Double Battle: Yes
 Mugshot: Purple
 Difficulty: Normal
 
-Lunatone
+Xatu @ Light Clay
+Ability: Magic Bounce
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Light Screen
+- Reflect
+- Air Slash
+- Dazzling Gleam
 
-Solrock
+Claydol @ Light Clay
+Ability: Levitate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Relaxed Nature
+- Light Screen
+- Reflect
+- Psychic
+- Earthquake
+
+Solrock @ Colbur Berry
+Ability: Levitate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Impish Nature
+- Flare Blitz
+- Rock Slide
+- Zen Headbutt
+- Earthquake
+
+Lunatone @ Power Herb
+Ability: Levitate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Meteor Beam
+- Psyshock
+- Earth Power
+- Moonblast
+
+Grumpig @ Life Orb
+Ability: Thick Fat
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+- Psychic
+- Dazzling Gleam
+- Energy Ball
+- Icy Wind
+
+Chimecho @ Chimechite
+Ability: Levitate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Psyshock
+- Flash Cannon
+- Dazzling Gleam
+- Shadow Ball
 
 === TRAINER_PBL_JASMINE_BOSS_REMATCH ===
 Name: Jasmine
@@ -12545,7 +12659,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Steelix
+Steelix @ Mental Herb
+Ability: Sturdy
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Brave Nature
+- Stealth Rock
+- Heavy Slam
+- Earthquake
+- Toxic
+
+Copperajah @ Air Balloon
+Ability: Heavy Metal
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Brave Nature
+- Heavy Slam
+- Power Whip
+- Stone Edge
+- Heat Crash
+
+Ferrothorn @ Occa Berry
+Ability: Iron Barbs
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Relaxed Nature
+- Power Whip
+- Body Press
+- Spikes
+- Thunder Wave
+
+Tinkaton @ Air Balloon
+Ability: Pickpocket
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Careful Nature
+- Gigaton Hammer
+- Play Rough
+- Knock Off
+- Thunder Wave
+
+Empoleon @ Shuca Berry
+Ability: Competitive
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Quiet Nature
+- Surf
+- Ice Beam
+- Grass Knot
+- Flash Cannon
+
+Ampharos @ Ampharosite
+Ability: Static
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Quiet Nature
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Volt Switch
 
 === TRAINER_PBL_SOPHOCLES_BOSS_REMATCH ===
 Name: Sophocles
@@ -12557,7 +12729,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Raichu
+Pincurchin @ Terrain Extender
+Ability: Electric Surge
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Relaxed Nature
+- Discharge
+- Scald
+- Poison Jab
+- Spikes
+
+Electrode-Hisui @ Life Orb
+Ability: Aftermath
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Volt Switch
+- Rising Voltage
+- Leaf Storm
+- Foul Play
+
+Electivire @ Expert Belt
+Ability: Motor Drive
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Rising Voltage
+- Flamethrower
+- Earthquake
+- Ice Punch
+
+Togedemaru @ Rocky Helmet
+Ability: Iron Barbs
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Zing Zap
+- Iron Head
+- U-Turn
+- Electric Terrain
+
+Vikavolt @ Occa Berry
+Ability: Levitate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Rising Voltage
+- Bug Buzz
+- Energy Ball
+- Sticky Web
+
+Raichu @ Raichunite X
+Ability: Static
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Volt Tackle
+- Play Rough
+- Drain Punch
+- Volt Switch
 
 === TRAINER_PBL_LARRY_BOSS_REMATCH ===
 Name: Larry
@@ -12569,7 +12799,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Staraptor
+Noctowl @ Zoom Lens
+Ability: Tinted Lens
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Hurricane
+- Heat Wave
+- Hyper Voice
+- Hypnosis
+
+Oricorio-Pom-Pom @ Leftovers
+Ability: Dancer
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Quiver Dance
+- Revelation Dance
+- Air Slash
+- Roost
+
+Noivern @ White Herb
+Ability: Infiltrator
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Draco Meteor
+- Flamethrower
+- U-Turn
+- Focus Blast
+
+Braviary-Hisui @ Life Orb
+Ability: Tinted Lens
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Esper Wing
+- Hurricane
+- Heat Wave
+- Vacuum Wave
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Facade
+- Brave Bird
+- Quick Attack
+- Protect
+
+Staraptor @ Staraptite
+Ability: Intimidate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- Brave Bird
+- Blaze Kick
+- Roost
 
 === TRAINER_PBL_CILAN_BOSS_REMATCH ===
 Name: Cilan
@@ -12581,7 +12869,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Simisage
+Simisage @ Focus Sash
+Ability: Overgrow
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Leaf Storm
+- Rock Slide
+- Superpower
+- Gunk Shot
+
+Cradily @ Leftovers
+Ability: Storm Drain
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Careful Nature
+- Rock Blast
+- Stealth Rock
+- Recover
+- Toxic
+
+Rillaboom @ Life Orb
+Ability: Grassy Surge
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Grassy Glide
+- Knock Off
+- High Horsepower
+- Swords Dance
+
+Arboliva @ Assault Vest
+Ability: Seed Sower
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Giga Drain
+- Hyper Voice
+- Earth Power
+- Alluring Voice
+
+Serperior @ Leftovers
+Ability: Contrary
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Leaf Storm
+- Giga Drain
+- Dragon Pulse
+- Glare
+
+Sceptile @ Sceptilite
+Ability: Overgrow
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Hasty Nature
+- Leaf Storm
+- Rock Slide
+- Dragon Pulse
+- Focus Blast
 
 === TRAINER_PBL_CRESS_BOSS_REMATCH ===
 Name: Cress
@@ -12593,7 +12939,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Simipour
+Simipour @ Focus Sash
+Ability: Torrent
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Hasty Nature
+- Hydro Pump
+- Ice Beam
+- Knock Off
+- Superpower
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Surf
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Samurott-Hisui @ Black Glasses
+Ability: Sharpness
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Ceaseless Edge
+- Sucker Punch
+- Razor Shell
+- Sacred Sword
+
+Mantine @ Damp Rock
+Ability: Swift Swim
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Hydro Pump
+- Hurricane
+- Ice Beam
+- Rain Dance
+
+Quaquaval @ Assault Vest
+Ability: Moxie
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Close Combat
+- Aqua Step
+- Knock Off
+- Triple Axel
+
+Swampert @ Swampertite
+Ability: Torrent
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Waterfall
+- Earthquake
+- Ice Punch
+- Superpower
 
 === TRAINER_PBL_CHILI_BOSS_REMATCH ===
 Name: Chili
@@ -12605,7 +13009,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Simisear
+Simisear @ Focus Sash
+Ability: Blaze
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Rash Nature
+- Fire Blast
+- Grass Knot
+- Superpower
+- Rock Slide
+
+Scovillain @ Heat Rock
+Ability: Chlorophyll
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Solar Beam
+- Flamethrower
+- Giga Drain
+- Sunny Day
+
+Cinderace @ Assault Vest
+Ability: Libero
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Pyro Ball
+- U-Turn
+- High Jump Kick
+- Gunk Shot
+
+Ceruledge @ Life Orb
+Ability: Weak Armor
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Bitter Blade
+- Shadow Sneak
+- Close Combat
+- Swords Dance
+
+Typhlosion @ Air Balloon
+Ability: Flash Fire
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Eruption
+- Focus Blast
+- Scorching Sands
+- Flamethrower
+
+Blaziken @ Blazikenite
+Ability: Speed Boost
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Flare Blitz
+- Close Combat
+- Stone Edge
+- Swords Dance
 
 === TRAINER_PBL_MAYLENE_BOSS_REMATCH ===
 Name: Maylene
@@ -12617,7 +13079,65 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Medicham
+Medicham @ Life Orb
+Ability: Pure Power
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Close Combat
+- Zen Headbutt
+- Ice Punch
+- Bullet Punch
+
+Pangoro @ Choice Band
+Ability: Scrappy
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Close Combat
+- Knock Off
+- Iron Head
+- Darkest Lariat
+
+Lilligant-Hisui @ Wide Lens
+Ability: Hustle
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Leaf Blade
+- Close Combat
+- Ice Spinner
+- Victory Dance
+
+Infernape @ Focus Sash
+Ability: Blaze
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Overheat
+- Close Combat
+- Stone Edge
+- Knock Off
+
+Annihilape @ Leftovers
+Ability: Defiant
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Careful Nature
+- Rage Fist
+- Drain Punch
+- Bulk Up
+- Taunt
+
+Lucario @ Lucarionite
+Ability: Inner Focus
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- Meteor Mash
+- Ice Punch
+- Earthquake
 
 === TRAINER_PBL_RAIHAN_BOSS_REMATCH ===
 Name: Raihan
@@ -12629,9 +13149,65 @@ Double Battle: Yes
 Mugshot: Purple
 Difficulty: Normal
 
-Archaludon
+Torkoal @ Heat Rock
+Ability: Drought
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Quiet Nature
+- Heat Wave
+- Solar Beam
+- Earth Power
+- Weather Ball
 
-Helioptile
+Archaludon @ Assault Vest
+Ability: Stamina
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Dragon Pulse
+- Flash Cannon
+- Thunderbolt
+- Body Press
+
+Venusaur @ Focus Sash
+Ability: Chlorophyll
+Level: 1
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Solar Beam
+- Sludge Bomb
+- Earth Power
+- Growth
+
+Heliolisk @ Life Orb
+Ability: Solar Power
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Hyper Voice
+- Thunderbolt
+- Weather Ball
+- Solar Beam
+
+Kommo-O @ Clear Amulet
+Ability: Overcoat
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Drain Punch
+- Dragon Claw
+- Fire Punch
+- Iron Head
+
+Charizard @ Charizardite-Y
+Ability: Blaze
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Heat Wave
+- Solar Beam
+- Weather Ball
+- Focus Blast
 
 === TRAINER_POOL_ZONE_1 ===
 Name: Trainer Pool
