@@ -3863,7 +3863,8 @@ bool32 ShouldTryToFlinch(enum BattlerId battlerAtk, enum BattlerId battlerDef, e
     else if ((atkAbility == ABILITY_SERENE_GRACE
       || gBattleMons[battlerDef].status1 & STATUS1_PARALYSIS
       || gBattleMons[battlerDef].volatiles.infatuation
-      || gBattleMons[battlerDef].volatiles.confusionTimer > 0)
+      || gBattleMons[battlerDef].volatiles.confusionTimer > 0
+      || gSideTimers[GetBattlerSide(battlerAtk)].rainbowTimer > 0)
       || ((AI_IsFaster(battlerAtk, battlerDef, move, predictedMove, CONSIDER_PRIORITY)) && CanTargetFaintAi(battlerDef, battlerAtk)))
     {
         return TRUE;   // good idea to flinch
