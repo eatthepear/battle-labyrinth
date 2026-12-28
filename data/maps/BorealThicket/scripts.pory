@@ -16,7 +16,7 @@ mapscripts BorealThicket_MapScripts {
 script BorealThicket_EventScript_BirdKeeperFlyingTaxi {
     lock
     faceplayer
-    msgbox(format("Flying Taxi at your service! Express flight to Breezy Meadow! All aboard?"), MSGBOX_YESNO)
+    msgbox(format("{COLOR GREEN}Flying Taxi{COLOR DARK_GRAY} at your service! Express flight to {COLOR GREEN}Breezy Meadow{COLOR DARK_GRAY}! All aboard?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Alrighty, we'll be here, awaiting our next passenger!"))
         release
@@ -24,7 +24,7 @@ script BorealThicket_EventScript_BirdKeeperFlyingTaxi {
     }
     applymovement(LOCALID_BIRD_KEEPER_BOREAL_THICKET, Common_Movement_FaceRight)
     waitmovement(0)
-    msgbox(format("Delibird! Use Fly!"))
+    msgbox(format("{COLOR GREEN}Delibird{COLOR DARK_GRAY}! Use {COLOR GREEN}Fly{COLOR DARK_GRAY}!"))
 	setspeaker("Delibird")
 	playmoncry(SPECIES_DELIBIRD, CRY_MODE_NORMAL)
 	msgbox(format("Deliii!"))
@@ -41,21 +41,21 @@ script BorealThicket_EventScript_Trade {
 		release
 		end
 	}
-	ingame_trade(INGAME_TRADE_SNOM_PBL, format("Excuse me, I'm looking to add some holiday cheer to my team.\pIf you have a {STR_VAR_1}, I'll trade you this {STR_VAR_2}."), BorealThicket_EventScript_DeclineTrade, BorealThicket_EventScript_NotRequestedMon, BorealThicket_Text_BeGood)
+	ingame_trade(INGAME_TRADE_SNOM_PBL, format("Excuse me, I'm looking to add some holiday cheer to my team.\pIf you have a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}, I'll trade you this {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}."), BorealThicket_EventScript_DeclineTrade, BorealThicket_EventScript_NotRequestedMon, BorealThicket_Text_BeGood)
 	setflag(FLAG_BOREAL_THICKET_TRADE)
 	release
 	end
 }
 
 script BorealThicket_EventScript_DeclineTrade {
-	msgbox(format("I tried trading with the Flying Taxi man, but he said his Delibird is the only way to return to Breezy Meadow."))
+	msgbox(format("I tried trading with the {COLOR GREEN}Flying Taxi{COLOR DARK_GRAY} man, but he said his {COLOR GREEN}Delibird{COLOR DARK_GRAY} is the only way to return to {COLOR GREEN}Breezy Meadow{COLOR DARK_GRAY}."))
 	release
 	end
 }
 
 script BorealThicket_EventScript_NotRequestedMon {
 	bufferspeciesname(STR_VAR_1, VAR_0x8009)
-	msgbox(format("That Pokémon isn't right… I want a {STR_VAR_1}…"), MSGBOX_DEFAULT)
+	msgbox(format("That Pokémon isn't right… I want a {COLOR GREEN}{STR_VAR_1}{COLOR DARK_GRAY}…"), MSGBOX_DEFAULT)
 	release
 	end
 }

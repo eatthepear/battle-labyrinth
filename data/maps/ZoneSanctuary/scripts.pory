@@ -81,7 +81,7 @@ script EventScript_NextZone {
 			case 25:
 			case 30:
 				setspeaker(SP_NAME_COLRESS)
-				msgbox(format("You still have items to purchase at the Farmer's Stand, which is about to restock. Proceed anyways?"), MSGBOX_YESNO)
+				msgbox(format("You still have items to purchase at the {COLOR GREEN}Farmer's Stand{COLOR DARK_GRAY}, which is about to restock. Proceed anyways?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == NO) {
 					return
 				}

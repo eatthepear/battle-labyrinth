@@ -3,7 +3,7 @@ mapscripts ZoneSanctuary_BreezyMeadow_MapScripts {}
 script ZoneSanctuary_EventScript_BreezyMeadow_BirdKeeperFlyingTaxi {
     lock
     faceplayer
-    msgbox(format("Flying Taxi at your service! Express flight to Boreal Grove! All aboard?"), MSGBOX_YESNO)
+    msgbox(format("{COLOR GREEN}Flying Taxi{COLOR DARK_GRAY} at your service! Express flight to {COLOR GREEN}Boreal Grove{COLOR DARK_GRAY}! All aboard?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Alrighty, we'll be here, awaiting our next passenger!"))
         release
@@ -11,7 +11,7 @@ script ZoneSanctuary_EventScript_BreezyMeadow_BirdKeeperFlyingTaxi {
     }
     applymovement(LOCALID_BIRD_KEEPER_BREEZY_MEADOW, Common_Movement_FaceRight)
     waitmovement(0)
-    msgbox(format("Delibird! Use Fly!"))
+    msgbox(format("{COLOR GREEN}Delibird{COLOR DARK_GRAY}! Use {COLOR GREEN}Fly{COLOR DARK_GRAY}!"))
 	setspeaker("Delibird")
 	playmoncry(SPECIES_DELIBIRD, CRY_MODE_NORMAL)
 	msgbox(format("Deliii!"))

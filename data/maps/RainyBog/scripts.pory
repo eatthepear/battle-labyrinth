@@ -23,7 +23,7 @@ script RainyBog_EventScript_Grotto {
 script RainyBog_EventScript_BirdKeeperFlyingTaxi {
     lock
     faceplayer
-    msgbox(format("Flying Taxi at your service! Express flight to Peaceful Grove! All aboard?"), MSGBOX_YESNO)
+    msgbox(format("{COLOR GREEN}Flying Taxi{COLOR DARK_GRAY} at your service! Express flight to {COLOR GREEN}Peaceful Grove{COLOR DARK_GRAY}! All aboard?"), MSGBOX_YESNO)
     if (var(VAR_RESULT) == NO) {
         msgbox(format("Alrighty, we'll be here, awaiting our next passenger!"))
         release
@@ -31,7 +31,7 @@ script RainyBog_EventScript_BirdKeeperFlyingTaxi {
     }
     applymovement(LOCALID_BIRD_KEEPER_RAINY_BOG, Common_Movement_FaceRight)
     waitmovement(0)
-    msgbox(format("Rufflet! Use Fly!"))
+    msgbox(format("{COLOR GREEN}Rufflet{COLOR DARK_GRAY}! Use {COLOR GREEN}Fly{COLOR DARK_GRAY}!"))
 	setspeaker("Rufflet")
 	playmoncry(SPECIES_RUFFLET, CRY_MODE_NORMAL)
 	msgbox(format("Flet!"))
