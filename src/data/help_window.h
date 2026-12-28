@@ -1940,14 +1940,15 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Some Pokémon have minor adjustments to\n"
                                 "their evolution methods from standard\n"
                                 "Pokémon games.\n\n"
-                                "Consult the {COLOR GREEN}Notes{COLOR DARK_GRAY} for these changes."),
+                                "Consult the {COLOR GREEN}Notes{COLOR DARK_GRAY} for these changes,\n"
+                                "or check the {COLOR GREEN}Pokédex{COLOR DARK_GRAY}."),
     },
 
     [HELP_SIGN_POKEDEX_INFO] =
     {
         .header = COMPOUND_STRING("Pokedex Info"),
         .desc = COMPOUND_STRING("You can see detailed information about a\n"
-                                "Pokémon species in its Pokédex entry, such\n"
+                                "Pokémon species in its {COLOR GREEN}Pokédex{COLOR DARK_GRAY} entry, such\n"
                                 "such as its moveset or how to evolve it.\n\n"
                                 "Any changes from vanilla can be found in\n"
                                 "the {COLOR GREEN}Notes{COLOR DARK_GRAY}."),
@@ -1964,11 +1965,11 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_BAG_TIPS] =
     {
         .header = COMPOUND_STRING("Bag Tips"),
-        .desc = COMPOUND_STRING("You can sort items in the Bag using {START_BUTTON}.\n\n"
-                                "You can register Key Items from the Bag for\n"
+        .desc = COMPOUND_STRING("You can sort items in the {COLOR GREEN}Bag{COLOR DARK_GRAY} using {START_BUTTON}.\n\n"
+                                "You can register {COLOR GREEN}Key Items{COLOR DARK_GRAY} from the {COLOR GREEN}Bag{COLOR DARK_GRAY} for\n"
                                 "easy use. Once an item is registered,\n"
                                 "press {SELECT_BUTTON} to use it!\n"
-                                "You can register multiple Key Items at a time."),
+                                "You can register multiple {COLOR GREEN}Key Items{COLOR DARK_GRAY} at a time."),
     },
 
     [HELP_SIGN_BATTLE_CHANGES] =
@@ -2002,16 +2003,16 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_GAUNTLET] =
     {
         .header = COMPOUND_STRING("Gauntlets"),
-        .desc = COMPOUND_STRING("Not all Zones have a single boss.\n\n"
-                                "Some Zones have gauntlets, where you must\n"
+        .desc = COMPOUND_STRING("Not all {COLOR GREEN}Zones{COLOR DARK_GRAY} have a single boss.\n\n"
+                                "Some {COLOR GREEN}Zones{COLOR DARK_GRAY} have gauntlets, where you must\n"
                                 "win multiple battles in a row."),
     },
 
     [HELP_SIGN_SANCTUARY_AREAS] =
     {
         .header = COMPOUND_STRING("Sanctuary Areas"),
-        .desc = COMPOUND_STRING("The Sanctuary has a few connected areas\n"
-                                "that are unlocked with new HMs."),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} has a few connected areas\n"
+                                "that are unlocked with new items."),
     },
 
     [HELP_SIGN_RESTORE_HELD_ITEMS] =
@@ -2027,25 +2028,25 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_ESCAPE_ROPE] =
     {
         .header = COMPOUND_STRING("Escape Rope"),
-        .desc = COMPOUND_STRING("An Escape Rope can be used to leave a cave\n"
+        .desc = COMPOUND_STRING("An {COLOR GREEN}Escape Rope{COLOR DARK_GRAY} can be used to leave a cave\n"
                                 "that you've entered.\n"
-                                "While in a past Zone, you can use it\n"
-                                "anywhere to get back to the Sanctuary."),
+                                "While in a past {COLOR GREEN}Zone{COLOR DARK_GRAY}, you can use it\n"
+                                "anywhere to get back to the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}."),
     },
 
     [HELP_SIGN_CASINO] =
     {
         .header = COMPOUND_STRING("Casino"),
-        .desc = COMPOUND_STRING("The Coin Case allows you to enter the Casino\n"
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Coin Case{COLOR DARK_GRAY} allows you to enter the {COLOR GREEN}Casino{COLOR DARK_GRAY}\n"
                                 "from the second floor of the Pokémon Center.\n\n"
-                                "The Casino has minigames that earn you Coins,\n"
+                                "The {COLOR GREEN}Casino{COLOR DARK_GRAY} has minigames that earn you Coins,\n"
                                 "which can be exchanged for prizes."),
     },
 
     [HELP_SIGN_PUZZLE_HINT_SKIP] =
     {
         .header = COMPOUND_STRING("Puzzles"),
-        .desc = COMPOUND_STRING("Many Zones have puzzles that are quite\n"
+        .desc = COMPOUND_STRING("Many {COLOR GREEN}Zones{COLOR DARK_GRAY} have puzzles that are quite\n"
                                 "tricky to solve.\n"
                                 "In the {COLOR GREEN}Options{COLOR DARK_GRAY} menu, you can enable hints\n"
                                 "for puzzles or skipping puzzles."),
