@@ -13133,11 +13133,11 @@ Lucario @ Lucarionite
 Ability: Inner Focus
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Close Combat
-- Meteor Mash
-- Ice Punch
-- Earthquake
+Timid Nature
+- Aura Sphere
+- Flash Cannon
+- Vacuum Wave
+- Nasty Plot
 
 === TRAINER_PBL_RAIHAN_BOSS_REMATCH ===
 Name: Raihan

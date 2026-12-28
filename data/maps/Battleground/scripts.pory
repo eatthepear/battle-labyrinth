@@ -277,35 +277,35 @@ script Battleground_EventScript_Cilan {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 6) {
         setspeaker("Cilan")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("Um… My Pokémon are a bit tired after a training session with my brothers.\pWould you be able to wait a bit for a battle?\pMaybe you could talk to {COLOR BLUE}Larry{COLOR DARK_GRAY} first…"))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 6) {
         setspeaker("Cilan")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("Well… I'm just glad I was able to bring out the delectable charm of Grass-type Pokémon."))
         release
         end
     }
 	setspeaker("Cilan")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("So, um, if you're OK with me, I'll, um, put everything I've got into being, er, you know, your opponent, if that's ok?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("Oh… Phew… I mean… Um… No worries…"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("Nothing personal… No hard feelings… Me and my Grass-type Pokémon, um… We're gonna battle, come what may. I'm looking forward to battling with you."))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_CILAN_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_CILAN_BOSS_REMATCH, format("Huh? Is it over?"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Cilan")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("I want you to have this."))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_CHOICE_SCARF)
     }
 	setspeaker("Cilan")
-	msgbox(format("I LOST!"))
+	msgbox(format("Well… I'm just glad I was able to bring out the delectable charm of Grass-type Pokémon. I lost, though… Maybe my brothers can defeat you, if they try hard enough."))
 	setvar(VAR_BATTLEGROUND_STATE, 7)
 	release
 	end
@@ -316,35 +316,35 @@ script Battleground_EventScript_Cress {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 7) {
         setspeaker("Cress")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("I just returned from a training session with my brothers.\pWould you mind waiting a bit for a battle?\pPerhaps {COLOR BLUE}Cilan{COLOR DARK_GRAY} would be ready to battle first."))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 7) {
         setspeaker("Cress")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("If there were 18 siblings in the Trio Cafe Gym…\pThere could be a specialist for each type of Pokémon."))
         release
         end
     }
 	setspeaker("Cress")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("Would you care to battle with me?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("Ah… Well, if you change your mind…"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("Just as water flowing from high places to low places is natural, so is my victory."))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_CRESS_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_CRESS_BOSS_REMATCH, format("Lose again? Me? I don't believe this."))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Cress")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("Here, I'd like you to have this."))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_LEFTOVERS)
     }
 	setspeaker("Cress")
-	msgbox(format("I LOST!"))
+	msgbox(format("How amazing! Even if there were a lot of reasons, you managed to defeat someone as impressive as me!"))
 	setvar(VAR_BATTLEGROUND_STATE, 8)
 	release
 	end
@@ -355,35 +355,35 @@ script Battleground_EventScript_Chili {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 8) {
         setspeaker("Chili")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("Too hot, too hot!\pI made some food and it's an overcooked mess!\pMind if we wait for a battle?\pMaybe {COLOR BLUE}Cress{COLOR DARK_GRAY} is ready."))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 8) {
         setspeaker("Chili")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("You're on fire, {PLAYER}!"))
         release
         end
     }
 	setspeaker("Chili")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("All these strong trainers… Gets you fired up, doesn't it?\pSo, how about a battle?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("That dampened my spirits…"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("Yeeeeooow! Time to play with FIRE!!\pI'm the strongest of us brothers!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_CHILI_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_CHILI_BOSS_REMATCH, format("Augh! You got me! You and your Pokémon are on fire!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Chili")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("This item is for you!"))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_BLAZIKENITE)
     }
 	setspeaker("Chili")
-	msgbox(format("I LOST!"))
+	msgbox(format("So! None of us brothers can beat you!\pI hope one day our sister can catch up to you!"))
 	setvar(VAR_BATTLEGROUND_STATE, 9)
 	release
 	end
@@ -394,35 +394,35 @@ script Battleground_EventScript_Maylene {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 9) {
         setspeaker("Maylene")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("I love visiting here. {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, and {COLOR BLUE}Chili{COLOR DARK_GRAY} cook for us, and it's all delicious.\pThat's not all! We can eat all we want. Isn't that amazing?\pErr… I'm a bit stuffed right now, would you mind waiting on a battle?\pMaybe {COLOR BLUE}Chili{COLOR DARK_GRAY} is interested in a battle right now…"))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 9) {
         setspeaker("Maylene")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("I love visiting here. {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, and {COLOR BLUE}Chili{COLOR DARK_GRAY} cook for us, and it's all delicious.\pThat's not all! We can eat all we want. Isn't that amazing?"))
         release
         end
     }
 	setspeaker("Maylene")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("I think it's OK if I were to keep losing to the same Trainer. Battling that person tells me how much my Pokémon and I have changed. That's why I would like to challenge you for a rematch now,"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
-		msgbox(format("I WAIT UNTIL YOURE READY!"))
+		msgbox(format("OK! Got it! We'll train much harder so we can battle with you, {PLAYER}!"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("OK, here we come, {PLAYER}!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_MAYLENE_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_MAYLENE_BOSS_REMATCH, format("I'm forced to admit defeat again… You are much too strong."))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Maylene")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("You've defeated me again… I'd like you to have this."))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_LUCARIONITE)
     }
 	setspeaker("Maylene")
-	msgbox(format("I LOST!"))
+	msgbox(format("I've heard that it's more healthy to go barefoot. Come to think of it, the Pokémon are all barefooted, right?"))
 	setvar(VAR_BATTLEGROUND_STATE, 10)
 	release
 	end
@@ -433,36 +433,36 @@ script Battleground_EventScript_Raihan {
     faceplayer
     if (var(VAR_BATTLEGROUND_STATE) < 10) {
         setspeaker("Raihan")
-        msgbox(format("TODO, BEAT PERSON BEFORE"))
+        msgbox(format("You're really something else, kid. You've made it all the way here!\pIt looks like you haven't beaten the other leaders yet.\pLet me know when you do, and we can have our battle!"))
         release
         end
     } elif (var(VAR_BATTLEGROUND_STATE) > 10) {
         setspeaker("Raihan")
-        msgbox(format("TODO, YOU JUST BEAT ME"))
+        msgbox(format("My lovely Pokémon and I have become much stronger than we were before…\pBut you just blew right past us! Beyond anything I'd imagined!"))
         release
         end
     }
 	setspeaker("Raihan")
-	msgbox(format("TODO, WANT TO BATTLE?"), MSGBOX_YESNO)
+	msgbox(format("You're really something else, kid. You've made it all the way here!\pSo, what do you say? Are you ready for a rematch?"), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		msgbox(format("I WAIT UNTIL YOURE READY!"))
 		release
 		end
 	}
-	msgbox(format("ME WIN NOW, TRUST!"))
+	msgbox(format("You might be thinking that you beat me once already…\pBut if you think I'm the same {COLOR BLUE}Raihan{COLOR DARK_GRAY} you faced during the Gym Challenge, you'll soon regret it!"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	trainerbattle_no_intro(TRAINER_PBL_RAIHAN_BOSS_REMATCH, format("I DEFEATED!"))
+	trainerbattle_no_intro(TRAINER_PBL_RAIHAN_BOSS_REMATCH, format("I look this good even when I lose. It's a real curse."))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES) == FALSE) {
         setspeaker("Raihan")
-        msgbox(format("TAKE THIS ITEM!"))
+        msgbox(format("Take this item, will ya?"))
         setspeaker(SP_NAME_NONE)
         giveitem(ITEM_CHARIZARDITE_Y)
         setflag(FLAG_BATTLEGROUND_COMPLETED_LEADER_REMATCHES)
     }
 	setspeaker("Raihan")
-	msgbox(format("I LOST!"))
+	msgbox(format("My lovely Pokémon and I have become much stronger than we were before…\pBut you just blew right past us! Beyond anything I'd imagined!"))
 	setvar(VAR_BATTLEGROUND_STATE, 11)
 	release
 	end
