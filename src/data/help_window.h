@@ -1956,10 +1956,11 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_SIGN_STATS_IV_EV] =
     {
-        .header = COMPOUND_STRING("Viewing IVs/EVs"),
-        .desc = COMPOUND_STRING("While you are on the Pokémon stats screen,\n"
+        .header = COMPOUND_STRING("IVs & EVs"),
+        .desc = COMPOUND_STRING("IVs & EVs influence Pokémon stats.\n"
+                                "While you are on the Pokémon stats screen,\n"
                                 "you can press {A_BUTTON} to switch between\n"
-                                "stats, IVs, and EVs."),
+                                "viewing stats, IVs, or EVs."),
     },
 
     [HELP_SIGN_BAG_TIPS] =
