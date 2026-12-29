@@ -2198,9 +2198,9 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 		if (flag(FLAG_CASINO_UNLOCKED_HGSS_MUSIC)) {
 			dynmultipush("HGSS Tracks", 4)
 		}
-		if (flag(FLAG_CASINO_UNLOCKED_BW_MUSIC)) {
-			dynmultipush("BW Tracks", 5)
-		}
+		// if (flag(FLAG_CASINO_UNLOCKED_BW_MUSIC)) {
+		// 	dynmultipush("BW Tracks", 5)
+		// }
 		dynmultipush("Exit", 6)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
@@ -2222,8 +2222,8 @@ script EventScript_MusicPlayer_SelectMusicMenu {
 				call(EventScript_MusicPlayer_DPPtMusic)
 			case 4:
 				call(EventScript_MusicPlayer_HGSSMusic)
-			case 5:
-				call(EventScript_MusicPlayer_BWMusic)
+			// case 5:
+			// 	call(EventScript_MusicPlayer_BWMusic)
 			case 6:
 			case MULTI_B_PRESSED:
 				return
@@ -2435,97 +2435,97 @@ script EventScript_MusicPlayer_HGSSMusic {
 	}
 }
 
-script EventScript_MusicPlayer_BWMusic {
-	while {
-		if (var(VAR_MUSIC_PLAYER) != 0) {
-			playbgm(VAR_MUSIC_PLAYER, TRUE)
-		}
-		dynmultipush("Route 1 BW", MUS_BW_ROUTE1)
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		// dynmultipush("", )
-		dynmultipush("Return", 1)
-		message(format("Select which track you'd like to listen to."))
-		waitmessage
-		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
-		switch (var(VAR_RESULT)) {
-			default:
-				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
-			case 1:
-			case MULTI_B_PRESSED:
-				return
-		}
-	}
-}
+// script EventScript_MusicPlayer_BWMusic {
+// 	while {
+// 		if (var(VAR_MUSIC_PLAYER) != 0) {
+// 			playbgm(VAR_MUSIC_PLAYER, TRUE)
+// 		}
+// 		dynmultipush("Route 1 BW", MUS_BW_ROUTE1)
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		// dynmultipush("", )
+// 		dynmultipush("Return", 1)
+// 		message(format("Select which track you'd like to listen to."))
+// 		waitmessage
+// 		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_MUSIC_PLAYER, DYN_MULTICHOICE_CB_NONE)
+// 		switch (var(VAR_RESULT)) {
+// 			default:
+// 				copyvar(VAR_MUSIC_PLAYER, VAR_RESULT)
+// 			case 1:
+// 			case MULTI_B_PRESSED:
+// 				return
+// 		}
+// 	}
+// }
 
 script EventScript_TimeCrystal {
 	message(format("What time of day would you like to change to?"))

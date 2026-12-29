@@ -461,7 +461,7 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 		dynmultipush("FRLG Music {CLEAR_TO 72}2,000 Coins", 1)
 		dynmultipush("DPPt Music {CLEAR_TO 72}2,000 Coins", 2)
 		dynmultipush("HGSS Music {CLEAR_TO 72}2,000 Coins", 3)
-		dynmultipush("BW Music {CLEAR_TO 72}2,000 Coins", 4)
+		// dynmultipush("BW Music {CLEAR_TO 72}2,000 Coins", 4)
 		dynmultipush("Exit", 5)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
@@ -519,24 +519,24 @@ script Casino_EventScript_PrizeCorner_Music_Menu {
 						}
 					}
 				}
-			case 4:
-				if (flag(FLAG_CASINO_UNLOCKED_BW_MUSIC) == TRUE) {
-					msgbox(format("It looks like you already have BW music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
-				} else {
-					msgbox(format("So your choice is BW Music?"), MSGBOX_YESNO)
-					if (var(VAR_RESULT) == YES) {
-						checkcoins(VAR_TEMP_2)
-						if (var(VAR_TEMP_2) < 2000) {
-							msgbox(Casino_Text_NotEnoughCoins)
-						} else {
-							removecoins(2000)
-							updatecoinsbox
-							playse(SE_SHOP)
-							msgbox(format("{PLAYER}'s {COLOR GREEN}Music Player{COLOR DARK_GRAY} was upgraded to be able to play BW music!"))
-							setflag(FLAG_CASINO_UNLOCKED_BW_MUSIC)
-						}
-					}
-				}
+			// case 4:
+			// 	if (flag(FLAG_CASINO_UNLOCKED_BW_MUSIC) == TRUE) {
+			// 		msgbox(format("It looks like you already have BW music on your {COLOR GREEN}Music Player{COLOR DARK_GRAY}."))
+			// 	} else {
+			// 		msgbox(format("So your choice is BW Music?"), MSGBOX_YESNO)
+			// 		if (var(VAR_RESULT) == YES) {
+			// 			checkcoins(VAR_TEMP_2)
+			// 			if (var(VAR_TEMP_2) < 2000) {
+			// 				msgbox(Casino_Text_NotEnoughCoins)
+			// 			} else {
+			// 				removecoins(2000)
+			// 				updatecoinsbox
+			// 				playse(SE_SHOP)
+			// 				msgbox(format("{PLAYER}'s {COLOR GREEN}Music Player{COLOR DARK_GRAY} was upgraded to be able to play BW music!"))
+			// 				setflag(FLAG_CASINO_UNLOCKED_BW_MUSIC)
+			// 			}
+			// 		}
+			// 	}
 			case MULTI_B_PRESSED:
 			case 5:
 				return
