@@ -1308,7 +1308,13 @@ script EventScript_Notes_Boss1 {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_LACEY)
 			}
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_GRANT)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_GRANT_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_GRANT_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_GRANT)
+			}
 	}
 }
 
@@ -1392,7 +1398,13 @@ script EventScript_Notes_Boss2 {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_KOGA)
 			}
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_TATE_AND_LIZA)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_TATE_AND_LIZA_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_TATE_AND_LIZA_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_TATE_AND_LIZA)
+			}
 	}
 }
 
@@ -1433,7 +1445,13 @@ script EventScript_Notes_Boss3 {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_GLACIA)
 			}
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_JASMINE)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_JASMINE_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_JASMINE_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_JASMINE)
+			}
 	}
 }
 
@@ -1465,7 +1483,13 @@ script EventScript_Notes_Boss4 {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_SHAUNTAL)
 			}
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_SOPHOCLES)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_SOPHOCLES_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_SOPHOCLES_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_SOPHOCLES)
+			}
 	}
 }
 
@@ -1495,7 +1519,13 @@ script EventScript_Notes_Boss5 {
 				helpwindow(HELP_NOTEBOOK_BOSS_35_CYNTHIA)
 			}
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_LARRY)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_LARRY_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_LARRY_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_LARRY)
+			}
 	}
 }
 
@@ -1504,35 +1534,65 @@ script EventScript_Notes_Boss6 {
 		case 35:
 			helpwindow(HELP_NOTEBOOK_BOSS_35_COLRESS)
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN)
+			}
 	}
 }
 
 script EventScript_Notes_Boss7 {
 	switch (var(VAR_TEMP_0)) {
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS)
+			}
 	}
 }
 
 script EventScript_Notes_Boss8 {
 	switch (var(VAR_TEMP_0)) {
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI)
+			}
 	}
 }
 
 script EventScript_Notes_Boss9 {
 	switch (var(VAR_TEMP_0)) {
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_MAYLENE)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_MAYLENE_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_MAYLENE_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_MAYLENE)
+			}
 	}
 }
 
 script EventScript_Notes_Boss10 {
 	switch (var(VAR_TEMP_0)) {
 		case 36:
-			helpwindow(HELP_NOTEBOOK_BATTLEGROUND_RAIHAN)
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_RAIHAN_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_RAIHAN_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_RAIHAN)
+			}
 	}
 }
 
