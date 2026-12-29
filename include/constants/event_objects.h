@@ -784,6 +784,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_DOCTOR                  0x72A6
 #define OBJ_EVENT_PAL_TAG_LUCAS                   0x72A7
 #define OBJ_EVENT_PAL_TAG_DAWN                    0x72A8
+#define OBJ_EVENT_PAL_TAG_LANCE                   0x72A9
 
 #define OBJ_EVENT_PAL_TAG_RUNNING_TRIATHLETE_F    0x7401
 #define OBJ_EVENT_PAL_TAG_SCHOOL_KID_M            0x7402

@@ -5005,6 +5005,10 @@ u16 GetBattleBGM(void)
             }
         case TRAINER_CLASS_CHAMPION:
             return MUS_DP_VS_CHAMPION;
+        case TRAINER_CLASS_CHAMPION_HOENN:
+            return MUS_VS_CHAMPION;
+        case TRAINER_CLASS_CHAMPION_JOHTO:
+            return MUS_HG_VS_CHAMPION;
         case TRAINER_CLASS_RIVAL:
             if (HasAnyBattleFlags(BATTLE_TYPE_FRONTIER))
                 return MUS_VS_RIVAL;

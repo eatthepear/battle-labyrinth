@@ -439,6 +439,8 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_PROPRIETOR] = { _("Proprietor"), 12, BALL_GREAT },
     [TRAINER_CLASS_COLRESS] = { _("{PKMN} Trainer"), 50, BALL_MASTER },
     [TRAINER_CLASS_DOCTOR] = { _("Doctor"), 8, BALL_HEAL },
+    [TRAINER_CLASS_CHAMPION_HOENN] = { _("Champion"), 50, BALL_MASTER },
+    [TRAINER_CLASS_CHAMPION_JOHTO] = { _("Champion"), 50, BALL_MASTER },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
@@ -5219,6 +5221,12 @@ static void HandleEndTurn_BattleWon(void)
             break;
         case TRAINER_CLASS_CHAMPION:
             PlayBGM(MUS_DP_VICTORY_CHAMPION);
+            break;
+        case TRAINER_CLASS_CHAMPION_HOENN:
+            PlayBGM(MUS_VICTORY_LEAGUE);
+            break;
+        case TRAINER_CLASS_CHAMPION_JOHTO:
+            PlayBGM(MUS_HG_VICTORY_GYM_LEADER);
             break;
         case TRAINER_CLASS_TEAM_AQUA:
         case TRAINER_CLASS_TEAM_MAGMA:
