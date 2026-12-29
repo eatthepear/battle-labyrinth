@@ -1763,7 +1763,6 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Pangoro{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Tailwind{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1771,9 +1770,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Maylene"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Pangoro{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Urshifu{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Tailwind{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Permanent Tailwind{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1781,9 +1780,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Maylene"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Pangoro{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Tailwind{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY},{COLOR GREEN}Infernape{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1793,7 +1791,6 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1802,8 +1799,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Battleground Boss: Raihan"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Koraidon{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1811,9 +1808,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Raihan"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Heliolisk{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
     },
 
