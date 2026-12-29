@@ -223,6 +223,7 @@ enum __attribute__((packed)) TrainerPicID
     TRAINER_PIC_DOCTOR,
     TRAINER_PIC_LUCAS,
     TRAINER_PIC_DAWN,
+    TRAINER_PIC_SOPHOCLES,
     TRAINER_PIC_COUNT,
 };
 

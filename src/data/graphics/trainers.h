@@ -644,6 +644,9 @@ const u16 gTrainerPalette_Dawn[] = INCGFX_U16("graphics/trainers/front_pics/dawn
 const u8 gTrainerBackPic_Dawn[] = INCGFX_U8("graphics/trainers/back_pics/dawn.png", ".4bpp");
 const u16 gTrainerBackPicPalette_Dawn[] = INCGFX_U16("graphics/trainers/back_pics/dawn.png", ".gbapal");
 
+const u32 gTrainerFrontPic_Sophocles[] = INCGFX_U32("graphics/trainers/front_pics/sophocles.png", ".4bpp.smol");
+const u16 gTrainerPalette_Sophocles[] = INCGFX_U16("graphics/trainers/front_pics/sophocles.png", ".gbapal");
+
 static const union AnimCmd sAnimCmd_Hoenn[] =
 {
     ANIMCMD_FRAME(0, 24),
@@ -1575,5 +1578,9 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Dawn, gTrainerPalette_Dawn),
         .backPic = TRAINER_BACK_PIC(4, gTrainerBackPic_Dawn, gTrainerBackPicPalette_Dawn, sBackAnims_Hoenn),
+    },
+    [TRAINER_PIC_SOPHOCLES] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Sophocles, gTrainerPalette_Sophocles),
     },
 };

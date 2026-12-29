@@ -12722,7 +12722,7 @@ Quiet Nature
 === TRAINER_PBL_SOPHOCLES_BOSS_REMATCH ===
 Name: Sophocles
 Class: Leader
-Pic: Grant
+Pic: Sophocles
 Music: Male
 AI: AI_FLAG_SMART_TRAINER_PBL
 Double Battle: No
