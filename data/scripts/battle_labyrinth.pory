@@ -4454,6 +4454,26 @@ script EventScript_Raichu {
 	release
 }
 
+script EventScript_Metagross {
+	lock
+	faceplayer
+	setspeaker("Metagross")
+	playmoncry(SPECIES_METAGROSS, CRY_MODE_NORMAL)
+	msgbox(format("Taaaa!"))
+	waitmoncry
+	release
+}
+
+script EventScript_Dragonite {
+	lock
+	faceplayer
+	setspeaker("Dragonite")
+	playmoncry(SPECIES_DRAGONITE, CRY_MODE_NORMAL)
+	msgbox(format("Dra!"))
+	waitmoncry
+	release
+}
+
 script EventScript_Audinite {
 	lock
 	waitse
