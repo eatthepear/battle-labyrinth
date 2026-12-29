@@ -46,6 +46,33 @@ script Battleground_EventScript_Scott {
     end
 }
 
+script Battleground_EventScript_Nurse {
+	lock
+	faceplayer
+	setspeaker("Joy")
+	msgbox(format("Hello! Should I heal your Pokémon?"), MSGBOX_YESNO)
+	if (var(VAR_RESULT) == YES) {
+		closemessage
+		incrementgamestat(GAME_STAT_USED_POKECENTER)
+		hidefollower(0)
+		fadescreenswapbuffers(FADE_TO_BLACK)
+		playfanfare(MUS_HEAL)
+		waitfanfare
+		special(HealPlayerParty)
+		fadescreenswapbuffers(FADE_FROM_BLACK)
+		callnative(UpdateFollowingPokemon)
+		applymovement(VAR_LAST_TALKED, Movement_PkmnCenterNurse_Bow)
+		waitmovement(0)
+		setspeaker("Joy")
+		msgbox(format("Your Pokémon have been restored. See you next time!"))
+		closemessage
+		applymovement(LOCALID_PLAYER, Common_Movement_FaceDown)
+		waitmovement(0)
+	}
+	release
+	end
+}
+
 script Battleground_EventScript_Grant {
     lock
     faceplayer
