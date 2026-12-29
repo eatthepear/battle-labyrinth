@@ -628,7 +628,7 @@ static void CB2_InitBattleInternal(void)
 
         // custom PBL logic, at the start of the battle, if a mon is asleep, randomize the number of sleep turns.
         // this prevents presleep strats
-        if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SANITY_HAS_SPECIES) && GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_STATUS) & STATUS1_SLEEP) {
+        if (!TESTING && GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SANITY_HAS_SPECIES) && GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_STATUS) & STATUS1_SLEEP) {
             status = STATUS1_SLEEP_TURN(RandomUniform(RNG_SLEEP_TURNS, 2, 4));
             SetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_STATUS, &status);
         }
