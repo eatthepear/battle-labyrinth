@@ -1730,94 +1730,31 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR BLUE}Larry{COLOR DARK_GRAY} Rematch"),
     },
 
-    [HELP_NOTEBOOK_BATTLEGROUND_CILAN] =
+    [HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI] =
     {
-        .header = COMPOUND_STRING("Battleground Boss: Cilan"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Cradily{COLOR DARK_GRAY}, {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Serperior{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Rainbow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cilan{COLOR DARK_GRAY} Rematch"),
+        .header = COMPOUND_STRING("Battleground Gauntlet: Cilan & Cress & Chili"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, & {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Torterra{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}"),
     },
 
-    [HELP_NOTEBOOK_BATTLEGROUND_CILAN_BRUTAL] =
+    [HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI_BRUTAL] =
     {
-        .header = COMPOUND_STRING("Battleground Boss: Cilan"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Cradily{COLOR DARK_GRAY}, {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Serperior{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Rainbow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cilan{COLOR DARK_GRAY} Rematch"),
+        .header = COMPOUND_STRING("Battleground Gauntlet: Cilan & Cress & Chili"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, & {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}, {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Torterra{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Cinderace{COLOR DARK_GRAY}, {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}"),
     },
 
-    [HELP_NOTEBOOK_BATTLEGROUND_CILAN_EASY] =
+    [HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI_EASY] =
     {
-        .header = COMPOUND_STRING("Battleground Boss: Cilan"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Cradily{COLOR DARK_GRAY}, {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Serperior{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Rainbow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cilan{COLOR DARK_GRAY} Rematch"),
-    },
-
-    [HELP_NOTEBOOK_BATTLEGROUND_CRESS] =
-    {
-        .header = COMPOUND_STRING("Battleground Boss: Cress"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Ludicolo{COLOR DARK_GRAY}, {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mantine{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Sea of Fire{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cress{COLOR DARK_GRAY} Rematch"),
-    },
-
-    [HELP_NOTEBOOK_BATTLEGROUND_CRESS_BRUTAL] =
-    {
-        .header = COMPOUND_STRING("Battleground Boss: Cress"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Ludicolo{COLOR DARK_GRAY}, {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mantine{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Sea of Fire{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cress{COLOR DARK_GRAY} Rematch"),
-    },
-
-    [HELP_NOTEBOOK_BATTLEGROUND_CRESS_EASY] =
-    {
-        .header = COMPOUND_STRING("Battleground Boss: Cress"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Ludicolo{COLOR DARK_GRAY}, {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mantine{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Sea of Fire{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cress{COLOR DARK_GRAY} Rematch"),
-    },
-
-    [HELP_NOTEBOOK_BATTLEGROUND_CHILI] =
-    {
-        .header = COMPOUND_STRING("Battleground Boss: Chili"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain{COLOR DARK_GRAY}, {COLOR GREEN}Cinderace{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Ceruledge{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Swamp{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Chili{COLOR DARK_GRAY} Rematch"),
-    },
-
-    [HELP_NOTEBOOK_BATTLEGROUND_CHILI_BRUTAL] =
-    {
-        .header = COMPOUND_STRING("Battleground Boss: Chili"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain{COLOR DARK_GRAY}, {COLOR GREEN}Cinderace{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Ceruledge{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Swamp{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Chili{COLOR DARK_GRAY} Rematch"),
-    },
-
-    [HELP_NOTEBOOK_BATTLEGROUND_CHILI_EASY] =
-    {
-        .header = COMPOUND_STRING("Battleground Boss: Chili"),
-        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Scovillain{COLOR DARK_GRAY}, {COLOR GREEN}Cinderace{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Ceruledge{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Swamp{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Chili{COLOR DARK_GRAY} Rematch"),
+        .header = COMPOUND_STRING("Battleground Gauntlet: Cilan & Cress & Chili"),
+        .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, & {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BATTLEGROUND_MAYLENE] =

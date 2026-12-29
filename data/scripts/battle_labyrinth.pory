@@ -906,7 +906,7 @@ script EventScript_Notes_ZoneInfo {
 			}
 			clearflag(FLAG_TEMP_2)
 		case 36:
-			setvar(VAR_TEMP_2, 10)
+			setvar(VAR_TEMP_2, 9)
 			clearflag(FLAG_TEMP_2)
 	}
 	call(EventScript_Notes_ZoneInfoSelector)
@@ -952,14 +952,11 @@ script EventScript_Notes_ZoneInfoSelector {
 			if (var(VAR_TEMP_2) > 8) {
 				dynmultipush("Boss 9", 11)
 			}
-			if (var(VAR_TEMP_2) > 9) {
-				dynmultipush("Boss 10", 12)
-			}
 		}
 		if (flag(FLAG_TEMP_2)) {
-			dynmultipush("Optional Boss", 13)
+			dynmultipush("Optional Boss", 12)
 		}
-		dynmultipush("Back", 14)
+		dynmultipush("Back", 13)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
 			case 0:
@@ -987,10 +984,8 @@ script EventScript_Notes_ZoneInfoSelector {
 			case 11:
 				call(EventScript_Notes_Boss9)
 			case 12:
-				call(EventScript_Notes_Boss10)
-			case 13:
 				call(EventScript_Notes_Optional)
-			case 14:
+			case 13:
 			case MULTI_B_PRESSED:
 				return
 		}
@@ -1535,42 +1530,16 @@ script EventScript_Notes_Boss6 {
 			helpwindow(HELP_NOTEBOOK_BOSS_35_COLRESS)
 		case 36:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_BRUTAL)
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI_BRUTAL)
 			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_EASY)
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI_EASY)
 			} else {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN)
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI)
 			}
 	}
 }
 
 script EventScript_Notes_Boss7 {
-	switch (var(VAR_TEMP_0)) {
-		case 36:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS_BRUTAL)
-			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS_EASY)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CRESS)
-			}
-	}
-}
-
-script EventScript_Notes_Boss8 {
-	switch (var(VAR_TEMP_0)) {
-		case 36:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI_BRUTAL)
-			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI_EASY)
-			} else {
-				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_CHILI)
-			}
-	}
-}
-
-script EventScript_Notes_Boss9 {
 	switch (var(VAR_TEMP_0)) {
 		case 36:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1583,7 +1552,7 @@ script EventScript_Notes_Boss9 {
 	}
 }
 
-script EventScript_Notes_Boss10 {
+script EventScript_Notes_Boss8 {
 	switch (var(VAR_TEMP_0)) {
 		case 36:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -1592,6 +1561,19 @@ script EventScript_Notes_Boss10 {
 				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_RAIHAN_EASY)
 			} else {
 				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_RAIHAN)
+			}
+	}
+}
+
+script EventScript_Notes_Boss9 {
+	switch (var(VAR_TEMP_0)) {
+		case 36:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_STEVEN_AND_LANCE_BRUTAL)
+			} elif (var(VAR_DIFFICULTY) == DIFFICULTY_EASY) {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_STEVEN_AND_LANCE_EASY)
+			} else {
+				helpwindow(HELP_NOTEBOOK_BATTLEGROUND_STEVEN_AND_LANCE)
 			}
 	}
 }
