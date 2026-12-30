@@ -628,8 +628,8 @@ const u16 gTrainerBackPicPalette_Chili[] = INCGFX_U16("graphics/trainers/back_pi
 const u8 gTrainerBackPic_Blue[] = INCGFX_U8("graphics/trainers/back_pics/blue.png", ".4bpp");
 const u16 gTrainerBackPicPalette_Blue[] = INCGFX_U16("graphics/trainers/back_pics/blue.png", ".gbapal");
 
-const u32 gTrainerFrontPic_Colress[] = INCGFX_U32("graphics/birch_speech/birch.png", ".4bpp.smol");
-const u16 gTrainerPalette_Colress[] = INCGFX_U16("graphics/birch_speech/birch.png", ".gbapal");
+const u32 gTrainerFrontPic_Colress[] = INCGFX_U32("graphics/birch_speech/colress.png", ".4bpp.smol");
+const u16 gTrainerPalette_Colress[] = INCGFX_U16("graphics/birch_speech/colress.png", ".gbapal");
 
 const u32 gTrainerFrontPic_Doctor[] = INCGFX_U32("graphics/trainers/front_pics/doctor.png", ".4bpp.smol");
 const u16 gTrainerPalette_Doctor[] = INCGFX_U16("graphics/trainers/front_pics/doctor.png", ".gbapal");
