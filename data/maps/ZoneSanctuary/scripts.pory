@@ -661,7 +661,7 @@ script Sanctuary_EventScript_GameIntro {
 	playse(SE_PIN)
 	waitmovement(0)
 	waitse
-	applymovement(LOCALID_PLAYER, Common_Movement_FaceUp)
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
 	setspeaker(SP_NAME_COLRESS)
 	msgbox(format("Ah. You've arrived."))
 	closemessage
