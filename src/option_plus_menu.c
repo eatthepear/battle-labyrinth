@@ -51,6 +51,7 @@ enum
     MENUITEM_DIFFICULTY_DIFFICULTY,
     MENUITEM_DIFFICULTY_NUZLOCKE,
     MENUITEM_DIFFICULTY_PUZZLES,
+    MENUITEM_DIFFICULTY_SANDBOX,
     MENUITEM_DIFFICULTY_CANCEL,
     MENUITEM_DIFFICULTY_COUNT,
 };
@@ -223,6 +224,7 @@ static void DrawBgWindowFrames(void);
 static void DrawChoices_Difficulty(int selection, int y);
 static void DrawChoices_Nuzlocke(int selection, int y);
 static void DrawChoices_Puzzles(int selection, int y);
+static void DrawChoices_Sandbox(int selection, int y);
 static void DrawChoices_Autorun(int selection, int y);
 static void DrawChoices_SavePrompts(int selection, int y);
 static void DrawChoices_PokevialPrompts(int selection, int y);
@@ -293,6 +295,7 @@ struct // MENU_DIFFICULTY
     [MENUITEM_DIFFICULTY_DIFFICULTY]   = {DrawChoices_Difficulty,  ProcessInput_Options_Four},
     [MENUITEM_DIFFICULTY_NUZLOCKE]     = {DrawChoices_Nuzlocke,  ProcessInput_Options_Two},
     [MENUITEM_DIFFICULTY_PUZZLES]      = {DrawChoices_Puzzles,  ProcessInput_Options_Three},
+    [MENUITEM_DIFFICULTY_SANDBOX]      = {DrawChoices_Sandbox,  ProcessInput_Options_Two},
     [MENUITEM_DIFFICULTY_CANCEL]       = {NULL, NULL},
 };
 
@@ -347,6 +350,7 @@ static const u8 *const sOptionMenuItemsNamesDifficulty[MENUITEM_DIFFICULTY_COUNT
     [MENUITEM_DIFFICULTY_DIFFICULTY]  = COMPOUND_STRING("Difficulty"),
     [MENUITEM_DIFFICULTY_NUZLOCKE]    = COMPOUND_STRING("Nuzlocke"),
     [MENUITEM_DIFFICULTY_PUZZLES]     = COMPOUND_STRING("Puzzles"),
+    [MENUITEM_DIFFICULTY_SANDBOX]     = COMPOUND_STRING("Sandbox"),
     [MENUITEM_DIFFICULTY_CANCEL]      = COMPOUND_STRING("Save"),
 };
 
@@ -426,6 +430,7 @@ static bool8 CheckConditions(int selection)
                 return FALSE;
             return TRUE;
         case MENUITEM_DIFFICULTY_PUZZLES:      return TRUE;
+        case MENUITEM_DIFFICULTY_SANDBOX:      return TRUE;
         case MENUITEM_DIFFICULTY_CANCEL:          return TRUE;
         case MENUITEM_DIFFICULTY_COUNT:           return TRUE;
         }
@@ -497,12 +502,15 @@ static const u8 sText_Desc_NuzlockeOn[]     = _("Nuzlocke mode.\nConsult the Not
 static const u8 sText_Desc_NuzlockeOff[]     = _("Nuzlocke mode. Can only be enabled\nat the start of the game.");
 static const u8 sText_Desc_PuzzlesEnabled[]     = _("Puzzles enabled.\nNo hints!");
 static const u8 sText_Desc_PuzzlesHint[]     = _("Puzzles enabled. Ask your follower\nor check the Notes for a hint!");
+static const u8 sText_Desc_SandboxOn[]     = _("Sandbox mode is on, you can grind money and experience.\nNot the developer intended experience.");
+static const u8 sText_Desc_SandboxOff[]     = _("Sandbox mode is off.\nGameplay is as intended.");
 static const u8 sText_Desc_PuzzlesDisabled[]     = _("Puzzles skippable. Ask your follower\nor check the Notes to skip them!");
 static const u8 *const sOptionMenuItemDescriptionsDifficulty[MENUITEM_DIFFICULTY_COUNT][4] =
 {
     [MENUITEM_DIFFICULTY_DIFFICULTY]  = {sText_Desc_DifficultyEasy,       sText_Desc_DifficultyNormal,  sText_Desc_DifficultyHard, sText_Desc_DifficultyBrutal},
     [MENUITEM_DIFFICULTY_NUZLOCKE]  = {sText_Desc_NuzlockeOff,       sText_Desc_NuzlockeOn,  sText_Empty, sText_Empty},
     [MENUITEM_DIFFICULTY_PUZZLES]  = {sText_Desc_PuzzlesEnabled,       sText_Desc_PuzzlesHint,  sText_Desc_PuzzlesDisabled, sText_Empty},
+    [MENUITEM_DIFFICULTY_SANDBOX]  = {sText_Desc_SandboxOff,       sText_Desc_SandboxOn,  sText_Empty, sText_Empty},
     [MENUITEM_DIFFICULTY_CANCEL]      = {sText_Desc_Save,                 sText_Empty,                sText_Empty, sText_Empty},
 };
 
@@ -574,6 +582,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledDifficulty[MENUITEM_DI
     [MENUITEM_DIFFICULTY_DIFFICULTY]  = sText_Empty,
     [MENUITEM_DIFFICULTY_NUZLOCKE] = COMPOUND_STRING("Nuzlocke mode can only be\nenabled at the start of the game."),
     [MENUITEM_DIFFICULTY_PUZZLES]  = sText_Empty,
+    [MENUITEM_DIFFICULTY_SANDBOX]  = sText_Empty,
     [MENUITEM_DIFFICULTY_CANCEL]      = sText_Empty,
 };
 
@@ -953,6 +962,7 @@ void CB2_InitOptionPlusMenu(void)
         sOptions->sel_difficulty[MENUITEM_DIFFICULTY_DIFFICULTY]  = GetCurrentDifficultyLevel();
         sOptions->sel_difficulty[MENUITEM_DIFFICULTY_NUZLOCKE]  = FlagGet(FLAG_SETTINGS_NUZLOCKE);
         sOptions->sel_difficulty[MENUITEM_DIFFICULTY_PUZZLES]  = VarGet(VAR_PUZZLE_DIFFICULTY);
+        sOptions->sel_difficulty[MENUITEM_DIFFICULTY_SANDBOX]  = FlagGet(FLAG_SANDBOX_MODE);
 
         sOptions->sel_qol[MENUITEM_QOL_AUTORUN] = FlagGet(FLAG_AUTORUN_OFF);
         sOptions->sel_qol[MENUITEM_QOL_SAVEPROMPTS] = FlagGet(FLAG_SAVE_PROMPT_OFF);
@@ -1364,6 +1374,10 @@ static void Task_OptionMenuSave(u8 taskId)
     else
         FlagClear(FLAG_SETTINGS_NUZLOCKE);
     VarSet(VAR_PUZZLE_DIFFICULTY, sOptions->sel_difficulty[MENUITEM_DIFFICULTY_PUZZLES]);
+    if (sOptions->sel_difficulty[MENUITEM_DIFFICULTY_SANDBOX])
+        FlagSet(FLAG_SANDBOX_MODE);
+    else
+        FlagClear(FLAG_SANDBOX_MODE);
 
     if (sOptions->sel_qol[MENUITEM_QOL_AUTORUN])
         FlagSet(FLAG_AUTORUN_OFF);
@@ -1743,6 +1757,16 @@ static void DrawChoices_Puzzles(int selection, int y)
     DrawOptionMenuChoice(COMPOUND_STRING("On"), 104, y, styles[0], active);
     DrawOptionMenuChoice(COMPOUND_STRING("Hint"), xMid, y, styles[1], active);
     DrawOptionMenuChoice(COMPOUND_STRING("Skip"), GetStringRightAlignXOffset(1, COMPOUND_STRING("Skip"), 198), y, styles[2], active);
+}
+
+static void DrawChoices_Sandbox(int selection, int y)
+{
+    bool8 active = CheckConditions(MENUITEM_DIFFICULTY_SANDBOX);
+    u8 styles[2] = {0};
+    styles[selection] = 1;
+
+    DrawOptionMenuChoice(COMPOUND_STRING("On"), 104, y, styles[0], active);
+    DrawOptionMenuChoice(COMPOUND_STRING("Off"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Off"), 198), y, styles[1], active);
 }
 
 static void DrawChoices_Autorun(int selection, int y)

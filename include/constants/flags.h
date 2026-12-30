@@ -119,10 +119,10 @@ enum BeatBossFlags {
 #define FLAG_SYS_INVERSE_BATTLE                     0xC5
 #define FLAG_DISABLE_SURVEIL                        0xC6
 #define FLAG_UNLIMITED_BOX_LINK                     0xC8
-// #define FLAG_SYS_ENABLE_WATERFALL                   0xC8
 #define FLAG_SYS_FOLLOWER_HEAL                      0xC9
 #define FLAG_SYS_FOLLOWER_WILD                      0xCA
 #define FLAG_SYS_DOWSING_MACHINE_ACTIVE             0xCB
+#define FLAG_SANDBOX_MODE                           0xCC
 
 // Tracker Flags (Don't manually set)
 #define FLAG_IS_REVISITING_ZONE                     0xE0
