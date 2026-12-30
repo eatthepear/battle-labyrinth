@@ -1375,7 +1375,10 @@ static void Task_OptionMenuSave(u8 taskId)
         FlagClear(FLAG_SETTINGS_NUZLOCKE);
     VarSet(VAR_PUZZLE_DIFFICULTY, sOptions->sel_difficulty[MENUITEM_DIFFICULTY_PUZZLES]);
     if (sOptions->sel_difficulty[MENUITEM_DIFFICULTY_SANDBOX])
+    {
         FlagSet(FLAG_SANDBOX_MODE);
+        FlagClear(FLAG_TRUE_BRUTAL);
+    }
     else
         FlagClear(FLAG_SANDBOX_MODE);
 
