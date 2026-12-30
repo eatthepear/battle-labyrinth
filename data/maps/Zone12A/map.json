@@ -375,7 +375,7 @@
       "type": "hidden_item",
       "x": 34,
       "y": 19,
-      "elevation": 3,
+      "elevation": 4,
       "item": "ITEM_ORAN_BERRY",
       "flag": "FLAG_HIDDEN_BERRY_ZONE12_1"
     },
@@ -391,7 +391,7 @@
       "type": "hidden_item",
       "x": 10,
       "y": 16,
-      "elevation": 3,
+      "elevation": 4,
       "item": "ITEM_NORMAL_TERA_SHARD",
       "flag": "FLAG_HIDDEN_SHARD_ZONE12_1"
     },
@@ -399,7 +399,7 @@
       "type": "hidden_item",
       "x": 36,
       "y": 37,
-      "elevation": 3,
+      "elevation": 4,
       "item": "ITEM_NORMAL_TERA_SHARD",
       "flag": "FLAG_HIDDEN_SHARD_ZONE12_2"
     },
