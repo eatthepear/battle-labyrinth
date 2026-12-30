@@ -1,1 +1,10 @@
 mapscripts Zone12B_MapScripts {}
+
+script Zone12B_EventScript_Grotto {
+	lock
+	call(EventScript_FoundGrotto)
+	warp(MAP_HIDDEN_GROTTO_ZONE12B, 0)
+	waitstate
+	release
+	end
+}

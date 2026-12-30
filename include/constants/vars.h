@@ -80,6 +80,7 @@
 #define VAR_GROTTO_ZONE21A_SPECIES           0x4037
 #define VAR_GROTTO_ZONE27A_SPECIES           0x4038
 #define VAR_GROTTO_ZONE31B_SPECIES           0x4039
+#define VAR_GROTTO_ZONE12B_SPECIES           0x403A // move on full release
 #define VAR_LEGEND_CAVE_SPECIES              0x403F
 
 // Tracker Vars (Don't manually set)

@@ -11157,6 +11157,17 @@
       "border_filepath": "data/layouts/Battleground/border.bin",
       "blockdata_filepath": "data/layouts/Battleground/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_HIDDEN_GROTTO_ZONE12B",
+      "name": "HiddenGrotto_Zone12B_Layout",
+      "width": 19,
+      "height": 19,
+      "primary_tileset": "gTileset_Common",
+      "secondary_tileset": "gTileset_Grotto",
+      "border_filepath": "data/layouts/HiddenGrotto_Zone12B/border.bin",
+      "blockdata_filepath": "data/layouts/HiddenGrotto_Zone12B/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
