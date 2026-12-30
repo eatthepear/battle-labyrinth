@@ -420,7 +420,7 @@ script Battleground_EventScript_Maylene {
         end
     }
 	setspeaker("Maylene")
-	msgbox(format("I think it's OK if I were to keep losing to the same Trainer. Battling that person tells me how much my Pokémon and I have changed. That's why I would like to challenge you for a rematch now,"), MSGBOX_YESNO)
+	msgbox(format("I think it's OK if I were to keep losing to the same Trainer. Battling that person tells me how much my Pokémon and I have changed. That's why I would like to challenge you for a rematch now, {PLAYER}."), MSGBOX_YESNO)
 	if (var(VAR_RESULT) == NO) {
 		msgbox(format("OK! Got it! We'll train much harder so we can battle with you, {PLAYER}!"))
 		release

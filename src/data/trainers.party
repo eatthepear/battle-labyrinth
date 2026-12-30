@@ -13511,7 +13511,7 @@ Torterra @ Loaded Dice
 Ability: Overgrow
 Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Modest Nature
+Jolly Nature
 - Headlong Rush
 - Bullet Seed
 - Rock Blast
@@ -13561,7 +13561,7 @@ Torterra @ Loaded Dice
 Ability: Overgrow
 Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Modest Nature
+Jolly Nature
 - Headlong Rush
 - Bullet Seed
 - Rock Blast
@@ -13737,7 +13737,7 @@ Simisear @ Life Orb
 Ability: Blaze
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Rash Nature
+Naive Nature
 - Fire Blast
 - Grass Knot
 - Superpower
@@ -13747,7 +13747,7 @@ Typhlosion @ Air Balloon
 Ability: Flash Fire
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Modest Nature
+Timid Nature
 - Eruption
 - Focus Blast
 - Scorching Sands
@@ -13761,7 +13761,7 @@ Adamant Nature
 - Flare Blitz
 - Close Combat
 - Stone Edge
-- Swords Dance
+- Detect
 
 === TRAINER_PBL_CHILI_BOSS_REMATCH ===
 Name: Chili
@@ -13787,7 +13787,7 @@ Simisear @ Life Orb
 Ability: Blaze
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Rash Nature
+Naive Nature
 - Fire Blast
 - Grass Knot
 - Superpower
@@ -13797,7 +13797,7 @@ Typhlosion @ Air Balloon
 Ability: Flash Fire
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Modest Nature
+Timid Nature
 - Eruption
 - Focus Blast
 - Scorching Sands
@@ -13811,7 +13811,7 @@ Adamant Nature
 - Flare Blitz
 - Close Combat
 - Stone Edge
-- Swords Dance
+- Detect
 
 === TRAINER_PBL_CHILI_BOSS_REMATCH ===
 Name: Chili
@@ -13839,7 +13839,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Close Combat
 - Stone Edge
-- Swords Dance
+- Detect
 
 === TRAINER_PBL_MAYLENE_BOSS_REMATCH ===
 Name: Maylene
@@ -14487,7 +14487,7 @@ Adamant Nature
 - Outrage
 - Earthquake
 
-Zygarde @ Leftovers
+Zygarde-50-Power-Construct @ Leftovers
 Ability: Power Construct
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
