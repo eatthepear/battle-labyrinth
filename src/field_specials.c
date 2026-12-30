@@ -5242,15 +5242,17 @@ u16 GetHiddenGrottoSpecies(void)
 {
     u32 headerId = GetCurrentMapWildMonHeaderId();
     enum TimeOfDay timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_HIDDEN);
-    enum Species species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo->wildPokemon[ChooseWildMonIndex_Water()].species;
+    u32 speciesIndex = ChooseWildMonIndex_Water();
 
     if (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL)
     {
         rng_value_t rng = LocalRandomSeed(gSaveBlock1Ptr->pblSeed);
-        if ((LocalRandom32(&rng) % 5) != 1)
+        if ((LocalRandom32(&rng) % 5) != 1) // 80% chance to not have anything in the grotto on Brutal
             return SPECIES_NONE;
+        speciesIndex = Random() % 4; // can't pick the last slot on Brutal, that one is reserved for OP mons
     }
-    return species;
+
+    return gWildMonHeaders[headerId].encounterTypes[timeOfDay].hiddenMonsInfo->wildPokemon[speciesIndex].species;
 }
 
 u16 GetLegendCaveSpecies(void)
