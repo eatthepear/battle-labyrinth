@@ -678,6 +678,7 @@ script Sanctuary_EventScript_GameIntro {
 		"When you complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}, you will return to this area, the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}, where you can heal your Pokémon, purchase supplies, and prepare for the next {COLOR GREEN}Zone{COLOR DARK_GRAY}.\p"
 		"Once you enter a new {COLOR GREEN}Zone{COLOR DARK_GRAY}, you will not be able to access the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} until you complete that {COLOR GREEN}Zone{COLOR DARK_GRAY}.\p"
 		"As you complete more {COLOR GREEN}Zones{COLOR DARK_GRAY}, more items and services are unlocked.\p"
+		"Do note, your resources are limited.\pMoney is finite, and wild Pokémon do not provide experience unless they are captured.\p"
 		"In order to win, you must progress through all {COLOR GREEN}Zones{COLOR DARK_GRAY}, overcoming all challenges you face along the way."))
 	}
 	call(EventScript_GameIntro_Difficulty)
