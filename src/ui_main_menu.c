@@ -919,7 +919,7 @@ static void DestroyMonIcons()
 //
 static const u8 sText_DexNum[] = _("Dex {STR_VAR_1}");
 static const u8 sText_Zone[] = _("Zone {RIGHT_ARROW} {STR_VAR_1}");
-static const u8 gText_ContinueMenuEasy[] =_("Easy");
+static const u8 gText_ContinueMenuEasy[] =_("Casual");
 static const u8 gText_ContinueMenuNormal[] =_("Normal");
 static const u8 gText_ContinueMenuHard[] =_("Hard");
 static const u8 gText_ContinueMenuBrutal[] =_("Brutal");

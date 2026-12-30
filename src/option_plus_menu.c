@@ -1724,7 +1724,7 @@ static void DrawChoices_BattleScene(int selection, int y)
     DrawOptionMenuChoice(COMPOUND_STRING("Off"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Off"), 198), y, styles[1], active);
 }
 
-static const u8 *const sDifficultyStrings[] = {COMPOUND_STRING("Easy"), COMPOUND_STRING("Normal"), COMPOUND_STRING("Hard"), COMPOUND_STRING("Brutal")};
+static const u8 *const sDifficultyStrings[] = {COMPOUND_STRING("Casual"), COMPOUND_STRING("Normal"), COMPOUND_STRING("Hard"), COMPOUND_STRING("Brutal")};
 static void DrawChoices_Difficulty(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_DIFFICULTY);

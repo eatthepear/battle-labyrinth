@@ -1865,7 +1865,7 @@ script EventScript_Notes_Battle {
 			case 4:
 				helpwindow(HELP_CHANGES_PRESLEEP)
 			case 7:
-				msgbox(format("Pay Day does not earn money during wild battles, except on Easy difficulty."))
+				msgbox(format("{COLOR GREEN}Pay Day{COLOR DARK_GRAY} does not earn money during wild battles."))
 			case 8:
 			case MULTI_B_PRESSED:
 				return
@@ -2081,22 +2081,22 @@ script EventScript_Difficulty {
 		waitmessage
 		switch (var(VAR_DIFFICULTY)) {
 			case DIFFICULTY_EASY:
-				dynmultipush("{COLOR GREEN}Easy", 0)
+				dynmultipush("{COLOR GREEN}Casual", 0)
 				dynmultipush("Normal", 1)
 				dynmultipush("Hard", 2)
 				dynmultipush("Brutal", 3)
 			case DIFFICULTY_NORMAL:
-				dynmultipush("Easy", 0)
+				dynmultipush("Casual", 0)
 				dynmultipush("{COLOR GREEN}Normal", 1)
 				dynmultipush("Hard", 2)
 				dynmultipush("Brutal", 3)
 			case DIFFICULTY_HARD:
-				dynmultipush("Easy", 0)
+				dynmultipush("Casual", 0)
 				dynmultipush("Normal", 1)
 				dynmultipush("{COLOR GREEN}Hard", 2)
 				dynmultipush("Brutal", 3)
 			case DIFFICULTY_BRUTAL:
-				dynmultipush("Easy", 0)
+				dynmultipush("Casual", 0)
 				dynmultipush("Normal", 1)
 				dynmultipush("Hard", 2)
 				dynmultipush("{COLOR GREEN}Brutal", 3)
@@ -2110,9 +2110,9 @@ script EventScript_Difficulty {
 			case 0:
 				helpwindow(HELP_DIFFICULTY_EASY)
 				if (var(VAR_DIFFICULTY) != DIFFICULTY_EASY) {
-					msgbox(format("Would you like to change the difficulty to {COLOR GREEN}Easy{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
+					msgbox(format("Would you like to change the difficulty to {COLOR GREEN}Casual{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 					if (var(VAR_RESULT) == YES) {
-						msgbox(format("Difficulty set to {COLOR GREEN}Easy{COLOR DARK_GRAY}."))
+						msgbox(format("Difficulty set to {COLOR GREEN}Casual{COLOR DARK_GRAY}."))
 						setvar(VAR_DIFFICULTY, DIFFICULTY_EASY)
 						clearflag(FLAG_TRUE_BRUTAL)
 						return

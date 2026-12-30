@@ -1127,7 +1127,7 @@ const u8 gText_EndlessRepelOn[] = _("The {COLOR GREEN}Endless Repellent{COLOR DA
 const u8 gText_EndlessRepelOff[] = _("The {COLOR GREEN}Endless Repellent{COLOR DARK_GRAY} is now {COLOR GREEN}off{COLOR DARK_GRAY}!{PAUSE_UNTIL_PRESS}");
 const u8 gText_YourPkmnBecameHealthy[] = _("Your Pokémon became healthy.{PAUSE_UNTIL_PRESS}");
 
-const u8 gText_EasyDifficulty[] =_("Easy");
+const u8 gText_EasyDifficulty[] =_("Casual");
 const u8 gText_NormalDifficulty[] =_("Normal");
 const u8 gText_HardDifficulty[] =_("Hard");
 const u8 gText_BrutalDifficulty[] =_("Brutal");

@@ -44,8 +44,8 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_DIFFICULTY_EASY] =
     {
-        .header = COMPOUND_STRING("Difficulty: Easy"),
-        .desc = COMPOUND_STRING("Suited for casual players.\n"
+        .header = COMPOUND_STRING("Difficulty: Casual"),
+        .desc = COMPOUND_STRING("Suited for casual players.\n\n"
                                 "Similar difficulty as the most difficult\n"
                                 "vanilla Pokémon games.\n"
                                 "Battles reward double the amount of money.\n"
@@ -59,9 +59,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Suited for the typical player.\n\n"
                                 "Much more challenging than vanilla\n"
                                 "Pokémon games.\n"
-                                "Recommended for first time playthroughs!\n"
+                                "Recommended for first time playthroughs.\n"
                                 "If you don't have much experience playing\n"
-                                "Pokémon, try {COLOR GREEN}Easy{COLOR DARK_GRAY} instead!"),
+                                "Pokémon, try {COLOR GREEN}Casual{COLOR DARK_GRAY} instead!"),
     },
 
     [HELP_DIFFICULTY_HARD] =
@@ -1881,20 +1881,18 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Battle Changes: Experience"),
         .desc = COMPOUND_STRING("There are hard level caps built in, which\n"
                                 "typically increase by 2 every {COLOR GREEN}Zone{COLOR DARK_GRAY}.\n\n"
-                                "Defeated wild Pokémon don't give experience\n"
-                                "except on {COLOR GREEN}Easy{COLOR DARK_GRAY} difficulty."
+                                "Defeated wild Pokémon don't give experience.\n"
                                 "A few Pokémon have their experience yields tweaked."),
     },
 
     [HELP_CHANGES_ABILITIES] =
     {
         .header = COMPOUND_STRING("Battle Changes: Abilities"),
-        .desc = COMPOUND_STRING("{COLOR GREEN}Pickup{COLOR DARK_GRAY} does not activate after wild battles\n"
-                                "unless on {COLOR GREEN}Easy{COLOR DARK_GRAY} difficulty.\n\n"
+        .desc = COMPOUND_STRING("{COLOR GREEN}Pickup{COLOR DARK_GRAY} does not activate after wild battles.\n\n"
                                 "{COLOR GREEN}Honey Gather{COLOR DARK_GRAY} does not activate after wild\n"
-                                "battles unless on {COLOR GREEN}Easy{COLOR DARK_GRAY} difficulty.\n\n"
+                                "battles.\n\n"
                                 "{COLOR GREEN}Harvest{COLOR DARK_GRAY} does not activate during wild\n"
-                                "battles unless on {COLOR GREEN}Easy{COLOR DARK_GRAY} difficulty."),
+                                "battles."),
     },
 
     [HELP_CHANGES_PRESLEEP] =

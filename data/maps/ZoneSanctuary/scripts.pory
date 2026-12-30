@@ -751,7 +751,7 @@ script EventScript_GameIntro_Difficulty {
 		setspeaker(SP_NAME_COLRESS)
 		message(format("What difficulty setting would you like? Select an option to learn more."))
 		waitmessage
-		dynmultipush("Easy", SPECIES_CHARMANDER)
+		dynmultipush("Casual", SPECIES_CHARMANDER)
 		dynmultipush("Normal", SPECIES_CHARMELEON)
 		dynmultipush("Hard", SPECIES_CHARIZARD)
 		dynmultipush("Brutal", SPECIES_CHARIZARD_MEGA_X)
@@ -760,9 +760,9 @@ script EventScript_GameIntro_Difficulty {
 			case SPECIES_CHARMANDER:
 				helpwindow(HELP_DIFFICULTY_EASY)
 				setspeaker(SP_NAME_COLRESS)
-				msgbox(format("Are you sure you want to play on {COLOR GREEN}Easy{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
+				msgbox(format("Are you sure you want to play on {COLOR GREEN}Casual{COLOR DARK_GRAY}?"), MSGBOX_YESNO)
 				if (var(VAR_RESULT) == YES) {
-					msgbox(format("Difficulty set to {COLOR GREEN}Easy{COLOR DARK_GRAY}."))
+					msgbox(format("Difficulty set to {COLOR GREEN}Casual{COLOR DARK_GRAY}."))
 					setvar(VAR_DIFFICULTY, DIFFICULTY_EASY)
 					return
 				}
