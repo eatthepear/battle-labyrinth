@@ -502,8 +502,8 @@ static const u8 sText_Desc_NuzlockeOn[]     = _("Nuzlocke mode.\nConsult the Not
 static const u8 sText_Desc_NuzlockeOff[]     = _("Nuzlocke mode. Can only be enabled\nat the start of the game.");
 static const u8 sText_Desc_PuzzlesEnabled[]     = _("Puzzles enabled.\nNo hints!");
 static const u8 sText_Desc_PuzzlesHint[]     = _("Puzzles enabled. Ask your follower\nor check the Notes for a hint!");
-static const u8 sText_Desc_SandboxOn[]     = _("Sandbox mode is on, you can grind money and experience.\nNot the developer intended experience.");
-static const u8 sText_Desc_SandboxOff[]     = _("Sandbox mode is off.\nGameplay is as intended.");
+static const u8 sText_Desc_SandboxOn[]     = _("You can grind money and experience.\nNot gameplay as intended.");
+static const u8 sText_Desc_SandboxOff[]     = _("Money and experience are limited.\nGameplay is as intended.");
 static const u8 sText_Desc_PuzzlesDisabled[]     = _("Puzzles skippable. Ask your follower\nor check the Notes to skip them!");
 static const u8 *const sOptionMenuItemDescriptionsDifficulty[MENUITEM_DIFFICULTY_COUNT][4] =
 {
