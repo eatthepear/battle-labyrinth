@@ -48,9 +48,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Suited for casual players.\n\n"
                                 "Similar difficulty as the most difficult\n"
                                 "vanilla Pokémon games.\n"
+                                "Meant for accessibility to players with less Pokémon experience.\n"
                                 "Battles reward double the amount of money.\n"
-                                "Enemy levels are 1 lower than {COLOR GREEN}Normal{COLOR DARK_GRAY}.\n"
-                                "Mandatory bosses are easier."),
+                                "All opponents are easier."),
     },
 
     [HELP_DIFFICULTY_NORMAL] =
@@ -61,7 +61,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Pokémon games.\n"
                                 "Recommended for first time playthroughs.\n"
                                 "If you don't have much experience playing\n"
-                                "Pokémon, try {COLOR GREEN}Casual{COLOR DARK_GRAY} instead!"),
+                                "Pokémon, try {COLOR GREEN}Casual{COLOR DARK_GRAY} instead."),
     },
 
     [HELP_DIFFICULTY_HARD] =
