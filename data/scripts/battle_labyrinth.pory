@@ -1848,7 +1848,6 @@ script EventScript_Notes_Battle {
 		dynmultipush("Experience", 1)
 		dynmultipush("Abilities", 3)
 		dynmultipush("Pre-Sleep", 4)
-		dynmultipush("Pay Day", 7)
 		dynmultipush("Back", 8)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch (var(VAR_RESULT)) {
@@ -1864,8 +1863,6 @@ script EventScript_Notes_Battle {
 				helpwindow(HELP_CHANGES_ABILITIES)
 			case 4:
 				helpwindow(HELP_CHANGES_PRESLEEP)
-			case 7:
-				msgbox(format("{COLOR GREEN}Pay Day{COLOR DARK_GRAY} does not earn money during wild battles."))
 			case 8:
 			case MULTI_B_PRESSED:
 				return
