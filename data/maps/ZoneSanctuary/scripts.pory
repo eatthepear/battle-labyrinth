@@ -3878,3 +3878,12 @@ script ZoneSanctuary_EventScript_SchoolKidF {
 	msgbox(format("Did you know? {COLOR GREEN}Honey{COLOR DARK_GRAY} can be slathered on {COLOR GREEN}Honey Trees{COLOR DARK_GRAY}, or used in the field to attract multiple wild Pokémon at the same time!\pYou can buy {COLOR GREEN}Honey{COLOR DARK_GRAY} at the {COLOR GREEN}Farmer's Stand{COLOR DARK_GRAY}, where my older sister works!"))
 	release
 }
+
+script Sanctuary_EventScript_Grotto {
+	lock
+	call(EventScript_FoundGrotto)
+	warp(MAP_HIDDEN_GROTTO_SANCTUARY, 0)
+	waitstate
+	release
+	end
+}

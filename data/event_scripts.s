@@ -2102,3 +2102,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Battleground/scripts.inc"
 
 	.include "data/maps/HiddenGrotto_Zone12B/scripts.inc"
+
+	.include "data/maps/HiddenGrotto_Sanctuary/scripts.inc"
