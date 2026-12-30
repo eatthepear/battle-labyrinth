@@ -5391,7 +5391,7 @@ void SetWildMonHeldItem(void)
     u16 chanceNoItem = itemHeldBoost ? 20 : 45;
     u16 chanceNotRare = itemHeldBoost ? 80 : 95;
 
-    if (GetCurrentDifficultyLevel() >= DIFFICULTY_NORMAL)
+    if (FlagGet(FLAG_SANDBOX_MODE) == FALSE)
         return;
 
     for (i = 0; i < count; i++)

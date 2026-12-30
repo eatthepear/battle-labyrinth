@@ -1637,7 +1637,7 @@ static bool32 BattleTypeAllowsExp(void)
 {
     if (IsRecordedWildBattle())
         return TRUE;
-    else if (!(HasAnyBattleFlags(BATTLE_TYPE_TRAINER)) && (GetCurrentDifficultyLevel() >= DIFFICULTY_NORMAL)) // No grinding exp off wild Pokemon
+    else if (!(HasAnyBattleFlags(BATTLE_TYPE_TRAINER)) && (FlagGet(FLAG_SANDBOX_MODE) == FALSE)) // No grinding exp off wild Pokemon
         return FALSE;
     else if (HasAnyBattleFlags(BATTLE_TYPE_LINK
               | BATTLE_TYPE_RECORDED_LINK
@@ -5351,7 +5351,7 @@ static void Cmd_pickup(void)
     u8 lvlDivBy10;
     enum Ability ability;
 
-    if (!InBattlePike() && !((GetCurrentDifficultyLevel() >= DIFFICULTY_NORMAL) && !(gBattleTypeFlags & BATTLE_TYPE_TRAINER))) // No items in Battle Pike.
+    if (!InBattlePike() && !((FlagGet(FLAG_SANDBOX_MODE) == FALSE) && !(gBattleTypeFlags & BATTLE_TYPE_TRAINER))) // No items in Battle Pike.
     {
         bool32 isInPyramid = CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE;
         for (i = 0; i < PARTY_SIZE; i++)

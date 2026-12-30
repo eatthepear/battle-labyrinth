@@ -1922,6 +1922,12 @@ void BufferSaveMenuText(u8 textId, u8 *dest, u8 color)
         *string = EOS;
         break;
     case SAVE_MENU_DIFFICULTY:
+        if (FlagGet(FLAG_SANDBOX_MODE))
+        {
+            StringCopy(string, COMPOUND_STRING("Sandbox"));
+            break;
+        }
+
         switch (GetCurrentDifficultyLevel())
         {
             case DIFFICULTY_EASY:

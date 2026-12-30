@@ -50,8 +50,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "vanilla Pokémon games.\n"
                                 "Battles reward double the amount of money.\n"
                                 "Enemy levels are 1 lower than {COLOR GREEN}Normal{COLOR DARK_GRAY}.\n"
-                                "Mandatory bosses are easier.\n"
-                                "You can grind experience and money."),
+                                "Mandatory bosses are easier."),
     },
 
     [HELP_DIFFICULTY_NORMAL] =
