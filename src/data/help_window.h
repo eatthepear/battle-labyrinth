@@ -1580,8 +1580,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Colress"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Colress{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Klinklang{COLOR DARK_GRAY}, {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Iron Treads{COLOR DARK_GRAY}, {COLOR GREEN}Iron Valiant{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Iron Treads{COLOR DARK_GRAY}, {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Iron Valiant{COLOR DARK_GRAY}, {COLOR GREEN}Genesect{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Electric Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Secret Final Boss{COLOR DARK_GRAY}"),
     },

@@ -12449,15 +12449,15 @@ Double Battle: No
 Mugshot: Blue
 Starting Status: Electric Terrain
 
-Klinklang @ Shuca Berry
-Ability: Clear Body
+Iron Treads @ Life Orb
+Ability: Quark Drive
 Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Adamant Nature
-- Shift Gear
-- Gear Grind
-- Wild Charge
-- Facade
+Hasty Nature
+- Earthquake
+- Iron Head
+- Volt Switch
+- Stealth Rock
 
 Porygon-Z @ Normalium-Z
 Ability: Adaptability
@@ -12479,16 +12479,6 @@ Timid Nature
 - Rising Voltage
 - Will-O-Wisp
 
-Iron Treads @ Assault Vest
-Ability: Quark Drive
-Level: 77
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Jolly Nature
-- Earthquake
-- Iron Head
-- Knock Off
-- Volt Switch
-
 Iron Valiant @ Life Orb
 Ability: Quark Drive
 Level: 77
@@ -12497,6 +12487,16 @@ Naive Nature
 - Moonblast
 - Close Combat
 - Knock Off
+- Thunderbolt
+
+Genesect @ Choice Scarf
+Ability: Download
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- U-Turn
+- Ice Beam
+- Flamethrower
 - Thunderbolt
 
 Metagross @ Metagrossite
