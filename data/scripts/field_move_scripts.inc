@@ -472,6 +472,9 @@ EventScript_UseRockClimb::
 	goto EventScript_EndRockClimb
 	end
 
+EventScript_CannotUseRockClimb::
+	lockall
+
 EventScript_CantRockClimb::
 	msgbox Text_CantRockClimb, MSGBOX_DEFAULT
 
