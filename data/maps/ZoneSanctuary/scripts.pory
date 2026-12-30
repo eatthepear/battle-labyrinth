@@ -749,13 +749,13 @@ script Sanctuary_EventScript_GameIntro {
 script EventScript_GameIntro_Difficulty {
 	while {
 		setspeaker(SP_NAME_COLRESS)
-		message(format("What difficulty setting would you like? Select an option to learn more."))
+		message(format("What difficulty setting would you like? This can be changed later."))
 		waitmessage
 		dynmultipush("Casual", SPECIES_CHARMANDER)
 		dynmultipush("Normal", SPECIES_CHARMELEON)
 		dynmultipush("Hard", SPECIES_CHARIZARD)
 		dynmultipush("Brutal", SPECIES_CHARIZARD_MEGA_X)
-		dynmultistack(0, 0, FALSE, 4, FALSE, SPECIES_CHARMELEON, DYN_MULTICHOICE_CB_SHOW_PKMN)
+		dynmultistack(0, 0, FALSE, 4, FALSE, SPECIES_CHARMANDER, DYN_MULTICHOICE_CB_SHOW_PKMN)
 		switch (var(VAR_RESULT)) {
 			case SPECIES_CHARMANDER:
 				helpwindow(HELP_DIFFICULTY_EASY)
