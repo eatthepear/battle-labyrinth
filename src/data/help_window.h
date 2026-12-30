@@ -1817,30 +1817,31 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Gauntlet: Steven & Lance"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Steven{COLOR DARK_GRAY} & Champion {COLOR BLUE}Lance{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}"),
+                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Carbink{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Great Tusk{COLOR DARK_GRAY}, {COLOR GREEN}Melmetal{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Salamence{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BATTLEGROUND_STEVEN_AND_LANCE_BRUTAL] =
     {
         .header = COMPOUND_STRING("Battleground Gauntlet: Steven & Lance"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Steven{COLOR DARK_GRAY} & Champion {COLOR BLUE}Lance{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}"),
+                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}, {COLOR GREEN}Great Tusk{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Melmetal{COLOR DARK_GRAY}, {COLOR GREEN}Metagross{COLOR DARK_GRAY}, {COLOR GREEN}Mega Diancie{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Rayquaza{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BATTLEGROUND_STEVEN_AND_LANCE_EASY] =
     {
         .header = COMPOUND_STRING("Battleground Gauntlet: Steven & Lance"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Steven{COLOR DARK_GRAY} & Champion {COLOR BLUE}Lance{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}"),
+                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Carbink{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Great Tusk{COLOR DARK_GRAY}, {COLOR GREEN}Melmetal{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Salamence{COLOR DARK_GRAY}\n"
+                                "You are healed in between battles."),
     },
 
     [HELP_CHANGES_EVOLUTIONS] =

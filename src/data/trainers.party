@@ -14243,15 +14243,199 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Torkoal @ Heat Rock
-Ability: Drought
+Skarmory @ Custap Berry
+Ability: Sturdy
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Quiet Nature
-- Heat Wave
-- Solar Beam
+Jolly Nature
+- Spikes
+- Stealth Rock
+- Brave Bird
+- Taunt
+
+Carbink @ Light Clay
+Ability: Clear Body
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Calm Nature
+- Stealth Rock
+- Reflect
+- Light Screen
+- Body Press
+
+Slither Wing @ Booster Energy
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- First Impression
+- Flare Blitz
+- Earthquake
+
+Great Tusk @ Booster Energy
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Knock Off
+
+Melmetal @ Assault Vest
+Ability: Iron Fist
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Double Iron Bash
+- Earthquake
+- Thunder Punch
+- Ice Punch
+
+Metagross @ Metagrossite
+Ability: Clear Body
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Meteor Mash
+- Zen Headbutt
+- Fire Punch
+- Bullet Punch
+
+=== TRAINER_PBL_STEVEN_BOSS ===
+Name: Steven
+Class: Champion Hoenn
+Pic: Steven
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Brutal
+
+Skarmory @ Custap Berry
+Ability: Sturdy
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Spikes
+- Stealth Rock
+- Brave Bird
+- Taunt
+
+Slither Wing @ Booster Energy
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- First Impression
+- Flare Blitz
+- Earthquake
+
+Great Tusk @ Booster Energy
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Knock Off
+
+Melmetal @ Assault Vest
+Ability: Iron Fist
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Double Iron Bash
+- Earthquake
+- Thunder Punch
+- Ice Punch
+
+Metagross @ Life Orb
+Ability: Clear Body
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Meteor Mash
+- Zen Headbutt
+- Fire Punch
+- Bullet Punch
+
+Diancie @ Diancite
+Ability: Clear Body
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Hasty Nature
+- Diamond Storm
+- Moonblast
 - Earth Power
-- Weather Ball
+- Calm Mind
+
+=== TRAINER_PBL_STEVEN_BOSS ===
+Name: Steven
+Class: Champion Hoenn
+Pic: Steven
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Skarmory
+Ability: Sturdy
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spikes
+- Stealth Rock
+- Brave Bird
+- Taunt
+
+Carbink
+Ability: Clear Body
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Reflect
+- Light Screen
+- Body Press
+
+Slither Wing
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- First Impression
+- Flare Blitz
+- Earthquake
+
+Great Tusk
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Knock Off
+
+Melmetal
+Ability: Iron Fist
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double Iron Bash
+- Earthquake
+- Thunder Punch
+- Ice Punch
+
+Metagross @ Metagrossite
+Ability: Clear Body
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Meteor Mash
+- Zen Headbutt
+- Fire Punch
+- Bullet Punch
 
 === TRAINER_PBL_LANCE_BOSS ===
 Name: Lance
@@ -14263,15 +14447,199 @@ Double Battle: No
 Mugshot: Purple
 Difficulty: Normal
 
-Charizard @ Charizardite-Y
-Ability: Blaze
+Aerodactyl @ Focus Sash
+Ability: Unnerve
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Stealth Rock
+- Taunt
+- Stone Edge
+- Earthquake
+
+Dragonite @ Lum Berry
+Ability: Multiscale
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dragon Dance
+- Extreme Speed
+- Earthquake
+- Ice Spinner
+
+Iron Jugulis @ Booster Energy
+Ability: Quark Drive
 Level: 0
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Timid Nature
-- Heat Wave
-- Solar Beam
-- Weather Ball
-- Focus Blast
+- Hurricane
+- Dark Pulse
+- Earth Power
+- Flash Cannon
+
+Gouging Fire @ Booster Energy
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Dragon Dance
+- Flare Blitz
+- Outrage
+- Earthquake
+
+Zygarde @ Leftovers
+Ability: Power Construct
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Careful Nature
+- Thousand Arrows
+- Dragon Tail
+- Coil
+- Rest
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dragon Dance
+- Double Edge
+- Earthquake
+- Temper Flare
+
+=== TRAINER_PBL_LANCE_BOSS ===
+Name: Lance
+Class: Champion Johto
+Pic: Elite Four Lance Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Brutal
+
+Aerodactyl @ Focus Sash
+Ability: Unnerve
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Stealth Rock
+- Taunt
+- Stone Edge
+- Earthquake
+
+Dragonite @ Lum Berry
+Ability: Multiscale
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dragon Dance
+- Extreme Speed
+- Earthquake
+- Ice Spinner
+
+Iron Jugulis @ Booster Energy
+Ability: Quark Drive
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Hurricane
+- Dark Pulse
+- Earth Power
+- Flash Cannon
+
+Gouging Fire @ Booster Energy
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Dragon Dance
+- Flare Blitz
+- Outrage
+- Earthquake
+
+Zygarde @ Leftovers
+Ability: Power Construct
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Careful Nature
+- Thousand Arrows
+- Dragon Tail
+- Coil
+- Rest
+
+Rayquaza @ White Herb
+Ability: Air Lock
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Dragon Ascent
+- Extreme Speed
+- V-Create
+- Earthquake
+
+=== TRAINER_PBL_LANCE_BOSS ===
+Name: Lance
+Class: Champion Johto
+Pic: Elite Four Lance Frlg
+Music: Male
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+Mugshot: Purple
+Difficulty: Easy
+
+Aerodactyl
+Ability: Unnerve
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stealth Rock
+- Taunt
+- Stone Edge
+- Earthquake
+
+Dragonite
+Ability: Multiscale
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Dance
+- Extreme Speed
+- Earthquake
+- Ice Spinner
+
+Iron Jugulis
+Ability: Quark Drive
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hurricane
+- Dark Pulse
+- Earth Power
+- Flash Cannon
+
+Gouging Fire
+Ability: Protosynthesis
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Dance
+- Flare Blitz
+- Outrage
+- Earthquake
+
+Zygarde
+Ability: Power Construct
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thousand Arrows
+- Dragon Tail
+- Coil
+- Rest
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 0
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Dance
+- Double Edge
+- Earthquake
+- Temper Flare
 
 === TRAINER_POOL_ZONE_1 ===
 Name: Trainer Pool
