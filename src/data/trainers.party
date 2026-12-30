@@ -7246,6 +7246,262 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 - Body Press
 
+=== TRAINER_PBL_DRACO_OPTIONAL_20 ===
+Name: Draco
+Class: The Riches
+Pic: School Kid M
+Music: Rich
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Quagsire
+Ability: Water Absorb
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Impish Nature
+- Aqua Tail
+- Earthquake
+- Ice Punch
+- Toxic
+
+=== TRAINER_PBL_SUSAN_OPTIONAL_20 ===
+Name: Susan
+Class: The Riches
+Pic: Lady
+Music: Rich
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Delcatty
+Ability: Normalize
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Fake Out
+- Last Resort
+
+Butterfree
+Ability: Compound Eyes
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Sleep Powder
+- Bug Buzz
+- Hurricane
+- Energy Ball
+
+=== TRAINER_PBL_CLAIRDONNA_OPTIONAL_20 ===
+Name: Clairdonna
+Class: The Riches
+Pic: Socialite
+Music: Rich
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Persian-Alola
+Ability: Fur Coat
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Parting Shot
+- Dark Pulse
+- Power Gem
+- Hypnosis
+
+Maushold
+Ability: Technician
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Population Bomb
+- Play Rough
+- Thief
+- Bullet Seed
+
+Alcremie
+Ability: Sweet Veil
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Dazzling Gleam
+- Psychic
+- Energy Ball
+- Recover
+
+=== TRAINER_PBL_ZILLION_OPTIONAL_20 ===
+Name: Zillion
+Class: The Riches
+Pic: Gentleman
+Music: Rich
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Furfrou-Star
+Ability: Fur Coat
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Return
+- Zen Headbutt
+- Sucker Punch
+- U-Turn
+
+Mabosstiff
+Ability: Intimidate
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Jaw Lock
+- Comeuppance
+- Play Rough
+- Outrage
+
+Polteageist
+Ability: Cursed Body
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Hex
+- Giga Drain
+- Strength Sap
+- Will-O-Wisp
+
+Mr. Rime
+Ability: Screen Cleaner
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Freeze-Dry
+- Psychic
+- Thunderbolt
+- Dazzling Gleam
+
+=== TRAINER_PBL_TRISH_OPTIONAL_20 ===
+Name: Trish
+Class: The Riches
+Pic: Ace Trainer F
+Music: Rich
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Boltund
+Ability: Strong Jaw
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+- Volt Switch
+- Thunder Fang
+- Fire Fang
+- Crunch
+
+Arboliva
+Ability: Seed Sower
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Modest Nature
+- Giga Drain
+- Hyper Voice
+- Earth Power
+- Alluring Voice
+
+Heatmor
+Ability: White Smoke
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Brave Nature
+- Fire Lash
+- Knock Off
+- Giga Drain
+- Thunder Punch
+
+Meowstic-F
+Ability: Competitive
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Timid Nature
+- Psychic
+- Dark Pulse
+- Future Sight
+- Calm Mind
+
+Bewear
+Ability: Fluffy
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Facade
+- Drain Punch
+- Darkest Lariat
+- Bulk Up
+
+=== TRAINER_PBL_MILES_OPTIONAL_20 ===
+Name: Miles
+Class: The Riches
+Pic: Ace Trainer M
+Music: Rich
+AI: AI_FLAG_SMART_TRAINER_PBL
+Double Battle: No
+
+Palafin
+Ability: Zero to Hero
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Flip Turn
+- Jet Punch
+- Close Combat
+- Ice Punch
+
+Darmanitan
+Ability: Sheer Force
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Flare Blitz
+- Rock Slide
+- Earthquake
+- Superpower
+
+Druddigon
+Ability: Rough Skin
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Impish Nature
+- Dragon Claw
+- Earthquake
+- Fire Punch
+- Glare
+
+Flamigo
+Ability: Scrappy
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Close Combat
+- Brave Bird
+- Throat Chop
+- U-Turn
+
+Lycanroc-Dusk
+Ability: Tough Claws
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+- Accelerock
+- Close Combat
+- Stone Edge
+- Crunch
+
+Revavroom
+Ability: Filter
+Level: 3
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Adamant Nature
+- Shift Gear
+- Gunk Shot
+- High Horsepower
+- Temper Flare
+
 === TRAINER_PBL_KOGA_OPTIONAL_23 ===
 Name: Koga
 Class: Elite Four

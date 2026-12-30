@@ -56,7 +56,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SERVER_F",
       "x": 36,
-      "y": 7,
+      "y": 6,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN_UP_AND_LEFT",
       "movement_range_x": 0,
@@ -177,7 +177,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_RICH_BOY",
       "x": 22,
-      "y": 16,
+      "y": 11,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -190,7 +190,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SOCIALITE",
       "x": 25,
-      "y": 16,
+      "y": 11,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
@@ -198,32 +198,6 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone20B_EventScript_Socialite",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_RICH_BOY",
-      "x": 38,
-      "y": 16,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone20B_EventScript_RichBoy",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
-      "x": 35,
-      "y": 16,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Zone20B_EventScript_Gentleman",
       "flag": "0"
     },
     {
@@ -240,7 +214,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SOCIALITE",
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
       "x": 28,
       "y": 3,
       "elevation": 0,
@@ -255,7 +229,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_RICH_BOY",
       "x": 34,
-      "y": 4,
+      "y": 8,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -268,7 +242,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SOCIALITE",
       "x": 34,
-      "y": 10,
+      "y": 4,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
@@ -319,6 +293,90 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EventScript_Simipour",
       "flag": "FLAG_HIDE_ZONE20B_SIMI"
+    },
+    {
+      "local_id": "LOCALID_DRACO",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 35,
+      "y": 14,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone20B_EventScript_Draco",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_SUSAN",
+      "graphics_id": "OBJ_EVENT_GFX_LADY",
+      "x": 38,
+      "y": 14,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone20B_EventScript_Susan",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_CLAIRDONNA",
+      "graphics_id": "OBJ_EVENT_GFX_SOCIALITE",
+      "x": 35,
+      "y": 15,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone20B_EventScript_Clairdonna",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ZILLION",
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
+      "x": 38,
+      "y": 15,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone20B_EventScript_Zillion",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_TRISH",
+      "graphics_id": "OBJ_EVENT_GFX_ACE_TRAINER_F",
+      "x": 35,
+      "y": 16,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone20B_EventScript_Trish",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_MILES",
+      "graphics_id": "OBJ_EVENT_GFX_ACE_TRAINER_M",
+      "x": 38,
+      "y": 16,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone20B_EventScript_Miles",
+      "flag": "0"
     }
   ],
   "warp_events": [

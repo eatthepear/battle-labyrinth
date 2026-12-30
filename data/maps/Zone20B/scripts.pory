@@ -506,3 +506,244 @@ script Zone20B_EventScript_Evaline {
 	msgbox(format("I probably shouldn't multitask too much like this.\pYes, back to work I suppose!"), MSGBOX_AUTOCLOSE)
 	end
 }
+
+script Zone20B_EventScript_Draco {
+    lockall
+    if (defeated(TRAINER_PBL_MILES_OPTIONAL_20)) {
+        applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+        waitmovement(0)
+        setspeaker("Draco")
+        msgbox(format("You're awesome!\nI don't mind giving you a little credit!"))
+        releaseall
+        end
+    }
+    if (flag(FLAG_BADGE08_GET) == FALSE) {
+        applymovement(VAR_LAST_TALKED, Common_Movement_FacePlayer)
+        waitmovement(0)
+        setspeaker("Draco")
+        msgbox(format("You have an extremely bored look on your face!\pOK! I'll let you have some very exciting Pokémon battles with me and my entire family, the {COLOR BLUE}Riches{COLOR DARK_GRAY}!\pOh, but you don't have all eight Gym Badges.\pMaybe come back when you do, and we can battle!"))
+        releaseall
+        end
+    }
+    call(Zone20B_EventScript_RichesGauntlet)
+    releaseall
+    end
+}
+
+script Zone20B_EventScript_RichesGauntlet {
+    hidefollower
+    getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
+    if (var(VAR_TEMP_0) == 34) {
+        applymovement(LOCALID_PLAYER, Zone20B_Movement_Player_GoToTop)
+        waitmovement(0)
+    }
+    turnobject(LOCALID_DRACO, DIR_NORTH)
+    setspeaker("Draco")
+    msgbox(format("You have an extremely bored look on your face!\pOK! I'll let you have some very exciting Pokémon battles with me and my entire family, the {COLOR BLUE}Riches{COLOR DARK_GRAY}!"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == NO) {
+        msgbox(format("Oh, you are not bored…"))
+        return
+    }
+    closemessage
+    trainerbattle_no_intro(TRAINER_PBL_DRACO_OPTIONAL_20, format("But you are just so relaxed! How could you win against a busy person like me?"))
+    setspeaker("Draco")
+    msgbox(format("Argh!\nSo frustrating! Whywhywhy?"))
+    closemessage
+    applymovement(LOCALID_SUSAN, Zone20B_Movement_Susan_WalkUp)
+    waitmovement(0)
+    turnobject(LOCALID_PLAYER, DIR_EAST)
+    setspeaker("Susan")
+    msgbox(format("Oh, you seem to be having fun.\pI've been so dreadfully bored in this restaurant today! May I join you?"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_PBL_SUSAN_OPTIONAL_20, format("Oh, my! How strong you are!"))
+    setspeaker("Susan")
+    msgbox(format("You are as strong as one can expect from someone who has eight Gym Badges.\pThank you for helping entertain me."))
+    closemessage
+    applymovement(LOCALID_SUSAN, Zone20B_Movement_Susan_WalkAway)
+    applymovement(LOCALID_CLAIRDONNA, Zone20B_Movement_Clairdonna_WalkUp)
+    waitmovement(0)
+    turnobject(LOCALID_PLAYER, DIR_WEST)
+    setspeaker("Clairdonna")
+    msgbox(format("Oh, it's quite lively for some reason.\pI truly appreciate you for having battles with my grandchildren.\pAnd now, I'd like to see in what ways your skills exceed theirs."))
+    closemessage
+    trainerbattle_no_intro(TRAINER_PBL_CLAIRDONNA_OPTIONAL_20, format("Oh… I lost.\nYou're very strong!"))
+    setspeaker("Clairdonna")
+    msgbox(format("Ho, ho. You are genuinely strong! You look dependable!"))
+    closemessage
+    applymovement(LOCALID_CLAIRDONNA, Zone20B_Movement_Clairdonna_WalkAway)
+    applymovement(LOCALID_ZILLION, Zone20B_Movement_Zillion_WalkUp)
+    waitmovement(0)
+    turnobject(LOCALID_PLAYER, DIR_EAST)
+    setspeaker("Zillion")
+    msgbox(format("Hoho!\nPokémon battles bring back memories.\pI am so excited, my blood is boiling!\nMay I please trouble you for a battle?"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_PBL_ZILLION_OPTIONAL_20, format("Oh!\nImpressive strength!"))
+    setspeaker("Zillion")
+    msgbox(format("Hoho! No matter how old I get, Pokémon battles are fun!\pThis kind of excitement is not bad from time to time!"))
+    closemessage
+    applymovement(LOCALID_TRISH, Zone20B_Movement_Trish_WalkUp)
+    applymovement(LOCALID_ZILLION, Zone20B_Movement_Zillion_WalkAway)
+    waitmovement(0)
+    turnobject(LOCALID_PLAYER, DIR_WEST)
+    setspeaker("Trish")
+    msgbox(format("What's happening?\nIt's pretty lively.\pTrainer, are you strong?\nThen, try to defeat me!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_PBL_TRISH_OPTIONAL_20, format("What?\nHow could I lose?"))
+    setspeaker("Trish")
+    msgbox(format("I didn't expect you to be this strong…"))
+    closemessage
+    applymovement(LOCALID_TRISH, Zone20B_Movement_Trish_WalkAway)
+    applymovement(LOCALID_MILES, Zone20B_Movement_Miles_WalkUp)
+    waitmovement(0)
+    turnobject(LOCALID_PLAYER, DIR_EAST)
+    setspeaker("Miles")
+    msgbox(format("I am {COLOR BLUE}Miles{COLOR DARK_GRAY}, the next head of the {COLOR BLUE}Riches{COLOR DARK_GRAY}!\pI will protect the honor of our family!"))
+    closemessage
+    trainerbattle_no_intro(TRAINER_PBL_MILES_OPTIONAL_20, format("This…\nThis is ridiculous!"))
+    setspeaker("Miles")
+    msgbox(format("Sigh.\pI guess… it's still too early to identify myself as the head of the family.\pYou should be proud of yourself for defeating the distinguished Trainer family, the {COLOR BLUE}Riches{COLOR DARK_GRAY}!\pTake these as your prize."))
+    setspeaker(SP_NAME_NONE)
+    giveitem(ITEM_BOTTLE_CAP, 6)
+    closemessage
+    applymovement(LOCALID_MILES, Zone20B_Movement_Miles_WalkAway)
+    waitmovement(0)
+    return
+}
+
+movement Zone20B_Movement_Player_GoToTop {
+    walk_up
+    walk_right
+    face_down
+}
+
+movement Zone20B_Movement_Susan_WalkUp {
+    walk_up
+    walk_left * 2
+}
+
+movement Zone20B_Movement_Susan_WalkAway {
+    walk_right * 2
+    walk_down
+    face_left
+}
+
+movement Zone20B_Movement_Clairdonna_WalkUp {
+    walk_left
+    walk_up * 2
+    face_right
+}
+
+movement Zone20B_Movement_Clairdonna_WalkAway {
+    walk_down * 2
+    walk_right
+}
+
+movement Zone20B_Movement_Zillion_WalkUp {
+    walk_right
+    walk_up * 2
+    walk_left * 3
+}
+
+movement Zone20B_Movement_Zillion_WalkAway {
+    walk_right * 3
+    walk_down * 2
+    walk_left
+}
+
+movement Zone20B_Movement_Trish_WalkUp {
+    walk_left
+    walk_up * 3
+    face_right
+}
+
+movement Zone20B_Movement_Trish_WalkAway {
+    walk_down * 3
+    walk_right
+}
+
+movement Zone20B_Movement_Miles_WalkUp {
+    walk_right
+    walk_up * 3
+    walk_left * 3
+}
+
+movement Zone20B_Movement_Miles_WalkAway {
+    walk_right * 3
+    walk_down * 3
+    walk_left
+}
+
+script Zone20B_EventScript_Susan {
+    lockall
+    faceplayer
+    if (defeated(TRAINER_PBL_MILES_OPTIONAL_20)) {
+        setspeaker("Susan")
+        msgbox(format("None of the {COLOR BLUE}Riches{COLOR DARK_GRAY} is a match for you…\pI admire your strength!"))
+        releaseall
+        end
+    }
+    setspeaker("Susan")
+    msgbox(format("May I trouble you for a battle?\pLet me see…\nFirst, please have a battle with my little brother!"))
+    releaseall
+    end
+}
+
+script Zone20B_EventScript_Clairdonna {
+    lockall
+    faceplayer
+    if (defeated(TRAINER_PBL_MILES_OPTIONAL_20)) {
+        setspeaker("Clairdonna")
+        msgbox(format("Children of today are very strong in Pokémon battles.\pHoho! I wonder if my grandchildren can become Trainers like you?"))
+        releaseall
+        end
+    }
+    setspeaker("Clairdonna")
+    msgbox(format("Hello, young trainer.\pMy grandchildren are itching to have battles."))
+    releaseall
+    end
+}
+
+script Zone20B_EventScript_Zillion {
+    lockall
+    faceplayer
+    if (defeated(TRAINER_PBL_MILES_OPTIONAL_20)) {
+        setspeaker("Zillion")
+        msgbox(format("Hoho!\nPokémon battles with the entire family! We all had a good time!"))
+        releaseall
+        end
+    }
+    setspeaker("Zillion")
+    msgbox(format("I am so excited, my blood is boiling!\pPlease battle me and my family!\pPerhaps you can start with {COLOR BLUE}Draco{COLOR DARK_GRAY}, my grandson."))
+    releaseall
+    end
+}
+
+script Zone20B_EventScript_Trish {
+    lockall
+    faceplayer
+    if (defeated(TRAINER_PBL_MILES_OPTIONAL_20)) {
+        setspeaker("Trish")
+        msgbox(format("It's a complete defeat…\pThe {COLOR BLUE}Riches{COLOR DARK_GRAY} sincerely wish every success to you in the future."))
+        releaseall
+        end
+    }
+    setspeaker("Trish")
+    msgbox(format("We're the {COLOR BLUE}Riches{COLOR DARK_GRAY} family.\pWe come to this restaurant often to eat.\pSometimes trainers come to challenge our family to battle.\pWhen they do, I show them the real strength of the {COLOR BLUE}Riches{COLOR DARK_GRAY}!"))
+    releaseall
+    end
+}
+
+script Zone20B_EventScript_Miles {
+    lockall
+    faceplayer
+    if (defeated(TRAINER_PBL_MILES_OPTIONAL_20)) {
+        setspeaker("Miles")
+        msgbox(format("Sigh.\nI guess… it's still too early to identify myself as the head of the family."))
+        releaseall
+        end
+    }
+    setspeaker("Miles")
+    msgbox(format("Have you ever heard of us, the {COLOR BLUE}Riches{COLOR DARK_GRAY} family?\pWe come from a region far away, and we allow trainers to attempt to beat all six of us in a row.\pHowever, I have no intention of losing in the name of the {COLOR BLUE}Riches{COLOR DARK_GRAY}.\pTalk to {COLOR BLUE}Draco{COLOR DARK_GRAY} if you are so inclined to lose."))
+    releaseall
+    end
+}

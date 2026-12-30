@@ -737,6 +737,29 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Theme: {COLOR GREEN}Grass{COLOR DARK_GRAY}/{COLOR GREEN}Fire{COLOR DARK_GRAY}/{COLOR GREEN}Water{COLOR DARK_GRAY}-type specialists"),
     },
 
+    [HELP_NOTEBOOK_OPTIONAL_20] =
+    {
+        .header = COMPOUND_STRING("Zone 20 Optional (requires 8 Badges)"),
+        .desc = COMPOUND_STRING("The {COLOR BLUE}Riches{COLOR DARK_GRAY} family gauntlet\n"
+                                "{COLOR BLUE}Draco{COLOR DARK_GRAY}: {COLOR GREEN}Quagsire{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Susan{COLOR DARK_GRAY}: {COLOR GREEN}Delcatty{COLOR DARK_GRAY}, {COLOR GREEN}Butterfree{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Clairdonna{COLOR DARK_GRAY}: {COLOR GREEN}Persian-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Maushold{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Alcremie{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Zillion{COLOR DARK_GRAY}: {COLOR GREEN}Furfrou{COLOR DARK_GRAY}, {COLOR GREEN}Mabosstiff{COLOR DARK_GRAY}, {COLOR GREEN}Polteageist{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Mr. Rime{COLOR DARK_GRAY}"),
+    },
+
+    [HELP_NOTEBOOK_OPTIONAL_20_PAGE2] =
+    {
+        .header = COMPOUND_STRING("Zone 20 Optional (requires 8 Badges)"),
+        .desc = COMPOUND_STRING("The {COLOR BLUE}Riches{COLOR DARK_GRAY} family gauntlet (continued)\n"
+                                "{COLOR BLUE}Trish{COLOR DARK_GRAY}: {COLOR GREEN}Boltund{COLOR DARK_GRAY}, {COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Heatmor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Meowstic-F{COLOR DARK_GRAY}, {COLOR GREEN}Bewear{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Miles{COLOR DARK_GRAY}: {COLOR GREEN}Palafin{COLOR DARK_GRAY}, {COLOR GREEN}Darmanitan{COLOR DARK_GRAY}, {COLOR GREEN}Druddigon{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Flamigo{COLOR DARK_GRAY}, {COLOR GREEN}Lycanroc-Dusk{COLOR DARK_GRAY}, {COLOR GREEN}Revavroom{COLOR DARK_GRAY}\n\n"
+                                "Reward: {COLOR GREEN}Bottle Cap x6{COLOR DARK_GRAY}"),
+    },
+
     [HELP_NOTEBOOK_BOSS_21] =
     {
         .header = COMPOUND_STRING("Zone 21 Boss"),
