@@ -2097,8 +2097,6 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/Zone12B/scripts.inc"
 
-	.include "data/maps/Zone12C/scripts.inc"
-
 	.include "data/maps/Casino/scripts.inc"
 
 	.include "data/maps/Battleground/scripts.inc"

@@ -11128,23 +11128,12 @@
     {
       "id": "LAYOUT_ZONE12B",
       "name": "Zone12B_Layout",
-      "width": 19,
-      "height": 21,
+      "width": 18,
+      "height": 16,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/Zone12B/border.bin",
       "blockdata_filepath": "data/layouts/Zone12B/map.bin",
-      "layout_version": "emerald"
-    },
-    {
-      "id": "LAYOUT_ZONE12C",
-      "name": "Zone12C_Layout",
-      "width": 20,
-      "height": 13,
-      "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Lab",
-      "border_filepath": "data/layouts/Zone12C/border.bin",
-      "blockdata_filepath": "data/layouts/Zone12C/map.bin",
       "layout_version": "emerald"
     },
     {
