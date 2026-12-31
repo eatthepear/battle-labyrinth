@@ -59,7 +59,7 @@
 #define VAR_GENERIC                          0x4023
 #define VAR_WILD_MUSIC                       0x4024
 #define VAR_TRAINER_MUSIC                    0x4025
-#define VAR_BOSS_MUSIC                  0x4026
+#define VAR_LEADER_MUSIC                     0x4026
 #define VAR_SANCTUARY_MUSIC                  0x4027
 #define VAR_STARTER_MON                      0x4028 // 0=Grass, 1=Fire, 2=Water
 #define VAR_OVERWORLD_SPEEDUP                    0x4029
@@ -92,6 +92,7 @@
 #define VAR_SKY_BATTLE_POSITION              0x4044
 #define VAR_POKEDEX_SPECIES_FROM_SUMMARY     0x4045
 #define VAR_GAUNTLET_MONEY                   0x4046
+#define VAR_ELITE_FOUR_MUSIC                 0x4047
 
 // Zone State vars
 #define VAR_ZONE_0_STATE                     0x4050

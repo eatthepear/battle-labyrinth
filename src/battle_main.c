@@ -5198,7 +5198,7 @@ static void HandleEndTurn_BattleWon(void)
         switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
         {
         case TRAINER_CLASS_ELITE_FOUR:
-            switch (VarGet(VAR_BOSS_MUSIC))
+            switch (VarGet(VAR_ELITE_FOUR_MUSIC))
             {
             case 1:
                 PlayBGM(MUS_RG_VICTORY_GYM_LEADER);
@@ -5238,7 +5238,7 @@ static void HandleEndTurn_BattleWon(void)
             PlayBGM(MUS_VICTORY_AQUA_MAGMA);
             break;
         case TRAINER_CLASS_LEADER:
-            switch (VarGet(VAR_BOSS_MUSIC))
+            switch (VarGet(VAR_LEADER_MUSIC))
             {
             case 1:
                 PlayBGM(MUS_RG_VICTORY_GYM_LEADER);

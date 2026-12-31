@@ -1361,8 +1361,10 @@ script EventScript_MusicMenu_Wild {
 			case 5:
 				playbgm(MUS_BW_VS_WILD, FALSE)
 				message("The Wild Pokémon music is\ncurrently set to BW.")
+			case 6:
+				message("The Wild Pokémon music is\ncurrently set to Random.")
 		}
-		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "RSE", "FRLG", "DPPt", "HGSS (Johto)", "HGSS (Kanto)", "BW")
+		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "RSE", "FRLG", "DPPt", "HGSS (Johto)", "HGSS (Kanto)", "BW", "Random")
 		switch (var(VAR_RESULT)) {
 			case 0:
 				setvar(VAR_WILD_MUSIC, 0)
@@ -1376,6 +1378,8 @@ script EventScript_MusicMenu_Wild {
 				setvar(VAR_WILD_MUSIC, 4)
 			case 5:
 				setvar(VAR_WILD_MUSIC, 5)
+			case 6:
+				setvar(VAR_WILD_MUSIC, 6)
 			case MULTI_B_PRESSED:
 				return
 		}
@@ -1403,8 +1407,10 @@ script EventScript_MusicMenu_Trainer {
 			case 5:
 				playbgm(MUS_BW_VS_TRAINER, FALSE)
 				message("The Trainer music is\ncurrently set to BW.")
+			case 6:
+				message("The Trainer music is\ncurrently set to Random.")
 		}
-		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "RSE", "FRLG", "DPPt", "HGSS (Johto)", "HGSS (Kanto)", "BW")
+		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "RSE", "FRLG", "DPPt", "HGSS (Johto)", "HGSS (Kanto)", "BW", "Random")
 		switch (var(VAR_RESULT)) {
 			case 0:
 				setvar(VAR_TRAINER_MUSIC, 0)
@@ -1418,6 +1424,8 @@ script EventScript_MusicMenu_Trainer {
 				setvar(VAR_TRAINER_MUSIC, 4)
 			case 5:
 				setvar(VAR_TRAINER_MUSIC, 5)
+			case 6:
+				setvar(VAR_TRAINER_MUSIC, 6)
 			case MULTI_B_PRESSED:
 				return
 		}
@@ -1426,40 +1434,44 @@ script EventScript_MusicMenu_Trainer {
 
 script EventScript_MusicMenu_Boss {
 	while {
-		switch (var(VAR_BOSS_MUSIC)) {
+		switch (var(VAR_LEADER_MUSIC)) {
 			case 0:
 				playbgm(MUS_VS_GYM_LEADER, FALSE)
-				message("The Boss music is\ncurrently set to RSE.")
+				message("The Gym Leader music is\ncurrently set to RSE.")
 			case 1:
 				playbgm(MUS_RG_VS_GYM_LEADER, FALSE)
-				message("The Boss music is\ncurrently set to FRLG.")
+				message("The Gym Leader music is\ncurrently set to FRLG.")
 			case 2:
 				playbgm(MUS_DP_VS_GYM_LEADER, FALSE)
-				message("The Boss music is\ncurrently set to DPPt.")
+				message("The Gym Leader music is\ncurrently set to DPPt.")
 			case 3:
 				playbgm(MUS_HG_VS_GYM_LEADER, FALSE)
-				message("The Boss music is\ncurrently set to HGSS (Johto).")
+				message("The Gym Leader music is\ncurrently set to HGSS (Johto).")
 			case 4:
 				playbgm(MUS_HG_VS_GYM_LEADER_KANTO, FALSE)
-				message("The Boss music is\ncurrently set to HGSS (Kanto).")
+				message("The Gym Leader music is\ncurrently set to HGSS (Kanto).")
 			case 5:
 				playbgm(MUS_BW_VS_GYM_LEADER, FALSE)
-				message("The Boss music is\ncurrently set to BW.")
+				message("The Gym Leader music is\ncurrently set to BW.")
+			case 6:
+				message("The Gym Leader music is\ncurrently set to Random.")
 		}
-		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "RSE", "FRLG", "DPPt", "HGSS (Johto)", "HGSS (Kanto)", "BW")
+		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "RSE", "FRLG", "DPPt", "HGSS (Johto)", "HGSS (Kanto)", "BW", "Random")
 		switch (var(VAR_RESULT)) {
 			case 0:
-				setvar(VAR_BOSS_MUSIC, 0)
+				setvar(VAR_LEADER_MUSIC, 0)
 			case 1:
-				setvar(VAR_BOSS_MUSIC, 1)
+				setvar(VAR_LEADER_MUSIC, 1)
 			case 2:
-				setvar(VAR_BOSS_MUSIC, 2)
+				setvar(VAR_LEADER_MUSIC, 2)
 			case 3:
-				setvar(VAR_BOSS_MUSIC, 3)
+				setvar(VAR_LEADER_MUSIC, 3)
 			case 4:
-				setvar(VAR_BOSS_MUSIC, 4)
+				setvar(VAR_LEADER_MUSIC, 4)
 			case 5:
-				setvar(VAR_BOSS_MUSIC, 5)
+				setvar(VAR_LEADER_MUSIC, 5)
+			case 6:
+				setvar(VAR_LEADER_MUSIC, 6)
 			case MULTI_B_PRESSED:
 				return
 		}

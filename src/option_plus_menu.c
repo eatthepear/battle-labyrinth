@@ -78,6 +78,7 @@ enum
     MENUITEM_SOUND_WILD,
     MENUITEM_SOUND_TRAINER,
     MENUITEM_SOUND_LEADER,
+    MENUITEM_SOUND_ELITE_FOUR,
     MENUITEM_SOUND_CANCEL,
     MENUITEM_SOUND_COUNT,
 };
@@ -236,6 +237,7 @@ static void DrawChoices_Sanctuary(int selection, int y);
 static void DrawChoices_Wild(int selection, int y);
 static void DrawChoices_Trainer(int selection, int y);
 static void DrawChoices_Leader(int selection, int y);
+static void DrawChoices_EliteFour(int selection, int y);
 
 // EWRAM vars
 EWRAM_DATA static struct OptionMenu *sOptions = NULL;
@@ -330,6 +332,7 @@ struct // MENU_SOUND
     [MENUITEM_SOUND_WILD]        = {DrawChoices_Wild,       ProcessInput_Options_Seven},
     [MENUITEM_SOUND_TRAINER]        = {DrawChoices_Trainer,       ProcessInput_Options_Seven},
     [MENUITEM_SOUND_LEADER]        = {DrawChoices_Leader,       ProcessInput_Options_Seven},
+    [MENUITEM_SOUND_ELITE_FOUR]        = {DrawChoices_EliteFour,       ProcessInput_Options_Seven},
     [MENUITEM_SOUND_CANCEL]       = {NULL, NULL},
 };
 
@@ -376,6 +379,7 @@ static const u8 *const sOptionMenuItemsNamesSound[MENUITEM_SOUND_COUNT] =
     [MENUITEM_SOUND_WILD]        = COMPOUND_STRING("Wild Music"),
     [MENUITEM_SOUND_TRAINER]        = COMPOUND_STRING("Trainer Music"),
     [MENUITEM_SOUND_LEADER]        = COMPOUND_STRING("Gym Leader Music"),
+    [MENUITEM_SOUND_ELITE_FOUR]        = COMPOUND_STRING("Elite Four Music"),
     // [MENUITEM_SOUND_EXP_BAR]     = sText_ExpBar,
     // [MENUITEM_SOUND_FONT]        = gText_Font,
     // [MENUITEM_SOUND_MATCHCALL]   = gText_OptionMatchCalls,
@@ -461,6 +465,7 @@ static bool8 CheckConditions(int selection)
         case MENUITEM_SOUND_WILD:           return TRUE;
         case MENUITEM_SOUND_TRAINER:           return TRUE;
         case MENUITEM_SOUND_LEADER:           return TRUE;
+        case MENUITEM_SOUND_ELITE_FOUR:           return TRUE;
         case MENUITEM_SOUND_CANCEL:          return TRUE;
         case MENUITEM_SOUND_COUNT:           return TRUE;
         }
@@ -556,6 +561,7 @@ static const u8 *const sOptionMenuItemDescriptionsSound[MENUITEM_SOUND_COUNT][7]
     [MENUITEM_SOUND_WILD]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
     [MENUITEM_SOUND_TRAINER]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
     [MENUITEM_SOUND_LEADER]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_ELITE_FOUR]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
     // [MENUITEM_SOUND_HP_BAR]      = {sText_Desc_BattleHPBar,        sText_Empty},
     // [MENUITEM_SOUND_EXP_BAR]     = {sText_Desc_BattleExpBar,       sText_Empty},
     // [MENUITEM_SOUND_FONT]        = {sText_Desc_FontType,           sText_Desc_FontType},
@@ -612,6 +618,7 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledSound[MENUITEM_SOUND_C
     [MENUITEM_SOUND_WILD]       = sText_Empty,
     [MENUITEM_SOUND_TRAINER]       = sText_Empty,
     [MENUITEM_SOUND_LEADER]       = sText_Empty,
+    [MENUITEM_SOUND_ELITE_FOUR]       = sText_Empty,
     // [MENUITEM_SOUND_HP_BAR]      = sText_Desc_Disabled_BattleHPBar,
     // [MENUITEM_SOUND_EXP_BAR]     = sText_Empty,
     // [MENUITEM_SOUND_FONT]        = sText_Empty,
@@ -650,7 +657,7 @@ static const u8 *const OptionTextDescription(void)
         if (menuItem >= MENUITEM_SOUND_COUNT || !CheckConditions(menuItem))
             return sOptionMenuItemDescriptionsDisabledSound[menuItem];
         selection = sOptions->sel_sound[menuItem];
-        if (menuItem == MENUITEM_SOUND_SANCTUARY || menuItem == MENUITEM_SOUND_WILD || menuItem == MENUITEM_SOUND_TRAINER || menuItem == MENUITEM_SOUND_LEADER)
+        if (menuItem == MENUITEM_SOUND_SANCTUARY || menuItem == MENUITEM_SOUND_WILD || menuItem == MENUITEM_SOUND_TRAINER || menuItem == MENUITEM_SOUND_LEADER || menuItem == MENUITEM_SOUND_ELITE_FOUR)
             selection = 0;
         return sOptionMenuItemDescriptionsSound[menuItem][selection];
     }
@@ -980,7 +987,8 @@ void CB2_InitOptionPlusMenu(void)
         sOptions->sel_sound[MENUITEM_SOUND_SANCTUARY]       = VarGet(VAR_SANCTUARY_MUSIC);
         sOptions->sel_sound[MENUITEM_SOUND_WILD]       = VarGet(VAR_WILD_MUSIC);
         sOptions->sel_sound[MENUITEM_SOUND_TRAINER]       = VarGet(VAR_TRAINER_MUSIC);
-        sOptions->sel_sound[MENUITEM_SOUND_LEADER]       = VarGet(VAR_BOSS_MUSIC);
+        sOptions->sel_sound[MENUITEM_SOUND_LEADER]       = VarGet(VAR_LEADER_MUSIC);
+        sOptions->sel_sound[MENUITEM_SOUND_ELITE_FOUR]       = VarGet(VAR_ELITE_FOUR_MUSIC);
 
         sOptions->submenu = MENU_GENERAL;
 
@@ -1323,6 +1331,29 @@ static void Task_OptionMenuProcessInput(u8 taskId)
                                     break;
                             }
                             break;
+                        case MENUITEM_SOUND_ELITE_FOUR:
+                            switch (sOptions->sel_sound[cursor]) {
+                                case 0:
+                                default:
+                                    PlayBGM(MUS_VS_ELITE_FOUR);
+                                    break;
+                                case 1:
+                                    PlayBGM(MUS_RG_VS_GYM_LEADER);
+                                    break;
+                                case 2:
+                                    PlayBGM(MUS_DP_VS_ELITE_FOUR);
+                                    break;
+                                case 3:
+                                    PlayBGM(MUS_HG_VS_GYM_LEADER);
+                                    break;
+                                case 4:
+                                    PlayBGM(MUS_HG_VS_GYM_LEADER_KANTO);
+                                    break;
+                                case 5:
+                                    PlayBGM(MUS_BW_VS_ELITE_FOUR);
+                                    break;
+                            }
+                            break;
                         case MENUITEM_SOUND_SOUND:
                         default:
                             break;
@@ -1406,7 +1437,8 @@ static void Task_OptionMenuSave(u8 taskId)
     VarSet(VAR_SANCTUARY_MUSIC, sOptions->sel_sound[MENUITEM_SOUND_SANCTUARY]);
     VarSet(VAR_WILD_MUSIC, sOptions->sel_sound[MENUITEM_SOUND_WILD]);
     VarSet(VAR_TRAINER_MUSIC, sOptions->sel_sound[MENUITEM_SOUND_TRAINER]);
-    VarSet(VAR_BOSS_MUSIC, sOptions->sel_sound[MENUITEM_SOUND_LEADER]);
+    VarSet(VAR_LEADER_MUSIC, sOptions->sel_sound[MENUITEM_SOUND_LEADER]);
+    VarSet(VAR_ELITE_FOUR_MUSIC, sOptions->sel_sound[MENUITEM_SOUND_ELITE_FOUR]);
 
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
     gTasks[taskId].func = Task_OptionMenuFadeOut;
@@ -1891,6 +1923,12 @@ static void DrawChoices_Trainer(int selection, int y)
 static void DrawChoices_Leader(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_SOUND_LEADER);
+    DrawChoices_Options_Seven(sMusicStrings, selection, y, active);
+}
+
+static void DrawChoices_EliteFour(int selection, int y)
+{
+    bool8 active = CheckConditions(MENUITEM_SOUND_ELITE_FOUR);
     DrawChoices_Options_Seven(sMusicStrings, selection, y, active);
 }
 

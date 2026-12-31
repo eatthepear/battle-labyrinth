@@ -4972,7 +4972,7 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_PROPRIETOR:
         case TRAINER_CLASS_ASPIRING_LEADER:
         case TRAINER_CLASS_LEADER:
-            switch (VarGet(VAR_BOSS_MUSIC))
+            switch (VarGet(VAR_LEADER_MUSIC))
             {
             case 1:
                 return MUS_RG_VS_GYM_LEADER;
@@ -5026,7 +5026,7 @@ u16 GetBattleBGM(void)
             }
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_PKMN_TRAINER_2: // this class is used for the Lacey fight in Zone 17 only
-            switch (VarGet(VAR_BOSS_MUSIC))
+            switch (VarGet(VAR_ELITE_FOUR_MUSIC))
             {
             case 1:
                 return MUS_RG_VS_GYM_LEADER;
