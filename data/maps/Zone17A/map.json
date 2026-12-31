@@ -265,6 +265,14 @@
       "elevation": 3,
       "item": "ITEM_ORAN_BERRY",
       "flag": "FLAG_HIDDEN_BERRY_ZONE17_1"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "EventScript_Sign_HELP_SIGN_PUZZLE_HINT_SKIP"
     }
   ]
 }

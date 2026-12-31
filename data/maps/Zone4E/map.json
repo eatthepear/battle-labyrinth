@@ -140,14 +140,6 @@
       "elevation": 3,
       "item": "ITEM_ORAN_BERRY",
       "flag": "FLAG_HIDDEN_BERRY_ZONE4_5"
-    },
-    {
-      "type": "sign",
-      "x": 9,
-      "y": 14,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_HELP_SIGN_POKEDEX_INFO"
     }
   ]
 }

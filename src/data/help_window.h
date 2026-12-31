@@ -2095,6 +2095,15 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "in the {COLOR GREEN}Notes{COLOR DARK_GRAY}."),
     },
 
+    [HELP_SIGN_BATTLE_INFO] =
+    {
+        .header = COMPOUND_STRING("Battle Info"),
+        .desc = COMPOUND_STRING("You can easily see information during battle.\n\n"
+                                "Use {COLOR GREEN}Surveil{COLOR DARK_GRAY} to see opposing Pokémon details.\n\n"
+                                "Press {L_BUTTON} to see the {COLOR GREEN}Battle Status{COLOR DARK_GRAY} screen.\n\n"
+                                "When selecting moves, use {L_BUTTON} to see details."),
+    },
+
     [HELP_SIGN_CHANGE_MUSIC] = // TODO make longer?
     {
         .header = COMPOUND_STRING("Change Music"),
@@ -2143,6 +2152,16 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "viewing stats, IVs, or EVs."),
     },
 
+    [HELP_SIGN_SHOP_UPGRADE] =
+    {
+        .header = COMPOUND_STRING("Shop Upgrades"),
+        .desc = COMPOUND_STRING("Shops in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} upgrade when you\n"
+                                "complete every five {COLOR GREEN}Zones{COLOR DARK_GRAY}.\n\n"
+                                "If a shop doesn't have an item or service\n"
+                                "you're looking for, come back after\n"
+                                "completing some more {COLOR GREEN}Zones{COLOR DARK_GRAY}!"),
+    },
+
     [HELP_SIGN_BAG_TIPS] =
     {
         .header = COMPOUND_STRING("Bag Tips"),
@@ -2163,34 +2182,6 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Poké Balls."),
     },
 
-    [HELP_SIGN_QUICK_HOTKEYS] =
-    {
-        .header = COMPOUND_STRING("Quick Hotkeys"),
-        .desc = COMPOUND_STRING("In the party menu, press {SELECT_BUTTON} to quickly\n"
-                                "shift a Pokémon to the front of your party.\n\n"
-                                "In a wild battle, press {B_BUTTON} to quickly set\n"
-                                "the cursor to Run."),
-    },
-
-    [HELP_SIGN_BATTLE_INFO] =
-    {
-        .header = COMPOUND_STRING("Battle Info"),
-        .desc = COMPOUND_STRING("You can easily see information during battle.\n\n"
-                                "Use {COLOR GREEN}Surveil{COLOR DARK_GRAY} to see opposing Pokémon details.\n\n"
-                                "Press {L_BUTTON} to see the {COLOR GREEN}Battle Status{COLOR DARK_GRAY} screen.\n\n"
-                                "When selecting moves, use {L_BUTTON} to see details."),
-    },
-
-    [HELP_SIGN_SHOP_UPGRADE] =
-    {
-        .header = COMPOUND_STRING("Shop Upgrades"),
-        .desc = COMPOUND_STRING("Shops in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} upgrade when you\n"
-                                "complete every five {COLOR GREEN}Zones{COLOR DARK_GRAY}.\n\n"
-                                "If a shop doesn't have an item or service\n"
-                                "you're looking for, come back after\n"
-                                "completing some more {COLOR GREEN}Zones{COLOR DARK_GRAY}!"),
-    },
-
     [HELP_SIGN_GAUNTLET] =
     {
         .header = COMPOUND_STRING("Gauntlets"),
@@ -2199,6 +2190,15 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "win multiple battles in a row.\n\n"
                                 "If you lose a battle, you lose all prize\n"
                                 "money gained during that gauntlet."),
+    },
+
+    [HELP_SIGN_QUICK_HOTKEYS] =
+    {
+        .header = COMPOUND_STRING("Quick Hotkeys"),
+        .desc = COMPOUND_STRING("In the party menu, press {SELECT_BUTTON} to quickly\n"
+                                "shift a Pokémon to the front of your party.\n\n"
+                                "In a wild battle, press {B_BUTTON} to quickly set\n"
+                                "the cursor to Run."),
     },
 
     [HELP_SIGN_ESCAPE_ROPE] =

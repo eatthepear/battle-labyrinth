@@ -2000,40 +2000,32 @@ script EventScript_Sign_HELP_SIGN_ZONE_INFO {
 	helpwindow(HELP_SIGN_ZONE_INFO)
 }
 
-script EventScript_Sign_HELP_SIGN_BATTLE_INFO {
-	helpwindow(HELP_SIGN_BATTLE_INFO)
-}
-
-script EventScript_Sign_HELP_SIGN_DOWSING_MACHINE {
-	helpwindow(HELP_SIGN_DOWSING_MACHINE)
-}
-
-script EventScript_Sign_HELP_SIGN_LEADER {
-	helpwindow(HELP_SIGN_LEADER)
-}
-
 script EventScript_Sign_HELP_HELP_SIGN_OPTIONAL_BOSSES {
 	helpwindow(HELP_SIGN_OPTIONAL_BOSSES)
 }
 
-script EventScript_Sign_HELP_SIGN_POKEDEX_INFO {
-	helpwindow(HELP_SIGN_POKEDEX_INFO)
-}
-
-script EventScript_Sign_HELP_SIGN_BAG_TIPS {
-	helpwindow(HELP_SIGN_BAG_TIPS)
+script EventScript_Sign_HELP_SIGN_BATTLE_INFO {
+	helpwindow(HELP_SIGN_BATTLE_INFO)
 }
 
 script EventScript_Sign_HELP_SIGN_CHANGE_MUSIC {
 	helpwindow(HELP_SIGN_CHANGE_MUSIC)
 }
 
-script EventScript_Sign_HELP_SIGN_STATS_IV_EV {
-	helpwindow(HELP_SIGN_STATS_IV_EV)
+script EventScript_Sign_HELP_SIGN_LEADER {
+	helpwindow(HELP_SIGN_LEADER)
 }
 
-script EventScript_Sign_HELP_SIGN_QUICK_HOTKEYS {
-	helpwindow(HELP_SIGN_QUICK_HOTKEYS)
+script EventScript_Sign_HELP_SIGN_DOWSING_MACHINE {
+	helpwindow(HELP_SIGN_DOWSING_MACHINE)
+}
+
+script EventScript_Sign_HELP_SIGN_POKEDEX_INFO {
+	helpwindow(HELP_SIGN_POKEDEX_INFO)
+}
+
+script EventScript_Sign_HELP_SIGN_STATS_IV_EV {
+	helpwindow(HELP_SIGN_STATS_IV_EV)
 }
 
 script EventScript_Sign_HELP_SIGN_SHOP_UPGRADE {
@@ -2042,6 +2034,18 @@ script EventScript_Sign_HELP_SIGN_SHOP_UPGRADE {
 
 script EventScript_Sign_HELP_SIGN_GAUNTLET {
 	helpwindow(HELP_SIGN_GAUNTLET)
+}
+
+script EventScript_Sign_HELP_SIGN_BAG_TIPS {
+	helpwindow(HELP_SIGN_BAG_TIPS)
+}
+
+script EventScript_Sign_HELP_SIGN_QUICK_HOTKEYS {
+	helpwindow(HELP_SIGN_QUICK_HOTKEYS)
+}
+
+script EventScript_Sign_HELP_SIGN_TOGGLE_POKEBALL {
+	helpwindow(HELP_SIGN_TOGGLE_POKEBALL)
 }
 
 script EventScript_Sign_HELP_SIGN_ESCAPE_ROPE {

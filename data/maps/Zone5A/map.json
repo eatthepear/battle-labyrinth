@@ -245,14 +245,6 @@
       "y": 17,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_HELP_SIGN_BAG_TIPS"
-    },
-    {
-      "type": "sign",
-      "x": 8,
-      "y": 7,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "EventScript_Sign_HELP_SIGN_SHOP_UPGRADE"
     },
     {
@@ -270,6 +262,14 @@
       "elevation": 0,
       "item": "ITEM_NORMAL_TERA_SHARD",
       "flag": "FLAG_HIDDEN_SHARD_ZONE5_2"
+    },
+    {
+      "type": "sign",
+      "x": 8,
+      "y": 7,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "EventScript_Sign_HELP_SIGN_PUZZLE_HINT_SKIP"
     }
   ]
 }
