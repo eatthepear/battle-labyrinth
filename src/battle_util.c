@@ -3526,8 +3526,7 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             case ABILITY_HARVEST:
                 if ((IsBattlerWeatherAffected(GetBattlerHoldEffect(battler), GetWeather(), B_WEATHER_SUN) || RandomPercentage(RNG_HARVEST, 50))
                  && gBattleMons[battler].item == ITEM_NONE
-                 && GetItemPocket(GetBattlerPartyState(battler)->usedHeldItem) == POCKET_BERRIES
-                 && (FlagGet(FLAG_SANDBOX_MODE) || (gBattleTypeFlags & BATTLE_TYPE_TRAINER) || FlagGet(FLAG_FORCE_BATTLE_ANIM_ON)))
+                 && GetItemPocket(GetBattlerPartyState(battler)->usedHeldItem) == POCKET_BERRIES)
                 {
                     gLastUsedItem = GetBattlerPartyState(battler)->usedHeldItem;
                     BattleScriptCall(BattleScript_HarvestActivates);

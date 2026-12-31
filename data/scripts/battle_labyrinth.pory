@@ -1991,7 +1991,7 @@ script EventScript_Sign_ZoneInfo {
 }
 
 script EventScript_Sign_Surveil {
-	helpwindow(HELP_CHANGES_SURVEIL)
+	helpwindow(HELP_SIGN_BATTLE_INFO)
 }
 
 script EventScript_Sign_DowsingMachine {
@@ -2004,10 +2004,6 @@ script EventScript_Sign_Leader {
 
 script EventScript_Sign_OptionalBosses {
 	helpwindow(HELP_SIGN_OPTIONAL_BOSSES)
-}
-
-script EventScript_Sign_PokemonChanges {
-	helpwindow(HELP_SIGN_POKEMON_CHANGES)
 }
 
 script EventScript_Sign_PokedexInfo {
@@ -2028,10 +2024,6 @@ script EventScript_Sign_StatsIVEV {
 
 script EventScript_Sign_LevelCap {
 	helpwindow(HELP_SIGN_LEVEL_CAP)
-}
-
-script EventScript_Sign_BattleChanges {
-	helpwindow(HELP_SIGN_BATTLE_CHANGES)
 }
 
 script EventScript_Sign_SelectSwitch {
@@ -2055,7 +2047,7 @@ script EventScript_Sign_RestoreHeldItems {
 }
 
 script EventScript_Sign_EscapeRope {
-	helpwindow(HELP_SIGN_ESCAPE_ROPE)
+	helpwindow(HELP_CHANGES_ESCAPE_ROPE)
 }
 
 script EventScript_Sign_Casino {
