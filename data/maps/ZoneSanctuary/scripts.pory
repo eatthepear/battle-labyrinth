@@ -3213,14 +3213,14 @@ script EventScript_Shop_Lelouch_MoveTutor {
 		setspeaker("Lelouch")
 		message(format("Which types of moves should I teach?"))
 		waitmessage
-		dynmultipush("Red Moves", 0)
+		dynmultipush("Utility Moves - Red", 0)
 		if (var(VAR_ZONE) > 7) {
-			dynmultipush("Blue Moves", 1)
+			dynmultipush("Standard Moves - Blue", 1)
 		}
 		if (var(VAR_ZONE) > 10) {
-			dynmultipush("Yellow Moves", 2)
+			dynmultipush("Strong Moves - Yellow", 2)
 		}
-		dynmultipush("Green Moves", 3)
+		dynmultipush("Status Moves - Green", 3)
 		dynmultipush("Back", 4)
 		dynmultistack(0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE)
 		switch(var(VAR_RESULT)) {
