@@ -15447,6 +15447,16 @@ Spoink
 
 Deerling
 
+Metapod
+
+Kakuna
+
+Silcoon
+
+Cascoon
+
+Spewpa
+
 === TRAINER_POOL_ZONE_4_GRUNTS ===
 Name: Trainer Pool
 Class: Champion
@@ -17245,6 +17255,8 @@ Corsola
 
 Corsola Galar
 
+Pupitar
+
 Bibarel
 
 Chatot
@@ -17429,6 +17441,18 @@ Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
 
+Krokorok
+
+Duosion
+
+Lampent
+
+Hattrem
+
+Morgrem
+
+Gothorita
+
 Kadabra
 
 Ariados
@@ -17441,11 +17465,15 @@ Parasect
 
 Gurdurr
 
+Eelektrik
+
 Shiinotic
 
 Corsola
 
 Corsola Galar
+
+Pupitar
 
 Raticate
 
@@ -17464,6 +17492,8 @@ Linoone Galar
 Castform
 
 Metang
+
+Zweilous
 
 Wormadam
 
@@ -17524,6 +17554,14 @@ Pic: Champion Wallace
 Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
+
+Duosion
+
+Hattrem
+
+Morgrem
+
+Gothorita
 
 Kadabra
 
@@ -17590,6 +17628,8 @@ Sudowoodo
 Corsola
 
 Corsola Galar
+
+Pupitar
 
 Sealeo
 
@@ -17829,6 +17869,58 @@ Aromatisse
 
 Ribombee
 
+Magneton
+
+Forretress
+
+Stantler
+
+Swalot
+
+Absol
+
+Throh
+
+Sawk
+
+Meowstic
+
+Whiscash
+
+Crawdaunt
+
+Dodrio
+
+Xatu
+
+Torkoal
+
+Alomomola
+
+Stunfisk
+
+Furfrou
+
+Klefki
+
+Falinks
+
+Stonjourner
+
+Eiscue
+
+Maushold
+
+Rabsca
+
+Hariyama
+
+Manectric
+
+Cacturne
+
+Vespiquen
+
 === TRAINER_POOL_ZONE_20 ===
 Name: Trainer Pool
 Class: Champion
@@ -17836,6 +17928,8 @@ Pic: Champion Wallace
 Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
+
+Vibrava
 
 Hakamo-o
 
@@ -18279,6 +18373,12 @@ Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
 
+Medicham
+
+Banette
+
+Dusclops
+
 Mr. Mime
 
 Mr. Mime Galar
@@ -18676,6 +18776,12 @@ Pic: Champion Wallace
 Music: Elite Four
 AI: AI_FLAG_BASIC_TRAINER
 Party Size: 1
+
+Medicham
+
+Banette
+
+Dusclops
 
 Mr. Mime
 
@@ -20940,6 +21046,8 @@ Ursaluna Bloodmoon
 Slaking
 
 Silvally
+
+Garchomp
 
 Dragonite
 
