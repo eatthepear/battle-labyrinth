@@ -3,7 +3,7 @@ mapscripts ZoneSanctuary_QuietField_MapScripts {}
 script ZoneSanctuary_QuietField_EventScript_SchoolKidM {
 	lock
 	faceplayer
-	msgbox(format("I've tried to knock out wild Pokémon to gain experience, but they don't give any!\pMaybe it's time for me to switch to {COLOR GREEN}Sandbox{COLOR DARK_GRAY} mode in the {COLOR GREEN}Options{COLOR DARK_GRAY} menu…"))
+	msgbox(format("Hey, did you know?\pYou can only gain experience from trainer Pokémon or catching wild Pokémon.\pDefeating wild Pokémon is not enough!"))
 	release
 }
 

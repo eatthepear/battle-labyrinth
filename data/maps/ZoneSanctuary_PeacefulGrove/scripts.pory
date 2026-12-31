@@ -3,7 +3,7 @@ mapscripts ZoneSanctuary_PeacefulGrove_MapScripts {}
 script ZoneSanctuary_PeacefulGrove_EventScript_Pokemaniac {
 	lock
 	faceplayer
-	msgbox(format("You're telling me I can't grind items or money? What's the point then?\pI guess I could switch to {COLOR GREEN}Sandbox{COLOR DARK_GRAY} mode in the {COLOR GREEN}Options{COLOR DARK_GRAY} menu…"))
+	msgbox(format("Hey, did you know?\pWild Pokémon don't have held items, so you can't farm money.\pThe best way to get more money is to defeat trainers inside {COLOR GREEN}Zones{COLOR DARK_GRAY}!"))
 	release
 }
 
