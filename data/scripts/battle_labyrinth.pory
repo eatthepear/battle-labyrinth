@@ -1984,84 +1984,80 @@ script EventScript_Notes_Tips {
 	}
 }
 
-script EventScript_Sign_Notes {
+script EventScript_Sign_HELP_SIGN_NOTES {
 	helpwindow(HELP_SIGN_NOTES)
 }
 
-script EventScript_Sign_CompletingAZone {
+script EventScript_Sign_HELP_SIGN_COMPLETING_A_ZONE {
 	helpwindow(HELP_SIGN_COMPLETING_A_ZONE)
 }
 
-script EventScript_Sign_ZoneInfo {
-	helpwindow(HELP_SIGN_ZONE_INFO)
-}
-
-script EventScript_Sign_Surveil {
-	helpwindow(HELP_SIGN_BATTLE_INFO)
-}
-
-script EventScript_Sign_DowsingMachine {
-	helpwindow(HELP_SIGN_DOWSING_MACHINE)
-}
-
-script EventScript_Sign_Leader {
-	helpwindow(HELP_SIGN_LEADER)
-}
-
-script EventScript_Sign_OptionalBosses {
-	helpwindow(HELP_SIGN_OPTIONAL_BOSSES)
-}
-
-script EventScript_Sign_PokedexInfo {
-	helpwindow(HELP_SIGN_POKEDEX_INFO)
-}
-
-script EventScript_Sign_BagTips {
-	helpwindow(HELP_SIGN_BAG_TIPS)
-}
-
-script EventScript_Sign_ChangeMusic {
-	helpwindow(HELP_SIGN_CHANGE_MUSIC)
-}
-
-script EventScript_Sign_StatsIVEV {
-	helpwindow(HELP_SIGN_STATS_IV_EV)
-}
-
-script EventScript_Sign_LevelCap {
+script EventScript_Sign_HELP_SIGN_LEVEL_CAP {
 	helpwindow(HELP_SIGN_LEVEL_CAP)
 }
 
-script EventScript_Sign_SelectSwitch {
+script EventScript_Sign_HELP_SIGN_ZONE_INFO {
+	helpwindow(HELP_SIGN_ZONE_INFO)
+}
+
+script EventScript_Sign_HELP_SIGN_BATTLE_INFO {
+	helpwindow(HELP_SIGN_BATTLE_INFO)
+}
+
+script EventScript_Sign_HELP_SIGN_DOWSING_MACHINE {
+	helpwindow(HELP_SIGN_DOWSING_MACHINE)
+}
+
+script EventScript_Sign_HELP_SIGN_LEADER {
+	helpwindow(HELP_SIGN_LEADER)
+}
+
+script EventScript_Sign_HELP_HELP_SIGN_OPTIONAL_BOSSES {
+	helpwindow(HELP_SIGN_OPTIONAL_BOSSES)
+}
+
+script EventScript_Sign_HELP_SIGN_POKEDEX_INFO {
+	helpwindow(HELP_SIGN_POKEDEX_INFO)
+}
+
+script EventScript_Sign_HELP_SIGN_BAG_TIPS {
+	helpwindow(HELP_SIGN_BAG_TIPS)
+}
+
+script EventScript_Sign_HELP_SIGN_CHANGE_MUSIC {
+	helpwindow(HELP_SIGN_CHANGE_MUSIC)
+}
+
+script EventScript_Sign_HELP_SIGN_STATS_IV_EV {
+	helpwindow(HELP_SIGN_STATS_IV_EV)
+}
+
+script EventScript_Sign_HELP_SIGN_QUICK_HOTKEYS {
 	helpwindow(HELP_SIGN_QUICK_HOTKEYS)
 }
 
-script EventScript_Sign_ShopUpgrade {
+script EventScript_Sign_HELP_SIGN_SHOP_UPGRADE {
 	helpwindow(HELP_SIGN_SHOP_UPGRADE)
 }
 
-script EventScript_Sign_Gauntlet {
+script EventScript_Sign_HELP_SIGN_GAUNTLET {
 	helpwindow(HELP_SIGN_GAUNTLET)
 }
 
-script EventScript_Sign_EscapeRope {
+script EventScript_Sign_HELP_SIGN_ESCAPE_ROPE {
 	helpwindow(HELP_SIGN_ESCAPE_ROPE)
 }
 
-script EventScript_Sign_Casino {
+script EventScript_Sign_HELP_SIGN_CASINO {
 	helpwindow(HELP_SIGN_CASINO)
 }
 
-script EventScript_Sign_PuzzleHintSkip {
+script EventScript_Sign_HELP_SIGN_PUZZLE_HINT_SKIP {
 	helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
 }
 
-script EventScript_Sign_TagSurveil {
+script EventScript_Sign_HELP_SIGN_TAG_SURVEIL {
 	helpwindow(HELP_SIGN_TAG_SURVEIL)
-}
-
-script Zone7A_EventScript_HealSign {
-	msgbox(format("A stop for weary travelers."), MSGBOX_SIGN)
 }
 
 script EventScript_Difficulty {

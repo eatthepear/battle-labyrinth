@@ -531,7 +531,7 @@
       "y": 77,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_PuzzleHintSkip"
+      "script": "EventScript_Sign_HELP_SIGN_PUZZLE_HINT_SKIP"
     }
   ]
 }

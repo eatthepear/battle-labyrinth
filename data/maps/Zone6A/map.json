@@ -465,7 +465,7 @@
       "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_Gauntlet"
+      "script": "EventScript_Sign_HELP_SIGN_GAUNTLET"
     },
     {
       "type": "sign",
@@ -473,7 +473,7 @@
       "y": 16,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_Gauntlet"
+      "script": "EventScript_Sign_HELP_SIGN_GAUNTLET"
     }
   ]
 }

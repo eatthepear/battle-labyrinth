@@ -321,7 +321,7 @@
       "y": 27,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_ChangeMusic"
+      "script": "EventScript_Sign_HELP_SIGN_CHANGE_MUSIC"
     },
     {
       "type": "sign",
@@ -329,7 +329,7 @@
       "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_Leader"
+      "script": "EventScript_Sign_HELP_SIGN_LEADER"
     },
     {
       "type": "hidden_item",

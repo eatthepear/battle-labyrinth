@@ -416,3 +416,7 @@ Zone7A_Text_WhitakerPostBattle:
 	.string "My birds need some time to sleep\n"
 	.string "in their nests!$"
 `
+
+script Zone7A_EventScript_HealSign {
+	msgbox(format("A stop for weary travelers."), MSGBOX_SIGN)
+}

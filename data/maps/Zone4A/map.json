@@ -162,7 +162,7 @@
       "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "EventScript_Sign_DowsingMachine"
+      "script": "EventScript_Sign_HELP_SIGN_DOWSING_MACHINE"
     },
     {
       "type": "hidden_item",
