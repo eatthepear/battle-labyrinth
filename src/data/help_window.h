@@ -197,9 +197,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Fennekin{COLOR DARK_GRAY}, {COLOR GREEN}Skiddo{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team\n"
                                 "Reward: {COLOR GREEN}TM95 - Snarl{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Serena{COLOR DARK_GRAY} will be here until you complete Zone 6."),
+                                "{COLOR BLUE}Serena{COLOR DARK_GRAY} will leave after you finish the {COLOR GREEN}Zone{COLOR DARK_GRAY}."),
     },
 
     [HELP_NOTEBOOK_BOSS_6] =
@@ -245,7 +245,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 7 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roselia{COLOR DARK_GRAY}, {COLOR GREEN}Fletchinder{COLOR DARK_GRAY}, {COLOR GREEN}Kirlia{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_7_BRUTAL] =
@@ -253,7 +253,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 7 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roselia{COLOR DARK_GRAY}, {COLOR GREEN}Fletchinder{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Kirlia{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_7_EASY] =
@@ -261,7 +261,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 7 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roselia{COLOR DARK_GRAY}, {COLOR GREEN}Kirlia{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_7] =
@@ -278,7 +278,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 8 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Mars{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roggenrola{COLOR DARK_GRAY}, {COLOR GREEN}Bronzor{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Mars{COLOR DARK_GRAY}"),
+                                "Theme: The Red Planet"),
     },
 
     [HELP_NOTEBOOK_BOSS_8_BRUTAL] =
@@ -286,7 +286,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 8 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Mars{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roggenrola{COLOR DARK_GRAY}, {COLOR GREEN}Bronzor{COLOR DARK_GRAY}, {COLOR GREEN}Banette{COLOR DARK_GRAY}, {COLOR GREEN}Purugly{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Mars{COLOR DARK_GRAY}"),
+                                "Theme: The Red Planet"),
     },
 
     [HELP_NOTEBOOK_BOSS_9] =
@@ -323,7 +323,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 10 Boss"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Cufant{COLOR DARK_GRAY}, {COLOR GREEN}Tinkatuff{COLOR DARK_GRAY}, {COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Steelix{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Sandstorm{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Permanent Sand{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Steel{COLOR DARK_GRAY}-type specialist"),
     },
 
@@ -333,7 +333,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Cufant{COLOR DARK_GRAY}, {COLOR GREEN}Tinkatuff{COLOR DARK_GRAY}, {COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Prinplup{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Mega Steelix{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Sandstorm{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Permanent Sand{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Steel{COLOR DARK_GRAY}-type specialist"),
     },
 
@@ -342,7 +342,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 10 Boss"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Cufant{COLOR DARK_GRAY}, {COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Steelix{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Sandstorm{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Permanent Sand{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Steel{COLOR DARK_GRAY}-type specialist"),
     },
 
@@ -350,7 +350,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 10 Optional (requires Rock Climb)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Henry{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Golem{COLOR DARK_GRAY}, {COLOR GREEN}Palossand{COLOR DARK_GRAY}, {COLOR GREEN}Sandaconda{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Golem{COLOR DARK_GRAY}, {COLOR GREEN}Palossand{COLOR DARK_GRAY}, {COLOR GREEN}Sandaconda{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Hippowdon{COLOR DARK_GRAY}, {COLOR GREEN}Nidoking{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}, {COLOR GREEN}Permanent Sand{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ground{COLOR DARK_GRAY}-type specialist\n"
@@ -393,7 +393,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Pidgeotto{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Wartortle{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Misty Terrain{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team\n"
                                 "Reward: {COLOR GREEN}TM34 - Defog{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Blue{COLOR DARK_GRAY} will be here until you complete Zone 15."),
     },
@@ -429,7 +429,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 12 Optional (requires Strength)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Charles{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Fearow{COLOR DARK_GRAY}, {COLOR GREEN}Bombirdier{COLOR DARK_GRAY}, {COLOR GREEN}Swanna{COLOR DARK_GRAY}, {COLOR GREEN}Tropius{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Fearow{COLOR DARK_GRAY}, {COLOR GREEN}Bombirdier{COLOR DARK_GRAY}, {COLOR GREEN}Swanna{COLOR DARK_GRAY}, {COLOR GREEN}Tropius{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Hawlucha{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Flying{COLOR DARK_GRAY}-type specialist\n"
                                 "Reward: {COLOR GREEN}TM62 - Acrobatics{COLOR DARK_GRAY}"),
@@ -440,7 +440,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 13 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Braixen{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Piloswine{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_13_BRUTAL] =
@@ -449,7 +449,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Braixen{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Piloswine{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Clawitzer{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_13_EASY] =
@@ -457,7 +457,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 13 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Braixen{COLOR DARK_GRAY}, {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_13] =
@@ -501,8 +501,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Battle 1 (Double Battle): {COLOR GREEN}Minun{COLOR DARK_GRAY}, {COLOR GREEN}Ampharos{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Battle 2 (Single Battle): {COLOR GREEN}Mega Ampharos{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Single Battle{COLOR DARK_GRAY}\n\n"
-                                "Theme: Loose Pokémon"),
+                                "Condition: {COLOR GREEN}Single Battle{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_15_BRUTAL] =
@@ -512,8 +511,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Battle 1: {COLOR GREEN}Minun{COLOR DARK_GRAY}, {COLOR GREEN}Ampharos{COLOR DARK_GRAY} (+1 all stats)\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Battle 2: {COLOR GREEN}Mega Ampharos{COLOR DARK_GRAY} (+1 all stats)\n"
-                                "Condition: {COLOR GREEN}Single Battle{COLOR DARK_GRAY}\n\n"
-                                "Theme: Loose Pokémon"),
+                                "Condition: {COLOR GREEN}Single Battle{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_15] =
@@ -532,7 +530,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 16 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Jupiter{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Tangela{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
+                                "Theme: The Gas Giant"),
     },
 
     [HELP_NOTEBOOK_BOSS_16_BRUTAL] =
@@ -541,7 +539,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Jupiter{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Tangela{COLOR DARK_GRAY}, {COLOR GREEN}Aromatisse{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Drampa{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
+                                "Theme: The Gas Giant"),
     },
 
     [HELP_NOTEBOOK_BOSS_16_EASY] =
@@ -549,7 +547,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 16 Boss"),
         .desc = COMPOUND_STRING("Galactic Commander {COLOR BLUE}Jupiter{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Tangela{COLOR DARK_GRAY}, {COLOR GREEN}Gastrodon{COLOR DARK_GRAY}, {COLOR GREEN}Skuntank{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Jupiter{COLOR DARK_GRAY}"),
+                                "Theme: The Gas Giant"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_16] =
@@ -568,7 +566,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 17 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Lacey{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Slurpuff{COLOR DARK_GRAY}, {COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Wigglytuff{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY},\n"
+                                "Conditions: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Electric Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Fairy{COLOR DARK_GRAY}-type specialist"),
     },
@@ -579,7 +577,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Lacey{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Slurpuff{COLOR DARK_GRAY}, {COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Wigglytuff{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Excadrill{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY},\n"
+                                "Conditions: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Electric Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Fairy{COLOR DARK_GRAY}-type specialist"),
     },
@@ -618,8 +616,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("2x Aqua Grunt, Aqua Admin {COLOR BLUE}Matt{COLOR DARK_GRAY}\n"
                                 "Grunt 1: {COLOR GREEN}Qwilfish{COLOR DARK_GRAY}, {COLOR GREEN}Drednaw{COLOR DARK_GRAY}\n"
                                 "Grunt 2: {COLOR GREEN}Chatot{COLOR DARK_GRAY}, {COLOR GREEN}Kingler{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Eelektross{COLOR DARK_GRAY}\n\n"
-                                "Theme: Aqua Gauntlet"),
+                                "{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Eelektross{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_19_BRUTAL] =
@@ -629,8 +626,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Grunt 1: {COLOR GREEN}Qwilfish{COLOR DARK_GRAY}, {COLOR GREEN}Drednaw{COLOR DARK_GRAY}\n"
                                 "Grunt 2: {COLOR GREEN}Chatot{COLOR DARK_GRAY}, {COLOR GREEN}Kingler{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Floatzel{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Eelektross{COLOR DARK_GRAY}\n\n"
-                                "Theme: Aqua Gauntlet"),
+                                "{COLOR GREEN}Eelektross{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_19_EASY] =
@@ -639,8 +635,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("2x Aqua Grunt, Aqua Admin {COLOR BLUE}Matt{COLOR DARK_GRAY}\n"
                                 "Grunt 1: {COLOR GREEN}Qwilfish{COLOR DARK_GRAY}\n"
                                 "Grunt 2: {COLOR GREEN}Chatot{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Eelektross{COLOR DARK_GRAY}\n\n"
-                                "Theme: Aqua Gauntlet"),
+                                "{COLOR BLUE}Matt{COLOR DARK_GRAY}: {COLOR GREEN}Pelipper{COLOR DARK_GRAY}, {COLOR GREEN}Perrserker{COLOR DARK_GRAY}, {COLOR GREEN}Eelektross{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_20] =
@@ -652,8 +647,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Skeledirge{COLOR DARK_GRAY}, {COLOR GREEN}Blaziken{COLOR DARK_GRAY}\n"
                                 "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Samurott{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Swampert{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
-                                "Theme: {COLOR GREEN}Grass{COLOR DARK_GRAY}/{COLOR GREEN}Fire{COLOR DARK_GRAY}/{COLOR GREEN}Water{COLOR DARK_GRAY}-type specialists"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)"),
     },
 
     [HELP_NOTEBOOK_BOSS_20_BRUTAL] =
@@ -665,8 +659,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Skeledirge{COLOR DARK_GRAY}, {COLOR GREEN}Blaziken{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard X{COLOR DARK_GRAY}\n"
                                 "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Samurott{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Swampert{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Feraligatr{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
-                                "Theme: {COLOR GREEN}Grass{COLOR DARK_GRAY}/{COLOR GREEN}Fire{COLOR DARK_GRAY}/{COLOR GREEN}Water{COLOR DARK_GRAY}-type specialists"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)"),
     },
 
     [HELP_NOTEBOOK_BOSS_20_EASY] =
@@ -678,8 +671,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Blaziken{COLOR DARK_GRAY}\n"
                                 "Gym Leader {COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Samurott{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Swampert{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
-                                "Theme: {COLOR GREEN}Grass{COLOR DARK_GRAY}/{COLOR GREEN}Fire{COLOR DARK_GRAY}/{COLOR GREEN}Water{COLOR DARK_GRAY}-type specialists"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_20] =
@@ -698,9 +690,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 20 Optional (requires 8 Badges)"),
         .desc = COMPOUND_STRING("The {COLOR BLUE}Riches{COLOR DARK_GRAY} family gauntlet (continued)\n"
-                                "{COLOR BLUE}Trish{COLOR DARK_GRAY}: {COLOR GREEN}Boltund{COLOR DARK_GRAY}, {COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Heatmor{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Trish{COLOR DARK_GRAY}: {COLOR GREEN}Boltund{COLOR DARK_GRAY}, {COLOR GREEN}Arboliva{COLOR DARK_GRAY}, {COLOR GREEN}Heatmor{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Meowstic-F{COLOR DARK_GRAY}, {COLOR GREEN}Bewear{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Miles{COLOR DARK_GRAY}: {COLOR GREEN}Palafin{COLOR DARK_GRAY}, {COLOR GREEN}Darmanitan{COLOR DARK_GRAY}, {COLOR GREEN}Druddigon{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Miles{COLOR DARK_GRAY}: {COLOR GREEN}Palafin{COLOR DARK_GRAY}, {COLOR GREEN}Darmanitan{COLOR DARK_GRAY}, {COLOR GREEN}Druddigon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Flamigo{COLOR DARK_GRAY}, {COLOR GREEN}Lycanroc-Dusk{COLOR DARK_GRAY}, {COLOR GREEN}Revavroom{COLOR DARK_GRAY}\n\n"
                                 "Reward: {COLOR GREEN}Bottle Cap x6{COLOR DARK_GRAY}"),
     },
@@ -711,17 +703,17 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_21_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 21 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Magneton{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Magneton{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_21_EASY] =
@@ -730,14 +722,14 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_21] =
     {
         .header = COMPOUND_STRING("Zone 21 Optional (requires 7 Badges)"),
         .desc = COMPOUND_STRING("Aspiring Leader {COLOR BLUE}Thaddeus{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Liepard{COLOR DARK_GRAY}, {COLOR GREEN}Lokix{COLOR DARK_GRAY}, {COLOR GREEN}Drapion{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Malamar{COLOR DARK_GRAY},  {COLOR GREEN}Obstagoon{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Dark{COLOR DARK_GRAY}-type specialist\n"
                                 "Reward: {COLOR GREEN}TM97 - Dark Pulse{COLOR DARK_GRAY}"),
@@ -788,38 +780,37 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 23 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_23_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 23 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Sliggoo-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Grassy Terrain{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_23_EASY] =
     {
         .header = COMPOUND_STRING("Zone 23 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
+                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_23] =
     {
         .header = COMPOUND_STRING("Zone 23 Optional (requires Waterfall)"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}, {COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}, {COLOR GREEN}Muk-Alola{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Tentacruel{COLOR DARK_GRAY}, {COLOR GREEN}Greninja{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
@@ -830,9 +821,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 24 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Machamp{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Machamp{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Blastoise{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_24_BRUTAL] =
@@ -841,16 +832,15 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Machamp{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Blastoise{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_24_EASY] =
     {
         .header = COMPOUND_STRING("Zone 24 Boss"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Blastoise{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}, {COLOR GREEN}Blastoise{COLOR DARK_GRAY}\n\n"
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_24] =
@@ -896,9 +886,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 26 Gauntlet"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Rampant Rotoms{COLOR DARK_GRAY}\n\n"
                                 "Battle the Rotom forms in a row:\n"
-                                "{COLOR GREEN}Rotom{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Mow{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Fan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Rotom-Frost{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Heat{COLOR DARK_GRAY}\n"
-                                "Theme: Rotom"),
+                                "{COLOR GREEN}Rotom{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Mow{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Fan{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Rotom-Frost{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Heat{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BOSS_26_BRUTAL] =
@@ -906,10 +895,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Zone 26 Gauntlet"),
         .desc = COMPOUND_STRING("{COLOR BLUE}Rampant Rotoms{COLOR DARK_GRAY}\n\n"
                                 "Battle the Rotom forms in a row:\n"
-                                "{COLOR GREEN}Rotom{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Mow{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Fan{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Rotom{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Mow{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Fan{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Rotom-Frost{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Heat{COLOR DARK_GRAY}\n"
-                                "Each Rotom starts with +1 to all stats\n"
-                                "Theme: Rotom"),
+                                "Each Rotom starts with +1 to all stats"),
     },
 
     [HELP_NOTEBOOK_BOSS_27] =
@@ -921,8 +909,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
                                 "{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}, {COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
-                                "Theme: {COLOR GREEN}Blue{COLOR DARK_GRAY}/{COLOR GREEN}Wally{COLOR DARK_GRAY}/{COLOR GREEN}Serena{COLOR DARK_GRAY}"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)"),
     },
 
     [HELP_NOTEBOOK_BOSS_27_BRUTAL] =
@@ -934,8 +921,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
                                 "{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}, {COLOR GREEN}Goodra-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
-                                "Theme: {COLOR GREEN}Blue{COLOR DARK_GRAY}/{COLOR GREEN}Wally{COLOR DARK_GRAY}/{COLOR GREEN}Serena{COLOR DARK_GRAY}"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)"),
     },
 
     [HELP_NOTEBOOK_BOSS_27_EASY] =
@@ -947,8 +933,7 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Gallade{COLOR DARK_GRAY}\n"
                                 "{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}: {COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Delphox{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)\n"
-                                "Theme: {COLOR GREEN}Blue{COLOR DARK_GRAY}/{COLOR GREEN}Wally{COLOR DARK_GRAY}/{COLOR GREEN}Serena{COLOR DARK_GRAY}"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with one)"),
     },
 
     [HELP_NOTEBOOK_BOSS_28] =
@@ -987,9 +972,8 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{COLOR BLUE}Kimono Girl Gauntlet{COLOR DARK_GRAY}\n\n"
                                 "Kimono Girls {COLOR BLUE}Arito{COLOR DARK_GRAY}, {COLOR BLUE}Saito{COLOR DARK_GRAY}, {COLOR BLUE}Emiko{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Naoko{COLOR DARK_GRAY}, {COLOR BLUE}Miki{COLOR DARK_GRAY}, {COLOR BLUE}Sayo{COLOR DARK_GRAY}, {COLOR BLUE}Kuni{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glaceon{COLOR DARK_GRAY}, {COLOR GREEN}Leafeon{COLOR DARK_GRAY}, {COLOR GREEN}Umbreon{COLOR DARK_GRAY}, {COLOR GREEN}Espeon{COLOR DARK_GRAY}, {COLOR GREEN}Flareon{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Jolteon{COLOR DARK_GRAY}, {COLOR GREEN}Vaporeon{COLOR DARK_GRAY} respectively\n"
-                                "Theme: Kimono Girl"),
+                                "{COLOR GREEN}Glaceon{COLOR DARK_GRAY}, {COLOR GREEN}Leafeon{COLOR DARK_GRAY}, {COLOR GREEN}Umbreon{COLOR DARK_GRAY}, {COLOR GREEN}Espeon{COLOR DARK_GRAY}, {COLOR GREEN}Flareon{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Jolteon{COLOR DARK_GRAY}, {COLOR GREEN}Vaporeon{COLOR DARK_GRAY} respectively"),
     },
 
     [HELP_NOTEBOOK_BOSS_29_BRUTAL] =
@@ -998,17 +982,16 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("{COLOR BLUE}Kimono Girl Gauntlet{COLOR DARK_GRAY}\n\n"
                                 "Kimono Girls {COLOR BLUE}Zuki{COLOR DARK_GRAY}, {COLOR BLUE}Arito{COLOR DARK_GRAY}, {COLOR BLUE}Saito{COLOR DARK_GRAY}, {COLOR BLUE}Emiko{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Naoko{COLOR DARK_GRAY}, {COLOR BLUE}Miki{COLOR DARK_GRAY}, {COLOR BLUE}Sayo{COLOR DARK_GRAY}, {COLOR BLUE}Kuni{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Sylveon{COLOR DARK_GRAY}, {COLOR GREEN}Glaceon{COLOR DARK_GRAY}, {COLOR GREEN}Leafeon{COLOR DARK_GRAY}, {COLOR GREEN}Umbreon{COLOR DARK_GRAY}, {COLOR GREEN}Espeon{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Sylveon{COLOR DARK_GRAY}, {COLOR GREEN}Glaceon{COLOR DARK_GRAY}, {COLOR GREEN}Leafeon{COLOR DARK_GRAY}, {COLOR GREEN}Umbreon{COLOR DARK_GRAY}, {COLOR GREEN}Espeon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Flareon{COLOR DARK_GRAY}, {COLOR GREEN}Jolteon{COLOR DARK_GRAY}, {COLOR GREEN}Vaporeon{COLOR DARK_GRAY} respectively\n"
-                                "Each Eeveelution starts with +1 to all stats\n"
-                                "Theme: Kimono Girl"),
+                                "Each Eeveelution starts with +1 to all stats"),
     },
 
     [HELP_NOTEBOOK_OPTIONAL_29] =
     {
         .header = COMPOUND_STRING("Zone 29 Optional"),
         .desc = COMPOUND_STRING("Expert {COLOR BLUE}Vanessa{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Toucannon{COLOR DARK_GRAY}, {COLOR GREEN}Minccino{COLOR DARK_GRAY}, {COLOR GREEN}Cloyster{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Toucannon{COLOR DARK_GRAY}, {COLOR GREEN}Minccino{COLOR DARK_GRAY}, {COLOR GREEN}Cloyster{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Haxorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega-Heracross{COLOR DARK_GRAY}\n\n"
                                 "Theme: Multi-hit moves"),
     },
@@ -1177,7 +1160,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR BLUE}Ariana{COLOR DARK_GRAY}: {COLOR GREEN}Gliscor{COLOR DARK_GRAY}, {COLOR GREEN}Gothitelle{COLOR DARK_GRAY}, {COLOR GREEN}Vileplume{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Honchkrow{COLOR DARK_GRAY}, {COLOR GREEN}Fezandipiti{COLOR DARK_GRAY}, {COLOR GREEN}Mega Mawile{COLOR DARK_GRAY}\n"
                                 "Theme: {COLOR GREEN}Rainbow Tailwind{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})\n"),
+                                "Condition: {COLOR GREEN}Tag Battle{COLOR DARK_GRAY} (partner with your\n"
+                                "choice of {COLOR BLUE}Wally{COLOR DARK_GRAY}, {COLOR BLUE}Blue{COLOR DARK_GRAY}, or {COLOR BLUE}Serena{COLOR DARK_GRAY})"),
     },
 
     [HELP_NOTEBOOK_BOSS_30_ROCKET_EASY] =
@@ -1196,102 +1180,101 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 32 Boss: Wally"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Mega Gallade{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_32_WALLY_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 32 Boss: Wally"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Moltres{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Moltres{COLOR DARK_GRAY}, {COLOR GREEN}Flygon{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Magnezone{COLOR DARK_GRAY}, {COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Mega Gallade{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_32_WALLY_EASY] =
     {
         .header = COMPOUND_STRING("Zone 32 Boss: Wally"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Wally{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Magnezone{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Talonflame{COLOR DARK_GRAY}, {COLOR GREEN}Roserade{COLOR DARK_GRAY}, {COLOR GREEN}Magnezone{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Azumarill{COLOR DARK_GRAY}, {COLOR GREEN}Mega Gallade{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Wally{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_32_BLUE] =
     {
         .header = COMPOUND_STRING("Zone 32 Boss: Blue"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blastoise{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_32_BLUE_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 32 Boss: Blue"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Zapdos{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Zapdos{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Alakazam{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blastoise{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_32_BLUE_EASY] =
     {
         .header = COMPOUND_STRING("Zone 32 Boss: Blue"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Blue{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pidgeot{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine{COLOR DARK_GRAY}, {COLOR GREEN}Exeggutor{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Machamp{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blastoise{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Blue{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_31_SERENA] =
     {
         .header = COMPOUND_STRING("Zone 31 Boss: Serena"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Goodra-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Mega Delphox{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_31_SERENA_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 31 Boss: Serena"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Articuno{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Articuno{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Goodra-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Mega Delphox{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_31_SERENA_EASY] =
     {
         .header = COMPOUND_STRING("Zone 31 Boss: Serena"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Serena{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Vivillon{COLOR DARK_GRAY}, {COLOR GREEN}Clawitzer{COLOR DARK_GRAY}, {COLOR GREEN}Gogoat{COLOR DARK_GRAY}, {COLOR GREEN}Mamoswine{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Mega Delphox{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Serena{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_33] =
     {
         .header = COMPOUND_STRING("Zone 33 Guardians"),
-        .desc = COMPOUND_STRING("{COLOR BLUE}Porygon-Z{COLOR DARK_GRAY}\n"
-                                "In Zone 33, untamed Porygon-Z roam around,\n"
+        .desc = COMPOUND_STRING("{COLOR BLUE}Virtual Guardians{COLOR DARK_GRAY}\n"
+                                "In {COLOR GREEN}Zone 33{COLOR DARK_GRAY}, untamed {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY} roam around,\n"
                                 "attacking all potential threats.\n"
                                 "They cannot be caught or reasoned with.\n"
-                                "Better to avoid them.\n\n"
-                                "Theme: {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY}"),
+                                "Better to avoid them."),
     },
 
     [HELP_NOTEBOOK_BOSS_34_MAXIE] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Maxie"),
         .desc = COMPOUND_STRING("Magma Boss {COLOR BLUE}Maxie{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mega Camerupt{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}, {COLOR GREEN}Hydreigon{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mega Camerupt{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}, {COLOR GREEN}Hydreigon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Conkeldurr{COLOR DARK_GRAY}, {COLOR GREEN}Coalossal{COLOR DARK_GRAY}, {COLOR GREEN}Groudon{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Land's Inferno{COLOR DARK_GRAY}"),
@@ -1301,7 +1284,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Maxie"),
         .desc = COMPOUND_STRING("Magma Boss {COLOR BLUE}Maxie{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Camerupt{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}, {COLOR GREEN}Hydreigon{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Camerupt{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}, {COLOR GREEN}Hydreigon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Conkeldurr{COLOR DARK_GRAY}, {COLOR GREEN}Arcanine-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Primal Groudon{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Land's Inferno{COLOR DARK_GRAY}"),
@@ -1311,9 +1294,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Maxie"),
         .desc = COMPOUND_STRING("Magma Boss {COLOR BLUE}Maxie{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mega Camerupt{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}, {COLOR GREEN}Hydreigon{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mega Camerupt{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}, {COLOR GREEN}Hydreigon{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Conkeldurr{COLOR DARK_GRAY}, {COLOR GREEN}Groudon{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Permanent Extremely Harsh Sunlight{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Land's Inferno{COLOR DARK_GRAY}"),
     },
 
@@ -1321,7 +1304,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Archie"),
         .desc = COMPOUND_STRING("Aqua Boss {COLOR BLUE}Archie{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mega Sharpedo{COLOR DARK_GRAY}, {COLOR GREEN}Overqwil{COLOR DARK_GRAY}, {COLOR GREEN}Kilowattrel{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mega Sharpedo{COLOR DARK_GRAY}, {COLOR GREEN}Overqwil{COLOR DARK_GRAY}, {COLOR GREEN}Kilowattrel{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Dhelmise{COLOR DARK_GRAY}, {COLOR GREEN}Huntail{COLOR DARK_GRAY}, {COLOR GREEN}Kyogre{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ocean's Wrath{COLOR DARK_GRAY}"),
@@ -1331,9 +1314,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Archie"),
         .desc = COMPOUND_STRING("Aqua Boss {COLOR BLUE}Archie{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Sharpedo{COLOR DARK_GRAY}, {COLOR GREEN}Overqwil{COLOR DARK_GRAY}, {COLOR GREEN}Kilowattrel{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Sharpedo{COLOR DARK_GRAY}, {COLOR GREEN}Overqwil{COLOR DARK_GRAY}, {COLOR GREEN}Kilowattrel{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Dhelmise{COLOR DARK_GRAY}, {COLOR GREEN}Barraskewda{COLOR DARK_GRAY}, {COLOR GREEN}Primal Kyogre{COLOR DARK_GRAY}\n"
-                                "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
+                                "Condition: {COLOR GREEN}Permanent Heavy Rain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ocean's Wrath{COLOR DARK_GRAY}"),
     },
 
@@ -1341,7 +1324,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Archie"),
         .desc = COMPOUND_STRING("Aqua Boss {COLOR BLUE}Archie{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Mega Sharpedo{COLOR DARK_GRAY}, {COLOR GREEN}Overqwil{COLOR DARK_GRAY}, {COLOR GREEN}Kilowattrel{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Mega Sharpedo{COLOR DARK_GRAY}, {COLOR GREEN}Overqwil{COLOR DARK_GRAY}, {COLOR GREEN}Kilowattrel{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Dhelmise{COLOR DARK_GRAY}, {COLOR GREEN}Kyogre{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Rain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ocean's Wrath{COLOR DARK_GRAY}"),
@@ -1351,7 +1334,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Cyrus"),
         .desc = COMPOUND_STRING("Galactic Boss {COLOR BLUE}Cyrus{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Musharna{COLOR DARK_GRAY}, {COLOR GREEN}Golem-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Flapple{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Musharna{COLOR DARK_GRAY}, {COLOR GREEN}Golem-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Flapple{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Ursaluna{COLOR DARK_GRAY}, {COLOR GREEN}Dialga{COLOR DARK_GRAY}, {COLOR GREEN}Palkia{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Trick Room{COLOR DARK_GRAY}\n\n"
@@ -1362,7 +1345,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Cyrus"),
         .desc = COMPOUND_STRING("Galactic Boss {COLOR BLUE}Cyrus{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Musharna{COLOR DARK_GRAY}, {COLOR GREEN}Golem-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Flapple{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Musharna{COLOR DARK_GRAY}, {COLOR GREEN}Golem-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Flapple{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Ursaluna{COLOR DARK_GRAY}, {COLOR GREEN}Dialga-Origin{COLOR DARK_GRAY}, {COLOR GREEN}Palkia-Origin{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Trick Room{COLOR DARK_GRAY} + {COLOR GREEN}Permanent Gravity{COLOR DARK_GRAY}\n\n"
@@ -1373,7 +1356,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Cyrus"),
         .desc = COMPOUND_STRING("Galactic Boss {COLOR BLUE}Cyrus{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Musharna{COLOR DARK_GRAY}, {COLOR GREEN}Golem-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Flapple{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Musharna{COLOR DARK_GRAY}, {COLOR GREEN}Golem-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Flapple{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Dialga{COLOR DARK_GRAY}, {COLOR GREEN}Palkia{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Double Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Permanent Trick Room{COLOR DARK_GRAY}\n\n"
@@ -1384,7 +1367,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Giovanni"),
         .desc = COMPOUND_STRING("Rainbow Rocket Boss {COLOR BLUE}Giovanni{COLOR DARK_GRAY}\n"
-                                "Battle 1- {COLOR GREEN}Tyranitar{COLOR DARK_GRAY}, {COLOR GREEN}Rhyperior{COLOR DARK_GRAY}, {COLOR GREEN}Gholdengo{COLOR DARK_GRAY}\n"
+                                "Battle 1- {COLOR GREEN}Tyranitar{COLOR DARK_GRAY}, {COLOR GREEN}Rhyperior{COLOR DARK_GRAY}, {COLOR GREEN}Gholdengo{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Kingambit{COLOR DARK_GRAY}, {COLOR GREEN}Salamence{COLOR DARK_GRAY}, {COLOR GREEN}Mega Kangaskhan{COLOR DARK_GRAY}\n"
                                 "Battle 2 - {COLOR GREEN}Mega Mewtwo Y{COLOR DARK_GRAY} + {COLOR GREEN}Psychic Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Giovanni's Malevolence{COLOR DARK_GRAY}"),
@@ -1394,7 +1377,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Giovanni"),
         .desc = COMPOUND_STRING("Rainbow Rocket Boss {COLOR BLUE}Giovanni{COLOR DARK_GRAY}\n"
-                                "Battle 1- {COLOR GREEN}Tyranitar{COLOR DARK_GRAY}, {COLOR GREEN}Rhyperior{COLOR DARK_GRAY}, {COLOR GREEN}Gholdengo{COLOR DARK_GRAY}\n"
+                                "Battle 1- {COLOR GREEN}Tyranitar{COLOR DARK_GRAY}, {COLOR GREEN}Rhyperior{COLOR DARK_GRAY}, {COLOR GREEN}Gholdengo{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Kingambit{COLOR DARK_GRAY}, {COLOR GREEN}Salamence{COLOR DARK_GRAY}, {COLOR GREEN}Mega Kangaskhan{COLOR DARK_GRAY}\n"
                                 "Battle 2 - {COLOR GREEN}Mega Mewtwo Y{COLOR DARK_GRAY} + {COLOR GREEN}Psychic Terrain{COLOR DARK_GRAY}\n"
                                 "Battle 3 - {COLOR GREEN}Mega Mewtwo X{COLOR DARK_GRAY} + {COLOR GREEN}Psychic Terrain{COLOR DARK_GRAY}\n"
@@ -1405,7 +1388,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 34 Boss: Giovanni"),
         .desc = COMPOUND_STRING("Rainbow Rocket Boss {COLOR BLUE}Giovanni{COLOR DARK_GRAY}\n"
-                                "Battle 1- {COLOR GREEN}Tyranitar{COLOR DARK_GRAY}, {COLOR GREEN}Rhyperior{COLOR DARK_GRAY}, {COLOR GREEN}Gholdengo{COLOR DARK_GRAY}\n"
+                                "Battle 1- {COLOR GREEN}Tyranitar{COLOR DARK_GRAY}, {COLOR GREEN}Rhyperior{COLOR DARK_GRAY}, {COLOR GREEN}Gholdengo{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Kingambit{COLOR DARK_GRAY}, {COLOR GREEN}Mega Kangaskhan{COLOR DARK_GRAY}\n"
                                 "Battle 2 - {COLOR GREEN}Mega Mewtwo Y{COLOR DARK_GRAY} + {COLOR GREEN}Psychic Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Giovanni's Malevolence{COLOR DARK_GRAY}"),
@@ -1415,7 +1398,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Lacey"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Lacey{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}, {COLOR GREEN}Slurpuff{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}, {COLOR GREEN}Slurpuff{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Primarina{COLOR DARK_GRAY}, {COLOR GREEN}Wigglytuff{COLOR DARK_GRAY}, {COLOR GREEN}Mega Excadrill{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Fairy{COLOR DARK_GRAY}-type specialist"),
@@ -1425,7 +1408,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Lacey"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Lacey{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}, {COLOR GREEN}Slurpuff{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}, {COLOR GREEN}Slurpuff{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Primarina{COLOR DARK_GRAY}, {COLOR GREEN}Scream Tail{COLOR DARK_GRAY}, {COLOR GREEN}Mega Excadrill{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Fairy{COLOR DARK_GRAY}-type specialist"),
@@ -1435,7 +1418,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Lacey"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Lacey{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}, {COLOR GREEN}Slurpuff{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Whimsicott{COLOR DARK_GRAY}, {COLOR GREEN}Mimikyu{COLOR DARK_GRAY}, {COLOR GREEN}Slurpuff{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Wigglytuff{COLOR DARK_GRAY}, {COLOR GREEN}Mega Excadrill{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Fairy{COLOR DARK_GRAY}-type specialist"),
@@ -1445,7 +1428,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Salazzle{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
     },
@@ -1454,7 +1437,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Sneasler{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}, {COLOR GREEN}Iron Moth{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
     },
@@ -1463,7 +1446,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Koga"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Koga{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Muk-Alola{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Glimmora{COLOR DARK_GRAY}, {COLOR GREEN}Crobat{COLOR DARK_GRAY}, {COLOR GREEN}Muk-Alola{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Salazzle{COLOR DARK_GRAY}, {COLOR GREEN}Mega Greninja{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Poison{COLOR DARK_GRAY}-type specialist"),
     },
@@ -1472,7 +1455,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Glacia"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Glacia{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Darmanitan-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Baxcalibur{COLOR DARK_GRAY}, {COLOR GREEN}Arctozolt{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Darmanitan-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Baxcalibur{COLOR DARK_GRAY}, {COLOR GREEN}Arctozolt{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Slowking-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Walrein{COLOR DARK_GRAY}, {COLOR GREEN}Mega Froslass{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ice{COLOR DARK_GRAY}-type specialist"),
@@ -1482,7 +1465,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Glacia"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Glacia{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Darmanitan-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Baxcalibur{COLOR DARK_GRAY}, {COLOR GREEN}Arctozolt{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Darmanitan-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Baxcalibur{COLOR DARK_GRAY}, {COLOR GREEN}Arctozolt{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Slowking-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Iron Bundle{COLOR DARK_GRAY}, {COLOR GREEN}Mega Froslass{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ice{COLOR DARK_GRAY}-type specialist"),
@@ -1492,7 +1475,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Glacia"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Glacia{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Darmanitan-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Baxcalibur{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Darmanitan-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Baxcalibur{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Slowking-Galar{COLOR DARK_GRAY}, {COLOR GREEN}Walrein{COLOR DARK_GRAY}, {COLOR GREEN}Mega Froslass{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Snow{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ice{COLOR DARK_GRAY}-type specialist"),
@@ -1502,7 +1485,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Shauntal"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Shauntal{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Meowscarada{COLOR DARK_GRAY}, {COLOR GREEN}Aegislash{COLOR DARK_GRAY}, {COLOR GREEN}Basculegion{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Meowscarada{COLOR DARK_GRAY}, {COLOR GREEN}Aegislash{COLOR DARK_GRAY}, {COLOR GREEN}Basculegion{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Dragapult{COLOR DARK_GRAY}, {COLOR GREEN}Mismagius{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chandelure{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ghost{COLOR DARK_GRAY}-type specialist"),
     },
@@ -1511,7 +1494,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Shauntal"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Shauntal{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Meowscarada{COLOR DARK_GRAY}, {COLOR GREEN}Aegislash{COLOR DARK_GRAY}, {COLOR GREEN}Basculegion{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Meowscarada{COLOR DARK_GRAY}, {COLOR GREEN}Aegislash{COLOR DARK_GRAY}, {COLOR GREEN}Basculegion{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Dragapult{COLOR DARK_GRAY}, {COLOR GREEN}Flutter Mane{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chandelure{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ghost{COLOR DARK_GRAY}-type specialist"),
     },
@@ -1520,7 +1503,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Shauntal"),
         .desc = COMPOUND_STRING("Elite Four {COLOR BLUE}Shauntal{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Meowscarada{COLOR DARK_GRAY}, {COLOR GREEN}Aegislash{COLOR DARK_GRAY}, {COLOR GREEN}Basculegion{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Meowscarada{COLOR DARK_GRAY}, {COLOR GREEN}Aegislash{COLOR DARK_GRAY}, {COLOR GREEN}Basculegion{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Mismagius{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chandelure{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR GREEN}Ghost{COLOR DARK_GRAY}-type specialist"),
     },
@@ -1529,36 +1512,36 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Cynthia"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Cynthia{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Spiritomb{COLOR DARK_GRAY}, {COLOR GREEN}Milotic{COLOR DARK_GRAY}, {COLOR GREEN}Togekiss{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Spiritomb{COLOR DARK_GRAY}, {COLOR GREEN}Milotic{COLOR DARK_GRAY}, {COLOR GREEN}Togekiss{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Volcarona{COLOR DARK_GRAY}, {COLOR GREEN}Lucario{COLOR DARK_GRAY}, {COLOR GREEN}Mega Garchomp{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cynthia{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Cynthia{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_35_CYNTHIA_BRUTAL] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Cynthia"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Cynthia{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Garchomp{COLOR DARK_GRAY}, {COLOR GREEN}Milotic{COLOR DARK_GRAY}, {COLOR GREEN}Togekiss{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Garchomp{COLOR DARK_GRAY}, {COLOR GREEN}Milotic{COLOR DARK_GRAY}, {COLOR GREEN}Togekiss{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Volcarona{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}, {COLOR GREEN}Giratina-Origin{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR BLUE}Cynthia{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR BLUE}Cynthia{COLOR DARK_GRAY}'s team"),
     },
 
     [HELP_NOTEBOOK_BOSS_35_COLRESS] =
     {
         .header = COMPOUND_STRING("Zone 35 Boss: Colress"),
         .desc = COMPOUND_STRING("{PKMN} Trainer {COLOR BLUE}Colress{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Iron Treads{COLOR DARK_GRAY}, {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Iron Treads{COLOR DARK_GRAY}, {COLOR GREEN}Porygon-Z{COLOR DARK_GRAY}, {COLOR GREEN}Rotom-Wash{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Iron Valiant{COLOR DARK_GRAY}, {COLOR GREEN}Genesect{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Electric Terrain{COLOR DARK_GRAY}\n\n"
-                                "Theme: {COLOR GREEN}Secret Final Boss{COLOR DARK_GRAY}"),
+                                "Theme: {COLOR GREEN}Colress' Final Evaluation{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BATTLEGROUND_GRANT] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Grant"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Grant{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Bastiodon{COLOR DARK_GRAY}, {COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Rampardos{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Carracosta{COLOR DARK_GRAY}, {COLOR GREEN}Aurorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega Aerodactyl{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Bastiodon{COLOR DARK_GRAY}, {COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Rampardos{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Carracosta{COLOR DARK_GRAY}, {COLOR GREEN}Aurorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega Aerodactyl{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Grant{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1566,7 +1549,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Grant"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Grant{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Bastiodon{COLOR DARK_GRAY}, {COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Regirock{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Bastiodon{COLOR DARK_GRAY}, {COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Regirock{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Carracosta{COLOR DARK_GRAY}, {COLOR GREEN}Aurorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega Aerodactyl{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Sandstorm{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Grant{COLOR DARK_GRAY} Rematch"),
@@ -1576,8 +1559,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Grant"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Grant{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Rampardos{COLOR DARK_GRAY}, {COLOR GREEN}Carracosta{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Aurorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega Aerodactyl{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Tyrantrum{COLOR DARK_GRAY}, {COLOR GREEN}Rampardos{COLOR DARK_GRAY}, {COLOR GREEN}Carracosta{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Aurorus{COLOR DARK_GRAY}, {COLOR GREEN}Mega Aerodactyl{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Grant{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1585,7 +1568,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Tate & Liza"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Lunatone{COLOR DARK_GRAY}, {COLOR GREEN}Grumpig{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chimecho{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY} Rematch"),
@@ -1595,7 +1578,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Tate & Liza"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Lunatone{COLOR DARK_GRAY}, {COLOR GREEN}Grumpig{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chimecho{COLOR DARK_GRAY}\n"
                                 "Conditions: {COLOR GREEN}Sky Battle{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
@@ -1606,7 +1589,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Tate & Liza"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Xatu{COLOR DARK_GRAY}, {COLOR GREEN}Claydol{COLOR DARK_GRAY}, {COLOR GREEN}Solrock{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Lunatone{COLOR DARK_GRAY}, {COLOR GREEN}Mega Chimecho{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Double Battle{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Tate & Liza{COLOR DARK_GRAY} Rematch"),
@@ -1616,7 +1599,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Jasmine"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Ferrothorn{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Ferrothorn{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Tinkaton{COLOR DARK_GRAY}, {COLOR GREEN}Empoleon{COLOR DARK_GRAY}, {COLOR GREEN}Mega Ampharos{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Jasmine{COLOR DARK_GRAY} Rematch"),
     },
@@ -1625,7 +1608,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Jasmine"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Ferrothorn{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Ferrothorn{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Magearna{COLOR DARK_GRAY}, {COLOR GREEN}Empoleon{COLOR DARK_GRAY}, {COLOR GREEN}Mega Ampharos{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Trick Room{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Jasmine{COLOR DARK_GRAY} Rematch"),
@@ -1635,7 +1618,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Jasmine"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Jasmine{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Tinkaton{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Steelix{COLOR DARK_GRAY}, {COLOR GREEN}Copperajah{COLOR DARK_GRAY}, {COLOR GREEN}Tinkaton{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Empoleon{COLOR DARK_GRAY}, {COLOR GREEN}Mega Ampharos{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Jasmine{COLOR DARK_GRAY} Rematch"),
     },
@@ -1644,8 +1627,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Sophocles"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Sophocles{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Pincurchin{COLOR DARK_GRAY}, {COLOR GREEN}Electrode-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Vikavolt{COLOR DARK_GRAY}, {COLOR GREEN}Mega Raichu X{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pincurchin{COLOR DARK_GRAY}, {COLOR GREEN}Electrode-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Vikavolt{COLOR DARK_GRAY}, {COLOR GREEN}Mega Raichu X{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Sophocles{COLOR DARK_GRAY}"),
     },
 
@@ -1653,7 +1636,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Sophocles"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Sophocles{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Tapu Koko{COLOR DARK_GRAY}, {COLOR GREEN}Electrode-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Tapu Koko{COLOR DARK_GRAY}, {COLOR GREEN}Electrode-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Togedemaru{COLOR DARK_GRAY}, {COLOR GREEN}Vikavolt{COLOR DARK_GRAY}, {COLOR GREEN}Mega Raichu X{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Electric Terrain{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Sophocles{COLOR DARK_GRAY}"),
@@ -1663,8 +1646,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Sophocles"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Sophocles{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Pincurchin{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY}, {COLOR GREEN}Togedemaru{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Vikavolt{COLOR DARK_GRAY}, {COLOR GREEN}Mega Raichu X{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Pincurchin{COLOR DARK_GRAY}, {COLOR GREEN}Electivire{COLOR DARK_GRAY}, {COLOR GREEN}Togedemaru{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Vikavolt{COLOR DARK_GRAY}, {COLOR GREEN}Mega Raichu X{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Sophocles{COLOR DARK_GRAY}"),
     },
 
@@ -1672,9 +1655,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Larry"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Larry{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Noivern{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Braviary-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Swellow{COLOR DARK_GRAY}, {COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n"
-                                // "Condition: {COLOR GREEN}Permanent Strong Winds{COLOR DARK_GRAY}\n\n"
+                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Noivern{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Braviary-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Swellow{COLOR DARK_GRAY}, {COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Larry{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1682,7 +1664,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Larry"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Larry{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Noivern{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Noivern{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Braviary-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Swellow{COLOR DARK_GRAY}, {COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Strong Winds{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Larry{COLOR DARK_GRAY} Rematch"),
@@ -1692,14 +1674,14 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Larry"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Larry{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Braviary-Hisui{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Swellow{COLOR DARK_GRAY}, {COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Noctowl{COLOR DARK_GRAY}, {COLOR GREEN}Oricorio-Pom-Pom{COLOR DARK_GRAY}, {COLOR GREEN}Braviary-Hisui{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Swellow{COLOR DARK_GRAY}, {COLOR GREEN}Mega Staraptor{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Larry{COLOR DARK_GRAY} Rematch"),
     },
 
     [HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI] =
     {
-        .header = COMPOUND_STRING("Battleground Gauntlet: Cilan & Cress & Chili"),
+        .header = COMPOUND_STRING("Battleground Gauntlet: Trio Leaders"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, & {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Torterra{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
@@ -1708,16 +1690,19 @@ const struct HelpWindow gHelpWindowInfo[] =
 
     [HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI_BRUTAL] =
     {
-        .header = COMPOUND_STRING("Battleground Gauntlet: Cilan & Cress & Chili"),
+        .header = COMPOUND_STRING("Battleground Gauntlet: Trio Leaders"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, & {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}, {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Torterra{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Cinderace{COLOR DARK_GRAY}, {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY}, {COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}"),
+                                "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Rillaboom{COLOR DARK_GRAY}, {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Torterra{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Samurott-Hisui{COLOR DARK_GRAY}, {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Quaquaval{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Chili{COLOR DARK_GRAY}: {COLOR GREEN}Cinderace{COLOR DARK_GRAY}, {COLOR GREEN}Simisear{COLOR DARK_GRAY}, {COLOR GREEN}Typhlosion{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Mega Blaziken{COLOR DARK_GRAY}"),
     },
 
     [HELP_NOTEBOOK_BATTLEGROUND_CILAN_CRESS_CHILI_EASY] =
     {
-        .header = COMPOUND_STRING("Battleground Gauntlet: Cilan & Cress & Chili"),
+        .header = COMPOUND_STRING("Battleground Gauntlet: Trio Leaders"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Cilan{COLOR DARK_GRAY}, {COLOR BLUE}Cress{COLOR DARK_GRAY}, & {COLOR BLUE}Chili{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Cilan{COLOR DARK_GRAY}: {COLOR GREEN}Simisage{COLOR DARK_GRAY}, {COLOR GREEN}Mega Sceptile{COLOR DARK_GRAY}\n"
                                 "{COLOR BLUE}Cress{COLOR DARK_GRAY}: {COLOR GREEN}Simipour{COLOR DARK_GRAY}, {COLOR GREEN}Mega Swampert{COLOR DARK_GRAY}\n"
@@ -1728,8 +1713,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Maylene"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Pangoro{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Pangoro{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1737,7 +1722,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Maylene"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Urshifu{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Urshifu{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Infernape{COLOR DARK_GRAY}, {COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Tailwind{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
@@ -1747,8 +1732,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Maylene"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Maylene{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY},{COLOR GREEN}Infernape{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Medicham{COLOR DARK_GRAY}, {COLOR GREEN}Lilligant-Hisui{COLOR DARK_GRAY},{COLOR GREEN}Infernape{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Annihilape{COLOR DARK_GRAY}, {COLOR GREEN}Mega Lucario{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Maylene{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1756,8 +1741,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Raihan"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1765,7 +1750,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Raihan"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Venusaur{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Heliolisk{COLOR DARK_GRAY}, {COLOR GREEN}Koraidon{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
                                 "Condition: {COLOR GREEN}Permanent Sun{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
@@ -1775,8 +1760,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Boss: Raihan"),
         .desc = COMPOUND_STRING("Gym Leader {COLOR BLUE}Raihan{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Heliolisk{COLOR DARK_GRAY}\n"
-                                "{COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n"
+                                "{COLOR GREEN}Torkoal{COLOR DARK_GRAY}, {COLOR GREEN}Archaludon{COLOR DARK_GRAY}, {COLOR GREEN}Heliolisk{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Kommo-O{COLOR DARK_GRAY}, {COLOR GREEN}Mega Charizard Y{COLOR DARK_GRAY}\n\n"
                                 "Theme: {COLOR BLUE}Raihan{COLOR DARK_GRAY} Rematch"),
     },
 
@@ -1784,9 +1769,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Gauntlet: Steven & Lance"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Steven{COLOR DARK_GRAY} & Champion {COLOR BLUE}Lance{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Carbink{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Carbink{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Great Tusk{COLOR DARK_GRAY}, {COLOR GREEN}Melmetal{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Salamence{COLOR DARK_GRAY}"),
     },
 
@@ -1794,9 +1779,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Gauntlet: Steven & Lance"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Steven{COLOR DARK_GRAY} & Champion {COLOR BLUE}Lance{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}, {COLOR GREEN}Great Tusk{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}, {COLOR GREEN}Great Tusk{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Melmetal{COLOR DARK_GRAY}, {COLOR GREEN}Metagross{COLOR DARK_GRAY}, {COLOR GREEN}Mega Diancie{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Rayquaza{COLOR DARK_GRAY}"),
     },
 
@@ -1804,9 +1789,9 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Battleground Gauntlet: Steven & Lance"),
         .desc = COMPOUND_STRING("Champion {COLOR BLUE}Steven{COLOR DARK_GRAY} & Champion {COLOR BLUE}Lance{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Carbink{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Steven{COLOR DARK_GRAY}: {COLOR GREEN}Skarmory{COLOR DARK_GRAY}, {COLOR GREEN}Carbink{COLOR DARK_GRAY}, {COLOR GREEN}Slither Wing{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Great Tusk{COLOR DARK_GRAY}, {COLOR GREEN}Melmetal{COLOR DARK_GRAY}, {COLOR GREEN}Mega Metagross{COLOR DARK_GRAY}\n"
-                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
+                                "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY},\n"
                                 "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Salamence{COLOR DARK_GRAY}\n"
                                 "You are healed in between battles."),
     },
