@@ -3022,6 +3022,7 @@ static const u16 RestrictedMoves[] =
     MOVE_HARDEN,
     MOVE_DEFENSE_CURL,
     MOVE_CHARGE,
+    MOVE_AROMATIC_MIST,
     // medium ones
     MOVE_ACID_ARMOR,
     MOVE_AMNESIA,
