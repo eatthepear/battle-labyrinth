@@ -1272,6 +1272,16 @@ u16 GetLocationMusic(struct WarpData *warp)
                 return MUS_BW_WHITE_FOREST;
             case 5:
                 return MUS_BW_ANVILLE_TOWN;
+            case 6:
+                return MUS_HG_NATIONAL_PARK;
+            case 7:
+                return MUS_BW_UNDELLA_SPRING;
+            case 8:
+                return MUS_B_TOWER;
+            case 9:
+                return MUS_SOOTOPOLIS;
+            case 10:
+                return MUS_DP_CANALAVE_DAY;
         }
     }
 

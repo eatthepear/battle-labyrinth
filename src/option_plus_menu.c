@@ -210,6 +210,7 @@ static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style, bool8 act
 static void DrawChoices_Options_Four(const u8 *const *const strings, int selection, int y, bool8 active);
 static void DrawChoices_Options_Six(const u8 *const *const strings, int selection, int y, bool8 active);
 static void DrawChoices_Options_Seven(const u8 *const *const strings, int selection, int y, bool8 active);
+static void DrawChoices_Options_Eleven(const u8 *const *const strings, int selection, int y, bool8 active);
 static void ReDrawAll(void);
 static void DrawChoices_TextSpeed(int selection, int y);
 static void DrawChoices_BattleScene(int selection, int y);
@@ -328,7 +329,7 @@ struct // MENU_SOUND
     [MENUITEM_SOUND_SOUND]        = {DrawChoices_Sound,       ProcessInput_Sound},
     [MENUITEM_SOUND_SURF]        = {DrawChoices_Surf,       ProcessInput_Options_Six},
     [MENUITEM_SOUND_BIKE]        = {DrawChoices_Bike,       ProcessInput_Options_Six},
-    [MENUITEM_SOUND_SANCTUARY]        = {DrawChoices_Sanctuary,       ProcessInput_Options_Six},
+    [MENUITEM_SOUND_SANCTUARY]        = {DrawChoices_Sanctuary,       ProcessInput_Options_Eleven},
     [MENUITEM_SOUND_WILD]        = {DrawChoices_Wild,       ProcessInput_Options_Seven},
     [MENUITEM_SOUND_TRAINER]        = {DrawChoices_Trainer,       ProcessInput_Options_Seven},
     [MENUITEM_SOUND_LEADER]        = {DrawChoices_Leader,       ProcessInput_Options_Seven},
@@ -552,21 +553,32 @@ static const u8 *const sOptionMenuItemDescriptionsQOL[MENUITEM_QOL_COUNT][2] =
 };
 
 static const u8 sText_Desc_Music[]          = _("Choose what type of music plays.\nToggle to hear the options!");
-static const u8 *const sOptionMenuItemDescriptionsSound[MENUITEM_SOUND_COUNT][7] =
+static const u8 sText_Desc_SanctuaryMusic1[]          = _("Choose what type of music plays.\nCurrently selected: Amity Square");
+static const u8 sText_Desc_SanctuaryMusic2[]          = _("Choose what type of music plays.\nCurrently selected: Battle Hall");
+static const u8 sText_Desc_SanctuaryMusic3[]          = _("Choose what type of music plays.\nCurrently selected: Accumula Town");
+static const u8 sText_Desc_SanctuaryMusic4[]          = _("Choose what type of music plays.\nCurrently selected: Skyarrow Bridge");
+static const u8 sText_Desc_SanctuaryMusic5[]          = _("Choose what type of music plays.\nCurrently selected: White Forest");
+static const u8 sText_Desc_SanctuaryMusic6[]          = _("Choose what type of music plays.\nCurrently selected: Anville Town");
+static const u8 sText_Desc_SanctuaryMusic7[]          = _("Choose what type of music plays.\nCurrently selected: National Park");
+static const u8 sText_Desc_SanctuaryMusic8[]          = _("Choose what type of music plays.\nCurrently selected: Undella Town");
+static const u8 sText_Desc_SanctuaryMusic9[]          = _("Choose what type of music plays.\nCurrently selected: Battle Tower");
+static const u8 sText_Desc_SanctuaryMusic10[]          = _("Choose what type of music plays.\nCurrently selected: Sootopolis City");
+static const u8 sText_Desc_SanctuaryMusic11[]          = _("Choose what type of music plays.\nCurrently selected: Canalave City");
+static const u8 *const sOptionMenuItemDescriptionsSound[MENUITEM_SOUND_COUNT][11] =
 {
-    [MENUITEM_SOUND_SOUND]       = {sText_Desc_SoundMono,            sText_Desc_SoundStereo, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
-    [MENUITEM_SOUND_SURF]   = {sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, COMPOUND_STRING("No special music will play while\nSurfing."), sText_Empty},
-    [MENUITEM_SOUND_BIKE]   = {sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, COMPOUND_STRING("No special music will play while\non a Bike."), sText_Empty},
-    [MENUITEM_SOUND_SANCTUARY]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
-    [MENUITEM_SOUND_WILD]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
-    [MENUITEM_SOUND_TRAINER]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
-    [MENUITEM_SOUND_LEADER]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
-    [MENUITEM_SOUND_ELITE_FOUR]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_SOUND]       = {sText_Desc_SoundMono,            sText_Desc_SoundStereo, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_SURF]   = {sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, COMPOUND_STRING("No special music will play while\nSurfing."), sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_BIKE]   = {sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, sText_Desc_Music, COMPOUND_STRING("No special music will play while\non a Bike."), sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_SANCTUARY]   = {sText_Desc_SanctuaryMusic1, sText_Desc_SanctuaryMusic2, sText_Desc_SanctuaryMusic3, sText_Desc_SanctuaryMusic4, sText_Desc_SanctuaryMusic5, sText_Desc_SanctuaryMusic6, sText_Desc_SanctuaryMusic7, sText_Desc_SanctuaryMusic8, sText_Desc_SanctuaryMusic9, sText_Desc_SanctuaryMusic10, sText_Desc_SanctuaryMusic11},
+    [MENUITEM_SOUND_WILD]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_TRAINER]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_LEADER]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_ELITE_FOUR]   = {sText_Desc_Music,            sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
     // [MENUITEM_SOUND_HP_BAR]      = {sText_Desc_BattleHPBar,        sText_Empty},
     // [MENUITEM_SOUND_EXP_BAR]     = {sText_Desc_BattleExpBar,       sText_Empty},
     // [MENUITEM_SOUND_FONT]        = {sText_Desc_FontType,           sText_Desc_FontType},
     // [MENUITEM_SOUND_MATCHCALL]   = {sText_Desc_OverworldCallsOn,   sText_Desc_OverworldCallsOff},
-    [MENUITEM_SOUND_CANCEL]      = {sText_Desc_Save,               sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
+    [MENUITEM_SOUND_CANCEL]      = {sText_Desc_Save,               sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty, sText_Empty},
 };
 
 // Disabled Descriptions
@@ -657,7 +669,7 @@ static const u8 *const OptionTextDescription(void)
         if (menuItem >= MENUITEM_SOUND_COUNT || !CheckConditions(menuItem))
             return sOptionMenuItemDescriptionsDisabledSound[menuItem];
         selection = sOptions->sel_sound[menuItem];
-        if (menuItem == MENUITEM_SOUND_SANCTUARY || menuItem == MENUITEM_SOUND_WILD || menuItem == MENUITEM_SOUND_TRAINER || menuItem == MENUITEM_SOUND_LEADER || menuItem == MENUITEM_SOUND_ELITE_FOUR)
+        if (menuItem == MENUITEM_SOUND_WILD || menuItem == MENUITEM_SOUND_TRAINER || menuItem == MENUITEM_SOUND_LEADER || menuItem == MENUITEM_SOUND_ELITE_FOUR)
             selection = 0;
         return sOptionMenuItemDescriptionsSound[menuItem][selection];
     }
@@ -1260,6 +1272,21 @@ static void Task_OptionMenuProcessInput(u8 taskId)
                                 case 5:
                                     PlayBGM(MUS_BW_ANVILLE_TOWN);
                                     break;
+                                case 6:
+                                    PlayBGM(MUS_HG_NATIONAL_PARK);
+                                    break;
+                                case 7:
+                                    PlayBGM(MUS_BW_UNDELLA_SPRING);
+                                    break;
+                                case 8:
+                                    PlayBGM(MUS_B_TOWER);
+                                    break;
+                                case 9:
+                                    PlayBGM(MUS_SOOTOPOLIS);
+                                    break;
+                                case 10:
+                                    PlayBGM(MUS_DP_CANALAVE_DAY);
+                                    break;
                             }
                             break;
                         case MENUITEM_SOUND_WILD:
@@ -1696,7 +1723,35 @@ static void DrawChoices_Options_Seven(const u8 *const *const strings, int select
         {4, 5, 6},
         {4, 5, 6},
     };
-    u8 styles[6] = {0};
+    u8 styles[7] = {0};
+    int xMid;
+    const u8 *order = choiceOrders[selection];
+
+    styles[selection] = 1;
+    xMid = GetMiddleX(strings[order[0]], strings[order[1]], strings[order[2]]);
+
+    DrawOptionMenuChoice(strings[order[0]], 104, y, styles[order[0]], active);
+    DrawOptionMenuChoice(strings[order[1]], xMid, y, styles[order[1]], active);
+    DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(1, strings[order[2]], 198), y, styles[order[2]], active);
+}
+
+static void DrawChoices_Options_Eleven(const u8 *const *const strings, int selection, int y, bool8 active)
+{
+    static const u8 choiceOrders[][3] =
+    {
+        {0, 1, 2},
+        {0, 1, 2},
+        {1, 2, 3},
+        {2, 3, 4},
+        {3, 4, 5},
+        {4, 5, 6},
+        {5, 6, 7},
+        {6, 7, 8},
+        {7, 8, 9},
+        {8, 9, 10},
+        {8, 9, 10},
+    };
+    u8 styles[11] = {0};
     int xMid;
     const u8 *order = choiceOrders[selection];
 
@@ -1900,11 +1955,11 @@ static void DrawChoices_Bike(int selection, int y)
     DrawChoices_Options_Six(sSurfBikeMusicStrings, selection, y, active);
 }
 
-static const u8 *const sSanctuaryMusicStrings[] = {COMPOUND_STRING("1"), COMPOUND_STRING("2"), COMPOUND_STRING("3"),  COMPOUND_STRING("4"), COMPOUND_STRING("5"), COMPOUND_STRING("6")};
+static const u8 *const sSanctuaryMusicStrings[] = {COMPOUND_STRING("1"), COMPOUND_STRING("2"), COMPOUND_STRING("3"),  COMPOUND_STRING("4"), COMPOUND_STRING("5"), COMPOUND_STRING("6"), COMPOUND_STRING("7"), COMPOUND_STRING("8"), COMPOUND_STRING("9"), COMPOUND_STRING("10"), COMPOUND_STRING("11")};
 static void DrawChoices_Sanctuary(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_SOUND_SANCTUARY);
-    DrawChoices_Options_Six(sSanctuaryMusicStrings, selection, y, active);
+    DrawChoices_Options_Eleven(sSanctuaryMusicStrings, selection, y, active);
 }
 
 static const u8 *const sMusicStrings[] = {COMPOUND_STRING("RSE"), COMPOUND_STRING("FRLG"), COMPOUND_STRING("DPPt"),  COMPOUND_STRING("HGSS 1"), COMPOUND_STRING("HGSS 2"), COMPOUND_STRING("BW"), COMPOUND_STRING("Random")};

@@ -1319,8 +1319,23 @@ script EventScript_MusicMenu_Sanctuary {
 			case 5:
 				playbgm(MUS_BW_ANVILLE_TOWN, FALSE)
 				message("The Sanctuary music is\ncurrently set to Anville Town.")
+			case 6:
+				playbgm(MUS_HG_NATIONAL_PARK, FALSE)
+				message("The Sanctuary music is\ncurrently set to National Park.")
+			case 7:
+				playbgm(MUS_BW_UNDELLA_SPRING, FALSE)
+				message("The Sanctuary music is\ncurrently set to Undella Town.")
+			case 8:
+				playbgm(MUS_B_TOWER, FALSE)
+				message("The Sanctuary music is\ncurrently set to Battle Tower.")
+			case 9:
+				playbgm(MUS_SOOTOPOLIS, FALSE)
+				message("The Sanctuary music is\ncurrently set to Sootopolis City.")
+			case 10:
+				playbgm(MUS_DP_CANALAVE_DAY, FALSE)
+				message("The Sanctuary music is\ncurrently set to Canalave City.")
 		}
-		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "Amity Square", "Battle Hall", "Accumula Town", "Skyarrow Bridge", "White Forest", "Anville Town")
+		dynmultichoice(0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, "Amity Square", "Battle Hall", "Accumula Town", "Skyarrow Bridge", "White Forest", "Anville Town", "National Park", "Undella Town", "Battle Tower", "Sootopolis City", "Canalave City")
 		switch (var(VAR_RESULT)) {
 			case 0:
 				setvar(VAR_SANCTUARY_MUSIC, 0)
@@ -1334,6 +1349,16 @@ script EventScript_MusicMenu_Sanctuary {
 				setvar(VAR_SANCTUARY_MUSIC, 4)
 			case 5:
 				setvar(VAR_SANCTUARY_MUSIC, 5)
+			case 6:
+				setvar(VAR_SANCTUARY_MUSIC, 6)
+			case 7:
+				setvar(VAR_SANCTUARY_MUSIC, 7)
+			case 8:
+				setvar(VAR_SANCTUARY_MUSIC, 8)
+			case 9:
+				setvar(VAR_SANCTUARY_MUSIC, 9)
+			case 10:
+				setvar(VAR_SANCTUARY_MUSIC, 10)
 			case MULTI_B_PRESSED:
 				return
 		}
