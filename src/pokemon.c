@@ -3013,6 +3013,8 @@ static const u16 RestrictedMoves[] =
     MOVE_TRAILBLAZE,
     MOVE_CHARGE_BEAM,
     MOVE_FLAME_CHARGE,
+    MOVE_FELL_STINGER,
+    MOVE_SCALE_SHOT, // need to remove from tutor if removed here
     // evasion ones
     MOVE_DOUBLE_TEAM,
     MOVE_MINIMIZE,
@@ -3023,6 +3025,7 @@ static const u16 RestrictedMoves[] =
     MOVE_DEFENSE_CURL,
     MOVE_CHARGE,
     MOVE_AROMATIC_MIST,
+    MOVE_FLOWER_SHIELD,
     // medium ones
     MOVE_ACID_ARMOR,
     MOVE_AMNESIA,
@@ -3034,11 +3037,14 @@ static const u16 RestrictedMoves[] =
     MOVE_STOCKPILE,
     MOVE_SWALLOW,
     MOVE_SPIT_UP,
+    MOVE_STUFF_CHEEKS,
     MOVE_MEDITATE,
+    MOVE_SHARPEN,
     MOVE_HOWL,
     MOVE_GROWTH,
     MOVE_WORK_UP,
     MOVE_HONE_CLAWS,
+    MOVE_FOCUS_ENERGY,
     // really good ones (these are all tutors)
     MOVE_AGILITY,
     MOVE_BULK_UP,
@@ -3080,6 +3086,24 @@ static const u16 RestrictedMoves[] =
     MOVE_SUBSTITUTE,
     MOVE_SHED_TAIL,
     MOVE_BATON_PASS,
+    // signature moves
+    MOVE_TORCH_SONG,
+    MOVE_AQUA_STEP,
+    MOVE_FILLET_AWAY,
+    MOVE_CLANGOROUS_SOUL,
+    MOVE_MYSTICAL_POWER,
+    MOVE_TAKE_HEART,
+    MOVE_ELECTRO_SHOT,
+    // MOVE_METEOR_BEAM, // you only have one power herb anyways
+    // MOVE_SKULL_BASH, // pretty weak effect
+    MOVE_FIERY_DANCE,
+    MOVE_ORDER_UP,
+    MOVE_VICTORY_DANCE,
+    MOVE_TIDY_UP,
+    // MOVE_DEFEND_ORDER, // on vespiquen, kinda shitty
+    MOVE_SHELTER,
+    // MOVE_AURA_WHEEL, // on morpeko, kinda shitty
+    // MOVE_ESPER_WING, // on braviary-hisui, it's ok, this one is borderline
 };
 
 bool32 IsMoveRestricted(enum Move move)

@@ -3496,7 +3496,9 @@ script EventScript_Shop_Lelouch_MoveTutor_Yellow {
 		}
 
 		if (var(VAR_ZONE) > 20) {
-			dynmultipush("Scale Shot - 8", MOVE_SCALE_SHOT)
+			if (var(VAR_DIFFICULTY) != DIFFICULTY_BRUTAL) {
+				dynmultipush("Scale Shot - 8", MOVE_SCALE_SHOT)
+			}
 		}
 
 		if (var(VAR_ZONE) > 15) {
