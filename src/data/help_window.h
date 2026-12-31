@@ -2184,7 +2184,9 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Gauntlets"),
         .desc = COMPOUND_STRING("Not all {COLOR GREEN}Zones{COLOR DARK_GRAY} have a single boss.\n\n"
                                 "Some {COLOR GREEN}Zones{COLOR DARK_GRAY} have gauntlets, where you must\n"
-                                "win multiple battles in a row."),
+                                "win multiple battles in a row.\n\n"
+                                "If you lose a battle, you lose all prize\n"
+                                "money gained during that gauntlet."),
     },
 
     [HELP_SIGN_SANCTUARY_AREAS] =

@@ -167,6 +167,7 @@ script Zone29A_EventScript_ZukiBattle {
         turnobject(LOCALID_ZUKI, DIR_SOUTH)
     }
 	call(EventScript_HealPreBoss)
+	setflag(FLAG_IS_IN_GAUNTLET)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 
 	if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
@@ -267,6 +268,8 @@ script Zone29A_EventScript_ZukiBattle {
 	msgbox(format("Where twin waterfalls flow from…\p{COLOR GREEN}Legend Cave{COLOR DARK_GRAY} is known for being a favoured spot for {COLOR GREEN}Legendary Pokémon{COLOR DARK_GRAY}.\pIn completing our test, we mark you as eligible to enter the cave, and encounter any {COLOR GREEN}Legendary Pokémon{COLOR DARK_GRAY} found there.\pShould you battle one, be prepared to be tested like no other."))
 	closemessage
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	clearflag(FLAG_IS_IN_GAUNTLET)
+    setvar(VAR_GAUNTLET_MONEY, 0)
     setflag(FLAG_BEAT_BOSS_29)
     clearflag(FLAG_HIDE_ZONE29A_PORYGON)
 	release

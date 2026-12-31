@@ -3642,6 +3642,8 @@ static void Cmd_getmoneyreward(void)
         if (HasAnyBattleFlags(BATTLE_TYPE_TWO_OPPONENTS))
             money += GetTrainerMoneyToGive(TRAINER_BATTLE_PARAM.opponentB);
         AddMoney(&gSaveBlock1Ptr->money, money);
+        if (FlagGet(FLAG_IS_IN_GAUNTLET))
+            VarSet(VAR_GAUNTLET_MONEY, VarGet(VAR_GAUNTLET_MONEY) + money / 10);
     }
     else
     {
@@ -3666,14 +3668,8 @@ static void Cmd_getmoneyreward(void)
                     ++count;
             }
             money = sWhiteOutBadgeMoney[count] * sPartyLevel;
-            if (FlagGet(FLAG_BEAT_BOSS_35_LACEY))
-                money += GetTrainerMoneyToGive(TRAINER_PBL_LACEY_BOSS_35);
-            if (FlagGet(FLAG_BEAT_BOSS_35_KOGA))
-                money += GetTrainerMoneyToGive(TRAINER_PBL_KOGA_BOSS_35);
-            if (FlagGet(FLAG_BEAT_BOSS_35_GLACIA))
-                money += GetTrainerMoneyToGive(TRAINER_PBL_GLACIA_BOSS_35);
-            if (FlagGet(FLAG_BEAT_BOSS_35_SHAUNTAL))
-                money += GetTrainerMoneyToGive(TRAINER_PBL_SHAUNTAL_BOSS_35);
+            money += VarGet(VAR_GAUNTLET_MONEY) * 10;
+            VarSet(VAR_GAUNTLET_MONEY, 0);
         }
         if (!IsEnoughMoney(&gSaveBlock1Ptr->money, money))
             money = GetMoney(&gSaveBlock1Ptr->money);

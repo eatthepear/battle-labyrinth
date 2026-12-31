@@ -70,6 +70,8 @@ script Zone35L_EventScript_EnterHallOfFame {
 		applymovement(LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp)
 		waitmovement(0)
 	}
+	clearflag(FLAG_IS_IN_GAUNTLET)
+	setvar(VAR_GAUNTLET_MONEY, 0)
 	dofieldeffect(FLDEFF_HALL_OF_FAME_RECORD)
 	waitfieldeffect(FLDEFF_HALL_OF_FAME_RECORD)
 	delay(40)

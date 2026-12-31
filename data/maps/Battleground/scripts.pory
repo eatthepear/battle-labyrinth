@@ -336,6 +336,7 @@ script Battleground_EventScript_Trio {
 	setspeaker("Cilan")
 	msgbox(format("Nothing personal… No hard feelings… Me and my Grass-type Pokémon, um… We're gonna battle, come what may. I'm looking forward to battling with you."))
 	call(EventScript_HealPreBoss)
+    setflag(FLAG_IS_IN_GAUNTLET)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	trainerbattle_no_intro(TRAINER_PBL_CILAN_BOSS_REMATCH, format("Huh? Is it over?"))
 	setspeaker("Cilan")
@@ -349,6 +350,8 @@ script Battleground_EventScript_Trio {
 	msgbox(format("Yeeeeooow! Time to play with FIRE!!\pI'm the strongest of us brothers!"))
 	trainerbattle_no_intro(TRAINER_PBL_CHILI_BOSS_REMATCH, format("Augh! You got me! You and your Pokémon are on fire!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    clearflag(FLAG_IS_IN_GAUNTLET)
+    setvar(VAR_GAUNTLET_MONEY, 0)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_BATTLEGROUND_MATCHES) == FALSE) {
         setspeaker("Cilan")
         msgbox(format("I want you to have this."))
@@ -510,6 +513,7 @@ script Battleground_EventScript_Champions {
 	setspeaker("Steven")
     msgbox(format("You are confident! Well then, if you're going to mount a serious challenge, expect the worst!"))
 	call(EventScript_HealPreBoss)
+    setflag(FLAG_IS_IN_GAUNTLET)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	trainerbattle_no_intro(TRAINER_PBL_STEVEN_BOSS, format("I, the Hoenn Champion, fall in defeat…"))
 	setspeaker("Steven")
@@ -520,6 +524,8 @@ script Battleground_EventScript_Champions {
 	setspeaker("Lance")
 	msgbox(format("Incredible! You defeated both of us back to back!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+    clearflag(FLAG_IS_IN_GAUNTLET)
+    setvar(VAR_GAUNTLET_MONEY, 0)
     if (flag(FLAG_BATTLEGROUND_COMPLETED_BATTLEGROUND_MATCHES) == FALSE) {
         setspeaker("Steven")
         msgbox(format("Please, I'd like you to take this."))

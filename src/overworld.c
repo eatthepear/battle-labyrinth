@@ -474,6 +474,7 @@ void Overworld_ResetBattleFlagsAndVars(void)
     FlagClear(FLAG_FORCE_BATTLE_ANIM_OFF);
     FlagClear(FLAG_ZONE_PC_USED);
     FlagClear(FLAG_IS_REVISITING_ZONE);
+    FlagClear(FLAG_IS_IN_GAUNTLET);
     ResetBattledFlags();
 }
 #endif

@@ -71,6 +71,7 @@ script Zone19D_EventScript_InitiateAquaGauntlet {
 	closemessage
 	waitmovement(0)
 	call(EventScript_HealPreBoss)
+	setflag(FLAG_IS_IN_GAUNTLET)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 	trainerbattle_no_intro(TRAINER_PBL_AQUA_GRUNT_19D_1_BOSS_19, Zone19D_Text_AquaDefeat)
 	applymovement(LOCALID_GRUNT_2_19D, Common_Movement_WalkInPlaceFasterLeft)
@@ -106,6 +107,8 @@ script Zone19D_EventScript_InitiateAquaGauntlet {
 	removeobject(LOCALID_MATT_19D)
 	setflag(FLAG_HIDE_ZONE19D_AQUA)
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	clearflag(FLAG_IS_IN_GAUNTLET)
+    setvar(VAR_GAUNTLET_MONEY, 0)
 	savebgm(MUS_DUMMY)
 	fadedefaultbgm
 	setvar(VAR_ZONE_18_STATE, 3)

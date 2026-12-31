@@ -75,6 +75,7 @@ script Zone6A_EventScript_BossBattle {
 	msgbox(format("Who do you think you are?"))
 	call(EventScript_HealPreBoss)
 	setflag(FLAG_FORCE_BATTLE_ANIM_ON)
+	setflag(FLAG_IS_IN_GAUNTLET)
 	closemessage
 	trainerbattle_no_intro(TRAINER_PBL_MINA_BOSS_6, "Rain, rain, go away…")
 	setspeaker("Mina")
@@ -102,8 +103,8 @@ script Zone6A_EventScript_BossBattle {
 	msgbox(format("No! Stop it!"))
 	trainerbattle_no_intro(TRAINER_PBL_COBY_BOSS_6, format("Our family loses together!"))
 	clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
-	resetweather
-	doweather
+	clearflag(FLAG_IS_IN_GAUNTLET)
+    setvar(VAR_GAUNTLET_MONEY, 0)
 	setspeaker("Coby")
 	msgbox(format("Whew! You're a tough nut to crack. But we'll crush you for messing with our family!"))
 	setspeaker("Mina")
