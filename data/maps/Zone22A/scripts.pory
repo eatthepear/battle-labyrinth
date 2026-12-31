@@ -147,7 +147,9 @@ script Zone22A_EventScript_SkyTrainer {
 			} else {
 				setspeaker("Amelia")
 				msgbox(format("Excellent! Show how your Pokémon soar free!"))
+				setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 				trainerbattle_no_intro(TRAINER_PBL_AMELIA_OPTIONAL_22, "Crash landing!")
+				clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 				setspeaker("Amelia")
 				msgbox(format("You've proven yourself an expert on {COLOR GREEN}Sky Battles{COLOR DARK_GRAY}!\pHere, take this as a reward!"))
 				setspeaker(SP_NAME_NONE)

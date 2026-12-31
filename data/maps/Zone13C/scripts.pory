@@ -5,7 +5,9 @@ script Zone13C_EventScript_Fossil_Scientist {
 	faceplayer
 	if (defeated(TRAINER_PBL_ERNST_OPTIONAL_13) == FALSE) {
 		msgbox(format("Ah! Another member of {COLOR GREEN}Team Magma{COLOR DARK_GRAY}! Take this, villain!"))
+		setflag(FLAG_FORCE_BATTLE_ANIM_ON)
 		trainerbattle_no_intro(TRAINER_PBL_ERNST_OPTIONAL_13, format("Wait a minute, you're not a member of Team Magma!"))
+		clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
 		msgbox(format("Wait, you defeated {COLOR GREEN}Team Magma{COLOR DARK_GRAY}? You and another kid?\pWow, thank you so much! How can I repay you?\pOh, I know! I'm an expert paleontologist, so I can help you turn any Fossils you have back into Pokémon!"))
 	}
 	msgbox(format("So, how about it? Do you have a fossil you'd like to revive?"), MSGBOX_YESNO)

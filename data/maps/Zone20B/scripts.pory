@@ -546,6 +546,7 @@ script Zone20B_EventScript_RichesGauntlet {
     }
     closemessage
     setflag(FLAG_IS_IN_GAUNTLET)
+    setflag(FLAG_FORCE_BATTLE_ANIM_ON)
     trainerbattle_no_intro(TRAINER_PBL_DRACO_OPTIONAL_20, format("But you are just so relaxed! How could you win against a busy person like me?"))
     setspeaker("Draco")
     msgbox(format("Argh!\nSo frustrating! Whywhywhy?"))
@@ -601,6 +602,7 @@ script Zone20B_EventScript_RichesGauntlet {
     msgbox(format("I am {COLOR BLUE}Miles{COLOR DARK_GRAY}, the next head of the {COLOR BLUE}Riches{COLOR DARK_GRAY}!\pI will protect the honor of our family!"))
     closemessage
     trainerbattle_no_intro(TRAINER_PBL_MILES_OPTIONAL_20, format("This…\nThis is ridiculous!"))
+    clearflag(FLAG_FORCE_BATTLE_ANIM_ON)
     clearflag(FLAG_IS_IN_GAUNTLET)
     setvar(VAR_GAUNTLET_MONEY, 0)
     setspeaker("Miles")
