@@ -1869,7 +1869,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Changed Evolutions"),
         .desc = COMPOUND_STRING("Some Pokémon evolutions have been\n"
-                                "modified from their default.\n"
+                                "modified from their default.\n\n"
                                 "You can see how to evolve a Pokémon from\n"
                                 "its {COLOR GREEN}Pokédex{COLOR DARK_GRAY} page.\n"
                                 "You can also see a list of changed evolutions\n"
@@ -1994,8 +1994,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Infinite Repel"),
         .desc = COMPOUND_STRING("The {COLOR GREEN}Infinite Repel{COLOR DARK_GRAY} allows you to avoid\n"
-                                "encountering any wild Pokémon.\n"
-                                "It works regardless of your Pokémon's level.\n\n"
+                                "encountering wild Pokémon, no matter the level.\n\n"
                                 "It is recommended to register the\n"
                                 "{COLOR GREEN}Infinite Repel{COLOR DARK_GRAY} for easy toggling."),
     },
@@ -2023,7 +2022,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_CHANGES_ESCAPE_ROPE] =
     {
         .header = COMPOUND_STRING("Escape Rope"),
-        .desc = COMPOUND_STRING("An {COLOR GREEN}Escape Rope{COLOR DARK_GRAY} can be used to leave a cave\n"
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Escape Rope{COLOR DARK_GRAY} Key Item can be used to leave a cave\n"
                                 "that you've entered.\n"
                                 "While in a past {COLOR GREEN}Zone{COLOR DARK_GRAY}, you can use it\n"
                                 "anywhere to get back to the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}."),
@@ -2053,8 +2052,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_NOTES] =
     {
         .header = COMPOUND_STRING("Notes"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Notes{COLOR DARK_GRAY} are filled with useful\n"
-                                "info about\n"
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Notes{COLOR DARK_GRAY} are filled with useful info about:\n"
                                 "- upcoming {COLOR GREEN}Zones{COLOR DARK_GRAY}, including bosses\n"
                                 "- difficulty info\n"
                                 "- changes from regular Pokémon games\n"
@@ -2064,25 +2062,24 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_COMPLETING_A_ZONE] =
     {
         .header = COMPOUND_STRING("Completing a Zone"),
-        .desc = COMPOUND_STRING("To complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}, you must\n"
-                                "defeat the {COLOR GREEN}Zone{COLOR DARK_GRAY}'s challenge (usually a boss)\n"
+        .desc = COMPOUND_STRING("To complete a {COLOR GREEN}Zone{COLOR DARK_GRAY}, you must defeat the\n"
+                                "{COLOR GREEN}Zone{COLOR DARK_GRAY}'s challenge (usually a boss)\n"
                                 "and find {COLOR GREEN}Porygon{COLOR DARK_GRAY}."),
     },
 
     [HELP_SIGN_LEVEL_CAP] =
     {
         .header = COMPOUND_STRING("Level Cap"),
-        .desc = COMPOUND_STRING("This game has level caps.\n"
+        .desc = COMPOUND_STRING("{COLOR GREEN}Pokémon Battle Labyrinth{COLOR DARK_GRAY} has level caps.\n"
                                 "Once a Pokémon has reached the level cap,\n"
-                                "it cannot gain any more experience.\n"
-                                "The level cap typically increases by 2 every {COLOR GREEN}Zone{COLOR DARK_GRAY}.\n\n"
+                                "it cannot gain any more experience.\n\n"
                                 "All level caps can be found in the {COLOR GREEN}Notes{COLOR DARK_GRAY}."),
     },
 
     [HELP_SIGN_ZONE_INFO] =
     {
         .header = COMPOUND_STRING("Zone Info"),
-        .desc = COMPOUND_STRING("You can see a short preview of the next Zone\n"
+        .desc = COMPOUND_STRING("You can see a short preview of the next {COLOR GREEN}Zone{COLOR DARK_GRAY}\n"
                                 "by consulting the {COLOR GREEN}Notes{COLOR DARK_GRAY}.\n\n"
                                 "This includes:\n"
                                 "- a general description of the Zone\n"
@@ -2093,12 +2090,13 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_OPTIONAL_BOSSES] =
     {
         .header = COMPOUND_STRING("Optional Bosses"),
-        .desc = COMPOUND_STRING("Some Zones have an optional boss that\n"
-                                "gives a special reward for beating them.\n"
-                                "You can see the reward by consulting the {COLOR GREEN}Notes{COLOR DARK_GRAY}."),
+        .desc = COMPOUND_STRING("Some {COLOR GREEN}Zones{COLOR DARK_GRAY} have an optional boss that\n"
+                                "gives a special reward for beating them.\n\n"
+                                "You can find information about optionals\n"
+                                "in the {COLOR GREEN}Notes{COLOR DARK_GRAY}."),
     },
 
-    [HELP_SIGN_CHANGE_MUSIC] =
+    [HELP_SIGN_CHANGE_MUSIC] = // TODO make longer?
     {
         .header = COMPOUND_STRING("Change Music"),
         .desc = COMPOUND_STRING("You can change some of the music you hear by\n"
@@ -2133,13 +2131,14 @@ const struct HelpWindow gHelpWindowInfo[] =
         .header = COMPOUND_STRING("Pokedex Info"),
         .desc = COMPOUND_STRING("You can see detailed information about a\n"
                                 "Pokémon species in its {COLOR GREEN}Pokédex{COLOR DARK_GRAY} entry, such\n"
-                                "such as its moveset, base stats, or how to evolve it."),
+                                "such as its moveset, base stats, or\n"
+                                "evolution method(s)."),
     },
 
     [HELP_SIGN_STATS_IV_EV] =
     {
         .header = COMPOUND_STRING("IVs & EVs"),
-        .desc = COMPOUND_STRING("IVs & EVs influence Pokémon stats.\n"
+        .desc = COMPOUND_STRING("IVs & EVs influence Pokémon stats.\n\n"
                                 "While you are on the Pokémon stats screen,\n"
                                 "you can press {A_BUTTON} to switch between\n"
                                 "viewing stats, IVs, or EVs."),
@@ -2149,35 +2148,35 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Bag Tips"),
         .desc = COMPOUND_STRING("You can sort items in the {COLOR GREEN}Bag{COLOR DARK_GRAY} using {START_BUTTON}.\n\n"
-                                "You can register {COLOR GREEN}Key Items{COLOR DARK_GRAY} from the {COLOR GREEN}Bag{COLOR DARK_GRAY} for\n"
+                                "You can register Key Items from the {COLOR GREEN}Bag{COLOR DARK_GRAY} for\n"
                                 "easy use. Once an item is registered,\n"
                                 "press {SELECT_BUTTON} to use it!\n"
-                                "You can register multiple {COLOR GREEN}Key Items{COLOR DARK_GRAY} at a time."),
+                                "You can register multiple Key Items at a time."),
     },
 
     [HELP_SIGN_SELECT_SWITCH] =
     {
-        .header = COMPOUND_STRING("{SELECT_BUTTON} Switch"),
-        .desc = COMPOUND_STRING("In the party menu, you can press {SELECT_BUTTON} to\n"
-                                "quickly shift a Pokémon to the front of your\n"
-                                "party."),
+        .header = COMPOUND_STRING("Quick Hotkeys"),
+        .desc = COMPOUND_STRING("In the party menu, press {SELECT_BUTTON} to quickly\n"
+                                "shift a Pokémon to the front of your party.\n\n"
+                                "In a wild battle, press {B_BUTTON} to quickly set\n"
+                                "the cursor to Run."),
     },
 
     [HELP_SIGN_BATTLE_INFO] =
     {
-        .header = COMPOUND_STRING("Information Gathering"),
-        .desc = COMPOUND_STRING("You can easily see information during a battle.\n"
-                                "Use {COLOR GREEN}Surveil{COLOR DARK_GRAY} to see the opposing Pokémon."
-                                "Press {L_BUTTON} on the main screen to see info such\n"
-                                "as current stat changes and field effects.\n"
-                                "Press {L_BUTTON} when selecting moves to see move info."),
+        .header = COMPOUND_STRING("Battle Info"),
+        .desc = COMPOUND_STRING("You can easily see information during battle.\n\n"
+                                "Use {COLOR GREEN}Surveil{COLOR DARK_GRAY} to see opposing Pokémon details.\n\n"
+                                "Press {L_BUTTON} to see the {COLOR GREEN}Battle Status{COLOR DARK_GRAY} screen.\n\n"
+                                "When selecting moves, use {L_BUTTON} to see details."),
     },
 
     [HELP_SIGN_SHOP_UPGRADE] =
     {
         .header = COMPOUND_STRING("Shop Upgrades"),
-        .desc = COMPOUND_STRING("Shops in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} upgrade\n"
-                                "for every five {COLOR GREEN}Zones{COLOR DARK_GRAY} completed.\n\n"
+        .desc = COMPOUND_STRING("Shops in the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} upgrade when you\n"
+                                "complete every five {COLOR GREEN}Zones{COLOR DARK_GRAY}.\n\n"
                                 "If a shop doesn't have an item or service\n"
                                 "you're looking for, come back after\n"
                                 "completing some more {COLOR GREEN}Zones{COLOR DARK_GRAY}!"),
@@ -2193,16 +2192,9 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "money gained during that gauntlet."),
     },
 
-    [HELP_SIGN_SANCTUARY_AREAS] = // TODO: remove
-    {
-        .header = COMPOUND_STRING("Sanctuary Areas"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Sanctuary{COLOR DARK_GRAY} has a few connected areas\n"
-                                "that are unlocked with new items."),
-    },
-
     [HELP_SIGN_RESTORE_HELD_ITEMS] = // TODO
     {
-        .header = COMPOUND_STRING("Held Item Restoration"),
+        .header = COMPOUND_STRING("Held Item Use"),
         .desc = COMPOUND_STRING("If an opposing Pokémon removes a held\n"
                                 "item, that item is restored after battle.\n\n"
                                 "Unlike Generation 9, consumable held items\n"
@@ -2214,7 +2206,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Casino"),
         .desc = COMPOUND_STRING("The {COLOR GREEN}Coin Case{COLOR DARK_GRAY} allows you to enter the {COLOR GREEN}Casino{COLOR DARK_GRAY}\n"
-                                "from the second floor of the Pokémon Center.\n\n"
+                                "from the second floor of the {COLOR GREEN}Pokémon Center{COLOR DARK_GRAY}.\n\n"
                                 "The {COLOR GREEN}Casino{COLOR DARK_GRAY} has minigames that earn you Coins,\n"
                                 "which can be exchanged for prizes."),
     },
@@ -2223,7 +2215,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Puzzles"),
         .desc = COMPOUND_STRING("Many {COLOR GREEN}Zones{COLOR DARK_GRAY} have puzzles that are quite\n"
-                                "tricky to solve, perhaps even moreso than the battles!\n"
+                                "tricky to solve.\n\n"
                                 "In the {COLOR GREEN}Options{COLOR DARK_GRAY} menu, you can enable hints\n"
                                 "for puzzles or skipping puzzles."),
     },
@@ -2232,7 +2224,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Tag Battles"),
         .desc = COMPOUND_STRING("In a Tag Battle, you partner with another\n"
-                                "trainer against your opponent(s).\n"
+                                "trainer against your opponent(s).\n\n"
                                 "Toggle between viewing your party and\n"
                                 "your partner's party with {R_BUTTON}.\n"
                                 "Similary, press {R_BUTTON} while using {COLOR GREEN}Surveil{COLOR DARK_GRAY}\n"
@@ -2242,9 +2234,11 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_BATTLEGROUND] =
     {
         .header = COMPOUND_STRING("Battleground"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Battleground Pass{COLOR DARK_GRAY} allows you to enter the {COLOR GREEN}Battleground{COLOR DARK_GRAY}\n"
-                                "from the second floor of the Pokémon Center.\n\n"
-                                "The {COLOR GREEN}Battleground{COLOR DARK_GRAY} has strong opponents keen for a rematch."),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Battleground Pass{COLOR DARK_GRAY} allows you to enter\n"
+                                "the {COLOR GREEN}Battleground{COLOR DARK_GRAY} from the second floor of \n"
+                                "the {COLOR GREEN}Pokémon Center{COLOR DARK_GRAY}.\n\n"
+                                "The {COLOR GREEN}Battleground{COLOR DARK_GRAY} has strong opponents keen\n"
+                                "for a battle."),
     },
 
     // end regular signs here

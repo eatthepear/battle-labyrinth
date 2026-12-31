@@ -741,7 +741,7 @@ script EventScript_Notes {
 	}
 	while {
 		special(BufferCurrentLevelCap)
-		message("Notes open. Current Level Cap: {STR_VAR_1}\nWhat would you like to read?")
+		message("{COLOR GREEN}Notes{COLOR DARK_GRAY} open. Current Level Cap: {STR_VAR_1}\nWhat would you like to read?")
 		waitmessage
 		dynmultipush("Zone Info", 0)
 		specialvar(VAR_TEMP_1, CheckWhichPuzzle)
@@ -782,7 +782,7 @@ script EventScript_Notes {
 }
 
 script EventScript_Notes_ZoneInfo {
-	message(format("Choose which Zone you would like to read about."))
+	message(format("Choose which {COLOR GREEN}Zone{COLOR DARK_GRAY} you would like to read about."))
 	waitmessage
 	dynmultipush("Current Zone", 0)
 	setvar(VAR_TEMP_0, 1)
@@ -2036,10 +2036,6 @@ script EventScript_Sign_ShopUpgrade {
 
 script EventScript_Sign_Gauntlet {
 	helpwindow(HELP_SIGN_GAUNTLET)
-}
-
-script EventScript_Sign_SanctuaryAreas {
-	helpwindow(HELP_SIGN_SANCTUARY_AREAS)
 }
 
 script EventScript_Sign_RestoreHeldItems {
