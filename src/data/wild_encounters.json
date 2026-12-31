@@ -138,7 +138,7 @@
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
-{ "min_level": 3, "max_level": 3, "species": "SPECIES_BIDOOF" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_EKANS" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_TADBULB" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FLABEBE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_HOPPIP" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_ELECTRIKE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SUNKERN" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_RATTATA" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_KRABBY" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FARFETCHD" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SMEARGLE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SPINDA" }
+{ "min_level": 3, "max_level": 3, "species": "SPECIES_BIDOOF" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_EKANS" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_TADBULB" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FLABEBE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_HOPPIP" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_ELECTRIKE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SUNKERN" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_RATTATA" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_PACHIRISU" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FARFETCHD" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SMEARGLE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SPINDA" }
             ]
           },
           "water_mons": {
@@ -170,7 +170,7 @@
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
-{ "min_level": 3, "max_level": 3, "species": "SPECIES_BIDOOF" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_EKANS" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_TADBULB" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FLABEBE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_HOPPIP" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_BLITZLE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_MORELULL" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_RATTATA_ALOLA" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_KRABBY" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FARFETCHD" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SMEARGLE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SPINDA" }
+{ "min_level": 3, "max_level": 3, "species": "SPECIES_BIDOOF" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_EKANS" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_TADBULB" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FLABEBE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_HOPPIP" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_BLITZLE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_MORELULL" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_RATTATA_ALOLA" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_PACHIRISU" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_FARFETCHD" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SMEARGLE" },{ "min_level": 3, "max_level": 3, "species": "SPECIES_SPINDA" }
             ]
           }
         },
