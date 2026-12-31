@@ -1141,6 +1141,9 @@ bool8 CanUseDigOrEscapeRopeOnCurMap(void)
         return FALSE;
     }
 
+    if (FlagGet(FLAG_CHALLENGING_ELITE_FOUR))
+        return FALSE;
+
     if (FlagGet(FLAG_IS_REVISITING_ZONE))
         return TRUE;
 
