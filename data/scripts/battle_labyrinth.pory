@@ -2102,7 +2102,7 @@ script EventScript_Difficulty {
 				dynmultipush("{COLOR GREEN}Brutal", 3)
 		}
 		if (flag(FLAG_SETTINGS_NUZLOCKE)) {
-			dynmultipush("Nuzlocke", 5)
+			dynmultipush("{COLOR GREEN}Nuzlocke", 5)
 		}
 		dynmultipush("Back", 4)
 		dynmultistack(0, 0, FALSE, 6, FALSE, VAR_DIFFICULTY, DYN_MULTICHOICE_CB_NONE)

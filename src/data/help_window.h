@@ -42,61 +42,6 @@ const struct HelpWindow gHelpWindowInfo[] =
         .headerFont = FONT_NARROWER,
     },
 
-    [HELP_DIFFICULTY_EASY] =
-    {
-        .header = COMPOUND_STRING("Difficulty: Casual"),
-        .desc = COMPOUND_STRING("Suited for casual players.\n\n"
-                                "Similar difficulty as the most difficult\n"
-                                "vanilla Pokémon games.\n"
-                                "Meant for accessibility to players with less Pokémon experience.\n"
-                                "Battles reward double the amount of money.\n"
-                                "All opponents are easier."),
-    },
-
-    [HELP_DIFFICULTY_NORMAL] =
-    {
-        .header = COMPOUND_STRING("Difficulty: Normal"),
-        .desc = COMPOUND_STRING("Suited for the typical player.\n\n"
-                                "Much more challenging than vanilla\n"
-                                "Pokémon games.\n"
-                                "Recommended for first time playthroughs.\n"
-                                "If you don't have much experience playing\n"
-                                "Pokémon, try {COLOR GREEN}Casual{COLOR DARK_GRAY} instead."),
-    },
-
-    [HELP_DIFFICULTY_HARD] =
-    {
-        .header = COMPOUND_STRING("Difficulty: Hard"),
-        .desc = COMPOUND_STRING("Suited for players looking for a challenge.\n\n"
-                                "You can't use in-battle items except\n"
-                                "Poké Balls.\n"
-                                "You must play on SET mode.\n"
-                                "Your Pokémon can't gain EVs."),
-    },
-
-    [HELP_DIFFICULTY_BRUTAL] =
-    {
-        .header = COMPOUND_STRING("Difficulty: Brutal"),
-        .desc = COMPOUND_STRING("Suited for hardcore players.\n\n"
-                                "All changes from {COLOR GREEN}Hard{COLOR DARK_GRAY} are carried over.\n"
-                                "Mandatory bosses are harder.\n"
-                                "Reward money is halved.\n"
-                                "The Pokévial never refills.\n"
-                                "Some NPCs / moves / abilities are restricted."),
-    },
-
-    [HELP_NUZLOCKE] =
-    {
-        .header = COMPOUND_STRING("Nuzlocke"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} challenge is a set of rules\n"
-                                "that create a higher level of difficulty.\n"
-                                "All standard Nuzlocke rules plus {COLOR GREEN}Species{COLOR DARK_GRAY},\n"
-                                "{COLOR GREEN}Shiny{COLOR DARK_GRAY}, and {COLOR GREEN}Gift{COLOR DARK_GRAY} Clause are implemented.\n"
-                                "Gift Pokémon are random among the options.\n"
-                                "{COLOR GREEN}DexNav{COLOR DARK_GRAY} encounters cannot be caught.\n"
-                                "{COLOR GREEN}Species Clause{COLOR DARK_GRAY} triggers {COLOR GREEN}Honey Trees{COLOR DARK_GRAY} rerolls."),
-    },
-
     [HELP_NOTEBOOK_BOSS_1_GRASS_STARTER] =
     {
         .header = COMPOUND_STRING("Zone 1 Boss"),
@@ -1864,6 +1809,60 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR BLUE}Lance{COLOR DARK_GRAY}: {COLOR GREEN}Aerodactyl{COLOR DARK_GRAY}, {COLOR GREEN}Dragonite{COLOR DARK_GRAY}, {COLOR GREEN}Iron Jugulis{COLOR DARK_GRAY}\n"
                                 "{COLOR GREEN}Gouging Fire{COLOR DARK_GRAY}, {COLOR GREEN}Zygarde{COLOR DARK_GRAY}, {COLOR GREEN}Mega Salamence{COLOR DARK_GRAY}\n"
                                 "You are healed in between battles."),
+    },
+
+    [HELP_DIFFICULTY_EASY] =
+    {
+        .header = COMPOUND_STRING("Difficulty: Casual"),
+        .desc = COMPOUND_STRING("Suited for casual players.\n\n"
+                                "Similar difficulty as the most difficult\n"
+                                "vanilla Pokémon games.\n"
+                                "Meant for accessibility to players with less Pokémon experience.\n"
+                                "Battles reward double the amount of money.\n"
+                                "All opponents are easier."),
+    },
+
+    [HELP_DIFFICULTY_NORMAL] =
+    {
+        .header = COMPOUND_STRING("Difficulty: Normal"),
+        .desc = COMPOUND_STRING("Suited for the typical player.\n\n"
+                                "More challenging than vanilla\n"
+                                "Pokémon games.\n"
+                                "If you don't have much experience playing\n"
+                                "Pokémon, try {COLOR GREEN}Casual{COLOR DARK_GRAY} instead."),
+    },
+
+    [HELP_DIFFICULTY_HARD] =
+    {
+        .header = COMPOUND_STRING("Difficulty: Hard"),
+        .desc = COMPOUND_STRING("Suited for players looking for a challenge.\n\n"
+                                "You can't use in-battle items except\n"
+                                "Poké Balls.\n"
+                                "You must play on SET mode.\n"
+                                "Your Pokémon can't gain EVs."),
+    },
+
+    [HELP_DIFFICULTY_BRUTAL] =
+    {
+        .header = COMPOUND_STRING("Difficulty: Brutal"),
+        .desc = COMPOUND_STRING("Suited for hardcore players.\n\n"
+                                "All changes from {COLOR GREEN}Hard{COLOR DARK_GRAY} are carried over.\n"
+                                "Mandatory bosses are harder.\n"
+                                "The Pokévial never refills.\n"
+                                "Reward money is halved. No selling items.\n"
+                                "Some NPCs / moves / abilities are restricted."),
+    },
+
+    [HELP_NUZLOCKE] =
+    {
+        .header = COMPOUND_STRING("Nuzlocke Challenge"),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} is a set of difficulty rules.\n"
+                                "All standard {COLOR GREEN}Nuzlocke{COLOR DARK_GRAY} rules plus {COLOR GREEN}Species{COLOR DARK_GRAY},\n"
+                                "{COLOR GREEN}Shiny{COLOR DARK_GRAY}, and {COLOR GREEN}Gift{COLOR DARK_GRAY} Clause are implemented.\n"
+                                "Gift Pokémon are random among the options.\n"
+                                "{COLOR GREEN}DexNav{COLOR DARK_GRAY} encounters cannot be caught.\n"
+                                "{COLOR GREEN}Species Clause{COLOR DARK_GRAY} triggers {COLOR GREEN}Honey Trees{COLOR DARK_GRAY} rerolls.\n"
+                                "Avoid this mode if you are unfamiliar!"),
     },
 
     [HELP_CHANGES_EVOLUTIONS] =

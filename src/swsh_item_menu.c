@@ -4222,6 +4222,12 @@ static void Task_ItemContext_Sell(u8 taskId)
         StringExpandPlaceholders(gStringVar4, gText_CantBuyKeyItem);
         DisplayItemMessage(taskId, FONT_NORMAL, gStringVar4, CloseItemMessage);
     }
+    else if (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL)
+    {
+        CopyItemName(gSpecialVar_ItemId, gStringVar2);
+        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("I can't buy items on Brutal difficulty.\nSorry!{PAUSE_UNTIL_PRESS}"));
+        DisplayItemMessage(taskId, FONT_NORMAL, gStringVar4, CloseItemMessage);
+    }
     else
     {
         tItemCount = 1;
