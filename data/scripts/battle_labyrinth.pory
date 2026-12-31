@@ -1890,7 +1890,9 @@ script EventScript_Notes_Items {
 		if (flag(FLAG_UNLIMITED_BOX_LINK) == FALSE) {
 			dynmultipush("{PKMN} Box Link", ITEM_POKEMON_BOX_LINK)
 		}
-		dynmultipush("Back", 1)
+		dynmultipush("Single-Use Held Items", ITEM_FOCUS_SASH)
+		dynmultipush("Escape Rope", ITEM_ESCAPE_ROPE)
+		dynmultipush("Back", 0)
 		dynmultistack(0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SHOW_ITEM)
 		switch (var(VAR_RESULT)) {
 			case ITEM_POKEVIAL:
@@ -1915,7 +1917,11 @@ script EventScript_Notes_Items {
 				msgbox(format("The {COLOR GREEN}Hexorb{COLOR DARK_GRAY} Key Item lets you pre-status Pokémon."))
 			case ITEM_POKEMON_BOX_LINK:
 				helpwindow(HELP_CHANGES_BOX_LINK)
-			case 1:
+			case ITEM_FOCUS_SASH:
+				helpwindow(HELP_CHANGES_CONSUMABLE_HELD_ITEMS)
+			case ITEM_ESCAPE_ROPE:
+				helpwindow(HELP_SIGN_ESCAPE_ROPE)
+			case 0:
 			case MULTI_B_PRESSED:
 				return
 		}
@@ -2027,7 +2033,7 @@ script EventScript_Sign_LevelCap {
 }
 
 script EventScript_Sign_SelectSwitch {
-	helpwindow(HELP_SIGN_SELECT_SWITCH)
+	helpwindow(HELP_SIGN_QUICK_HOTKEYS)
 }
 
 script EventScript_Sign_ShopUpgrade {
@@ -2038,12 +2044,8 @@ script EventScript_Sign_Gauntlet {
 	helpwindow(HELP_SIGN_GAUNTLET)
 }
 
-script EventScript_Sign_RestoreHeldItems {
-	helpwindow(HELP_SIGN_RESTORE_HELD_ITEMS)
-}
-
 script EventScript_Sign_EscapeRope {
-	helpwindow(HELP_CHANGES_ESCAPE_ROPE)
+	helpwindow(HELP_SIGN_ESCAPE_ROPE)
 }
 
 script EventScript_Sign_Casino {

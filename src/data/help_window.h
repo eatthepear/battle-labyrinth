@@ -1865,6 +1865,27 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "Avoid this mode if you are unfamiliar!"),
     },
 
+    [HELP_FARMERS_STAND] =
+    {
+        .header = COMPOUND_STRING("Farmer's Stand"),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Farmer's Stand{COLOR DARK_GRAY} sells freshly grown or\n"
+                                "baked goods, and all items cost only ¥80.\n\n"
+                                "However, there is a per-customer limit on\n"
+                                "how many items you can buy.\n"
+                                "This limit resets after completing\n"
+                                "{COLOR GREEN}every 5th Zone{COLOR DARK_GRAY}."),
+    },
+
+    [HELP_LELOUCH] =
+    {
+        .header = COMPOUND_STRING("Lelouch's Services Stand"),
+        .desc = COMPOUND_STRING("{COLOR GREEN}Lelouch's Services Stand{COLOR DARK_GRAY} offers many useful\n\n"
+                                "services to trainers.\n\n"
+                                "He asks for various rare items in exchange.\n"
+                                "These items can be found in the overworld\n"
+                                "or purchased from {COLOR BLUE}Varrick{COLOR DARK_GRAY}."),
+    },
+
     [HELP_CHANGES_EVOLUTIONS] =
     {
         .header = COMPOUND_STRING("Changed Evolutions"),
@@ -1969,27 +1990,6 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "automatically through the {COLOR GREEN}Options{COLOR DARK_GRAY} menu."),
     },
 
-    [HELP_FARMERS_STAND] =
-    {
-        .header = COMPOUND_STRING("Farmer's Stand"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Farmer's Stand{COLOR DARK_GRAY} sells freshly grown or\n"
-                                "baked goods, and all items cost only ¥80.\n\n"
-                                "However, there is a per-customer limit on\n"
-                                "how many items you can buy.\n"
-                                "This limit resets after completing\n"
-                                "{COLOR GREEN}every 5th Zone{COLOR DARK_GRAY}."),
-    },
-
-    [HELP_LELOUCH] =
-    {
-        .header = COMPOUND_STRING("Lelouch's Services Stand"),
-        .desc = COMPOUND_STRING("{COLOR GREEN}Lelouch's Services Stand{COLOR DARK_GRAY} offers many useful\n\n"
-                                "services to trainers.\n\n"
-                                "He asks for various rare items in exchange.\n"
-                                "These items can be found in the overworld\n"
-                                "or purchased from {COLOR BLUE}Varrick{COLOR DARK_GRAY}."),
-    },
-
     [HELP_INFINITE_REPEL] =
     {
         .header = COMPOUND_STRING("Infinite Repel"),
@@ -2019,15 +2019,6 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "without limit."),
     },
 
-    [HELP_CHANGES_ESCAPE_ROPE] =
-    {
-        .header = COMPOUND_STRING("Escape Rope"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Escape Rope{COLOR DARK_GRAY} Key Item can be used to leave a cave\n"
-                                "that you've entered.\n"
-                                "While in a past {COLOR GREEN}Zone{COLOR DARK_GRAY}, you can use it\n"
-                                "anywhere to get back to the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}."),
-    },
-
     [HELP_CHANGES_TECHNICAL_MACHINES] =
     {
         .header = COMPOUND_STRING("Technical Machines"),
@@ -2047,6 +2038,14 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "to use outside battle. Your Pokémon don't\n"
                                 "even need to know the move!\n"
                                 "{COLOR GREEN}HMs{COLOR DARK_GRAY} can be easily forgotten."),
+    },
+
+    [HELP_CHANGES_CONSUMABLE_HELD_ITEMS] =
+    {
+        .header = COMPOUND_STRING("Single-Use Held Items"),
+        .desc = COMPOUND_STRING("Unlike Generation 9, single-use held items\n"
+                                "that are used up, such as a {COLOR GREEN}Focus Sash{COLOR DARK_GRAY},\n"
+                                "are used up permanently."),
     },
 
     [HELP_SIGN_NOTES] =
@@ -2154,7 +2153,17 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "You can register multiple Key Items at a time."),
     },
 
-    [HELP_SIGN_SELECT_SWITCH] =
+    [HELP_SIGN_TOGGLE_POKEBALL] =
+    {
+        .header = COMPOUND_STRING("Toggle Poké Ball"),
+        .desc = COMPOUND_STRING("When you're in a wild battle, press {R_BUTTON} to\n"
+                                "throw a Poké Ball.\n\n"
+                                "You can instead press and hold {R_BUTTON}, then use\n"
+                                "{LEFT_ARROW} or {RIGHT_ARROW} to toggle between using different\n"
+                                "Poké Balls."),
+    },
+
+    [HELP_SIGN_QUICK_HOTKEYS] =
     {
         .header = COMPOUND_STRING("Quick Hotkeys"),
         .desc = COMPOUND_STRING("In the party menu, press {SELECT_BUTTON} to quickly\n"
@@ -2192,14 +2201,13 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "money gained during that gauntlet."),
     },
 
-    [HELP_SIGN_RESTORE_HELD_ITEMS] = // TODO
+    [HELP_SIGN_ESCAPE_ROPE] =
     {
-        .header = COMPOUND_STRING("Held Item Use"),
-        .desc = COMPOUND_STRING("If an opposing Pokémon removes a held\n"
-                                "item, that item is restored after battle.\n\n"
-                                "Unlike Generation 9, consumable held items\n"
-                                "that are used up, such as a {COLOR GREEN}Focus Sash{COLOR DARK_GRAY},\n"
-                                "are used up permanently."),
+        .header = COMPOUND_STRING("Escape Rope"),
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Escape Rope{COLOR DARK_GRAY} Key Item can be used to leave a cave\n"
+                                "that you've entered.\n"
+                                "While in a past {COLOR GREEN}Zone{COLOR DARK_GRAY}, you can use it\n"
+                                "anywhere to get back to the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}."),
     },
 
     [HELP_SIGN_CASINO] =
