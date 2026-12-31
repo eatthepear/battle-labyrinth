@@ -70,7 +70,7 @@
     {
       "local_id": "LOCALID_PAST_ZONE_GUY",
       "graphics_id": "OBJ_EVENT_GFX_RUIN_MANIAC",
-      "x": 16,
+      "x": 3,
       "y": 2,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
