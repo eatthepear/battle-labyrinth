@@ -1338,6 +1338,7 @@ const u8 *const gStdStrings[] =
     [STDSTRING_EARTH_BADGE]   = gText_Earthbadge,
     [STDSTRING_COINS]         = COMPOUND_STRING("COINS"),
     [STDSTRING_MEDICINE]      = COMPOUND_STRING("Medicine"),
+    [STDSTRING_MEGA_STONES]   = COMPOUND_STRING("Mega Stones"),
 };
 
 static const u8 sLinkServicesMultichoiceIds[] =

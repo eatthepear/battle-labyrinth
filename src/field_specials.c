@@ -4579,6 +4579,7 @@ void ChooseItemFromBag(void)
     case POCKET_BERRIES:
     case POCKET_POKE_BALLS:
     case POCKET_TM_HM:
+    case POCKET_MEGA_STONES:
     case POCKET_KEY_ITEMS:
         GoToBagMenu(ITEMMENULOCATION_CHOOSE_ITEM, VarGet(VAR_TEMP_1), CB2_ReturnToFieldContinueScript);
     default:

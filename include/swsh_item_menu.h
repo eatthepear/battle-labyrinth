@@ -18,7 +18,7 @@
 #define SWSH_BAG_PYRAMID            (SWSH_BAG_MENU && TRUE)                     // Use SwSh bag menu for the Battle Pyramid
 #define SWSH_BAG_PYRAMID_ACTION     (SWSH_BAG_PYRAMID && SWSH_BAG_IN_BAG_USE)   // Perform inline Use/Give in the pyramid bag
 
-#define SWSH_BAG_BATTLE_POCKETS     (SWSH_BAG_MENU && FALSE)                     // In battle, show battle pockets (Medicine/Poké Balls/Battle Items/Berries) instead of the field pockets
+#define SWSH_BAG_BATTLE_POCKETS     (SWSH_BAG_MENU && TRUE)                     // In battle, show battle pockets (Medicine/Poké Balls/Battle Items/Berries) instead of the field pockets
 
 #if SWSH_BAG_IN_BAG_USE
 void BagMenu_OpenPartySelect(u8 taskId);

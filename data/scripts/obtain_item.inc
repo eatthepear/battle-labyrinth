@@ -23,6 +23,7 @@ EventScript_BufferPocketNameAndTryFanfare::
     case POCKET_POKE_BALLS,   EventScript_BufferPokeballsPocket
     case POCKET_BERRIES,      EventScript_BufferBerriesPocket
     case POCKET_TM_HM,        EventScript_BufferTMHMsPocket
+    case POCKET_MEGA_STONES,  EventScript_BufferMegaStonesPocket
     case POCKET_KEY_ITEMS,    EventScript_BufferKeyItemsPocket
 	end
 
@@ -56,6 +57,11 @@ EventScript_BufferMedicinePocket::
 	call_if_eq VAR_0x8007, TRUE, EventScript_PlayFanfareObtainedItem
 	return
 
+EventScript_BufferMegaStonesPocket::
+	bufferstdstring STR_VAR_3, STDSTRING_MEGA_STONES
+	call_if_eq VAR_0x8007, TRUE, EventScript_PlayFanFareObtainedMegaStone
+	return
+
 EventScript_ObtainedItem::
 	compare VAR_0x8001, TRUE
 	goto_if_eq EventScript_ObtainedItemMessage
@@ -78,13 +84,6 @@ EventScript_NoRoomForItem::
 	return
 
 EventScript_PlayFanfareObtainedItem::
-	specialvar VAR_RESULT, IsMegaStone
-	copyvar VAR_0x8008, VAR_RESULT
-	call_if_eq VAR_0x8008, TRUE, EventScript_PlayFanFareObtainedMegaStone
-	call_if_eq VAR_0x8008, FALSE, EventScript_PlayFanFareObtainedItemNormal
-	return
-
-EventScript_PlayFanFareObtainedItemNormal::
 	playfanfare MUS_OBTAIN_ITEM
 	return
 

@@ -140,12 +140,13 @@ enum PartyBattleOrder
 
 enum BagCounts
 {
-    BAG_ITEMS_COUNT = 350,
+    BAG_ITEMS_COUNT = 250,
     BAG_KEYITEMS_COUNT = 30,
     BAG_POKEBALLS_COUNT = 30,
     BAG_TMHM_COUNT = 108,
     BAG_BERRIES_COUNT = 70,
     BAG_MEDICINE_COUNT = 70,
+    BAG_MEGA_STONES_COUNT = 100,
 };
 
 //tx_registered_items_menu

@@ -1143,6 +1143,7 @@ struct Bag
     struct ItemSlot TMsHMs[BAG_TMHM_COUNT];
     struct ItemSlot berries[BAG_BERRIES_COUNT];
     struct ItemSlot medicine[BAG_MEDICINE_COUNT];
+    struct ItemSlot megaStones[BAG_MEGA_STONES_COUNT];
 };
 
 //Start Pokevial Branch

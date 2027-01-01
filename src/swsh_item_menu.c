@@ -99,7 +99,8 @@
                             max(BAG_ITEMS_COUNT,             \
                             max(BAG_KEYITEMS_COUNT,          \
                             max(BAG_MEDICINE_COUNT,          \
-                                BAG_POKEBALLS_COUNT)))))) + 1)
+                            max(BAG_MEGA_STONES_COUNT,       \
+                                BAG_POKEBALLS_COUNT))))))) + 1)
 
 // Up to 8 item slots can be visible at a time
 #define MAX_ITEMS_SHOWN 6
@@ -463,6 +464,7 @@ static const u8 *const sPocketNamesStringsTable[] =
     [POCKET_POKE_BALLS]             = COMPOUND_STRING("Poké Balls"),
     [POCKET_TM_HM]                  = COMPOUND_STRING("TMs & HMs"),
     [POCKET_BERRIES]                = COMPOUND_STRING("Berries"),
+    [POCKET_MEGA_STONES]            = COMPOUND_STRING("Mega Stones"),
     [POCKET_KEY_ITEMS]              = COMPOUND_STRING("Key Items"),
 #if SWSH_BAG_BATTLE_POCKETS
     [BATTLE_POCKET_MEDICINE]        = COMPOUND_STRING("Medicine"),
@@ -630,6 +632,11 @@ static const u8 sContextMenuItems_BerriesPocket[] = {
 #endif
 
 static const u8 sContextMenuItems_MedicinePocket[] = {
+    ACTION_USE,         ACTION_DUMMY,
+    ACTION_TOSS,        ACTION_CANCEL
+};
+
+static const u8 sContextMenuItems_MegaStonesPocket[] = {
     ACTION_USE,         ACTION_DUMMY,
     ACTION_TOSS,        ACTION_CANCEL
 };
@@ -3085,6 +3092,7 @@ void UpdatePocketItemList(enum Pocket pocketId)
         CompactItemsInBagPocket(POCKET_ITEMS);
         CompactItemsInBagPocket(POCKET_MEDICINE);
         CompactItemsInBagPocket(POCKET_POKE_BALLS);
+        // I'm guessing I don't need to compact the Mega Stones here given TMs aren't compacted
         SortItemsInBag(&gBagPockets[POCKET_BERRIES], SORT_BY_INDEX);
         BuildBattlePocketLists();
         return;
@@ -3701,6 +3709,10 @@ static void OpenContextMenu(u8 taskId)
             case POCKET_MEDICINE:
                 gBagMenu->contextMenuItemsPtr = sContextMenuItems_MedicinePocket;
                 gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_MedicinePocket);
+                break;
+            case POCKET_MEGA_STONES:
+                gBagMenu->contextMenuItemsPtr = sContextMenuItems_MegaStonesPocket;
+                gBagMenu->contextMenuNumItems = ARRAY_COUNT(sContextMenuItems_MegaStonesPocket);
                 break;
             }
         }

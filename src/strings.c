@@ -146,6 +146,7 @@ const u8 *const gPocketNamesStringsTable[] =
     [POCKET_POKE_BALLS] = COMPOUND_STRING("Poké Balls"),
     [POCKET_TM_HM]      = COMPOUND_STRING("TMs"),
     [POCKET_BERRIES]    = COMPOUND_STRING("Berries"),
+    [POCKET_MEGA_STONES]   = COMPOUND_STRING("Mega Stones"),
     [POCKET_KEY_ITEMS]  = COMPOUND_STRING("Key Items")
 };
 
