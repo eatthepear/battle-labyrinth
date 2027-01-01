@@ -176,8 +176,8 @@ script Casino_EventScript_PrizeCorner_Pokemon_Menu {
 					return
 				}
 			case 3:
-				setvar(VAR_TEMP_1, SPECIES_TAUROS)
-				setvar(VAR_TEMP_2, SPECIES_MILTANK)
+				setvar(VAR_TEMP_1, SPECIES_BOUFFALANT)
+				setvar(VAR_TEMP_2, SPECIES_DRUDDIGON)
 				setvar(VAR_TEMP_3, SPECIES_NONE)
 				setvar(VAR_TEMP_4, SPECIES_NONE)
 				setvar(VAR_TEMP_5, 200)
@@ -187,7 +187,7 @@ script Casino_EventScript_PrizeCorner_Pokemon_Menu {
 				} else {
 					msgbox(format("Since you have the Mineral Badge, you can get one of the following Pokémon:"))
 				}
-				msgbox(format("Tauros or Miltank."))
+				msgbox(format("Bouffalant or Druddigon."))
 				checkcoins(VAR_TEMP_0)
 				if (var(VAR_TEMP_0) < 200) {
 					msgbox(Casino_Text_NotEnoughCoins)
@@ -212,8 +212,8 @@ script Casino_EventScript_PrizeCorner_Pokemon_Menu {
 					return
 				}
 			case 5:
-				setvar(VAR_TEMP_1, SPECIES_PINSIR)
-				setvar(VAR_TEMP_2, SPECIES_HERACROSS)
+				setvar(VAR_TEMP_1, SPECIES_TORKOAL)
+				setvar(VAR_TEMP_2, SPECIES_PELIPPER)
 				setvar(VAR_TEMP_3, SPECIES_NONE)
 				setvar(VAR_TEMP_4, SPECIES_NONE)
 				setvar(VAR_TEMP_5, 500)
@@ -223,7 +223,7 @@ script Casino_EventScript_PrizeCorner_Pokemon_Menu {
 				} else {
 					msgbox(format("Since you have the Normal Badge, you can get one of the following Pokémon:"))
 				}
-				msgbox(format("Pinsir or Heracross."))
+				msgbox(format("Torkoal or Pelipper."))
 				checkcoins(VAR_TEMP_0)
 				if (var(VAR_TEMP_0) < 500) {
 					msgbox(Casino_Text_NotEnoughCoins)
