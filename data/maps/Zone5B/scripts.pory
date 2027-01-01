@@ -138,7 +138,7 @@ script Zone5B_EventScript_Fred {
 }
 
 script Zone5B_EventScript_Anthony {
-	trainerbattle_single(TRAINER_PBL_ANTHONY, format("Confused by the terrain?\pI'll explain it to you!"), format("Actually, I'm not quite sure how it works myself."))
-	msgbox(format("Maybe the Gym Guide at the entrance would be able to explain how Psychic Terrain works."), MSGBOX_AUTOCLOSE)
+	trainerbattle_single(TRAINER_PBL_ANTHONY, format("Confused by the puzzle? I'll explain it to you!"), format("Actually, I'm not quite sure how to solve it myself."))
+	msgbox(format("I heard that if you're stuck, you can toggle a setting in the {COLOR GREEN}Options{COLOR DARK_GRAY} menu.\pBut what even is an {COLOR GREEN}Options{COLOR DARK_GRAY} menu?"), MSGBOX_AUTOCLOSE)
 	end
 }
