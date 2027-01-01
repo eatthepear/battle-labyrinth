@@ -1320,7 +1320,7 @@
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
-{ "min_level": 44, "max_level": 45, "species": "SPECIES_SKARMORY" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_GLIGAR" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_KANGASKHAN" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_PAWNIARD" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_TRAPINCH" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_FALINKS" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_CUFANT" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_TINKATINK" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_JANGMO-O" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BELDUM" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BAGON" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_LARVITAR" }
+{ "min_level": 44, "max_level": 45, "species": "SPECIES_SKARMORY" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_GLIGAR" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_KANGASKHAN" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_PAWNIARD" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_TRAPINCH" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_FALINKS" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_CUFANT" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_TINKATINK" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_JANGMO_O" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BELDUM" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BAGON" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_LARVITAR" }
             ]
           }
         },
@@ -1330,7 +1330,7 @@
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
-{ "min_level": 44, "max_level": 45, "species": "SPECIES_SKARMORY" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_GLIGAR" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_KANGASKHAN" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_PAWNIARD" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_TRAPINCH" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_VULLABY" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_HOUNDOUR" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_DARUMAKA" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_JANGMO-O" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BELDUM" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BAGON" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_LARVITAR" }
+{ "min_level": 44, "max_level": 45, "species": "SPECIES_SKARMORY" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_GLIGAR" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_KANGASKHAN" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_PAWNIARD" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_TRAPINCH" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_VULLABY" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_HOUNDOUR" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_DARUMAKA" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_JANGMO_O" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BELDUM" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_BAGON" },{ "min_level": 44, "max_level": 45, "species": "SPECIES_LARVITAR" }
             ]
           }
         },
