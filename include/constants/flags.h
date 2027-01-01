@@ -100,51 +100,48 @@ enum BeatBossFlags {
     FLAG_BEAT_BOSS_35_CYNTHIA,
 };
 
-// Configs / Major Flags
-#define FLAG_SETTINGS_NUZLOCKE                      0xA1
-// #define FLAG_SYS_ALL_WILD_MONS                      0xA2
-#define FLAG_SYS_EXP_SHARE                          0xA3
-#define FLAG_SYS_DEBUG                              0xB0
-#define FLAG_SYS_NO_COLLISION                       0xB1
-#define FLAG_SYS_NO_ENCOUNTER                       0xB2
-#define FLAG_SYS_NO_TRAINER_SEE                     0xB3
-#define FLAG_SYS_NO_BAG_USE_IN_BATTLE               0xB4
-#define FLAG_SYS_NO_CATCHING                        0xB5
-#define FLAG_SYS_FORCE_DOUBLE_WILD                  0xB6
-#define FLAG_SYS_SMART_WILD_AI_ON                   0xB7
-#define FLAG_SYS_NO_RUNNING                         0xB8
-#define FLAG_FORCE_BATTLE_ANIM_ON                   0xC0
-#define FLAG_FORCE_BATTLE_ANIM_OFF                  0xC1
-#define FLAG_SYS_DEXNAV_GET                         0xC2
-#define FLAG_SYS_INVERSE_BATTLE                     0xC5
-#define FLAG_DISABLE_SURVEIL                        0xC6
-#define FLAG_UNLIMITED_BOX_LINK                     0xC8
-#define FLAG_SYS_FOLLOWER_HEAL                      0xC9
-#define FLAG_SYS_FOLLOWER_WILD                      0xCA
-#define FLAG_SYS_DOWSING_MACHINE_ACTIVE             0xCB
-#define FLAG_SANDBOX_MODE                           0xCC
+// Configs
+#define FLAG_SYS_EXP_SHARE                          0xA1
+#define FLAG_SYS_DEBUG                              0xA2
+#define FLAG_SYS_NO_COLLISION                       0xA3
+#define FLAG_SYS_NO_ENCOUNTER                       0xA4
+#define FLAG_SYS_NO_TRAINER_SEE                     0xA5
+#define FLAG_SYS_NO_BAG_USE_IN_BATTLE               0xA6
+#define FLAG_SYS_NO_CATCHING                        0xA7
+#define FLAG_SYS_FORCE_DOUBLE_WILD                  0xA8
+#define FLAG_SYS_SMART_WILD_AI_ON                   0xA9
+#define FLAG_SYS_NO_RUNNING                         0xAA
+#define FLAG_SYS_DEXNAV_GET                         0xAB
+#define FLAG_SYS_INVERSE_BATTLE                     0xAC
+#define FLAG_SYS_SKY_BATTLE                         0xAD
+#define FLAG_SYS_FOLLOWER_HEAL                      0xAE
+#define FLAG_SYS_FOLLOWER_WILD                      0xAF
+#define FLAG_SYS_DOWSING_MACHINE_ACTIVE             0xB1
+#define FLAG_SYS_DEXNAV_SEARCH                      0xB2
 
-// Tracker Flags (Don't manually set)
-#define FLAG_IS_REVISITING_ZONE                     0xE0
-#define FLAG_IN_NEW_ZONE                            0xE1
-#define FLAG_USE_PC_MACHINE                         0xE2 // Used for differentiating between Start Menu PC and Machine PC
-#define FLAG_SYS_DEXNAV_SEARCH                      0xE3
-#define FLAG_ZONE_PC_USED                           0xE5
-#define FLAG_IS_IN_GAUNTLET                         0xE6
-#define FLAG_SYS_SKY_BATTLE                         0xE7
-#define FLAG_AUTORUN_OFF                         0xE8
-#define FLAG_NEVER_SET                              0xE9
-#define FLAG_ALWAYS_SET                             0xEA
-#define FLAG_SKIP_POKEVIAL_PROMPT                       0xEB // If on, player is asked if they want to be healed before boss fights. off by default, settable by options.
-#define FLAG_SAVE_PROMPT_OFF                        0xEC // By default, player is asked if they want to save their game reguarly. If flag is flipped on, this turns that off.
+// Options menu only
+#define FLAG_SETTINGS_NUZLOCKE                      0xC1
+#define FLAG_SANDBOX_MODE                           0xC2
+#define FLAG_AUTORUN_OFF                            0xC3
+#define FLAG_SKIP_POKEVIAL_PROMPT                   0xC4 // If on, player is asked if they want to be healed before boss fights. off by default, settable by options.
+#define FLAG_SAVE_PROMPT_OFF                        0xC5 // By default, player is asked if they want to save their game reguarly. If flag is flipped on, this turns that off.
+#define FLAG_TRUE_BRUTAL                            0xC6
+
+// Game states
+#define FLAG_FORCE_BATTLE_ANIM_ON                   0xD1
+#define FLAG_FORCE_BATTLE_ANIM_OFF                  0xD2
+#define FLAG_IS_IN_GAUNTLET                         0xD3
+#define FLAG_IS_REVISITING_ZONE                     0xD4
+#define FLAG_IN_NEW_ZONE                            0xD5
+#define FLAG_ZONE_PC_USED                           0xD6
+#define FLAG_DISABLE_SURVEIL                        0xD7
 
 // Gacha expansion flags
 #define FLAG_DERBY_FLAG_NICKNAME 0xF0
 #define FLAG_DERBY_FLAG_RESET 0xF1
 
 enum CustomScriptsFlags {
-    FLAG_TRUE_BRUTAL = 256,
-    FLAG_TIM_INTRO,
+    FLAG_TIM_INTRO = 256,
     FLAG_VARRICK_INTRO,
     FLAG_COWGIRL_INTRO,
     FLAG_LELOUCH_INTRO,

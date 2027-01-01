@@ -719,7 +719,7 @@ script EventScript_AccessPokemonBoxLink_PBL {
 		releaseall
 		end
 	}
-	if (flag(FLAG_IN_NEW_ZONE) && (flag(FLAG_UNLIMITED_BOX_LINK) == FALSE)) {
+	if (flag(FLAG_IN_NEW_ZONE)) {
 		if (flag(FLAG_ZONE_PC_USED)) {
 			msgbox(format("The {COLOR GREEN}{PKMN} Box Link{COLOR DARK_GRAY} can't be used again until the {COLOR GREEN}Sanctuary{COLOR DARK_GRAY}."))
 			releaseall
@@ -1887,9 +1887,7 @@ script EventScript_Notes_Items {
 		dynmultipush("Ability Snack", ITEM_ABILITY_SNACK)
 		dynmultipush("Mints", ITEM_SERIOUS_MINT)
 		dynmultipush("Item Prices", ITEM_AMULET_COIN)
-		if (flag(FLAG_UNLIMITED_BOX_LINK) == FALSE) {
-			dynmultipush("{PKMN} Box Link", ITEM_POKEMON_BOX_LINK)
-		}
+		dynmultipush("{PKMN} Box Link", ITEM_POKEMON_BOX_LINK)
 		dynmultipush("Single-Use Held Items", ITEM_FOCUS_SASH)
 		dynmultipush("Escape Rope", ITEM_ESCAPE_ROPE)
 		dynmultipush("Back", 0)

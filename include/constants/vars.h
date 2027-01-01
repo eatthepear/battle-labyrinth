@@ -55,44 +55,47 @@
 // Custom vars
 #define VAR_ZONE                             0x4020
 #define VAR_LEVEL_CAP                        0x4021
-#define VAR_BATTLE_SPEEDUP                   0x4022
-#define VAR_GENERIC                          0x4023
-#define VAR_WILD_MUSIC                       0x4024
-#define VAR_TRAINER_MUSIC                    0x4025
-#define VAR_LEADER_MUSIC                     0x4026
-#define VAR_SANCTUARY_MUSIC                  0x4027
-#define VAR_STARTER_MON                      0x4028 // 0=Grass, 1=Fire, 2=Water
-#define VAR_OVERWORLD_SPEEDUP                0x4029
-#define VAR_DEXNAV_SPECIES                   0x402A // Registered dexnav species
-#define VAR_DIFFICULTY                       0x402B
-#define VAR_FARM_STOCK                       0x402C
-#define VAR_MUSIC_PLAYER                     0x402D
-#define VAR_SURF_MUSIC                       0x402E
-#define VAR_BIKE_MUSIC                       0x402F
-#define VAR_PUZZLE_DIFFICULTY                0x4030
-
-#define VAR_GROTTO_QUIET_FIELD_SPECIES       0x4031
-#define VAR_GROTTO_ZONE3A_SPECIES            0x4032
-#define VAR_GROTTO_ZONE7A_SPECIES            0x4033
-#define VAR_GROTTO_ZONE12A_SPECIES           0x4034
-#define VAR_GROTTO_ZONE12B_SPECIES           0x4035
-#define VAR_GROTTO_RAINY_BOG_SPECIES         0x4036
-#define VAR_GROTTO_ZONE20A_SPECIES           0x4037
-#define VAR_GROTTO_ZONE21A_SPECIES           0x4038
-#define VAR_GROTTO_SANCTUARY_SPECIES         0x4039
-#define VAR_GROTTO_ZONE27A_SPECIES           0x403A
-#define VAR_GROTTO_ZONE31B_SPECIES           0x403B
-#define VAR_LEGEND_CAVE_SPECIES              0x403F
+#define VAR_GENERIC                          0x4022
+#define VAR_STARTER_MON                      0x4023 // 0=Grass, 1=Fire, 2=Water
+#define VAR_FARM_STOCK                       0x4024
+#define VAR_GAUNTLET_MONEY                   0x4025
 
 // Tracker Vars (Don't manually set)
-#define VAR_REPEL_STEP_COUNT                 0x4040
-#define VAR_MON_TO_PC                        0x4041
-#define VAR_ZONE_30_FLOOR                    0x4042
-#define VAR_NEVER_SET                        0x4043
-#define VAR_SKY_BATTLE_POSITION              0x4044
-#define VAR_POKEDEX_SPECIES_FROM_SUMMARY     0x4045
-#define VAR_GAUNTLET_MONEY                   0x4046
-#define VAR_ELITE_FOUR_MUSIC                 0x4047
+#define VAR_DEXNAV_SPECIES                   0x4028 // Registered dexnav species
+#define VAR_REPEL_STEP_COUNT                 0x4029
+#define VAR_MON_TO_PC                        0x402A
+#define VAR_ZONE_30_FLOOR                    0x402B
+#define VAR_NEVER_SET                        0x402C
+#define VAR_SKY_BATTLE_POSITION              0x402D
+#define VAR_POKEDEX_SPECIES_FROM_SUMMARY     0x402E
+
+// Options Menu
+#define VAR_DIFFICULTY                       0x4030
+#define VAR_PUZZLE_DIFFICULTY                0x4031
+#define VAR_BATTLE_SPEEDUP                   0x4032
+#define VAR_OVERWORLD_SPEEDUP                0x4033
+#define VAR_SANCTUARY_MUSIC                  0x4034
+#define VAR_WILD_MUSIC                       0x4035
+#define VAR_TRAINER_MUSIC                    0x4036
+#define VAR_LEADER_MUSIC                     0x4037
+#define VAR_ELITE_FOUR_MUSIC                 0x4038
+#define VAR_SURF_MUSIC                       0x4039
+#define VAR_BIKE_MUSIC                       0x403A
+#define VAR_MUSIC_PLAYER                     0x403B
+
+// Grottos
+#define VAR_GROTTO_QUIET_FIELD_SPECIES       0x4040
+#define VAR_GROTTO_ZONE3A_SPECIES            0x4041
+#define VAR_GROTTO_ZONE7A_SPECIES            0x4042
+#define VAR_GROTTO_ZONE12A_SPECIES           0x4043
+#define VAR_GROTTO_ZONE12B_SPECIES           0x4044
+#define VAR_GROTTO_RAINY_BOG_SPECIES         0x4045
+#define VAR_GROTTO_ZONE20A_SPECIES           0x4046
+#define VAR_GROTTO_ZONE21A_SPECIES           0x4047
+#define VAR_GROTTO_SANCTUARY_SPECIES         0x4048
+#define VAR_GROTTO_ZONE27A_SPECIES           0x4049
+#define VAR_GROTTO_ZONE31B_SPECIES           0x404A
+#define VAR_LEGEND_CAVE_SPECIES              0x404F
 
 // Zone State vars
 #define VAR_ZONE_0_STATE                     0x4050
@@ -131,11 +134,11 @@
 #define VAR_ZONE_32_STATE                    0x4071
 #define VAR_ZONE_33_STATE                    0x4072
 #define VAR_ZONE_34_STATE                    0x4073
-#define VAR_ZONE_34_STATE_MAXIE                    0x4074
-#define VAR_ZONE_34_STATE_ARCHIE                    0x4075
-#define VAR_ZONE_34_STATE_CYRUS                    0x4076
+#define VAR_ZONE_34_STATE_MAXIE              0x4074
+#define VAR_ZONE_34_STATE_ARCHIE             0x4075
+#define VAR_ZONE_34_STATE_CYRUS              0x4076
 #define VAR_ZONE_35_STATE                    0x4077
-#define VAR_BATTLEGROUND_STATE                    0x4078
+#define VAR_BATTLEGROUND_STATE               0x4078
 
 // Gacha expansion vars
 #define VAR_SANCTUARY_2F_STATE 0x40A0
