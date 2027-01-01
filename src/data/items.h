@@ -13638,7 +13638,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TM_DEFOG] =
     {
         .name = ITEM_NAME("TM94"),
-        .price = 3000,
+        .price = 5000,
         .description = COMPOUND_STRING(
             "Removes obstacles\n"
             "and lowers\n"
@@ -13652,7 +13652,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_TM_SNARL] =
     {
         .name = ITEM_NAME("TM95"),
-        .price = 3000,
+        .price = 5000,
         .description = COMPOUND_STRING(
             "Yells at foes,\n"
             "lowering their\n"
