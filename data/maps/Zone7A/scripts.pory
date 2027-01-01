@@ -108,14 +108,12 @@ script Zone7A_EventScript_Password {
 		applymovement(LOCALID_GRUNT_2_7A, Common_Movement_WalkDown2)
 		waitmovement(0)
 	} else {
-		applymovement(LOCALID_GRUNT_1_7A, Common_Movement_WalkUp2)
 		applymovement(LOCALID_GRUNT_2_7A, Common_Movement_WalkDown)
+		applymovement(LOCALID_GRUNT_1_7A, Common_Movement_WalkUp2)
 		waitmovement(0)
 	}
-	applymovement(LOCALID_GRUNT_1_7A, Common_Movement_FaceDown)
-	waitmovement(0)
-	applymovement(LOCALID_GRUNT_2_7A, Common_Movement_FaceUp)
-	waitmovement(0)
+	turnobject(LOCALID_GRUNT_1_7A, DIR_SOUTH)
+	turnobject(LOCALID_GRUNT_2_7A, DIR_NORTH)
 	releaseall
 	end
 }
@@ -130,6 +128,7 @@ script Zone7A_EventScript_Grunt {
 
 script Zone7A_EventScript_Wally {
 	lockall
+	turnobject(LOCALID_PLAYER, DIR_WEST)
 	getplayerxy(VAR_TEMP_0, VAR_TEMP_1)
 	if (var(VAR_TEMP_1) == 10) {
 		applymovement(LOCALID_WALLY_7A, Common_Movement_WalkDown)

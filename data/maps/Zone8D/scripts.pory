@@ -56,6 +56,8 @@ script Zone8D_EventScript_BossBattle {
 		waitmovement(0)
 		applymovement(LOCALID_GRUNT_2_8D, Common_Movement_FaceDown)
 		waitmovement(0)
+		savebgm(MUS_DUMMY)
+		fadedefaultbgm
 		releaseall
 		end
 	}
