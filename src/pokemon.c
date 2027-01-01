@@ -93,6 +93,7 @@ struct SpeciesItem
 
 static void Task_PlayMapChosenOrBattleBGM(u8 taskId);
 void TrySpecialOverworldEvo();
+static void GiveBoxMonInitialMovesetConsiderRestricted(struct BoxPokemon *boxMon, bool32 restricted);
 
 EWRAM_DATA static u8 sLearningMoveTableID = 0;
 EWRAM_DATA u8 gPartiesCount[MAX_BATTLE_TRAINERS] = {0};
@@ -1530,7 +1531,20 @@ void GiveMonInitialMoveset(struct Pokemon *mon)
     GiveBoxMonInitialMoveset(&mon->box);
 }
 
+void GiveMonInitialMovesetRemoveRestricted(struct Pokemon *mon)
+{
+    GiveBoxMonInitialMovesetConsiderRestricted(&mon->box, TRUE);
+}
+
 void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon) //Credit: AsparagusEduardo
+{
+    if (GetCurrentDifficultyLevel() == DIFFICULTY_BRUTAL)
+        GiveBoxMonInitialMovesetConsiderRestricted(boxMon, TRUE);
+    else
+        GiveBoxMonInitialMovesetConsiderRestricted(boxMon, FALSE);
+}
+
+static void GiveBoxMonInitialMovesetConsiderRestricted(struct BoxPokemon *boxMon, bool32 considerRestricted)
 {
     enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
     s32 level = GetLevelFromBoxMonExp(boxMon);
@@ -1548,9 +1562,7 @@ void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon) //Credit: AsparagusEdua
             break;
         if (learnset[i].level == 0)
             continue;
-        // This is the only instance of IsMoveRestricted that isn't gated behind Brutal difficulty. This is because we want to prevent the random trainer pokemon from having these moves as well.
-        // This does have the side effect of making all caught pokemon not have any restricted moves, even on non-Brutal difficulty. But I think that's a feature, not a bug.
-        if (IsMoveRestricted(learnset[i].move))
+        if (considerRestricted && IsMoveRestricted(learnset[i].move))
             continue;
 
         for (j = 0; j < addedMoves; j++)

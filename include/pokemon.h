@@ -697,6 +697,7 @@ void SetMonMoveSlot(struct Pokemon *mon, enum Move move, enum MoveSlot slot);
 void SetBoxMonMoveSlot(struct BoxPokemon *mon, enum Move move, enum MoveSlot slot);
 void SetBattleMonMoveSlot(struct BattlePokemon *mon, enum Move move, enum MoveSlot slot);
 void GiveMonInitialMoveset(struct Pokemon *mon);
+void GiveMonInitialMovesetRemoveRestricted(struct Pokemon *mon);
 void GiveBoxMonInitialMoveset(struct BoxPokemon *boxMon);
 void GiveMonDefaultMove(struct Pokemon *mon, enum MoveSlot slot);
 void GiveBoxMonDefaultMove(struct BoxPokemon *boxMon, enum MoveSlot slot);
