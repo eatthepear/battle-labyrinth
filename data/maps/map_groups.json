@@ -120,6 +120,8 @@
   "gMapGroup_Sanctuary": [
     "ZoneSanctuary_PokemonCenter_1F",
     "ZoneSanctuary_PokemonCenter_2F",
+    "Casino",
+    "Battleground",
     "ZoneSanctuary_QuietField",
     "ZoneSanctuary_PeacefulGrove",
     "ZoneSanctuary_BreezyMeadow",
@@ -141,12 +143,10 @@
     "HiddenGrotto_RainyBog",
     "HiddenGrotto_Zone20A",
     "HiddenGrotto_Zone21A",
+    "HiddenGrotto_Sanctuary",
     "HiddenGrotto_Zone27A",
-    "HiddenGrotto_Zone31B",
-    "Casino",
-    "Battleground",
     "HiddenGrotto_Zone12B",
-    "HiddenGrotto_Sanctuary"
+    "HiddenGrotto_Zone31B"
   ],
   "gMapGroup_ZonesMinor": [
     "Zone4B",
@@ -167,6 +167,7 @@
     "Zone9H",
     "Zone10B",
     "Zone10C",
+    "Zone12B",
     "Zone13B",
     "Zone13C",
     "Zone14B",
@@ -244,8 +245,7 @@
     "Zone35I",
     "Zone35J",
     "Zone35K",
-    "Zone35L",
-    "Zone12B"
+    "Zone35L"
   ],
   "gMapGroup_Unused": [
     "ZoneB1",
