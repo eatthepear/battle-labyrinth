@@ -441,24 +441,66 @@ script EventScript_Shop_Max {
 				pokemart(Zone2A_Shop_TMShop)
 			}
 		case 6:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone6A_Shop_TMShop)
 		case 10:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone10A_Shop_TMShop)
 		case 13:
 			pokemart(Zone13A_Shop_TMShop)
 		case 15:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone15A_Shop_TMShop)
 		case 18:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone18A_Shop_TMShop)
 		case 22:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone22A_Shop_TMShop)
 		case 24:
 			pokemart(Zone24A_Shop_TMShop)
 		case 29:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone29A_Shop_TMShop)
 		case 31:
 			pokemart(Zone31A_Shop_TMShop)
 		case 33:
+			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
+				setspeaker("Max")
+				msgbox(format("Unfortunately, the TMs I'm currently selling are restricted on {COLOR GREEN}Brutal{COLOR DARK_GRAY} difficulty.\pSorry, {PLAYER}!"))
+				closemessage
+				return
+			}
 			pokemart(Zone33_Shop_TMShop)
 		case 35:
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {

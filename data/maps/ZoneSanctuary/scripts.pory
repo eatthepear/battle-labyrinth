@@ -150,18 +150,12 @@ script EventScript_NextZone {
 		case 5:
 			warp(MAP_ZONE5A, WARP_ZONE_5)
 		case 6:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				setflag(FLAG_HIDE_ZONE6A_MAX)
-			}
 			warp(MAP_ZONE6A, WARP_ZONE_6)
 		case 7:
 			warp(MAP_ZONE7A, WARP_ZONE_7)
 		case 9:
 			warp(MAP_ZONE9A, WARP_ZONE_9)
 		case 10:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				setflag(FLAG_HIDE_ZONE10A_MAX)
-			}
 			warp(MAP_ZONE10A, WARP_ZONE_10)
 		case 11:
 			warp(MAP_ZONE11A, WARP_ZONE_11)
@@ -170,18 +164,12 @@ script EventScript_NextZone {
 		case 13:
 			warp(MAP_ZONE13A, WARP_ZONE_13)
 		case 15:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				setflag(FLAG_HIDE_ZONE15A_MAX)
-			}
 			warp(MAP_ZONE15A, WARP_ZONE_15)
 		case 16:
 			warp(MAP_ZONE16A, WARP_ZONE_16)
 		case 17:
 			warp(MAP_ZONE17A, WARP_ZONE_17)
 		case 18:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				setflag(FLAG_HIDE_ZONE18A_MAX)
-			}
 			if (flag(FLAG_BEAT_BOSS_19) == FALSE) { // if you wiped to the Aqua gauntlet, rehides them so they don't appear showing when you retrigger the script
 				setflag(FLAG_HIDE_ZONE19D_AQUA)
 			}
@@ -191,9 +179,6 @@ script EventScript_NextZone {
 		case 21:
 			warp(MAP_ZONE21A, WARP_ZONE_21)
 		case 22:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				setflag(FLAG_HIDE_ZONE22A_MAX)
-			}
 			warp(MAP_ZONE22A, WARP_ZONE_22)
 		case 23:
 			warp(MAP_ZONE23A, WARP_ZONE_23)
@@ -229,9 +214,6 @@ script EventScript_NextZone {
 		case 31:
 			warp(MAP_ZONE31A, WARP_ZONE_31)
 		case 33:
-			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
-				setflag(FLAG_HIDE_ZONE33D_MAX)
-			}
 			warp(MAP_ZONE33A, WARP_ZONE_33)
 		case 35:
 			warp(MAP_ZONE35A, WARP_ZONE_35)
