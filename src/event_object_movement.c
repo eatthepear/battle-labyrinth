@@ -2657,9 +2657,9 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a big switch fo
     {
         [FOLLOWER_EMOTION_HAPPY] = 10,
         [FOLLOWER_EMOTION_NEUTRAL] = 15,
-        [FOLLOWER_EMOTION_SAD] = 5,
-        [FOLLOWER_EMOTION_UPSET] = 15,
-        [FOLLOWER_EMOTION_ANGRY] = 15,
+        [FOLLOWER_EMOTION_SAD] = 0,
+        [FOLLOWER_EMOTION_UPSET] = 0,
+        [FOLLOWER_EMOTION_ANGRY] = 0,
         [FOLLOWER_EMOTION_PENSIVE] = 15,
         [FOLLOWER_EMOTION_LOVE] = 0,
         [FOLLOWER_EMOTION_SURPRISE] = 10,
@@ -2681,8 +2681,8 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a big switch fo
     if (multi > 80)
     {
         emotion_weight[FOLLOWER_EMOTION_HAPPY] = 20;
-        emotion_weight[FOLLOWER_EMOTION_UPSET] = 5;
-        emotion_weight[FOLLOWER_EMOTION_ANGRY] = 5;
+        emotion_weight[FOLLOWER_EMOTION_UPSET] = 0;
+        emotion_weight[FOLLOWER_EMOTION_ANGRY] = 0;
         emotion_weight[FOLLOWER_EMOTION_LOVE] = 20;
         emotion_weight[FOLLOWER_EMOTION_MUSIC] = 20;
     }
@@ -2723,7 +2723,7 @@ void GetFollowerAction(struct ScriptContext *ctx) // Essentially a big switch fo
     }
 
     emotion = RandomWeightedIndex(emotion_weight, FOLLOWER_EMOTION_LENGTH);
-    if ((mon->status & STATUS1_PSN_ANY) && GetMonAbility(mon) != ABILITY_POISON_HEAL)
+    if ((mon->status & STATUS1_PSN_ANY) && GetMonAbility(mon) != ABILITY_POISON_HEAL && GetMonAbility(mon) != ABILITY_GUTS && GetMonAbility(mon) != ABILITY_TOXIC_BOOST && GetMonAbility(mon) != ABILITY_MAGIC_GUARD)
         emotion = FOLLOWER_EMOTION_POISONED;
 
     // end special conditions
