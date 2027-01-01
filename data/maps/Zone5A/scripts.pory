@@ -38,11 +38,11 @@ script Zone5A_EventScript_TriggerSerena {
 	applymovement(LOCALID_SERENA_5A, Common_Movement_WalkDown2)
 	waitmovement(0)
 	setspeaker("???")
-	msgbox(format("Oh, hello!\pYou look like a Pokémon trainer looking to challenge the Gym!\pMy name is Serena, I'm in the same boat as you! What's your name?"))
+	msgbox(format("Oh, hello!\pYou look like a Pokémon trainer looking to challenge the Gym!\pMy name is {COLOR BLUE}Serena{COLOR DARK_GRAY}, I'm in the same boat as you! What's your name?"))
 	closemessage
 	delay(40)
 	setspeaker("Serena")
-	msgbox(format("{COLOR BLUE}{PLAYER}{COLOR DARK_GRAY}! That's a great name.\pSo, I don't know if you've heard, but this Pokémon Gym is known to be run by a Psychic-type Gym Leader, Liza.\pApparently, she used to battle in a Double Battle with her brother for the Gym Battle, but this gym is her own, and she battles challengers in a Single Battle.\pA little unfortunate for me, because I spent some time preparing for a Double Battle. What can you do, right?\pSay, if you wanted to have a friendly Double Battle match, let me know!"))
+	msgbox(format("{COLOR BLUE}{PLAYER}{COLOR DARK_GRAY}! That's a great name.\pSo, I don't know if you've heard, but this Pokémon Gym is known to be run by a Psychic-type Gym Leader, {COLOR BLUE}Liza{COLOR DARK_GRAY}.\pApparently, she used to battle in a Double Battle with her brother for the Gym Battle, but this gym is her own, and she battles challengers in a Single Battle.\pA little unfortunate for me, because I spent some time preparing for a Double Battle. What can you do, right?\pSay, if you wanted to have a friendly Double Battle match, let me know!"))
 	closemessage
 	applymovement(LOCALID_SERENA_5A, Common_Movement_WalkUp2)
 	waitmovement(0)
@@ -79,7 +79,7 @@ script Zone5A_EventScript_Serena {
 
 script Zone5A_EventScript_Serena_End {
 	setspeaker("Serena")
-	msgbox(format("I thought Snarl could help in Double Battles, especially against the Gym Leader, but it turns out none of my Pokémon can even learn the move!\pToday is just not my day, I guess.\pWell, I hope you have better luck than me against the Gym Leader!\pDon't get confused like me. Gym Leader Liza battles in a Single Battle!"))
+	msgbox(format("I thought {COLOR GREEN}Snarl{COLOR DARK_GRAY} could help in Double Battles, especially against the Gym Leader, but it turns out none of my Pokémon can even learn the move!\pToday is just not my day I guess!\pWell, I hope you have better luck than me against the Gym Leader!\pDon't get confused like me. Gym Leader {COLOR BLUE}Liza{COLOR DARK_GRAY} battles in a Single Battle!"))
 	release
 	end
 }

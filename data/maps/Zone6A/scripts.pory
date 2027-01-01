@@ -119,7 +119,7 @@ script Zone6A_EventScript_BossBattle {
 	applymovement(LOCALID_ZACK, Common_Movement_FaceRight)
 	waitmovement(0)
 	setspeaker("Zack")
-	msgbox(format("Shouldn't we go after this person, Mina? They're after the treasure!"))
+	msgbox(format("Shouldn't we go after this person, {COLOR BLUE}Mina{COLOR DARK_GRAY}? They're after the treasure!"))
 	setspeaker("Mina")
 	msgbox(format("I've been trying to tell you, they've just been trying to pass through!"))
 	applymovement(LOCALID_COBY, Common_Movement_ExclamationMark)
