@@ -221,3 +221,11 @@ script Zone30D_EventScript_Random1 {
 	release
 	end
 }
+
+script Zone30D_EventScript_Grunt1 {
+	lock
+	faceplayer
+	msgbox(format("The hallways are twisting so much, I'm gonna be sick…"))
+	release
+	end
+}

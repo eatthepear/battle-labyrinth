@@ -204,3 +204,25 @@ script Zone30C_EventScript_Random1 {
 	release
 	end
 }
+
+script Zone30C_EventScript_Grunt1 {
+	lock
+	faceplayer
+	msgbox(format("Just because we want the land to expand, doesn't mean we hate water!\pLife on land still needs water to grow!\pThat's why I'm watering this plant!"))
+	release
+	end
+}
+
+script Zone30C_EventScript_Grunt2 {
+	lock
+	msgbox(format("So then I said, 'I could be a better boyfriend than him,' and took her hand…"))
+	release
+	end
+}
+
+script Zone30C_EventScript_Grunt3 {
+	lock
+	msgbox(format("Oh my god, you quoted the song and everything? Tell me more!"))
+	release
+	end
+}

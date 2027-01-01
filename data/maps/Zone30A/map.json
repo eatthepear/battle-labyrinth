@@ -105,6 +105,45 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Zone30A_EventScript_RocketDoctor",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_F",
+      "x": 18,
+      "y": 21,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone30A_EventScript_Grunt1",
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_M",
+      "x": 4,
+      "y": 19,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone30A_EventScript_Grunt2",
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_RAINBOW_ROCKET_MEMBER_F",
+      "x": 39,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Zone30A_EventScript_Grunt3",
+      "flag": "FLAG_BEAT_BOSS_30_ROCKET"
     }
   ],
   "warp_events": [

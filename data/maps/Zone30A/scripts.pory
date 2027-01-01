@@ -574,3 +574,27 @@ script Zone30_EventScript_Ditto {
 	clearflag(FLAG_SYS_CTRL_OBJ_DELETE)
 	goto(Common_EventScript_RemoveStaticPokemon)
 }
+
+script Zone30A_EventScript_Grunt1 {
+	lock
+	faceplayer
+	msgbox(format("The elevator requires a {COLOR GREEN}Card Key{COLOR DARK_GRAY}.\pAnd each floor requires the {COLOR GREEN}Card Key{COLOR DARK_GRAY} to have swipe access to get to that floor.\pI only have swipe access to this floor…"))
+	release
+	end
+}
+
+script Zone30A_EventScript_Grunt2 {
+	lock
+	faceplayer
+	msgbox(format("You're luck I'm on break!\pOtherwise, I'd pummel you!"))
+	release
+	end
+}
+
+script Zone30A_EventScript_Grunt3 {
+	lock
+	faceplayer
+	msgbox(format("Huh? A kid? Is it bring your kid to work day?"))
+	release
+	end
+}

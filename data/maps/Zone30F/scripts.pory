@@ -80,3 +80,25 @@ script Zone30F_EventScript_Random1 {
 	release
 	end
 }
+
+script Zone30F_EventScript_Grunt1 {
+	lock
+	faceplayer
+	msgbox(format("Eek!\pOh, it's not one of the {COLOR GREEN}Commanders{COLOR DARK_GRAY}.\pYou won't tell them I'm here slacking off, right?"))
+	release
+	end
+}
+
+script Zone30F_EventScript_Grunt2 {
+	lock
+	msgbox(format("No way {COLOR BLUE}Mars{COLOR DARK_GRAY} said that about {COLOR BLUE}Jupiter{COLOR DARK_GRAY}.\pYou're sure, right?"))
+	release
+	end
+}
+
+script Zone30F_EventScript_Grunt3 {
+	lock
+	msgbox(format("I've never been more sure of anything in my life.\pThis ship is sailing!"))
+	release
+	end
+}

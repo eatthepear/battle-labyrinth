@@ -165,3 +165,19 @@ script Zone30B_EventScript_Random3 {
 	release
 	end
 }
+
+script Zone30B_EventScript_Grunt1 {
+	lock
+	faceplayer
+	msgbox(format("What? Us {COLOR GREEN}Magma Grunts{COLOR DARK_GRAY} can admire artwork, too!\pWe're still human, after all!"))
+	release
+	end
+}
+
+script Zone30B_EventScript_Grunt2 {
+	lock
+	faceplayer
+	msgbox(format("Hey, I heard about you!\pYou defeated Admin {COLOR BLUE}Courtney{COLOR DARK_GRAY} way back then, yeah?\pThen I'm definitely not battling you! I don't stand a chance!"))
+	release
+	end
+}

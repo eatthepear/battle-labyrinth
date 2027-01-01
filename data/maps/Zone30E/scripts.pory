@@ -38,8 +38,6 @@ mapscripts Zone30E_MapScripts {
 	}
 }
 
-
-
 script Zone30E_EventScript_Door1 {
 	lockall
 	setvar(VAR_TEMP_1, 3) // 1 = lobby, 2 = magma, 3 = aqua, 4 = galactic, 5 = rocket top floor
@@ -262,6 +260,46 @@ script Zone30E_EventScript_Random2 {
 	addobject(VAR_LAST_TALKED)
 	specialvar(VAR_TEMP_1, RandomItemChest)
 	finditem(VAR_TEMP_1, VAR_TEMP_0)
+	release
+	end
+}
+
+script Zone30E_EventScript_Grunt1 {
+	lock
+	faceplayer
+	msgbox(format("Let's just say, there's a reason we're all sitting at this table, and that guy over there is alone."))
+	release
+	end
+}
+
+script Zone30E_EventScript_Grunt2 {
+	lock
+	faceplayer
+	msgbox(format("I don't really like that we're ignoring that guy over there… Feels kinda mean…"))
+	release
+	end
+}
+
+script Zone30E_EventScript_Grunt3 {
+	lock
+	faceplayer
+	msgbox(format("To sit alone, every day?\pI guess there's no way for us to move these chairs over…"))
+	release
+	end
+}
+
+script Zone30E_EventScript_Grunt4 {
+	lock
+	faceplayer
+	msgbox(format("For just one guy, he sure eats a lot…"))
+	release
+	end
+}
+
+script Zone30E_EventScript_Grunt5 {
+	lock
+	faceplayer
+	msgbox(format("HAUMPH!\pOh, hello. Wondering why I'm sitting alone here?\pI prefer to eat my meals in utter silence. Goodbye!"))
 	release
 	end
 }
