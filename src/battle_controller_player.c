@@ -20,6 +20,8 @@
 #include "link.h"
 #include "main.h"
 #include "m4a.h"
+#include "nuzlocke.h"
+#include "overworld.h"
 #include "palette.h"
 #include "party_menu.h"
 #include "pokeball.h"
@@ -409,7 +411,7 @@ static void HandleInputChooseAction(enum BattlerId battler)
         }
         else if (B_QUICK_MOVE_CURSOR_TO_RUN)
         {
-            if (!IsTrainerBattle()) // If wild battle, pressing B moves cursor to "Run".
+            if (!IsTrainerBattle() && !(FlagGet(FLAG_SETTINGS_NUZLOCKE) && !ShouldSkipEncounterNuzlocke && NuzlockeFlagGet(GetCurrentRegionMapSectionId()) == 0)) // If wild battle, pressing B moves cursor to "Run". On Nuzlocke, this behavior is ignored if this is your encounter.
             {
                 PlaySE(SE_SELECT);
                 ActionSelectionDestroyCursorAt(gActionSelectionCursor[battler]);
