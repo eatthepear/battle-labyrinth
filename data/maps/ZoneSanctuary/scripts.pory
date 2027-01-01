@@ -1671,6 +1671,7 @@ script EventScript_Shop_Varrick {
 	call(EventScript_Shop_Varrick_Items)
 	setspeaker("Varrick")
 	msgbox("A big thank you from me!")
+	closemessage
 	call(Sanctuary_EventScript_MoveCameraDown)
 	fadedefaultbgm
 	release
@@ -1678,12 +1679,12 @@ script EventScript_Shop_Varrick {
 
 script EventScript_Shop_Varrick_Items {
 	while {
-		dynmultipush("Poké Balls", ITEM_POKE_BALL)
 		if (var(VAR_ZONE) > 5) {
+			dynmultipush("Treasures", ITEM_RED_SHARD)
 			dynmultipush("Evolution", ITEM_FIRE_STONE)
 			dynmultipush("Held Items", ITEM_SILK_SCARF)
-			dynmultipush("Treasures", ITEM_RED_SHARD)
 		}
+		dynmultipush("Poké Balls", ITEM_POKE_BALL)
 		dynmultipush("X Items", ITEM_X_ATTACK)
 		if (checkitem(ITEM_MEGA_RING) == TRUE) {
 			dynmultipush("Mega Stones", ITEM_VENUSAURITE)
@@ -1694,20 +1695,20 @@ script EventScript_Shop_Varrick_Items {
 		dynmultipush("Exit", 0)
 		dynmultistack(0, 0, FALSE, 5, FALSE, ITEM_POKE_BALL, DYN_MULTICHOICE_CB_SHOW_ITEM)
 		switch (var(VAR_RESULT)) {
-			case ITEM_POKE_BALL:
-				call(EventScript_Shop_Varrick_Pokeballs)
 			case ITEM_FIRE_STONE:
 				call(EventScript_Shop_Varrick_Evo)
-			case ITEM_SILK_SCARF:
-				call(EventScript_Shop_Varrick_Held)
 			case ITEM_RED_SHARD:
 				call(EventScript_Shop_Varrick_Treasures)
+			case ITEM_SILK_SCARF:
+				call(EventScript_Shop_Varrick_Held)
+			case ITEM_POKE_BALL:
+				call(EventScript_Shop_Varrick_Pokeballs)
 			case ITEM_X_ATTACK:
 				call(EventScript_Shop_Varrick_XItems)
-			case ITEM_LEEK:
-				call(EventScript_Shop_Varrick_Other)
 			case ITEM_VENUSAURITE:
 				call(EventScript_Shop_Varrick_MegaStones)
+			case ITEM_LEEK:
+				call(EventScript_Shop_Varrick_Other)
 			case 0:
 			case MULTI_B_PRESSED:
 				return
@@ -1720,7 +1721,7 @@ script EventScript_Shop_Varrick_Items {
 
 script EventScript_Shop_Varrick_Pokeballs {
 	setspeaker("Varrick")
-	message(format("We sell a great variety of Poké Balls!"))
+	message(format("We sell a variety of Poké Balls!"))
 	waitmessage
 	switch (var(VAR_ZONE)) {
 		case 1:
@@ -1758,6 +1759,8 @@ mart Shop_Pokeballs_2 {
 	ITEM_POKE_BALL
 	ITEM_GREAT_BALL
 	ITEM_HEAL_BALL
+	ITEM_NEST_BALL
+	ITEM_REPEAT_BALL
 }
 
 mart Shop_Pokeballs_3 {
