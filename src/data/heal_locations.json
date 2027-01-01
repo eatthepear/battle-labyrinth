@@ -351,16 +351,6 @@
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
     },
     {
-      "id": "HEAL_LOCATION_PBL",
-      "map": "MAP_ZONE_SANCTUARY",
-      "x": 0,
-      "y": 0,
-      "respawn_map": "MAP_ZONE_SANCTUARY_POKEMON_CENTER_1F",
-      "respawn_npc": "LOCALID_JOY",
-      "respawn_x": 9,
-      "respawn_y": 4
-    },
-    {
       "id": "HEAL_LOCATION_ZONE_SANCTUARY",
       "map": "MAP_ZONE_SANCTUARY",
       "x": 48,

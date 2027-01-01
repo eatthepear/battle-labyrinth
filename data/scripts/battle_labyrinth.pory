@@ -10,7 +10,7 @@ script EventScript_GameIntro_SetStartingVariablesAndFlags {
 	special(EnableNationalPokedex)
 	initclock(10, 0)
 	callnative(InitTimeBasedEvents)
-	setrespawn(HEAL_LOCATION_PBL)
+	setrespawn(HEAL_LOCATION_ZONE_SANCTUARY)
 	setflag(FLAG_SYS_DEXNAV_GET)
 	setflag(FLAG_HIDE_ZONE6A_KIMONO_GIRL)
 	setflag(FLAG_HIDE_ZONE9A_BERTHA_WINSTRATE)
