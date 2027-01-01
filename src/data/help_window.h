@@ -1846,8 +1846,8 @@ const struct HelpWindow gHelpWindowInfo[] =
                                 "{COLOR GREEN}Shiny{COLOR DARK_GRAY}, and {COLOR GREEN}Gift{COLOR DARK_GRAY} Clause are implemented.\n"
                                 "Gift Pokémon are random among the options.\n"
                                 "{COLOR GREEN}DexNav{COLOR DARK_GRAY} encounters cannot be caught.\n"
-                                "{COLOR GREEN}Species Clause{COLOR DARK_GRAY} triggers {COLOR GREEN}Honey Trees{COLOR DARK_GRAY} rerolls.\n"
-                                "Avoid this mode if you are unfamiliar!"),
+                                "{COLOR GREEN}Honey Trees{COLOR DARK_GRAY} can be rerolled if you trigger\n"
+                                "{COLOR GREEN}Species Clause{COLOR DARK_GRAY}."),
     },
 
     [HELP_FARMERS_STAND] =
@@ -2036,11 +2036,12 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_SIGN_NOTES] =
     {
         .header = COMPOUND_STRING("Notes"),
-        .desc = COMPOUND_STRING("The {COLOR GREEN}Notes{COLOR DARK_GRAY} are filled with useful info about:\n"
-                                "- upcoming {COLOR GREEN}Zones{COLOR DARK_GRAY}, including bosses\n"
+        .desc = COMPOUND_STRING("The {COLOR GREEN}Notes{COLOR DARK_GRAY} are filled with useful info,\n"
+                                "including but not limited to:\n"
+                                "- {COLOR GREEN}Zone{COLOR DARK_GRAY} descriptions\n"
+                                "- boss info\n"
                                 "- difficulty info\n"
-                                "- changes from regular Pokémon games\n"
-                                "etc."),
+                                "- differences from other Pokémon games"),
     },
 
     [HELP_SIGN_COMPLETING_A_ZONE] =
