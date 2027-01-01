@@ -55,14 +55,14 @@
 // Custom vars
 #define VAR_ZONE                             0x4020
 #define VAR_LEVEL_CAP                        0x4021
-#define VAR_BATTLE_SPEEDUP           0x4022
+#define VAR_BATTLE_SPEEDUP                   0x4022
 #define VAR_GENERIC                          0x4023
 #define VAR_WILD_MUSIC                       0x4024
 #define VAR_TRAINER_MUSIC                    0x4025
 #define VAR_LEADER_MUSIC                     0x4026
 #define VAR_SANCTUARY_MUSIC                  0x4027
 #define VAR_STARTER_MON                      0x4028 // 0=Grass, 1=Fire, 2=Water
-#define VAR_OVERWORLD_SPEEDUP                    0x4029
+#define VAR_OVERWORLD_SPEEDUP                0x4029
 #define VAR_DEXNAV_SPECIES                   0x402A // Registered dexnav species
 #define VAR_DIFFICULTY                       0x402B
 #define VAR_FARM_STOCK                       0x402C
@@ -75,13 +75,13 @@
 #define VAR_GROTTO_ZONE3A_SPECIES            0x4032
 #define VAR_GROTTO_ZONE7A_SPECIES            0x4033
 #define VAR_GROTTO_ZONE12A_SPECIES           0x4034
-#define VAR_GROTTO_RAINY_BOG_SPECIES         0x4035
-#define VAR_GROTTO_ZONE20A_SPECIES           0x4036
-#define VAR_GROTTO_ZONE21A_SPECIES           0x4037
-#define VAR_GROTTO_ZONE27A_SPECIES           0x4038
-#define VAR_GROTTO_ZONE31B_SPECIES           0x4039
-#define VAR_GROTTO_ZONE12B_SPECIES           0x403A // move on full release
-#define VAR_GROTTO_SANCTUARY_SPECIES         0x403B // move on full release
+#define VAR_GROTTO_ZONE12B_SPECIES           0x4035
+#define VAR_GROTTO_RAINY_BOG_SPECIES         0x4036
+#define VAR_GROTTO_ZONE20A_SPECIES           0x4037
+#define VAR_GROTTO_ZONE21A_SPECIES           0x4038
+#define VAR_GROTTO_SANCTUARY_SPECIES         0x4039
+#define VAR_GROTTO_ZONE27A_SPECIES           0x403A
+#define VAR_GROTTO_ZONE31B_SPECIES           0x403B
 #define VAR_LEGEND_CAVE_SPECIES              0x403F
 
 // Tracker Vars (Don't manually set)

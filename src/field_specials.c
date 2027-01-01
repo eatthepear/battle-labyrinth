@@ -4836,11 +4836,7 @@ u16 GetNumTrainersRemaining(void)
         break;
     case 31:
     case 32:
-        for (trainer = TRAINER_PBL_GABRIEL; trainer <= TRAINER_PBL_ANDROMEDA; trainer++) {
-            if (!HasTrainerBeenFought(trainer))
-                count += 1;
-        }
-        for (trainer = TRAINER_PBL_JULIAN; trainer <= TRAINER_PBL_MAYA; trainer++) { // move on full release into above loop
+        for (trainer = TRAINER_PBL_GABRIEL; trainer <= TRAINER_PBL_MAYA; trainer++) {
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }
@@ -4850,11 +4846,7 @@ u16 GetNumTrainersRemaining(void)
         break;
     case 33:
     case 34:
-        for (trainer = TRAINER_PBL_ROCKET_GRUNT_34_1; trainer <= TRAINER_PBL_ROCKET_GRUNT_34_30; trainer++) {
-            if (!HasTrainerBeenFought(trainer))
-                count += 1;
-        }
-        for (trainer = TRAINER_PBL_ROCKET_GRUNT_34_31; trainer <= TRAINER_PBL_ROCKET_GRUNT_34_32; trainer++) { // move on full release into above loop
+        for (trainer = TRAINER_PBL_ROCKET_GRUNT_34_1; trainer <= TRAINER_PBL_ROCKET_GRUNT_34_32; trainer++) {
             if (!HasTrainerBeenFought(trainer))
                 count += 1;
         }

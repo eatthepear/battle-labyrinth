@@ -8,30 +8,6 @@ mapscripts ZoneSanctuary_MapScripts {
 script ZoneSanctuary_EventScript_Colress {
 	lock
 	faceplayer
-	if (checkitem(ITEM_POKEVIAL) == FALSE) { // remove during full release
-		additem(ITEM_POKEVIAL)
-		msgbox(format("Added Pokévial to your inventory after an update."))
-		helpwindow(HELP_POKEVIAL)
-	}
-	if (var(VAR_ZONE) >= 11 && checkitem(ITEM_COIN_CASE) == FALSE) { // remove during full release
-		additem(ITEM_COIN_CASE)
-		msgbox(format("Added Coin Case to your inventory after an update."))
-		helpwindow(HELP_SIGN_CASINO)
-	}
-	if (var(VAR_ZONE) >= 10 && checkitem(ITEM_MUSIC_PLAYER) == FALSE) { // remove during full release
-		additem(ITEM_MUSIC_PLAYER)
-		msgbox(format("Added Music Player to your inventory after an update."))
-	}
-	if (var(VAR_ZONE) >= 9 && checkitem(ITEM_ESCAPE_ROPE) == FALSE) { // remove during full release
-		additem(ITEM_ESCAPE_ROPE)
-		msgbox(format("Added Escape Rope to your inventory after an update."))
-		helpwindow(HELP_SIGN_ESCAPE_ROPE)
-	}
-	if (var(VAR_ZONE) >= 31 && checkitem(ITEM_CONTEST_PASS) == FALSE) { // remove during full release
-		additem(ITEM_CONTEST_PASS)
-		msgbox(format("Added Battleground Pass to your inventory after an update."))
-		helpwindow(HELP_SIGN_BATTLEGROUND)
-	}
 	setspeaker(SP_NAME_COLRESS)
 	message(format("Greetings, {PLAYER}.\pWhat can I help you with?"))
 	waitmessage
@@ -253,11 +229,6 @@ script EventScript_NextZone {
 		case 31:
 			warp(MAP_ZONE31A, WARP_ZONE_31)
 		case 33:
-			if (var(VAR_ZONE_34_STATE) == 0) {
-				setflag(FLAG_HIDE_ZONE34A_GRUNTS_34) // full release, can remove these
-				setflag(FLAG_HIDE_ZONE34A_GRUNTS_56)
-				setflag(FLAG_HIDE_ZONE34A_GRUNTS_78)
-			}
 			if (var(VAR_DIFFICULTY) == DIFFICULTY_BRUTAL) {
 				setflag(FLAG_HIDE_ZONE33D_MAX)
 			}
