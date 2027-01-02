@@ -301,12 +301,10 @@ script Sanctuary_EventScript_EnterSanctuary {
 			msgbox(format("The {COLOR GREEN}Infinite Repel{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_INFINITE_REPEL)
-			helpwindow(HELP_INFINITE_REPEL)
 		case 3:
 			msgbox(format("The {COLOR GREEN}Dowsing Machine{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)
 			giveitem(ITEM_DOWSING_MACHINE)
-			helpwindow(HELP_SIGN_DOWSING_MACHINE)
 		case 4:
 			msgbox(format("The {COLOR GREEN}Hexorb{COLOR DARK_GRAY}!"))
 			setspeaker(SP_NAME_NONE)

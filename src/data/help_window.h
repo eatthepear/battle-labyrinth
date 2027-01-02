@@ -1979,7 +1979,8 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Infinite Repel"),
         .desc = COMPOUND_STRING("The {COLOR GREEN}Infinite Repel{COLOR DARK_GRAY} allows you to avoid\n"
-                                "encountering wild Pokémon, no matter the level.\n\n"
+                                "encountering wild Pokémon, no matter the\n"
+                                "level of the Pokémon.\n\n"
                                 "It is recommended to register the\n"
                                 "{COLOR GREEN}Infinite Repel{COLOR DARK_GRAY} for easy toggling."),
     },
