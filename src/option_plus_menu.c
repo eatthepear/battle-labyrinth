@@ -62,7 +62,6 @@ enum
     MENUITEM_QOL_AUTORUN,
     MENUITEM_QOL_SAVEPROMPTS,
     MENUITEM_QOL_SKIPPOKEVIALPROMPT,
-    MENUITEM_QOL_OVERWORLDSPEEDUP,
     MENUITEM_QOL_BATTLESPEEDUP,
     MENUITEM_QOL_CANCEL,
     MENUITEM_QOL_COUNT,
@@ -230,7 +229,6 @@ static void DrawChoices_Sandbox(int selection, int y);
 static void DrawChoices_Autorun(int selection, int y);
 static void DrawChoices_SavePrompts(int selection, int y);
 static void DrawChoices_PokevialPrompts(int selection, int y);
-static void DrawChoices_OverworldSpeedup(int selection, int y);
 static void DrawChoices_BattleSpeedup(int selection, int y);
 static void DrawChoices_Surf(int selection, int y);
 static void DrawChoices_Bike(int selection, int y);
@@ -311,7 +309,6 @@ struct // MENU_QOL
     [MENUITEM_QOL_AUTORUN]  = {DrawChoices_Autorun, ProcessInput_Options_Two},
     [MENUITEM_QOL_SAVEPROMPTS]  = {DrawChoices_SavePrompts, ProcessInput_Options_Two},
     [MENUITEM_QOL_SKIPPOKEVIALPROMPT]  = {DrawChoices_PokevialPrompts, ProcessInput_Options_Two},
-    [MENUITEM_QOL_OVERWORLDSPEEDUP]  = {DrawChoices_OverworldSpeedup, ProcessInput_Options_Three},
     [MENUITEM_QOL_BATTLESPEEDUP]  = {DrawChoices_BattleSpeedup, ProcessInput_Options_Three},
     // [MENUITEM_QOL_HP_BAR]       = {DrawChoices_BarSpeed,    ProcessInput_Options_Eleven},
     // [MENUITEM_QOL_EXP_BAR]      = {DrawChoices_BarSpeed,    ProcessInput_Options_Eleven},
@@ -363,7 +360,6 @@ static const u8 *const sOptionMenuItemsNamesQOL[MENUITEM_QOL_COUNT] =
     [MENUITEM_QOL_AUTORUN] = COMPOUND_STRING("Auto Run"),
     [MENUITEM_QOL_SAVEPROMPTS] = COMPOUND_STRING("Save Prompts"),
     [MENUITEM_QOL_SKIPPOKEVIALPROMPT] = COMPOUND_STRING("Pokévial Prompts"),
-    [MENUITEM_QOL_OVERWORLDSPEEDUP] = COMPOUND_STRING("Overworld Speedup"),
     [MENUITEM_QOL_BATTLESPEEDUP] = COMPOUND_STRING("Battle Speedup"),
     // [MENUITEM_QOL_EXP_BAR]     = sText_ExpBar,
     // [MENUITEM_QOL_FONT]        = gText_Font,
@@ -446,7 +442,6 @@ static bool8 CheckConditions(int selection)
         case MENUITEM_QOL_AUTORUN:     return TRUE;
         case MENUITEM_QOL_SAVEPROMPTS:     return TRUE;
         case MENUITEM_QOL_SKIPPOKEVIALPROMPT: return TRUE;
-        case MENUITEM_QOL_OVERWORLDSPEEDUP:     return TRUE;
         case MENUITEM_QOL_BATTLESPEEDUP:     return TRUE;
         // case MENUITEM_QOL_HP_BAR:          return TRUE;
         // case MENUITEM_QOL_EXP_BAR:         return TRUE;
@@ -536,14 +531,12 @@ static const u8 sText_Desc_SavePromptsOn[]      = _("You will be prompted to sav
 static const u8 sText_Desc_SavePromptsOff[]     = _("You will not be prompted to save\nyour game.");
 static const u8 sText_Desc_PokevialPromptsOn[]      = _("You will be prompted to use your\nPokévial before fighting bosses.");
 static const u8 sText_Desc_PokevialPromptsOff[]     = _("You will always skip using your\nPokévial before fighting bosses.");
-static const u8 sText_Desc_OverworldSpeedup[]     = _("This speeds up the overworld.\nUse with caution, not fully tested.");
 static const u8 sText_Desc_BattleSpeedup[]     = _("This speeds up battles.\nUse with caution, not fully tested.");
 static const u8 *const sOptionMenuItemDescriptionsQOL[MENUITEM_QOL_COUNT][2] =
 {
     [MENUITEM_QOL_AUTORUN] = {sText_Desc_AutorunOn,        sText_Desc_AutorunOff},
     [MENUITEM_QOL_SAVEPROMPTS] = {sText_Desc_SavePromptsOn,        sText_Desc_SavePromptsOff},
     [MENUITEM_QOL_SKIPPOKEVIALPROMPT] = {sText_Desc_PokevialPromptsOn,        sText_Desc_PokevialPromptsOff},
-    [MENUITEM_QOL_OVERWORLDSPEEDUP] = {sText_Desc_OverworldSpeedup,        sText_Empty},
     [MENUITEM_QOL_BATTLESPEEDUP] = {sText_Desc_BattleSpeedup,        sText_Empty},
     // [MENUITEM_QOL_HP_BAR]      = {sText_Desc_BattleHPBar,        sText_Empty},
     // [MENUITEM_QOL_EXP_BAR]     = {sText_Desc_BattleExpBar,       sText_Empty},
@@ -611,7 +604,6 @@ static const u8 *const sOptionMenuItemDescriptionsDisabledQOL[MENUITEM_QOL_COUNT
     [MENUITEM_QOL_AUTORUN] = sText_Empty,
     [MENUITEM_QOL_SAVEPROMPTS] = sText_Empty,
     [MENUITEM_QOL_SKIPPOKEVIALPROMPT] = sText_Empty,
-    [MENUITEM_QOL_OVERWORLDSPEEDUP] = sText_Empty,
     [MENUITEM_QOL_BATTLESPEEDUP] = sText_Empty,
     // [MENUITEM_QOL_HP_BAR]      = sText_Desc_Disabled_BattleHPBar,
     // [MENUITEM_QOL_EXP_BAR]     = sText_Empty,
@@ -662,7 +654,7 @@ static const u8 *const OptionTextDescription(void)
         if (menuItem >= MENUITEM_QOL_COUNT || !CheckConditions(menuItem))
             return sOptionMenuItemDescriptionsDisabledQOL[menuItem];
         selection = sOptions->sel_qol[menuItem];
-        if (menuItem == MENUITEM_QOL_OVERWORLDSPEEDUP || menuItem == MENUITEM_QOL_BATTLESPEEDUP)
+        if (menuItem == MENUITEM_QOL_BATTLESPEEDUP)
             selection = 0;
         return sOptionMenuItemDescriptionsQOL[menuItem][selection];
     case MENU_SOUND:
@@ -986,7 +978,6 @@ void CB2_InitOptionPlusMenu(void)
         sOptions->sel_qol[MENUITEM_QOL_AUTORUN] = FlagGet(FLAG_AUTORUN_OFF);
         sOptions->sel_qol[MENUITEM_QOL_SAVEPROMPTS] = FlagGet(FLAG_SAVE_PROMPT_OFF);
         sOptions->sel_qol[MENUITEM_QOL_SKIPPOKEVIALPROMPT] = FlagGet(FLAG_SKIP_POKEVIAL_PROMPT);
-        sOptions->sel_qol[MENUITEM_QOL_OVERWORLDSPEEDUP] = VarGet(VAR_OVERWORLD_SPEEDUP);
         sOptions->sel_qol[MENUITEM_QOL_BATTLESPEEDUP] = VarGet(VAR_BATTLE_SPEEDUP);
         // sOptions->sel_qol[MENUITEM_QOL_HP_BAR]      = gSaveBlock2Ptr->optionsHpBarSpeed;
         // sOptions->sel_qol[MENUITEM_QOL_EXP_BAR]     = gSaveBlock2Ptr->optionsExpBarSpeed;
@@ -1452,7 +1443,6 @@ static void Task_OptionMenuSave(u8 taskId)
         FlagSet(FLAG_SKIP_POKEVIAL_PROMPT);
     else
         FlagClear(FLAG_SKIP_POKEVIAL_PROMPT);
-    VarSet(VAR_OVERWORLD_SPEEDUP, sOptions->sel_qol[MENUITEM_QOL_OVERWORLDSPEEDUP]);
     VarSet(VAR_BATTLE_SPEEDUP, sOptions->sel_qol[MENUITEM_QOL_BATTLESPEEDUP]);
     // gSaveBlock2Ptr->optionsHpBarSpeed       = sOptions->sel_qol[MENUITEM_QOL_HP_BAR];
     // gSaveBlock2Ptr->optionsExpBarSpeed      = sOptions->sel_qol[MENUITEM_QOL_EXP_BAR];
@@ -1887,18 +1877,6 @@ static void DrawChoices_PokevialPrompts(int selection, int y)
 
     DrawOptionMenuChoice(COMPOUND_STRING("Prompt"), 104, y, styles[0], active);
     DrawOptionMenuChoice(COMPOUND_STRING("Skip"), GetStringRightAlignXOffset(FONT_NORMAL, COMPOUND_STRING("Skip"), 198), y, styles[1], active);
-}
-
-static void DrawChoices_OverworldSpeedup(int selection, int y)
-{
-    bool8 active = CheckConditions(MENUITEM_QOL_OVERWORLDSPEEDUP);
-    u8 styles[3] = {0};
-    int xMid = GetMiddleX(COMPOUND_STRING("1x"), COMPOUND_STRING("2x"), COMPOUND_STRING("4x"));
-    styles[selection] = 1;
-
-    DrawOptionMenuChoice(COMPOUND_STRING("1x"), 104, y, styles[0], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("2x"), xMid, y, styles[1], active);
-    DrawOptionMenuChoice(COMPOUND_STRING("4x"), GetStringRightAlignXOffset(1, COMPOUND_STRING("4x"), 198), y, styles[2], active);
 }
 
 static void DrawChoices_BattleSpeedup(int selection, int y)

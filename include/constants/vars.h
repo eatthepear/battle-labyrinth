@@ -73,7 +73,7 @@
 #define VAR_DIFFICULTY                       0x4030
 #define VAR_PUZZLE_DIFFICULTY                0x4031
 #define VAR_BATTLE_SPEEDUP                   0x4032
-#define VAR_OVERWORLD_SPEEDUP                0x4033
+#define VAR_UNUSED_0x4033                    0x4033
 #define VAR_SANCTUARY_MUSIC                  0x4034
 #define VAR_WILD_MUSIC                       0x4035
 #define VAR_TRAINER_MUSIC                    0x4036
