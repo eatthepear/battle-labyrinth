@@ -140,9 +140,6 @@ script Zone17A_EventScript_RiddleSign {
 		}
 	}
 	helpwindow(HELP_INSCRIPTION_ZONE17A)
-	if (var(VAR_ZONE_17_STATE) != 22) {
-		helpwindow(HELP_SIGN_PUZZLE_HINT_SKIP)
-	}
 	releaseall
 	end
 }
