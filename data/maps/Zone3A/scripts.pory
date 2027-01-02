@@ -121,7 +121,7 @@ script Zone3A_EventScript_Trade {
 		release
 		end
 	}
-	ingame_trade(INGAME_TRADE_FARFETCHD_PBL, format("Hey! Are you a {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY} fan?\pIf so, let's trade {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}s!\pI'll trade you a {COLOR GREEN}Galarian-{STR_VAR_2}{COLOR DARK_GRAY} for a {COLOR GREEN}Kantonian-{STR_VAR_1}{COLOR DARK_GRAY}!"), Zone3A_EventScript_DeclineTrade, Zone3A_EventScript_NotRequestedMon, Zone3A_Text_BeGood)
+	ingame_trade(INGAME_TRADE_FARFETCHD_PBL, format("Hey! Are you a {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY} fan?\pIf so, let's trade {COLOR GREEN}{STR_VAR_2}{COLOR DARK_GRAY}s!\pI'll trade you a {COLOR GREEN}Galarian-{STR_VAR_2}{COLOR DARK_GRAY} for your {COLOR GREEN}Kantonian-{STR_VAR_1}{COLOR DARK_GRAY}!"), Zone3A_EventScript_DeclineTrade, Zone3A_EventScript_NotRequestedMon, Zone3A_Text_BeGood)
 	setflag(FLAG_ZONE3A_TRADE)
 	release
 	end

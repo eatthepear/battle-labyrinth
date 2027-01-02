@@ -3480,6 +3480,8 @@ bool8 ScrCmd_checkspeciesclause(struct ScriptContext *ctx)
     Script_RequestEffects(SCREFF_V1);
 
     gSpecialVar_Result = IsCaptureBlockedBySpeciesClause(species);
+    DebugPrintf("species: %d", species);
+    DebugPrintf("IsCaptureBlockedBySpeciesClause(species): %d", IsCaptureBlockedBySpeciesClause(species));
     return FALSE;
 }
 

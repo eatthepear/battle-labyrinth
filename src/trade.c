@@ -4656,6 +4656,12 @@ enum Species GetTradeSpecies(void)
     return species;
 }
 
+enum Species GetTradedSpecies(void)
+{
+    const struct InGameTrade *inGameTrade = &sIngameTrades[gSpecialVar_0x8005];
+    return inGameTrade->species;
+}
+
 void CreateInGameTradePokemon(void)
 {
     CreateInGameTradePokemonInternal(gSpecialVar_0x8004, gSpecialVar_0x8005);

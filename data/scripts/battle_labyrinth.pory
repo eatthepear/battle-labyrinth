@@ -670,6 +670,18 @@ script EventScript_DontTradeFainted {
 	end
 }
 
+script EventScript_CantTradeSpeciesClause {
+	if (flag(FLAG_SETTINGS_NUZLOCKE) == FALSE) {
+		return
+	}
+	if (var(VAR_0x8009) == SPECIES_FARFETCHD) { // zone 3a trade is farfetchd for galarian farfetchd
+		return
+	}
+	msgbox(format("I can't trade with you due to {COLOR GREEN}Species Clause{COLOR DARK_GRAY}!"))
+	release
+	end
+}
+
 script EventScript_PorygonExit {
     lock
 	faceplayer
